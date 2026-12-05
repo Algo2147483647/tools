@@ -1,0 +1,28 @@
+{
+  "retention": 0.25,
+  "levels": {
+    "medium": {
+      "parent": "fine",
+      "targetPoints": 46716,
+      "totalPoints": 46518,
+      "retainedFraction": 0.24894307028716378,
+      "simplifyIntervalMeters": 8250,
+      "measuredParentVertexDeviationMeters": 24572.35880237954,
+      "omittedFeatureDiameterBoundMeters": 87486.45975426167,
+      "omittedFeatures": 8307,
+      "errorEstimateMeters": 10250,
+      "layers": {
+        "land": {
+          "features": 1312,
+          "points": 23630,
+          "bytes": 645214
+        },
+        "coastline": {
+          "features": 1351,
+          "points": 22888,
+          "bytes": 637497
+        }
+      }
+    }
+  }
+}

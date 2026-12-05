@@ -1,0 +1,13 @@
+{
+  "files": [
+    "chinese-communist-polity.json",
+    "wartime-polities.json"
+  ],
+  "title": "Polity Atlas",
+  "notice": "Research reconstruction \u00b7 Annual intervals, not daily frontiers. Control categories are unspecified in the source. Coverage ends in 2024; missing years do not imply no territory.",
+  "attribution": "Cliopatria / Seshat Global History Databank \u00b7 CC BY 4.0. Natural Earth basemap \u00b7 public domain.",
+  "attributionUrl": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+  "eventFiles": [
+    "world-war-ii.json"
+  ]
+}

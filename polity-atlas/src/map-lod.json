@@ -1,0 +1,8 @@
+{
+  "mediumToleranceMeters": 10250,
+  "fineToleranceMeters": 2000,
+  "fineEnterPixels": 2,
+  "fineExitPixels": 1.5,
+  "originalEnterPixels": 2,
+  "originalExitPixels": 1.5
+}

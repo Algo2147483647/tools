@@ -20,7 +20,7 @@ export interface Log {
   new_positions?: number; truncated?: number; duplicates?: number; net_positions?: number; sampling_seconds?: number; reuse?: number
 }
 export interface Detail extends Job {events: Log[]; reports: string[]; stop_requested: boolean}
-export interface Overview {models: Model[]; runs: Job[]; presets: Record<string,Config>}
+export interface Overview {devices?:string[]; models: Model[]; runs: Job[]; presets: Record<string,Config>}
 export interface Position {
   id: string; size: number; grid: number[]; turn: number; done: boolean; passes: number; margin: number|null; legal: number[]
   last: number|null; ply: number; moves: number; human: number; model: string|null; analysis: {visits:number[]; value:number}|null

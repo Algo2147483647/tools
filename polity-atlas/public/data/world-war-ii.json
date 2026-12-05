@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "eventGroups": [
+    {
+      "id": "world-war-ii",
+      "name": "Second World War"
+    },
+    {
+      "id": "pacific-war",
+      "name": "Pacific War"
+    }
+  ],
+  "events": [
+    {
+      "id": "lugou-bridge-incident",
+      "name": "Lugou Bridge Incident begins",
+      "time": {
+        "year": 1937,
+        "month": 7,
+        "day": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.21,
+          39.85
+        ]
+      },
+      "polityIds": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "westerplatte-attack",
+      "name": "Attack on Westerplatte begins",
+      "time": {
+        "year": 1939,
+        "month": 9,
+        "day": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.67,
+          54.41
+        ]
+      },
+      "polityIds": [
+        "germany-nazi-government",
+        "poland-pre-exile-government"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "compiegne-armistice",
+      "name": "Franco-German armistice signed",
+      "time": {
+        "year": 1940,
+        "month": 6,
+        "day": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.91,
+          49.43
+        ]
+      },
+      "polityIds": [
+        "french-third-republic",
+        "germany-nazi-government"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "pearl-harbor-attack",
+      "name": "Attack on Pearl Harbor begins",
+      "time": {
+        "year": 1941,
+        "month": 12,
+        "day": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.95,
+          21.36
+        ]
+      },
+      "polityIds": [
+        "japanese-empire",
+        "united-states"
+      ],
+      "groupIds": [
+        "world-war-ii",
+        "pacific-war"
+      ]
+    },
+    {
+      "id": "wannsee-conference",
+      "name": "Wannsee Conference",
+      "time": {
+        "year": 1942,
+        "month": 1,
+        "day": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.17,
+          52.43
+        ]
+      },
+      "polityIds": [
+        "germany-nazi-government"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "singapore-surrender",
+      "name": "British surrender signed at Singapore",
+      "time": {
+        "year": 1942,
+        "month": 2,
+        "day": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77,
+          1.35
+        ]
+      },
+      "polityIds": [
+        "united-kingdom",
+        "japanese-empire"
+      ],
+      "groupIds": [
+        "world-war-ii",
+        "pacific-war"
+      ]
+    },
+    {
+      "id": "tehran-conference-opens",
+      "name": "Tehran Conference opens",
+      "time": {
+        "year": 1943,
+        "month": 11,
+        "day": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.42,
+          35.7
+        ]
+      },
+      "polityIds": [
+        "united-states",
+        "united-kingdom",
+        "soviet-union"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "omaha-landings-begin",
+      "name": "Omaha Beach landings begin",
+      "time": {
+        "year": 1944,
+        "month": 6,
+        "day": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.87,
+          49.37
+        ]
+      },
+      "polityIds": [
+        "united-states",
+        "germany-nazi-government"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "yalta-conference-opens",
+      "name": "Yalta Conference opens",
+      "time": {
+        "year": 1945,
+        "month": 2,
+        "day": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.14,
+          44.47
+        ]
+      },
+      "polityIds": [
+        "united-states",
+        "united-kingdom",
+        "soviet-union"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "reims-surrender-signing",
+      "name": "German surrender signed at Reims",
+      "time": {
+        "year": 1945,
+        "month": 5,
+        "day": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.03,
+          49.26
+        ]
+      },
+      "polityIds": [
+        "germany-nazi-government",
+        "united-states",
+        "united-kingdom",
+        "soviet-union",
+        "french-provisional-government"
+      ],
+      "groupIds": [
+        "world-war-ii"
+      ]
+    },
+    {
+      "id": "hiroshima-atomic-bombing",
+      "name": "Atomic bombing of Hiroshima",
+      "time": {
+        "year": 1945,
+        "month": 8,
+        "day": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          132.45,
+          34.39
+        ]
+      },
+      "polityIds": [
+        "united-states",
+        "japanese-empire"
+      ],
+      "groupIds": [
+        "world-war-ii",
+        "pacific-war"
+      ]
+    },
+    {
+      "id": "nagasaki-atomic-bombing",
+      "name": "Atomic bombing of Nagasaki",
+      "time": {
+        "year": 1945,
+        "month": 8,
+        "day": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.86,
+          32.77
+        ]
+      },
+      "polityIds": [
+        "united-states",
+        "japanese-empire"
+      ],
+      "groupIds": [
+        "world-war-ii",
+        "pacific-war"
+      ]
+    },
+    {
+      "id": "japanese-surrender-signing",
+      "name": "Japanese surrender signed in Tokyo Bay",
+      "time": {
+        "year": 1945,
+        "month": 9,
+        "day": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.76,
+          35.35
+        ]
+      },
+      "polityIds": [
+        "japanese-empire",
+        "united-states",
+        "republic-of-china",
+        "united-kingdom",
+        "soviet-union",
+        "french-provisional-government"
+      ],
+      "groupIds": [
+        "world-war-ii",
+        "pacific-war"
+      ]
+    }
+  ]
+}

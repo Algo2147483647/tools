@@ -45,7 +45,13 @@ class Job(BaseModel):
 
 @app.get("/api/overview")
 def overview():
-    return dict(models=all_models(),runs=jobs.list_runs(),presets={k:preset(k).model_dump() for k in PRESETS})
+    import torch
+    devices = ["cpu"]
+    if torch.cuda.is_available():
+        devices.append("cuda")
+    if torch.backends.mps.is_available():
+        devices.append("mps")
+    return dict(devices=devices,models=all_models(),runs=jobs.list_runs(),presets={k:preset(k).model_dump() for k in PRESETS})
 
 
 @app.post("/api/games")
