@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Globe } from './Globe';
-import { CONTROL_LABELS, CONTROL_TYPES, activeAt, activeRegions, dateSchema, datasetSchema, dayNumber, errorText, formatDate, formatYear, manifestSchema, mergeDatasets, timeBounds } from './domain';
+import { CONTROL_TYPES, activeAt, activeRegions, dateSchema, datasetSchema, dayNumber, errorText, formatDate, formatYear, manifestSchema, mergeDatasets, timeBounds } from './domain';
 import type { ControlType, HistoricalDate, Polity, Territory } from './domain';
 import { regionsAt } from './geo';
 import { emptyEvents, eventDatasetSchema, filterEvents, mergeEventDatasets, type EventCatalog, type EventFilters, type PointEvent } from './events';
@@ -127,7 +127,7 @@ export default function App() {
       {details && !selectedEvent && selectedPolityIsCurrent && polity && <>
         <h3><span className="swatch" style={{ background: polity.color }}/>{polity.name}</h3>
         <dl><div><dt>Existence</dt><dd>{formatDate(polity.existence.start)} — {polity.existence.end ? formatDate(polity.existence.end) : polity.existence.status === 'ongoing' ? 'ongoing' : 'unknown'}</dd></div></dl>
-        {coverageMessage ? <p className="coverage-empty" role="status">{coverageMessage}</p> : activeForSelected.filter(t => t.controlType !== 'unknown').map(t => <span key={t.id} className="badge">{CONTROL_LABELS[t.controlType]}</span>)}
+        {coverageMessage && <p className="coverage-empty" role="status">{coverageMessage}</p>}
         <details className="record-list" open><summary>Territory intervals</summary><div>{records.map(t => <button key={t.id} className={activeAt(t.period, date) ? 'active-record' : ''} onClick={() => setTime(t.period.start)}><span>{periodLabel(t)}</span><span className="record-dot" style={{ background: polity.color }}/></button>)}</div></details>
       </>}
     </aside>}

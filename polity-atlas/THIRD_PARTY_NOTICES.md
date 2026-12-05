@@ -15,7 +15,7 @@ The historical geometry in `public/data/chinese-communist-polity.json` is adapte
 - Downloaded from the repository's `main/cliopatria.geojson.zip` on 2026-12-06 (Asia/Shanghai).
 - Downloaded archive SHA-256: `20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003`.
 
-Changes: extracted 16 records with Wikidata Q17427 or Q148, grouped them under one editorial polity, replaced source record properties with the application's minimal schema, converted inclusive annual end dates to exclusive next-year boundaries, and assigned a display color and an unspecified control category. Geometry coordinates are retained. Existence metadata is an editorial addition. There is no affiliation or endorsement implied. See README for uncertainties and coverage limits.
+Changes: extracted 16 records with Wikidata Q17427 or Q148, grouped them under one editorial polity, replaced source record properties with the application's minimal schema, converted inclusive annual end dates to exclusive next-year boundaries, and assigned a display color and an unspecified control category. The separate Xinjiang polygon (188 coordinate positions) was removed from the 1938–1939 record at the user's request; the remaining polygon and all other geometry coordinates are retained. Existence metadata is an editorial addition. There is no affiliation or endorsement implied. See README for uncertainties and coverage limits.
 
 ## Natural Earth
 

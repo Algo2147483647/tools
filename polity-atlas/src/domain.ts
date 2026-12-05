@@ -2,10 +2,6 @@ import { z } from 'zod';
 import type { Polygon, MultiPolygon } from 'geojson';
 
 export const CONTROL_TYPES = ['direct', 'indirect', 'military', 'contested', 'claimed', 'unknown'] as const;
-export const CONTROL_LABELS: Record<ControlType, string> = {
-  direct: 'Direct control', indirect: 'Indirect control', military: 'Military occupation',
-  contested: 'Contested control', claimed: 'Claim only', unknown: 'Unspecified',
-};
 export type ControlType = typeof CONTROL_TYPES[number];
 export type HistoricalDate = { year: number; month?: number; day?: number };
 export const leapYear = (y: number) => y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0);
