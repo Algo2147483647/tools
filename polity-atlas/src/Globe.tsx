@@ -9,6 +9,8 @@ import { EventMarkers } from './EventMarkers';
 import type { PointEvent } from './events';
 import { VectorMap } from './VectorMap';
 import type { Basemap } from './mapRenderer';
+import type { PerspectiveCamera } from 'three';
+import { rotationSpeed } from './navigation';
 
 async function loadBasemap(suffix: string, signal: AbortSignal): Promise<Basemap> {
   const load = async (file: string): Promise<FeatureCollection> => {
@@ -26,9 +28,18 @@ function Controls({ focus }: { focus: [number, number] | null }) {
   useEffect(() => {
     const orbit = new OrbitControls(camera, gl.domElement);
     controls.current = orbit;
-    orbit.enablePan = false; orbit.minDistance = 1.25; orbit.maxDistance = 6;
-    orbit.rotateSpeed = 0.65; orbit.zoomSpeed = 0.6;
-    orbit.addEventListener('change', () => invalidate());
+    // The globe has unit radius; camera limits specify altitude above its surface.
+    const earthRadiusKm = 6371;
+    orbit.enablePan = false;
+    orbit.minDistance = 1 + 100 / earthRadiusKm;
+    orbit.maxDistance = 1 + 35000 / earthRadiusKm;
+    orbit.zoomSpeed = 0.6;
+    const updateSpeed = () => {
+      orbit.rotateSpeed = rotationSpeed(camera.position.distanceTo(orbit.target), (camera as PerspectiveCamera).fov);
+      invalidate();
+    };
+    updateSpeed();
+    orbit.addEventListener('change', updateSpeed);
     return () => { orbit.dispose(); controls.current = null; };
   }, [camera, gl, invalidate]);
   useEffect(() => {
@@ -46,6 +57,7 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
   events: PointEvent[]; selectedEvent?: PointEvent; onEvent: (event: PointEvent) => void;
 }) {
   const [mapCanvas, setMapCanvas] = useState<HTMLCanvasElement | null>(null);
+  const [timingOutput, setTimingOutput] = useState<HTMLOutputElement | null>(null);
   const [medium, setMedium] = useState<Basemap | null>(null);
   const [fine, setFine] = useState<Basemap | null>(null), [original, setOriginal] = useState<Basemap | null>(null);
   const mapAbort = useRef<AbortController | null>(null), requestedDetail = useRef(new Set<string>());
@@ -84,13 +96,14 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
     <canvas className="vector-map" ref={setMapCanvas} aria-hidden="true"/>
     <Canvas style={{ position: 'absolute', inset: 0 }} frameloop="demand" camera={{ position: [3.15, 0, 0], fov: 42, near: 0.01, far: 30 }} dpr={[1, 2]} gl={{ antialias: true, alpha: true }} fallback={<p className="map-status error">WebGL is unavailable in this browser.</p>}>
       <Controls focus={focus}/>
-      <VectorMap canvas={mapCanvas} medium={medium} fine={fine} original={original} onDetailNeeded={ensureDetail} regions={regions} selected={selected}/>
+      <VectorMap canvas={mapCanvas} timingOutput={timingOutput} medium={medium} fine={fine} original={original} onDetailNeeded={ensureDetail} regions={regions} selected={selected}/>
       <mesh onClick={e => { if (e.delta < 4 && !busy) onPick(vectorToLonLat(e.point)); }}>
         <sphereGeometry args={[1, 192, 128]} />
         <meshBasicMaterial colorWrite={false}/>
       </mesh>
       <EventMarkers events={events} selected={selectedEvent?.id ?? ''} onSelect={onEvent}/>
     </Canvas>
+    <output className="render-timing" ref={setTimingOutput} aria-label="Latest map render time" aria-live="off">Render — ms</output>
     {busy && <div className="map-status" role="status">Drawing map…</div>}
     {error && <div className="map-status error" role="alert">{error}</div>}
     <button className="globe-home icon-button" title={selectedEvent ? 'Center selected event' : 'Center selected polity'} aria-label={selectedEvent ? 'Center selected event' : 'Center selected polity'} disabled={!focusRegion && !selectedEvent} onClick={() => selectedEvent ? setFocus([...selectedEvent.geometry.coordinates]) : focusRegion && setFocus(geoCentroid(sphericalGeometry(focusRegion.territory.geometry)))}>

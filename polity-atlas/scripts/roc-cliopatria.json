@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+  "archive": "cliopatria.zip",
+  "sha256": "20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003",
+  "license": "CC BY 4.0",
+  "geometryEntityIds": [
+    "Q13426199",
+    "Q31113",
+    "Q175379"
+  ],
+  "note": "Geometry only: Republic of China, Kuomintang-labelled 1917\u20131929 records, and Empire of China 1916. Application identity remains Republic of China. Annual generalized coverage, not verified daily central-government control."
+}

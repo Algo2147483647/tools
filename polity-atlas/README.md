@@ -26,7 +26,7 @@ npm run preview
 ## 交互
 
 - 拖动地球旋转，滚轮缩放；右下角定位图标让当前选中政权回到画面中心。
-- 时间轴独立固定为 1800 年至本机今天，默认显示今天，不从政权或事件数据计算范围、初始日期。滑杆每格一年，切换年份保留月日，闰日自动调整为有效日期；输入 Year / Month / Day 后点击 Apply 可定位具体日期，左右箭头前进／后退一天。不能选择 1800 年之前或今天之后的日期。
+- 时间轴独立固定为 1500 年至本机今天，默认显示今天，不从政权或事件数据计算范围、初始日期。滑杆每格一年，切换年份保留月日，闰日自动调整为有效日期；输入 Year / Month / Day 后点击 Apply 可定位具体日期，左右箭头前进／后退一天。不能选择 1500 年之前或今天之后的日期。
 - Polities 列表及计数只包含当前日期处于存在区间内、且有有效疆域记录的政权；起点包含、终点不包含，缺记录期间不展示。列表不受眼睛开关影响，隐藏后仍可重新开启。事件关联使用的无疆域条目仍保留在事件详情与筛选中。点击政权选择，眼睛图标控制显示；显示所有控制性质。
 - 点击地球选择命中的已显示区域，经纬度显示在底部年份行最右侧；绘制顺序不代表政治优先级。
 - 左右侧栏均可用无边框的加号／减号按钮展开和收起；左栏收起后保留当前标签页和筛选。右侧政权详情与左栏采用相同的时间命中规则，不命中时整个政权详情栏隐藏，回到有效日期后恢复。记录列表只展示区间并标记当前命中项，不修改时间，也不延用最后一个疆域。
@@ -77,11 +77,11 @@ npm run preview
 
 ## 日期与存在状态
 
-- 日期为 `{year, month?, day?}`，保留年／月／日精度。年份采用天文学编号：`0` 表示公元前 1 年，`-1` 表示公元前 2 年。数据支持 BCE；当前时间轴仅开放 1800 年至今天。
+- 日期为 `{year, month?, day?}`，保留年／月／日精度。年份采用天文学编号：`0` 表示公元前 1 年，`-1` 表示公元前 2 年。数据支持 BCE；当前时间轴仅开放 1500 年至今天。
 - 使用前推格里高利历及整数日序，不依赖 JavaScript Date、本机时区或夏令时。
 - 所有区间均为 `[start, end)`：开始包含、结束不包含。只有年份的边界按该年 1 月 1 日计算，只有年月的边界按当月 1 日计算；这是显示区间约定，不宣称史实精确到该日。
 - `existence.status` 为 `ongoing`、`ended`、`unknown`。ongoing 要求 `end: null`；ended 要求明确结束日期；unknown 表示终止状态不确定。
-- 时间轴独立于政权和事件，固定为 1800 年至本机今天，初始选择今天。滑杆按年调整，日期输入和箭头可精确到天；开放结束的记录不改变时间轴范围。
+- 时间轴独立于政权和事件，固定为 1500 年至本机今天，初始选择今天。滑杆按年调整，日期输入和箭头可精确到天；开放结束的记录不改变时间轴范围。
 - `period.end: null` 表示数据作者明确给出开放区间，显示器会持续采用该记录。不要用它表示“不知道最后边界还能延续多久”：应填写已知覆盖的结束边界，让其后留空。
 - 疆域缺记录只代表缺数据，不代表该政权没有领土。当前模型不单独表达“经确认的零领土时期”，空坐标不允许冒充这一情况。
 - 同一时间允许多条 territory 记录，表示多个区域或不同管控性质；不会强行合并、插值或平滑边界。重叠采用半透明叠加，点击时优先保持当前命中的选中政权。
@@ -101,7 +101,7 @@ npm run preview
 
 ## 中华民国实例的范围
 
-`public/data/republic-of-china.json` 在同一政权下保存大陆和岛屿几何。当前新增三份同期军控图的大陆观察记录：1946-08-01、1946-11-11、1947-08-15，分别只对源图日期有效，不延续到下一份地图。数据覆盖原图明确标出的控制区域，图幅以外、混合活动区以及只有驻军点证据的范围不推定为实控疆域。1912—1949 年仍存在大量空档，不代表这些时期没有领土。
+`public/data/republic-of-china.json` 使用 Cliopatria 的 27 条年度区间连续覆盖 1912—1949 年，替代原来的三个单日切片。源库的中华民国、1916 年中华帝国及 1917—1929 年 Kuomintang 标签仅用于提取几何，应用中统一属于中华民国实例。年度概略轮廓不等同于逐日中央政府实控边界，控制性质不明部分保持 unknown。
 
 原有八条岛屿记录保留。全部资料来源、日期语义、数字化过程、地域边界局限和可复现方法见 [docs/republic-of-china.md](docs/republic-of-china.md)。原始地图和临时检查图不进入应用资源，生成器只离线更新 JSON，不增加政权专用前端逻辑。
 
@@ -110,11 +110,11 @@ npm run preview
 `public/data/chinese-communist-polity.json` 将中国共产党领导的区域政权及中华人民共和国记录作为一个连续展示实例。这个分组是本项目的数据编排，不等同于把党组织、所有历史政府及国家法律身份视为同一个概念。
 
 - 存在开始采用 1927 年，表示井冈山等早期根据地政权形成的年份，不把 1921 年建党视为已有疆域。依据见[中国共产党新闻网：创建井冈山革命根据地](https://cpc.people.com.cn/GB/33837/2534140.html)。这是年度精度，不伪造日级边界。
-- 疆域来源为 [Cliopatria / Seshat Global History Databank](https://github.com/Seshat-Global-History-Databank/cliopatria)，选取 Wikidata `Q17427` 及 `Q148` 对应的 16 条记录。
+- 疆域来源为 [Cliopatria / Seshat Global History Databank](https://github.com/Seshat-Global-History-Databank/cliopatria)，选取 Wikidata `Q17427` 及 `Q148` 对应的 16 条记录，另有香港、澳门两条独立疆域记录。
 - 覆盖 1928—2024 年：1928—1949 年为中共相关记录，1950—2024 年为中华人民共和国记录。原始年区间是闭区间，因此将原来的 ToYear 转为下一年起始的排他结束边界。1938—1939 年记录已移除源数据中的新疆独立多边形，其余几何坐标保留，不扩张或重画。
 - 1949 年原始数据仍归在中共记录，1950 年才切换到中华人民共和国记录；这里不据此推断中华人民共和国成立日期，也没有自行插入 1949 年 10 月 1 日的疆域。
-- 1927 年无疆域记录，不向前回填。按用户要求，最后一条 2000 年开始的疆域记录改为开放结束，界面显示 2000 — present；沿用原有几何以支持今天的召回。原始资料仍截止 2024 年，此续用不表示已经重新核验 2025 年之后的边界。政权存在状态保持 ongoing。
-- 原始数据没有逐条说明实际控制／主张／争夺，因此所有记录为 `unknown`，不能作为精确实控范围使用。1938—1939 年记录原有两个独立多边形，现删除新疆部分（188 个坐标点），保留陕北附近部分（40 个坐标点）；这项删除不代表其他时期的疆域遗漏已补齐。
+- 1927 年无疆域记录，不向前回填。大陆已恢复原有 Cliopatria 几何和时间区间，最后一条从 2000 年起开放结束。geoBoundaries ADM3 详细轮廓另存于 `archives/mainland-adm3.geojson`，不参与页面加载；港澳仍为独立疆域区块。存档说明见 [mainland-data.md](docs/mainland-data.md)。
+- 原始数据没有逐条说明实际控制／主张／争夺，因此这些记录为 `unknown`，不能作为精确实控范围使用。1938—1939 年记录原有两个独立多边形，现删除新疆部分（188 个坐标点），保留陕北附近部分（40 个坐标点）；这项删除不代表其他时期的疆域遗漏已补齐。
 - 资料是低分辨率研究重建，不能作为完整、逐日、测绘级或无争议的历史疆界。需要更精细资料时直接替换 JSON 里的相应区间和几何即可。
 
 ## 渲染与代码结构
@@ -154,4 +154,15 @@ GeoJSON 采用 WGS84 `[经度, 纬度]`，支持 Polygon、MultiPolygon、洞、
 
 单元测试覆盖端点交接、空档、BCE/CE 与闰年、隐藏和控制筛选、多文件 ID 冲突、数据格式、洞、跨日期变更线、极区、坐标往返、重叠点选及实例覆盖边界。浏览器检查使用本地 Chrome，验证拖动、缩放、年份切换、JSON 导入和窄屏布局。
 
-Deutsches Reich（本轮范围为 1933–1945 年政权）的独立数据与已知空档见 [docs/deutsches-reich.md](docs/deutsches-reich.md)。其衍生几何采用 CShapes 的 CC BY-NC-SA 4.0 许可。
+Deutsches Reich（本轮范围为 1933–1945 年政权）的独立数据与已知空档见 [docs/deutsches-reich.md](docs/deutsches-reich.md)。主体采用 Cliopatria（CC BY 4.0）；保留的四条 1945 年记录采用 CShapes 衍生许可 CC BY-NC-SA 4.0。年度几何不代表逐日战线。
+
+Hong Kong and Macao are separate territory records within the same polity, starting on 1997-07-01 and 1999-12-20 respectively. Their footprints are removed from the other records to prevent overlap. See [SAR data sources](docs/sar-data.md).
+
+## American polities
+
+Israel is independently registered in `public/data/israel.json`, based on 14
+Cliopatria source geometries with conservative Sinai chronology corrections.
+Unresolved withdrawal stages remain geographic gaps. The correction and its
+historical cross-check are documented in [Israel data notes](docs/israel.md).
+
+United States of America and Confederate States of America are separate datasets. The United States has 84 intervals covering 1776–2024, with the final footprint carried forward to the present; the Confederacy has five annual geometries for 1861–1865, clipped to its government existence. Source geometry is unchanged. See [data notes](docs/american-polities.md).

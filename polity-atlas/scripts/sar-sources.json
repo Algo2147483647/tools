@@ -1,0 +1,11 @@
+{
+  "files": {
+    "hk-districts.json": "ab2123b5a48c2e39e29ce594a0c51590cf6081922ab2c5c14ff78338b788f760",
+    "chn-adm3.geojson": "cb9824d80ec658c07f04e134f1991e3e160da10778198b829b6cd4292a58c746",
+    "gshhg.zip": "8dbbe7e071e77e9e75f2d639239099ebca8d5c16d6a07df8169729d49f15cf41"
+  },
+  "areaKm2": {
+    "hongKong": 1089.2164192905366,
+    "macao": 35.46703822711024
+  }
+}

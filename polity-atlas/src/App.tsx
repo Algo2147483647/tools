@@ -97,13 +97,13 @@ export default function App() {
       </div>
     </aside>
     {(selectedEvent || selectedPolityIsCurrent) && <aside className={`inspector panel ${details ? '' : 'collapsed'}`} aria-label={selectedEvent ? 'Selected event' : 'Selected polity'}>
-      <div className="inspector-toggle"><button className="icon-button" onClick={() => setDetails(s => !s)} aria-label={details ? 'Collapse details' : 'Expand details'} aria-expanded={details}>{details ? '−' : '+'}</button></div>
+      <div className="inspector-toggle"><button className="icon-button" onClick={() => setDetails(s => !s)} aria-label={details ? 'Collapse details' : 'Expand details'} aria-expanded={details}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/>{!details && <path d="M12 4v16"/>}</svg></button></div>
       {details && selectedEvent && <EventDetails event={selectedEvent} catalog={catalog} polities={polities} onPolity={id => { select(id); setPane('polities'); }}/>}
       {details && !selectedEvent && selectedPolityIsCurrent && polity && <>
         <h3><span className="swatch" style={{ background: polity.color }}/>{polity.name}</h3>
         <dl><div><dt>Existence</dt><dd>{formatDate(polity.existence.start)} — {polity.existence.end ? formatDate(polity.existence.end) : polity.existence.status === 'ongoing' ? 'ongoing' : 'unknown'}</dd></div></dl>
         {coverageMessage && <p className="coverage-empty" role="status">{coverageMessage}</p>}
-        <details className="record-list" open><summary>Territory intervals</summary><div>{records.map(t => <div key={t.id} className={`territory-record ${activeAt(t.period, date) ? 'active-record' : ''}`}><span>{formatPeriod(t.period)}</span><span className="record-dot" style={{ background: polity.color }}/></div>)}</div></details>
+        <details key={polity.id} className="record-list"><summary>Territory intervals</summary><div>{records.map(t => <div key={t.id} className={`territory-record ${activeAt(t.period, date) ? 'active-record' : ''}`}><span>{formatPeriod(t.period)}</span><span className="record-dot" style={{ background: polity.color }}/></div>)}</div></details>
       </>}
     </aside>}
     <Timeline date={date} today={today} coordinates={picked} onChange={setTime}/>

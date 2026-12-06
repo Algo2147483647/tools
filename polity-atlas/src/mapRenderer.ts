@@ -12,6 +12,11 @@ export type MapFrame = {
 export type CappedFeature = { feature: Feature; center: [number, number, number]; radius: number };
 export type PreparedBasemap = { land: CappedFeature[]; coast: CappedFeature[] };
 type Context = CanvasRenderingContext2D;
+export type DrawTimings = {
+  landMs: number; coastMs: number; territoriesMs: number;
+  territoryPathsMs: number; territoryPaintMs: number;
+  layers: { id: string; pathMs: number; paintMs: number }[];
+};
 
 export function capFeature(feature: Feature): CappedFeature {
   const [[west, south], [east, north]] = geoBounds(feature);
@@ -42,12 +47,13 @@ export function visibleFeatures(features: CappedFeature[], frame: MapFrame): Fea
 }
 
 export function drawMap(ctx: Context, map: PreparedBasemap | null, layers: DrawLayer[], frame: MapFrame) {
+  const timings: DrawTimings = { landMs: 0, coastMs: 0, territoriesMs: 0, territoryPathsMs: 0, territoryPaintMs: 0, layers: [] };
   const { width, height, dpr, distance, fov } = frame;
   ctx.clearRect(0, 0, width, height);
   const focal = height / (2 * Math.tan(fov * Math.PI / 360));
   ctx.fillStyle = '#e9e9e7'; ctx.beginPath();
   ctx.arc(width / 2, height / 2, focal / Math.sqrt(distance * distance - 1), 0, 2 * Math.PI); ctx.fill();
-  if (!map) return;
+  if (!map) return timings;
   const projection = geoProjection((lambda, phi) => {
     const cosPhi = Math.cos(phi), k = (distance - 1) / (distance - cosPhi * Math.cos(lambda));
     return [k * cosPhi * Math.sin(lambda), k * Math.sin(phi)];
@@ -56,15 +62,35 @@ export function drawMap(ctx: Context, map: PreparedBasemap | null, layers: DrawL
     .clipExtent([[0, 0], [width, height]]).precision(0.2 * dpr);
   const path = geoPath(projection, ctx);
   const trace = (g: GeoPermissibleObjects) => { ctx.beginPath(); path(g); };
+  let phaseStart = performance.now();
   ctx.fillStyle = '#fff'; trace(visibleFeatures(map.land, frame)); ctx.fill();
+  timings.landMs = performance.now() - phaseStart;
+  phaseStart = performance.now();
   ctx.strokeStyle = '#272725'; ctx.lineWidth = 0.75 * dpr; ctx.lineJoin = 'round'; ctx.lineCap = 'round';
   trace(visibleFeatures(map.coast, frame)); ctx.stroke();
+  timings.coastMs = performance.now() - phaseStart;
+  phaseStart = performance.now();
   for (const r of layers) {
+    let mark = performance.now();
     ctx.fillStyle = r.color; ctx.globalAlpha = r.polityId === frame.selected ? 0.74 : 0.45;
-    trace(r.geometry); ctx.fill(); ctx.globalAlpha = 1;
+    trace(r.geometry);
+    let pathMs = performance.now() - mark;
+    mark = performance.now();
+    ctx.fill(); ctx.globalAlpha = 1;
+    let paintMs = performance.now() - mark;
     ctx.strokeStyle = r.color; ctx.lineWidth = (r.polityId === frame.selected ? 1 : 0.7) * dpr;
     ctx.setLineDash(r.territory.controlType === 'claimed' ? [5 * dpr, 3 * dpr] : r.territory.controlType === 'contested' ? [2 * dpr, 3 * dpr] : []);
-    trace(r.lines); ctx.stroke();
+    mark = performance.now();
+    trace(r.lines);
+    pathMs += performance.now() - mark;
+    mark = performance.now();
+    ctx.stroke();
+    paintMs += performance.now() - mark;
+    timings.territoryPathsMs += pathMs;
+    timings.territoryPaintMs += paintMs;
+    timings.layers.push({ id: r.territory.id, pathMs, paintMs });
   }
+  timings.territoriesMs = performance.now() - phaseStart;
   ctx.setLineDash([]);
+  return timings;
 }

@@ -7,8 +7,9 @@ import { sphericalGeometry, vectorToLonLat } from './geo';
 import { fineErrorPixels, selectMapLod, type MapLod } from './mapLod';
 import { drawMap, prepareBasemap, type Basemap, type MapFrame, type PreparedBasemap } from './mapRenderer';
 
-export function VectorMap({ canvas, medium, fine, original, onDetailNeeded, regions, selected }: {
+export function VectorMap({ canvas, timingOutput, medium, fine, original, onDetailNeeded, regions, selected }: {
   canvas: HTMLCanvasElement | null; medium: Basemap | null; fine: Basemap | null; original: Basemap | null;
+  timingOutput: HTMLOutputElement | null;
   onDetailNeeded: (level: 'fine' | 'original') => void; regions: Region[]; selected: string;
 }) {
   const { camera, size } = useThree();
@@ -44,9 +45,16 @@ export function VectorMap({ canvas, medium, fine, original, onDetailNeeded, regi
     const [lon, lat] = vectorToLonLat(camera.position);
     const frame: MapFrame = { width, height, dpr, distance, fov: (camera as PerspectiveCamera).fov, lon, lat, selected };
     const ctx = canvas.getContext('2d');
-    if (ctx) drawMap(ctx, map ? cache.current.get(map)! : null, layers, frame);
+    const preparationMs = performance.now() - start;
+    const phases = ctx ? drawMap(ctx, map ? cache.current.get(map)! : null, layers, frame) : null;
+    const elapsed = performance.now() - start;
     canvas.dataset.mapLod = lod;
-    canvas.dataset.drawMs = (performance.now() - start).toFixed(1);
+    canvas.dataset.drawMs = elapsed.toFixed(1);
+    canvas.dataset.drawProfile = JSON.stringify({ ...phases, preparationMs, totalMs: elapsed });
+    if (timingOutput) {
+      timingOutput.textContent = `Render ${elapsed.toFixed(1)} ms`;
+      timingOutput.title = `Latest CPU map draw (not GPU presentation or page loading).\nPreparation: ${preparationMs.toFixed(1)} ms\nLand: ${(phases?.landMs ?? 0).toFixed(1)} ms\nCoast: ${(phases?.coastMs ?? 0).toFixed(1)} ms\nTerritories: ${(phases?.territoriesMs ?? 0).toFixed(1)} ms`;
+    }
   });
   return null;
 }

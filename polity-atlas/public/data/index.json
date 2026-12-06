@@ -3,11 +3,15 @@
     "chinese-communist-polity.json",
     "republic-of-china.json",
     "deutsches-reich.json",
-    "wartime-polities.json"
+    "wartime-polities.json",
+    "united-states.json",
+    "confederate-states.json",
+    "israel.json",
+    "iran.json"
   ],
   "title": "Polity Atlas",
   "notice": "Historical coverage varies by polity. Unverified control boundaries remain gaps. See the dataset documentation.",
-  "attribution": "Cliopatria / Seshat Global History Databank (CC BY 4.0); US government historical control maps / NARA (public domain); Ministry of the Interior, National Land Surveying and Mapping Center (Open Government Data License 1.0); Natural Earth (public domain). CShapes 2.0 / ETH Zurich (CC BY-NC-SA 4.0); US Army World Battle Fronts Atlas (public domain).",
+  "attribution": "Cliopatria / Seshat Global History Databank (CC BY 4.0); US government historical control maps / NARA (public domain); Ministry of the Interior, National Land Surveying and Mapping Center (Open Government Data License 1.0); Natural Earth (public domain). CShapes 2.0 / ETH Zurich (CC BY-NC-SA 4.0); US Army World Battle Fronts Atlas (public domain). Hong Kong Home Affairs Department / DATA.GOV.HK; GSHHG (LGPL); geoBoundaries / OpenStreetMap contributors (ODbL).",
   "attributionUrl": "https://github.com/Seshat-Global-History-Databank/cliopatria",
   "eventFiles": [
     "world-war-ii.json"

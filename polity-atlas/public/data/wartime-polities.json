@@ -19,21 +19,6 @@
       "territories": []
     },
     {
-      "id": "united-states",
-      "name": "United States",
-      "color": "#727b83",
-      "existence": {
-        "start": {
-          "year": 1776,
-          "month": 7,
-          "day": 4
-        },
-        "end": null,
-        "status": "ongoing"
-      },
-      "territories": []
-    },
-    {
       "id": "united-kingdom",
       "name": "United Kingdom",
       "color": "#727b83",

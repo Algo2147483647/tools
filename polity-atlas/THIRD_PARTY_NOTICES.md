@@ -1,8 +1,18 @@
 # Data attribution
 
+## Archived modern Chinese mainland territory
+
+The archive `archives/mainland-adm3.geojson` uses full-resolution geoBoundaries CHN ADM3 (2017), attributed to geoBoundaries, Lee Beryman and OpenStreetMap contributors, under ODbL 1.0. County geometries are dissolved, other countries' Natural Earth de facto land polygons are subtracted, and separate Hong Kong/Macao footprints are excluded. No spatial simplification is applied. This archive is not loaded by the page. The live mainland data uses the restored Cliopatria records. See [mainland sources and audit](docs/mainland-data.md).
+
+## Hong Kong and Macao territory blocks
+
+Hong Kong district boundaries: Hong Kong SAR Government, Home Affairs Department and DATA.GOV.HK, under [DATA.GOV.HK terms](https://data.gov.hk/en/terms-and-conditions). The 18 districts are dissolved and clipped to GSHHG 2.3.7 full-resolution land polygons (Paul Wessel and Walter H. F. Smith, LGPL).
+
+Macao: geoBoundaries CHN ADM3, source year 2017, derived from OpenStreetMap contributors and Lee Beryman; four divisions dissolved without simplification. This OSM-derived geometry is distributed under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Source downloads, processing and hashes are documented in [SAR data sources](docs/sar-data.md). The regional masks are also subtracted from the existing Cliopatria geometries to avoid duplicate coverage.
+
 ## Republic of China control areas
 
-The three mainland observations in `public/data/republic-of-china.json` are digitized derivatives of US government **North China: Areas of Politico-Military Control** maps dated 1946-08-01 (10468), 1946-11-11 (10554), and 1947-08-15 (10742). Original maps credit the Department of State; scans are supplied by NARA through DPLA / Wikimedia Commons from the CIA cartographic collection. These maps are public domain in the United States. Changes include georeferencing, extracting solid green areas, excluding mixed-control and point-only evidence, simplifying and repairing polygons, and assigning dated observation intervals. These derivatives are partial, generalized historical assessments, not official or complete borders.
+The mainland-era records in `public/data/republic-of-china.json` now derive from Cliopatria / Seshat (CC BY 4.0), replacing the previous US government single-day map digitizations. Adaptations: entity regrouping, annual interval conversion, removal of duplicate detached island components, winding normalization and geometry repair. See docs/republic-of-china.md.
 
 The island geometry is derived from the Ministry of the Interior, National Land Surveying and Mapping Center, `COUNTY_MOI_1090820` (2020-08-20), under [Open Government Data License 1.0](https://data.gov.tw/license). Changes include coordinate conversion, island regrouping, 100-metre simplification, topology cleaning, rounding and exclusion of claimed Senkaku/Diaoyu components. The modern physical coastline is reused as a template, not represented as a surveyed historical coastline. Dates were compiled separately from institutional historical sources.
 
@@ -13,6 +23,23 @@ Source links, archive hashes, individual dates, geographical coverage and remain
 The date/place facts in `public/data/world-war-ii.json` were compiled from institutional historical resources. Event names are concise factual labels; there are no copied photographs, article excerpts or third-party map assets in this event dataset. Approximate representative coordinates and the choice of events are editorial additions. The source-by-event references and identity conventions for `wartime-polities.json` are in [docs/world-war-ii.md](docs/world-war-ii.md).
 
 ## Cliopatria
+
+`public/data/iran.json` uses seven unchanged Islamic Republic of Iran source
+geometries under CC BY 4.0. Adaptations: identity/color metadata, half-open
+interval conversion, clipping to the proclamation date, and carrying the final
+footprint forward. See [Iran data notes](docs/iran.md).
+
+`public/data/israel.json` derives from 14 Q801 source geometries under CC BY 4.0.
+Changes include metadata, interval conversion, carrying the final shape forward,
+and extraction/removal of the Sinai component to correct chronology. Unresolved
+withdrawal stages remain gaps. See [Israel data notes](docs/israel.md).
+
+`public/data/united-states.json` and `public/data/confederate-states.json` use
+unchanged Cliopatria geometry (CC BY 4.0), selected for 1776–2024 and 1861–1865
+respectively. Changes are limited to record selection, half-open interval
+conversion, existence-date clipping and application identity/color metadata.
+The final US geometry is carried forward with an open end for present-day display.
+See [American polity data](docs/american-polities.md).
 
 The historical geometry in `public/data/chinese-communist-polity.json` is adapted from **Cliopatria — A geospatial database of world-wide political entities from 3400 BCE to 2024 CE**, Seshat Global History Databank. Dataset editors include Ed Chalstrey, James Bennett and Erin Mutch.
 
@@ -48,6 +75,8 @@ React, React DOM, Three.js, React Three Fiber, D3 Geo, Zod, TypeScript, Vite and
 
 ## Deutsches Reich geometry
 
-CShapes 2.0, ETH Zurich International Conflict Research; Schvitz et al. (2022), Mapping the International System, 1886–2019: The CShapes 2.0 Dataset. Source: https://icr.ethz.ch/data/cshapes/. Licence: https://creativecommons.org/licenses/by-nc-sa/4.0/ (attribution, **noncommercial**, share-alike). The derived `public/data/deutsches-reich.json` is distributed under CC BY-NC-SA 4.0. Modified by selecting, intersecting and regrouping historical state polygons and combining them with digitized US Army observations.
+Primary imported features (`cliopatria-*`, `vichy-indirect-*`): Cliopatria / Seshat Global History Databank, CC BY 4.0, https://github.com/Seshat-Global-History-Databank/cliopatria . Changes: selection, geographic partitioning, overlap subtraction, temporal caps and independent polity metadata. Natural Earth country masks are public domain.
 
-US Army (1945), Atlas of the World Battle Fronts in Semimonthly Phases to August 15, 1945; US government work, public domain. The combined derived geometry retains the CShapes licence. Source scans, hashes, extraction details and coverage limitations: [docs/deutsches-reich.md](docs/deutsches-reich.md). These data licences do not change other datasets or application-code licences.
+Retained 1945 features (`denmark-occupied`, `bornholm-occupied`, `front-1945-*`): CShapes 2.0 / ETH Zurich, Schvitz et al. (2022), CC BY-NC-SA 4.0, https://icr.ethz.ch/data/cshapes/ . Military observations derive from the US Army's 1945 Atlas of the World Battle Fronts (public domain), intersected with CShapes. These four features retain CC BY-NC-SA 4.0 separately; the primary Cliopatria features are not relicensed. The prior French SVG-derived features have been removed.
+
+See docs/deutsches-reich.md and scripts/germany-cliopatria.json for selection and limitations.

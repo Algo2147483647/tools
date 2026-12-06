@@ -1,0 +1,56 @@
+{
+  "source": {
+    "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+    "archive": "cliopatria.zip",
+    "sha256": "20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003",
+    "license": "CC BY 4.0"
+  },
+  "polity": {
+    "id": "germany-nazi-government",
+    "name": "Deutsches Reich",
+    "color": "#64717e",
+    "existence": {
+      "start": {
+        "year": 1933,
+        "month": 1,
+        "day": 30
+      },
+      "end": {
+        "year": 1945,
+        "month": 5,
+        "day": 23
+      },
+      "status": "ended"
+    }
+  },
+  "baseline": [
+    {
+      "name": "Weimar Republic",
+      "from": 1932,
+      "to": 1935,
+      "start": "1933-01-30",
+      "end": "1936-01-01",
+      "controlType": "direct"
+    },
+    {
+      "name": "Nazi Germany",
+      "minYear": 1936,
+      "maxYear": 1944,
+      "controlType": "unknown"
+    }
+  ],
+  "indirect": {
+    "name": "Vichy France",
+    "start": "1940-07-11",
+    "end": "1942-11-11"
+  },
+  "fallback": {
+    "file": "germany-before-cliopatria.json",
+    "sha256": "6a63ca7e70bb999d1e70276ae99af15990eda2b9b117a56c7e5b876a2359ef61",
+    "start": "1945-01-01"
+  },
+  "countryMasks": {
+    "file": "ne-countries.geojson",
+    "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255"
+  }
+}
