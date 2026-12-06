@@ -1,3 +1,4 @@
+import type { MapLod } from './mapLod';
 import { z } from 'zod';
 import type { Polygon, MultiPolygon } from 'geojson';
 
@@ -81,7 +82,7 @@ export type Polity = Dataset['polities'][number];
 export type Territory = Polity['territories'][number];
 export type RegionReference = { key: string; polityId: string; color: string; territory: Territory };
 export type TerritoryAsset = { url: string; hash: string; hasCoast: boolean };
-export type Region = Omit<RegionReference, 'territory'> & { asset: TerritoryAsset } & { territory: Omit<Territory, 'geometry'> & { geometry: Geometry } };
+export type Region = Omit<RegionReference, 'territory'> & { asset: TerritoryAsset; geometryAt: (level: MapLod) => Geometry } & { territory: Omit<Territory, 'geometry'> & { geometry: Geometry } };
 export type Geometry = Polygon | MultiPolygon;
 const dataFileName = z.string().regex(/^[a-zA-Z0-9_-]+\.json$/);
 export const manifestSchema = z.object({ files: z.array(dataFileName).min(1), eventFiles: z.array(dataFileName).default([]), title: z.string(), notice: z.string().optional(), attribution: z.string().optional(), attributionUrl: z.string().url().optional() });

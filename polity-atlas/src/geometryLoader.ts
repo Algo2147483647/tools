@@ -8,8 +8,19 @@ export function useResolvedRegions(references:RegionReference[]){
  const [state,setState]=useState<{references:RegionReference[];regions:Region[];error:string}>({references:[],regions:[],error:''});
  useEffect(()=>{
   const abort=new AbortController();
-  Promise.all(references.map(async r=>{try{const loaded=await loadTerritoryAsset(r.territory.geometry,abort.signal);return {region:{...r,asset:loaded.asset,territory:{...r.territory,geometry:loaded.geometry}} as Region};}catch(e){return {error:String(e)};}})).then(results=>{
-   if(!abort.signal.aborted)setState({references,regions:results.flatMap(r=>r.region?[r.region]:[]),error:results.flatMap(r=>r.error?[r.error]:[]).join('\n')});
-  });return()=>abort.abort();
- },[references]);return state.references===references?state:{references,regions:[],error:''};
+  const resolved=new Map<number,Region>(), errors=new Map<number,string>();
+  const publish=()=>setState({references,regions:Array.from(resolved.keys()).sort((a,b)=>a-b).map(i=>resolved.get(i)!),error:Array.from(errors.values()).join('\n')});
+  references.forEach((r,i)=>{
+   loadTerritoryAsset(r.territory.geometry,abort.signal).then(loaded=>{
+    if(abort.signal.aborted)return;
+    resolved.set(i,{...r,asset:loaded.asset,geometryAt:loaded.geometryAt,territory:{...r.territory,get geometry(){return loaded.geometry;}}});
+    publish();
+   },e=>{
+    if(abort.signal.aborted)return;
+    errors.set(i,String(e));publish();
+   });
+  });
+  return()=>abort.abort();
+ },[references]);
+ return state.references===references?state:{references,regions:[],error:''};
 }
