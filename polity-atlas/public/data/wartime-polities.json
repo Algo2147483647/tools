@@ -2,25 +2,6 @@
   "schemaVersion": 1,
   "polities": [
     {
-      "id": "germany-nazi-government",
-      "name": "Nazi Germany",
-      "color": "#727b83",
-      "existence": {
-        "start": {
-          "year": 1933,
-          "month": 1,
-          "day": 30
-        },
-        "end": {
-          "year": 1945,
-          "month": 5,
-          "day": 23
-        },
-        "status": "ended"
-      },
-      "territories": []
-    },
-    {
       "id": "japanese-empire",
       "name": "Empire of Japan",
       "color": "#727b83",

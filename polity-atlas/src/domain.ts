@@ -16,16 +16,30 @@ export function dayNumber(d: HistoricalDate): number {
   const doy = Math.floor((153 * (m + (m > 2 ? -3 : 9)) + 2) / 5) + (d.day ?? 1) - 1;
   return era * 146097 + yo * 365 + Math.floor(yo / 4) - Math.floor(yo / 100) + doy;
 }
+// Inverse of dayNumber, including astronomical year zero and negative years.
+export function dateFromDayNumber(value: number): HistoricalDate {
+  if (!Number.isSafeInteger(value)) throw new Error('A historical day must be an integer.');
+  const era = Math.floor(value / 146097), doe = value - era * 146097;
+  const yo = Math.floor((doe - Math.floor(doe / 1460) + Math.floor(doe / 36524) - Math.floor(doe / 146096)) / 365);
+  const doy = doe - (365 * yo + Math.floor(yo / 4) - Math.floor(yo / 100));
+  const mp = Math.floor((5 * doy + 2) / 153);
+  const month = mp + (mp < 10 ? 3 : -9);
+  return { year: yo + era * 400 + (month <= 2 ? 1 : 0), month, day: doy - Math.floor((153 * mp + 2) / 5) + 1 };
+}
 export function formatYear(y: number) { return y <= 0 ? `${1 - y} BCE` : String(y); }
 export function formatDate(d: HistoricalDate) {
   return `${formatYear(d.year)}${d.month ? ` · ${String(d.month).padStart(2, '0')}${d.day ? `-${String(d.day).padStart(2, '0')}` : ''}` : ''}`;
+}
+export function formatPeriod({ start, end }: { start: HistoricalDate; end: HistoricalDate | null }) {
+  if (!end) return `${formatDate(start)} — present`;
+  return `[${formatDate(start)}, ${formatDate(end)})`;
 }
 export const dateSchema = z.object({ year: z.number().int().min(-10000).max(10000), month: z.number().int().min(1).max(12).optional(), day: z.number().int().min(1).max(31).optional() }).strict().superRefine((d, ctx) => {
   if (d.day && !d.month) ctx.addIssue({ code: 'custom', message: 'A day requires a month' });
   if (d.month && d.day && d.day > daysInMonth(d.year, d.month)) ctx.addIssue({ code: 'custom', message: 'Invalid day for this month' });
 });
 const periodSchema = z.object({ start: dateSchema, end: dateSchema.nullable() }).strict().superRefine((p, ctx) => {
-  if (p.end && dayNumber(p.end) <= dayNumber(p.start)) ctx.addIssue({ code: 'custom', message: 'End must be after start (end is exclusive)' });
+  if (p.end && dayNumber(p.end) <= dayNumber(p.start)) ctx.addIssue({ code: 'custom', message: 'End must follow start' });
 });
 const position = z.tuple([z.number().finite().min(-180).max(180), z.number().finite().min(-90).max(90)]);
 const ring = z.array(position).min(4).superRefine((r, ctx) => {
@@ -83,11 +97,6 @@ export function activeRegions(polities: Polity[], date: HistoricalDate, enabled:
   return polities.filter(p => enabled.has(p.id) && activeAt(p.existence, date)).flatMap(p => p.territories
     .filter(t => activeAt(t.period, date) && controls.has(t.controlType))
     .map(t => ({ key: JSON.stringify([p.id, t.id]), polityId: p.id, color: p.color, territory: t })));
-}
-export function timeBounds(polities: Polity[]) {
-  const starts = polities.flatMap(p => [p.existence.start.year, ...p.territories.map(t => t.period.start.year)]);
-  const ends = polities.flatMap(p => p.territories.map(t => t.period.end ? t.period.end.year - ((t.period.end.month ?? 1) === 1 && (t.period.end.day ?? 1) === 1 ? 1 : 0) : t.period.start.year));
-  return { min: Math.min(...starts), max: Math.max(...starts, ...ends) };
 }
 export function errorText(error: unknown) {
   return error instanceof z.ZodError ? error.issues.slice(0, 4).map(i => `${i.path.join('.') || 'Data'}: ${i.message}`).join('\n') : error instanceof Error ? error.message : String(error);

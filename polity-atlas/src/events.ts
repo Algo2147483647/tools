@@ -20,8 +20,8 @@ export type EventFilters = { groupId: string; polityId: string; query: string; w
 // A coarse date denotes uncertainty within its year/month, never a fabricated day.
 export function dateExtent(d: HistoricalDate): [number, number] {
   const start = dayNumber(d);
-  if (d.day) return [start, start + 1];
-  if (!d.month) return [start, dayNumber({ year: d.year + 1 })];
+  if (d.day !== undefined) return [start, start + 1];
+  if (d.month === undefined) return [start, dayNumber({ year: d.year + 1 })];
   return [start, dayNumber(d.month === 12 ? { year: d.year + 1 } : { year: d.year, month: d.month + 1 })];
 }
 export function parseEventBoundary(text: string): HistoricalDate {
@@ -31,10 +31,10 @@ export function parseEventBoundary(text: string): HistoricalDate {
 }
 export function eventWindowExtent(filters: EventFilters, date: HistoricalDate): [number, number] {
   if (filters.window === 'all') return [-Infinity, Infinity];
-  if (filters.window === 'year') return [dayNumber({ year: date.year }), dayNumber({ year: date.year + 1 })];
-  const start = dateExtent(parseEventBoundary(filters.start))[0];
-  const end = dateExtent(parseEventBoundary(filters.end))[1];
-  if (end <= start) throw new Error('The end must not precede the start.');
+  if (filters.window === 'year') return dateExtent({ year: date.year });
+  const start = dayNumber(parseEventBoundary(filters.start));
+  const end = dayNumber(parseEventBoundary(filters.end));
+  if (end <= start) throw new Error('The end must follow the start.');
   return [start, end];
 }
 export function filterEvents(events: PointEvent[], filters: EventFilters, date: HistoricalDate): PointEvent[] {

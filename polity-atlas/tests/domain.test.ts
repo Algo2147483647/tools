@@ -1,13 +1,45 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { activeAt, activeRegions, datasetSchema, dateSchema, dayNumber, formatYear, mergeDatasets, timeBounds, type Dataset } from '../src/domain';
+import { activeAt, activeRegions, datasetSchema, dateSchema, dayNumber, dateFromDayNumber, formatYear, formatPeriod, mergeDatasets, type Dataset } from '../src/domain';
 
 const fixture = (): Dataset => ({ schemaVersion: 1, polities: [{ id: 'example', name: 'Example', color: '#123456', existence: { start: { year: -10 }, end: null, status: 'ongoing' }, territories: [
   { id: 'a', period: { start: { year: 1900 }, end: { year: 1901 } }, controlType: 'direct', geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]] } },
   { id: 'b', period: { start: { year: 1901 }, end: { year: 1902 } }, controlType: 'contested', geometry: { type: 'Polygon', coordinates: [[[0, 0], [20, 0], [20, 10], [0, 10], [0, 0]]] } },
 ] }] });
 describe('Historical time', () => {
-  it('uses a single shared endpoint without double displaying adjacent records', () => {
+  it('includes starts and excludes ends for day, month and year boundaries', () => {
+    const single = { start: { year: 1946, month: 8, day: 1 }, end: { year: 1946, month: 8, day: 2 } };
+    const data = fixture(); data.polities[0].territories[0].period = single;
+    expect(datasetSchema.safeParse(data).success).toBe(true);
+    expect(activeAt(single, single.start)).toBe(true);
+    expect(activeAt(single, single.end)).toBe(false);
+    expect(activeAt({ start: { year: 1900 }, end: { year: 1901 } }, { year: 1900, month: 12, day: 31 })).toBe(true);
+    expect(activeAt({ start: { year: 1900 }, end: { year: 1901 } }, { year: 1901 })).toBe(false);
+    expect(activeAt({ start: { year: 1940 }, end: { year: 1940, month: 2 } }, { year: 1940, month: 2, day: 1 })).toBe(false);
+    data.polities[0].territories[0].period.end = single.start;
+    expect(datasetSchema.safeParse(data).success).toBe(false);
+    const ended = fixture();
+    ended.polities[0].existence = { start: { year: 1900 }, end: { year: 1902 }, status: 'ended' };
+    expect(datasetSchema.safeParse(ended).success).toBe(true);
+    expect(activeRegions(ended.polities, { year: 1902 }, new Set(['example']), new Set(['direct', 'contested']))).toHaveLength(0);
+  });
+  it('displays half-open boundaries without explanatory suffixes', () => {
+    expect(formatPeriod({ start: { year: 1936 }, end: { year: 1938 } })).toBe('[1936, 1938)');
+    expect(formatPeriod({ start: { year: 1946, month: 8, day: 1 }, end: { year: 1946, month: 8, day: 2 } })).toBe('[1946 · 08-01, 1946 · 08-02)');
+    expect(formatPeriod({ start: { year: 2000 }, end: null })).toBe('2000 — present');
+  });
+  it('steps over month, leap-day and era boundaries without changing the selected day', () => {
+    for (const date of [
+      { year: -400, month: 2, day: 29 }, { year: 0, month: 12, day: 31 },
+      { year: 1, month: 1, day: 1 }, { year: 1939, month: 9, day: 1 },
+      { year: 1940, month: 2, day: 29 }, { year: 1945, month: 5, day: 8 },
+    ]) expect(dateFromDayNumber(dayNumber(date))).toEqual(date);
+    expect(dateFromDayNumber(dayNumber({ year: 1940, month: 2, day: 28 }) + 1)).toEqual({ year: 1940, month: 2, day: 29 });
+    expect(dateFromDayNumber(dayNumber({ year: 1939, month: 12, day: 31 }) + 1)).toEqual({ year: 1940, month: 1, day: 1 });
+    expect(dateFromDayNumber(dayNumber({ year: 0, month: 12, day: 31 }) + 1)).toEqual({ year: 1, month: 1, day: 1 });
+    expect(() => dateFromDayNumber(1.5)).toThrow();
+  });
+  it('matches adjacent year records without overlap', () => {
     const p = fixture().polities;
     expect(activeRegions(p, { year: 1901 }, new Set(['example']), new Set(['direct', 'contested'])).map(r => r.territory.id)).toEqual(['b']);
     expect(activeRegions(p, { year: 1902 }, new Set(['example']), new Set(['direct', 'contested']))).toHaveLength(0);
@@ -32,14 +64,9 @@ describe('Historical time', () => {
     expect(activeRegions(fixture().polities, { year: 1900 }, new Set(), new Set(['direct']))).toHaveLength(0);
     expect(activeRegions(fixture().polities, { year: 1901 }, new Set(['example']), new Set(['direct']))).toHaveLength(0);
   });
-  it('excludes January 1 end boundaries from the final slider year', () => {
-    const data = fixture(); data.polities[0].territories[1].period.end = { year: 1902, month: 1, day: 1 };
-    expect(timeBounds(data.polities).max).toBe(1901);
-  });
-  it('uses recorded years for open intervals without ending their validity', () => {
+  it('keeps open intervals valid without an artificial end date', () => {
     const data = fixture(); data.polities[0].territories[1].period.end = null;
     expect(datasetSchema.safeParse(data).success).toBe(true);
-    expect(timeBounds(data.polities)).toEqual({ min: -10, max: 1901 });
     expect(activeRegions(data.polities, { year: 2026 }, new Set(['example']), new Set(['contested']))).toHaveLength(1);
   });
 });
@@ -67,12 +94,13 @@ describe('Shipped datasets', () => {
   const manifest = JSON.parse(readFileSync('public/data/index.json', 'utf8'));
   const datasets = manifest.files.map((f: string) => datasetSchema.parse(JSON.parse(readFileSync(`public/data/${f}`, 'utf8'))));
   it('validates every manifest file and cross-file ID', () => { expect(mergeDatasets(datasets).length).toBeGreaterThan(0); });
-  it('does not extend the sample beyond its documented coverage', () => {
+  it('keeps the latest CPC geometry open while preserving earlier gaps', () => {
     const sample = datasetSchema.parse(JSON.parse(readFileSync('public/data/chinese-communist-polity.json', 'utf8')));
     const all = sample.polities, enabled = new Set(all.map(p => p.id));
-    expect(timeBounds(all)).toEqual({ min: 1927, max: 2024 });
     expect(activeRegions(all, { year: 2024, month: 12, day: 31 }, enabled, new Set(['unknown']))).toHaveLength(1);
-    expect(activeRegions(all, { year: 2025 }, enabled, new Set(['unknown']))).toHaveLength(0);
+    expect(activeRegions(all, { year: 2026, month: 12, day: 6 }, enabled, new Set(['unknown']))).toHaveLength(1);
+    expect(activeRegions(all, { year: 1927 }, enabled, new Set(['unknown']))).toHaveLength(0);
+    expect(all[0].territories.at(-1)?.period.end).toBeNull();
     expect(all[0].territories).toHaveLength(16);
   });
 });

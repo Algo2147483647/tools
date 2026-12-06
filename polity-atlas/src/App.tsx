@@ -1,20 +1,17 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Globe } from './Globe';
-import { CONTROL_TYPES, activeAt, activeRegions, dateSchema, datasetSchema, dayNumber, errorText, formatDate, formatYear, manifestSchema, mergeDatasets, timeBounds } from './domain';
-import type { ControlType, HistoricalDate, Polity, Territory } from './domain';
+import { CONTROL_TYPES, activeAt, activeRegions, datasetSchema, dayNumber, errorText, formatDate, formatPeriod, manifestSchema, mergeDatasets } from './domain';
+import type { ControlType, HistoricalDate, Polity } from './domain';
 import { regionsAt } from './geo';
 import { emptyEvents, eventDatasetSchema, filterEvents, mergeEventDatasets, type EventCatalog, type EventFilters, type PointEvent } from './events';
 import { EventsPanel, EventDetails } from './EventPanels';
+import { Timeline } from './Timeline';
+import { localToday } from './calendar';
 
 const allControls = new Set<ControlType>(CONTROL_TYPES);
 
 function Eye({ closed = false }: { closed?: boolean }) {
   return <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/>{closed && <path d="m3 3 18 18"/>}</svg>;
-}
-function periodLabel(t: Territory) {
-  const { start, end } = t.period;
-  if (!start.month && end && !end.month) return start.year === end.year - 1 ? formatYear(start.year) : `${formatYear(start.year)} — ${formatYear(end.year - 1)}`;
-  return `${formatDate(start)} → ${end ? formatDate(end) + ' (exclusive)' : 'open end'}`;
 }
 async function readJSON(url: string) {
   const response = await fetch(url);
@@ -24,22 +21,20 @@ async function readJSON(url: string) {
 function toggle<T>(set: Set<T>, value: T) { const next = new Set(set); next.has(value) ? next.delete(value) : next.add(value); return next; }
 
 export default function App() {
+  const [today] = useState(localToday);
   const [polities, setPolities] = useState<Polity[]>([]);
   const [catalog, setCatalog] = useState<EventCatalog>(emptyEvents);
   const [pane, setPane] = useState<'polities' | 'events'>('polities');
   const [eventId, setEventId] = useState(''), [eventsShown, setEventsShown] = useState(true);
-  const [eventFilters, setEventFilters] = useState<EventFilters>({ groupId: '', polityId: '', query: '', window: 'year', start: '1', end: '1' });
+  const [eventFilters, setEventFilters] = useState<EventFilters>({ groupId: '', polityId: '', query: '', window: 'year', start: String(today.year), end: String(today.year + 1) });
   const [selected, setSelected] = useState(''), [enabled, setEnabled] = useState(new Set<string>());
-  const [date, setDate] = useState<HistoricalDate>({ year: 1 });
-  const [yearDraft, setYearDraft] = useState('1'), [era, setEra] = useState('CE');
-  const [monthDraft, setMonthDraft] = useState('1'), [dayDraft, setDayDraft] = useState('1');
-  const [error, setError] = useState(''), [dateError, setDateError] = useState('');
+  const [date, setDate] = useState<HistoricalDate>(today);
+  const [error, setError] = useState('');
   const [query, setQuery] = useState(''), [details, setDetails] = useState(true);
   const [catalogOpen, setCatalogOpen] = useState(true);
   const [picked, setPicked] = useState<[number, number] | null>(null);
   const setTime = (d: HistoricalDate) => {
-    setDate(d); setYearDraft(String(d.year <= 0 ? 1 - d.year : d.year)); setEra(d.year <= 0 ? 'BCE' : 'CE');
-    setMonthDraft(String(d.month ?? 1)); setDayDraft(String(d.day ?? 1)); setDateError(''); setPicked(null);
+    setDate(d); setPicked(null);
   };
   useEffect(() => {
     let cancelled = false;
@@ -59,22 +54,11 @@ export default function App() {
       const initialPolity = all.find(p => p.territories.length) ?? all[0];
       setPolities(all); setSelected(initialPolity.id); setEnabled(new Set(all.filter(p => p.territories.length).map(p => p.id)));
       setCatalog(events);
-      const first = [...initialPolity.territories].sort((a, b) => dayNumber(a.period.start) - dayNumber(b.period.start))[0];
-      const initial = first?.period.start ?? initialPolity.existence.start;
-      setTime(initial);
-      setEventFilters(f => ({ ...f, start: String(initial.year), end: String(initial.year) }));
     })().catch(e => { if (!cancelled) setError(errorText(e)); });
     return () => { cancelled = true; };
   }, []);
   const active = useMemo(() => activeRegions(polities, date, enabled, allControls), [polities, date, enabled]);
   const polity = polities.find(p => p.id === selected);
-  const bounds = useMemo(() => {
-    const mapped = polities.filter(p => p.territories.length);
-    const base = mapped.length ? timeBounds(mapped) : null;
-    const years = catalog.events.map(e => e.time.year);
-    if (base) years.push(base.min, base.max);
-    return years.length ? { min: Math.min(...years), max: Math.max(...years) } : polities.length ? timeBounds(polities) : { min: 1, max: 2 };
-  }, [polities, catalog.events]);
   const filteredEvents = useMemo(() => filterEvents(catalog.events, eventFilters, date), [catalog.events, eventFilters, date]);
   const selectedEvent = filteredEvents.find(e => e.id === eventId);
   useEffect(() => { if (eventId && !filteredEvents.some(e => e.id === eventId)) setEventId(''); }, [filteredEvents, eventId]);
@@ -85,17 +69,8 @@ export default function App() {
   const selectedPolityIsCurrent = currentPolities.some(p => p.id === selected);
   const shown = currentPolities.filter(p => `${p.name} ${p.id}`.toLowerCase().includes(query.toLowerCase()));
   function select(id: string) { setSelected(id); setEnabled(s => new Set([...s, id])); setPicked(null); setEventId(''); setDetails(true); }
-  function commitDate() {
-    const y = Number(yearDraft), m = Number(monthDraft), d = Number(dayDraft);
-    if (!Number.isInteger(y) || y < 1) { setDateError('Enter a positive year and choose CE or BCE.'); return; }
-    const parsed = dateSchema.safeParse({ year: era === 'BCE' ? 1 - y : y, month: m, day: d });
-    if (!parsed.success) { setDateError(errorText(parsed.error)); return; }
-    setTime(parsed.data);
-  }
   const present = polity && activeAt(polity.existence, date);
   const coverageMessage = !present ? 'Outside the recorded existence interval.' : !activeForSelected.length ? 'No territory record for this date.' : !enabled.has(selected) ? 'This polity is hidden.' : '';
-  const previous = [...records].reverse().find(t => dayNumber(t.period.start) < dayNumber(date));
-  const next = records.find(t => dayNumber(t.period.start) > dayNumber(date));
 
   if (!polities.length) return <main className="loading"><p role={error ? 'alert' : 'status'}>{error || 'Loading historical boundaries…'}</p>{error && <button onClick={() => location.reload()}>Retry</button>}</main>;
   return <main className="atlas">
@@ -123,19 +98,14 @@ export default function App() {
     </aside>
     {(selectedEvent || selectedPolityIsCurrent) && <aside className={`inspector panel ${details ? '' : 'collapsed'}`} aria-label={selectedEvent ? 'Selected event' : 'Selected polity'}>
       <div className="inspector-toggle"><button className="icon-button" onClick={() => setDetails(s => !s)} aria-label={details ? 'Collapse details' : 'Expand details'} aria-expanded={details}>{details ? '−' : '+'}</button></div>
-      {details && selectedEvent && <EventDetails event={selectedEvent} catalog={catalog} polities={polities} onDate={() => setTime(selectedEvent.time)} onPolity={id => { select(id); setPane('polities'); }}/>} 
+      {details && selectedEvent && <EventDetails event={selectedEvent} catalog={catalog} polities={polities} onPolity={id => { select(id); setPane('polities'); }}/>}
       {details && !selectedEvent && selectedPolityIsCurrent && polity && <>
         <h3><span className="swatch" style={{ background: polity.color }}/>{polity.name}</h3>
         <dl><div><dt>Existence</dt><dd>{formatDate(polity.existence.start)} — {polity.existence.end ? formatDate(polity.existence.end) : polity.existence.status === 'ongoing' ? 'ongoing' : 'unknown'}</dd></div></dl>
         {coverageMessage && <p className="coverage-empty" role="status">{coverageMessage}</p>}
-        <details className="record-list" open><summary>Territory intervals</summary><div>{records.map(t => <button key={t.id} className={activeAt(t.period, date) ? 'active-record' : ''} onClick={() => setTime(t.period.start)}><span>{periodLabel(t)}</span><span className="record-dot" style={{ background: polity.color }}/></button>)}</div></details>
+        <details className="record-list" open><summary>Territory intervals</summary><div>{records.map(t => <div key={t.id} className={`territory-record ${activeAt(t.period, date) ? 'active-record' : ''}`}><span>{formatPeriod(t.period)}</span><span className="record-dot" style={{ background: polity.color }}/></div>)}</div></details>
       </>}
     </aside>}
-    <section className="timeline" aria-label="Historical time">
-      <div className="time-heading"><strong>{formatYear(date.year)}</strong>{picked && <span className="map-coordinates" aria-label="Map coordinates">{Math.abs(picked[1]).toFixed(2)}° {picked[1] >= 0 ? 'N' : 'S'} · {Math.abs(picked[0]).toFixed(2)}° {picked[0] >= 0 ? 'E' : 'W'}</span>}</div>
-      <div className="slider-row"><span>{formatYear(bounds.min)}</span><input aria-label="Historical year" type="range" min={bounds.min} max={Math.max(bounds.min + 1, bounds.max)} step="1" value={Math.max(bounds.min, Math.min(bounds.max, date.year))} onChange={e => setTime({ year: Number(e.target.value) })}/><span>{formatYear(bounds.max)}</span></div>
-      <div className="date-controls"><form onSubmit={e => { e.preventDefault(); commitDate(); }}><label>Year<input aria-label="Year" inputMode="numeric" value={yearDraft} onChange={e => setYearDraft(e.target.value)}/></label><select aria-label="Era" value={era} onChange={e => setEra(e.target.value)}><option>CE</option><option>BCE</option></select><label>Month<input aria-label="Month" inputMode="numeric" value={monthDraft} onChange={e => setMonthDraft(e.target.value)}/></label><label>Day<input aria-label="Day" inputMode="numeric" value={dayDraft} onChange={e => setDayDraft(e.target.value)}/></label><button type="submit">Apply</button></form><div className="step-buttons"><button disabled={!previous} onClick={() => previous && setTime(previous.period.start)} aria-label="Previous territory interval">←</button><button disabled={!next} onClick={() => next && setTime(next.period.start)} aria-label="Next territory interval">→</button></div></div>
-      {dateError && <p className="error" role="alert">{dateError}</p>}
-    </section>
+    <Timeline date={date} today={today} coordinates={picked} onChange={setTime}/>
   </main>;
 }

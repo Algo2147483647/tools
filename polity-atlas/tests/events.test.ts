@@ -6,7 +6,7 @@ import { dateExtent, eventDatasetSchema, eventWindowExtent, filterEvents, mergeE
 const polity: Polity = { id: 'p', name: 'Independent polity', color: '#123456', existence: { start: { year: -5 }, end: { year: 1950 }, status: 'ended' }, territories: [] };
 const event = (id = 'e'): PointEvent => ({ id, name: 'Independent event', time: { year: 1945, month: 5, day: 7 }, geometry: { type: 'Point', coordinates: [4.03, 49.26] }, polityIds: ['p'], groupIds: ['g', 'other'] });
 const dataset = (): EventDataset => ({ schemaVersion: 1, eventGroups: [{ id: 'g', name: 'One group' }, { id: 'other', name: 'Another group' }], events: [event()] });
-const filters: EventFilters = { groupId: '', polityId: '', query: '', window: 'year', start: '1945-05-07', end: '1945-05-07' };
+const filters: EventFilters = { groupId: '', polityId: '', query: '', window: 'year', start: '1945-05-07', end: '1945-05-08' };
 
 describe('Point-event schema and references', () => {
   it('supports a point linked to multiple atemporal groups', () => {
@@ -42,10 +42,13 @@ describe('Event windows', () => {
     expect(filterEvents([event()], filters, { year: 1945, month: 1, day: 1 })).toHaveLength(1);
     expect(filterEvents([event()], filters, { year: 1944 })).toHaveLength(0);
   });
-  it('includes both endpoint days of custom windows and excludes adjacent days', () => {
+  it('includes the start and excludes the end of custom windows', () => {
     const events = [event('on'), { ...event('before'), time: { year: 1945, month: 5, day: 6 } }, { ...event('after'), time: { year: 1945, month: 5, day: 8 } }];
     expect(filterEvents(events, { ...filters, window: 'custom' }, { year: 2000 }).map(e => e.id)).toEqual(['on']);
+    expect(() => eventWindowExtent({ ...filters, window: 'custom', end: filters.start }, { year: 1 })).toThrow(/end/);
     expect(() => eventWindowExtent({ ...filters, window: 'custom', end: '1945-05-06' }, { year: 1 })).toThrow(/end/);
+    expect(filterEvents(events, { ...filters, window: 'custom', start: '1945', end: '1946' }, { year: 1 })).toHaveLength(3);
+    expect(filterEvents(events, { ...filters, window: 'custom', start: '1944', end: '1945' }, { year: 1 })).toHaveLength(0);
   });
   it('preserves coarse date precision as overlap, including BCE and leap months', () => {
     const coarse = { ...event(), time: { year: 1945 } };

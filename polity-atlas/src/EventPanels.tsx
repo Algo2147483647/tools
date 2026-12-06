@@ -16,7 +16,7 @@ export function EventsPanel({ catalog, polities, filters, onFilters, events, sel
     {filters.window === 'custom' && <form className="event-range" onSubmit={e => {
       e.preventDefault(); const next = { ...filters, start, end };
       try { eventWindowExtent(next, date); onFilters(next); setError(''); } catch (err) { setError(errorText(err)); }
-    }}><label>From<input aria-label="Event range start" value={start} onChange={e => setStart(e.target.value)} placeholder="YYYY-MM-DD"/></label><label>Through<input aria-label="Event range end" value={end} onChange={e => setEnd(e.target.value)} placeholder="YYYY-MM-DD"/></label><button type="submit">Apply range</button>{error && <p role="alert" className="error">{error}</p>}</form>}
+    }}><label>From<input aria-label="Event range start" value={start} onChange={e => setStart(e.target.value)} placeholder="YYYY-MM-DD"/></label><label>To<input aria-label="Event range end" value={end} onChange={e => setEnd(e.target.value)} placeholder="YYYY-MM-DD"/></label><button type="submit">Apply range</button>{error && <p role="alert" className="error">{error}</p>}</form>}
     <label className="event-field">Polity<select aria-label="Involved polity" value={filters.polityId} onChange={e => onFilters({ ...filters, polityId: e.target.value })}><option value="">Any polity</option>{polities.filter(p => involved.has(p.id)).map(p => <option key={p.id} value={p.id}>{p.name}</option>)}</select></label>
     <input className="event-search" type="search" aria-label="Search events" placeholder="Find an event…" value={filters.query} onChange={e => onFilters({ ...filters, query: e.target.value })}/>
     <p className="event-count muted">{events.length} of {catalog.events.length} events{filters.window === 'year' ? ` · ${date.year <= 0 ? `${1 - date.year} BCE` : date.year}` : ''}{!shown ? ' · Map layer hidden' : ''}</p>
@@ -25,12 +25,11 @@ export function EventsPanel({ catalog, polities, filters, onFilters, events, sel
   </section>;
 }
 
-export function EventDetails({ event, catalog, polities, onDate, onPolity }: { event: PointEvent; catalog: EventCatalog; polities: Polity[]; onDate: () => void; onPolity: (id: string) => void }) {
+export function EventDetails({ event, catalog, polities, onPolity }: { event: PointEvent; catalog: EventCatalog; polities: Polity[]; onPolity: (id: string) => void }) {
   const [lon, lat] = event.geometry.coordinates;
   return <div className="event-details">
     <h3>{event.name}</h3>
     <dl><div><dt>Date</dt><dd>{formatDate(event.time)}</dd></div><div><dt>Precision</dt><dd>{event.time.day ? 'Day' : event.time.month ? 'Month' : 'Year'}</dd></div><div><dt>Location</dt><dd>{Math.abs(lat).toFixed(3)}° {lat >= 0 ? 'N' : 'S'}<br/>{Math.abs(lon).toFixed(3)}° {lon >= 0 ? 'E' : 'W'}</dd></div></dl>
-    <button className="event-date-button" onClick={onDate}>Go to event date →</button>
     <div className="event-relations"><h2>Involved polities</h2>{event.polityIds.map(id => <button key={id} onClick={() => onPolity(id)}>{polities.find(p => p.id === id)?.name ?? id}</button>)}</div>
     <div className="event-relations"><h2>Event groups</h2>{event.groupIds.length ? event.groupIds.map(id => <p key={id}>{catalog.eventGroups.find(g => g.id === id)?.name ?? id}</p>) : <p className="muted">Ungrouped</p>}</div>
   </div>;
