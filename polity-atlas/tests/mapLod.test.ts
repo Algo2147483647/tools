@@ -1,34 +1,22 @@
 import { describe, expect, it } from 'vitest';
-import { fineErrorPixels, selectMapLod, type MapLod } from '../src/mapLod';
-import config from '../src/map-lod.json';
+import { pixelsPerMeter, selectMapLod, type MapLod } from '../src/mapLod';
 
-const mediumScale = config.fineToleranceMeters / config.mediumToleranceMeters;
-const enter = [config.fineEnterPixels * mediumScale, config.originalEnterPixels];
-const exit = [config.fineExitPixels * mediumScale, config.originalExitPixels];
-
-describe('Coastline levels', () => {
-  it('visits all three levels in order when zooming in and out', () => {
-    let level: MapLod = 'medium';
-    const zoomIn = [enter[0] / 2, (enter[0] + enter[1]) / 2, enter[1] * 2].map(error => level = selectMapLod(error, level));
-    expect(zoomIn).toEqual(['medium', 'fine', 'original']);
-    const zoomOut = [(exit[0] + exit[1]) / 2, exit[0] / 2].map(error => level = selectMapLod(error, level));
-    expect(zoomOut).toEqual(['fine', 'medium']);
+describe('Six coastline levels', () => {
+  it('visits every level in both directions', () => {
+    let level: MapLod = '10km';
+    expect([0.0001, 0.0003, 0.0006, 0.0012, 0.003, 0.005].map(scale => level = selectMapLod(scale, level)))
+      .toEqual(['10km', '5km', '2km', '1km', '0.5km', 'original']);
+    expect([0.0025, 0.0012, 0.0006, 0.0002, 0.0001].map(scale => level = selectMapLod(scale, level)))
+      .toEqual(['0.5km', '1km', '2km', '5km', '10km']);
   });
-
-  it('keeps the previous level within each transition buffer', () => {
-    for (const [error, lower, upper] of [
-      [(enter[0] + exit[0]) / 2, 'medium', 'fine'],
-      [(enter[1] + exit[1]) / 2, 'fine', 'original'],
-    ] as const) {
-      expect(selectMapLod(error, lower)).toBe(lower);
-      expect(selectMapLod(error, upper)).toBe(upper);
+  it('retains each side of every transition inside the hysteresis band', () => {
+    for (const [tolerance, lower, upper] of [[10000, '10km', '5km'], [5000, '5km', '2km'], [2000, '2km', '1km'], [1000, '1km', '0.5km'], [500, '0.5km', 'original']] as const) {
+      expect(selectMapLod(1.75 / tolerance, lower)).toBe(lower);
+      expect(selectMapLod(1.75 / tolerance, upper)).toBe(upper);
     }
   });
-
-  it('scales projected error with viewport size and camera distance', () => {
-    expect(fineErrorPixels(6, 1200, 42)).toBeCloseTo(2 * fineErrorPixels(6, 600, 42));
-    expect(fineErrorPixels(6, 600, 42)).toBeLessThan(fineErrorPixels(3, 600, 42));
-    expect(selectMapLod(fineErrorPixels(1.25, 600, 42), 'medium')).toBe('fine');
-    expect(selectMapLod(fineErrorPixels(1.25, 1800, 42), 'medium')).toBe('original');
+  it('scales estimated error with screen size and altitude', () => {
+    expect(pixelsPerMeter(6, 1200, 42)).toBeCloseTo(2 * pixelsPerMeter(6, 600, 42), 10);
+    expect(pixelsPerMeter(6, 600, 42)).toBeLessThan(pixelsPerMeter(3, 600, 42));
   });
 });

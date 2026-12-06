@@ -4,16 +4,16 @@ import type { MultiLineString } from 'geojson';
 import type { PerspectiveCamera } from 'three';
 import type { Region } from './domain';
 import { sphericalGeometry, vectorToLonLat } from './geo';
-import { fineErrorPixels, selectMapLod, type MapLod } from './mapLod';
+import { mapLevels, pixelsPerMeter, selectMapLod, toleranceMeters, type MapLod } from './mapLod';
 import { drawMap, prepareBasemap, type Basemap, type MapFrame, type PreparedBasemap } from './mapRenderer';
 
-export function VectorMap({ canvas, timingOutput, medium, fine, original, onDetailNeeded, regions, selected }: {
-  canvas: HTMLCanvasElement | null; medium: Basemap | null; fine: Basemap | null; original: Basemap | null;
+export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions, selected }: {
+  canvas: HTMLCanvasElement | null; maps: Partial<Record<MapLod, Basemap>>;
   timingOutput: HTMLOutputElement | null;
-  onDetailNeeded: (level: 'fine' | 'original') => void; regions: Region[]; selected: string;
+  onDetailNeeded: (level: MapLod) => void; regions: Region[]; selected: string;
 }) {
   const { camera, size } = useThree();
-  const currentLod = useRef<MapLod>('medium');
+  const currentLod = useRef<MapLod>('10km');
   const lastDraw = useRef<{ key: string; map: Basemap | null; layers: unknown } | null>(null);
   const cache = useRef(new WeakMap<Basemap, PreparedBasemap>());
   const layers = useMemo(() => [...regions].sort((a, b) => Number(a.polityId === selected) - Number(b.polityId === selected)).map(r => {
@@ -25,15 +25,14 @@ export function VectorMap({ canvas, timingOutput, medium, fine, original, onDeta
   useFrame(() => {
     if (!canvas) return;
     const distance = camera.position.length();
-    const errorPixels = fineErrorPixels(distance, size.height, (camera as PerspectiveCamera).fov);
-    currentLod.current = selectMapLod(errorPixels, currentLod.current);
+    const scale = pixelsPerMeter(distance, size.height, (camera as PerspectiveCamera).fov);
+    currentLod.current = selectMapLod(scale, currentLod.current);
     const desiredLod = currentLod.current;
-    if ((desiredLod === 'fine' || desiredLod === 'original') && !fine) onDetailNeeded('fine');
-    if (desiredLod === 'original' && !original) onDetailNeeded('original');
-    const map = desiredLod === 'original' && original ? original
-      : (desiredLod === 'fine' || desiredLod === 'original') && fine ? fine
-      : medium;
-    const lod = map === original && original ? 'original' : map === fine && fine ? 'fine' : map ? 'medium' : 'loading';
+    if (desiredLod !== '10km' && !maps[desiredLod]) onDetailNeeded(desiredLod);
+    // Keep loaded coarser detail visible while the requested level loads.
+    const lod = mapLevels.slice(0, mapLevels.indexOf(desiredLod) + 1).reverse().find(level => maps[level]);
+    const map = lod ? maps[lod]! : null;
+    canvas.dataset.mapLodTarget = desiredLod;
     const dpr = Math.min(3, Math.max(2, window.devicePixelRatio || 1));
     const width = Math.round(size.width * dpr), height = Math.round(size.height * dpr);
     const key = `${width},${height},${camera.position.x},${camera.position.y},${camera.position.z},${(camera as PerspectiveCamera).fov}`;
@@ -48,7 +47,8 @@ export function VectorMap({ canvas, timingOutput, medium, fine, original, onDeta
     const preparationMs = performance.now() - start;
     const phases = ctx ? drawMap(ctx, map ? cache.current.get(map)! : null, layers, frame) : null;
     const elapsed = performance.now() - start;
-    canvas.dataset.mapLod = lod;
+    canvas.dataset.mapLod = lod ?? 'loading';
+    canvas.dataset.mapToleranceMeters = lod ? String(toleranceMeters(lod)) : '';
     canvas.dataset.drawMs = elapsed.toFixed(1);
     canvas.dataset.drawProfile = JSON.stringify({ ...phases, preparationMs, totalMs: elapsed });
     if (timingOutput) {

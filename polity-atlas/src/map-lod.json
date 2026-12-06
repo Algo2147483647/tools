@@ -1,8 +1,12 @@
 {
-  "mediumToleranceMeters": 10250,
-  "fineToleranceMeters": 2000,
-  "fineEnterPixels": 2,
-  "fineExitPixels": 1.5,
-  "originalEnterPixels": 2,
-  "originalExitPixels": 1.5
+  "tolerancesMeters": {
+    "10km": 10000,
+    "5km": 5000,
+    "2km": 2000,
+    "1km": 1000,
+    "0.5km": 500,
+    "original": 0
+  },
+  "enterPixels": 2,
+  "exitPixels": 1.5
 }

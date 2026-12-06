@@ -1,28 +1,25 @@
 {
-  "retention": 0.25,
+  "algorithm": "Douglas-Peucker",
   "levels": {
-    "medium": {
-      "parent": "fine",
-      "targetPoints": 46716,
-      "totalPoints": 46518,
-      "retainedFraction": 0.24894307028716378,
-      "simplifyIntervalMeters": 8250,
-      "measuredParentVertexDeviationMeters": 24572.35880237954,
-      "omittedFeatureDiameterBoundMeters": 87486.45975426167,
-      "omittedFeatures": 8307,
-      "errorEstimateMeters": 10250,
-      "layers": {
-        "land": {
-          "features": 1312,
-          "points": 23630,
-          "bytes": 645214
-        },
-        "coastline": {
-          "features": 1351,
-          "points": 22888,
-          "bytes": 637497
-        }
-      }
+    "10km": {
+      "toleranceMeters": 10000,
+      "totalPoints": 38491
+    },
+    "5km": {
+      "toleranceMeters": 5000,
+      "totalPoints": 78951
+    },
+    "2km": {
+      "toleranceMeters": 2000,
+      "totalPoints": 172801
+    },
+    "1km": {
+      "toleranceMeters": 1000,
+      "totalPoints": 284041
+    },
+    "0.5km": {
+      "toleranceMeters": 500,
+      "totalPoints": 427436
     }
   }
 }

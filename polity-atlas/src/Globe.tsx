@@ -11,6 +11,7 @@ import { VectorMap } from './VectorMap';
 import type { Basemap } from './mapRenderer';
 import type { PerspectiveCamera } from 'three';
 import { rotationSpeed } from './navigation';
+import type { MapLod } from './mapLod';
 
 async function loadBasemap(suffix: string, signal: AbortSignal): Promise<Basemap> {
   const load = async (file: string): Promise<FeatureCollection> => {
@@ -58,8 +59,7 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
 }) {
   const [mapCanvas, setMapCanvas] = useState<HTMLCanvasElement | null>(null);
   const [timingOutput, setTimingOutput] = useState<HTMLOutputElement | null>(null);
-  const [medium, setMedium] = useState<Basemap | null>(null);
-  const [fine, setFine] = useState<Basemap | null>(null), [original, setOriginal] = useState<Basemap | null>(null);
+  const [maps, setMaps] = useState<Partial<Record<MapLod, Basemap>>>({});
   const mapAbort = useRef<AbortController | null>(null), requestedDetail = useRef(new Set<string>());
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(true);
@@ -78,25 +78,25 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
     const abort = new AbortController();
     mapAbort.current = abort; requestedDetail.current.clear();
     (async () => {
-      const map = await loadBasemap('-medium', abort.signal);
+      const map = await loadBasemap('-10km', abort.signal);
       if (abort.signal.aborted) return;
-      setMedium(map); setBusy(false);
+      setMaps(previous => ({ ...previous, '10km': map })); setBusy(false);
     })().catch(e => { if (!abort.signal.aborted) { setError(e.message); setBusy(false); } });
     return () => abort.abort();
   }, []);
-  const ensureDetail = useCallback((level: 'fine' | 'original') => {
+  const ensureDetail = useCallback((level: MapLod) => {
     const abort = mapAbort.current;
     if (!abort || abort.signal.aborted || requestedDetail.current.has(level)) return;
     requestedDetail.current.add(level);
     void loadBasemap(level === 'original' ? '' : `-${level}`, abort.signal).then(map => {
-      if (!abort.signal.aborted) (level === 'original' ? setOriginal : setFine)(map);
+      if (!abort.signal.aborted) setMaps(previous => ({ ...previous, [level]: map }));
     }).catch(e => { if (!abort.signal.aborted) setError(`Coastline detail: ${e.message}`); });
   }, []);
   return <div className="globe-stage">
     <canvas className="vector-map" ref={setMapCanvas} aria-hidden="true"/>
     <Canvas style={{ position: 'absolute', inset: 0 }} frameloop="demand" camera={{ position: [3.15, 0, 0], fov: 42, near: 0.01, far: 30 }} dpr={[1, 2]} gl={{ antialias: true, alpha: true }} fallback={<p className="map-status error">WebGL is unavailable in this browser.</p>}>
       <Controls focus={focus}/>
-      <VectorMap canvas={mapCanvas} timingOutput={timingOutput} medium={medium} fine={fine} original={original} onDetailNeeded={ensureDetail} regions={regions} selected={selected}/>
+      <VectorMap canvas={mapCanvas} timingOutput={timingOutput} maps={maps} onDetailNeeded={ensureDetail} regions={regions} selected={selected}/>
       <mesh onClick={e => { if (e.delta < 4 && !busy) onPick(vectorToLonLat(e.point)); }}>
         <sphereGeometry args={[1, 192, 128]} />
         <meshBasicMaterial colorWrite={false}/>

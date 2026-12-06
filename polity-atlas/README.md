@@ -13,7 +13,7 @@ npm ci
 npm run dev
 ```
 
-Windows 也可在本目录运行 `./start.ps1`。它优先选择符合版本要求的系统 Node，必要时使用本机已有的 Codex Node 运行时，不安装或修改系统软件。
+Windows: double-click `start.cmd`, or run `./start.ps1`. macOS: run `bash start.command`; to enable Finder double-click, first run `chmod +x start.command`. Both launchers require Node.js 22.12+ and npm, install missing dependencies with `npm ci`, and open `http://127.0.0.1:5173/`. Keep the terminal open; Ctrl+C stops the server. A busy port produces an error instead of silently changing ports. To use another port: Windows `./start.ps1 -Port 5190`; macOS `bash start.command 5190`. Windows may also use an existing compatible Codex Node runtime. Neither launcher installs Node.js or changes system settings.
 
 ```sh
 npm test
@@ -134,21 +134,24 @@ npm run preview
 
 GeoJSON 采用 WGS84 `[经度, 纬度]`，支持 Polygon、MultiPolygon、洞、岛屿、跨日期变更线和极区。D3 使用与 Three.js 相同的相机位置、视场角和透视关系，将矢量直接投影到当前画面的 2D Canvas。画布按每个 CSS 像素 2—3 个物理像素采样，不再把整个地球压成固定分辨率贴图。点选用球面包含判定。小面积外环会转换为 D3 所需方向，不改写保存数据。单个外环表示小于半个地球的区域；更大区域应拆分为 MultiPolygon。
 
-相机按需渲染，没有播放循环。当前有三档：中等层作为基础层，用于远景和中距离浏览；精细层用于放大浏览；原始层用于充分放大后的画面。三层均来自同一份 Natural Earth 1:10m 数据，已移除旧 1:50m 预览文件。历史疆域始终用原始几何。海岸线从独立线数据绘制，不给陆地数据的内部切块边缘描线。Three.js 保留透明的深度球面，负责鼠标点选和事件点遮挡。Natural Earth 的 10m 指 1:10,000,000 制图比例尺，不是 10 米空间精度。更细的显示无法恢复历史疆域原数据已经缺失的细节，当前仍不适合街区级研究。输入校验不包含完整的多边形自交修复，数据编辑者应提供有效 GeoJSON。
+The coastline uses six levels: `10km`, `5km`, `2km`, `1km`, `0.5km`, and `original`. Each simplified level is generated directly from the original Natural Earth 1:10m land and coastline, using spherical Douglas-Peucker simplification with shared topology. Natural Earth's 10m denotes a 1:10,000,000 map scale, not ten-metre spatial accuracy. Historical territory geometry is unchanged.
 
-精细层保持原有的 2,000 米球面 Douglas–Peucker 简化结果。中等层以精细层为输入，把导出的陆地和海岸线总顶点数降至上一层的约 1/4（包含环闭合点；目标偏差不超过 2%）。生成器搜索简化容差，陆地与海岸线建立共享拓扑后一起简化、清理交叉，并移除不再对应保留陆地的海岸线。中等层允许小岛折叠消失，不再强制为每个岛保留最少点数；没有对轮廓做平滑插值。原始文件不修改。
+| Level | Land coordinates | Coastline coordinates | Total |
+| --- | ---: | ---: | ---: |
+| original | 446,175 | 410,957 | 857,132 |
+| 0.5km | 220,603 | 206,833 | 427,436 |
+| 1km | 146,327 | 137,714 | 284,041 |
+| 2km | 88,315 | 84,486 | 172,801 |
+| 5km | 39,906 | 39,045 | 78,951 |
+| 10km | 19,618 | 18,873 | 38,491 |
 
-| 层级 | 陆地点数 | 海岸线点数 | 总点数 | 相对上一层 |
-| --- | ---: | ---: | ---: | ---: |
-| 原始 | 446,175 | 410,957 | 857,132 | — |
-| 精细 | 99,432 | 87,430 | 186,862 | — |
-| 中等 | 23,630 | 22,888 | 46,518 | 24.89% |
+Counts include closing and shared coordinates. Small island outlines can disappear during simplification. The nominal tolerance is a screen-error estimate, not a guaranteed Hausdorff bound after geometry removal. Coastline segments are aligned with retained land without outlining internal land seams.
 
-运行时将各层的累计简化容差换算为当前视角下的 CSS 像素误差估计。中等层采用父层累计容差加上本轮简化容差，向上取整至米：中等层为 2,000 + 8,250 = 10,250 米。统计记录在 `lod-stats.json`；父顶点到子线段的实测偏差与被移除要素的直径单独保留作诊断，不参与选层。这一估计不保证清理、删除岛屿后的实际几何偏差受该容差约束，也不是连续曲线 Hausdorff 误差上界。
+Selection uses estimated CSS-pixel error at the nearest surface point. Error above 2 pixels promotes detail; error at or below 1.5 pixels permits the next coarser level. Between thresholds the current level is retained. Dragging does not reduce resolution. The 10km base loads first; other levels load on demand and remain cached. While loading, the closest available coarser level is displayed.
 
-中等层误差超过 2 像素进入精细层，降至 1.5 像素及以下退回中等层；精细层与原始层的升级／降级阈值为 2／1.5 像素。缓冲区间保留原层级，避免反复切换。层级只随缩放及视口大小选择；拖动与静止使用相同的地图层级、画布分辨率和投影精度，不因拖动隐藏细节，也没有停止后的延迟补绘。底图、疆域和事件点使用同一相机，在同一帧同步绘制。基础层加载中等层数据，其他层首次需要时加载并缓存，等待时继续显示已加载的较低层。几何预处理缓存和背面裁剪适用于所有帧。
+Inspect `canvas.vector-map` in Elements: `data-map-lod` reports the displayed level, `data-map-lod-target` the requested level, and `data-map-tolerance-meters` its nominal tolerance. `data-draw-ms` and `data-draw-profile` report CPU rendering time, not network loading or GPU presentation.
 
-更新原始底图或精细层简化容差后执行 `npm run build:basemap` 重新生成全部派生层，再构建页面。`npm run build:basemap -- medium` 保持精细层不变，重新生成中等层；`-- fine` 重新生成精细层及中等层。生成器同时更新误差配置与统计文件。Mapshaper 仅用于离线生成，不进入浏览器运行包。目前尚未加入空间分块。
+Run `npm run build:basemap` to regenerate all derived levels and statistics. Optional arguments `-- 10km`, `-- 5km`, `-- 2km`, `-- 1km`, or `-- 0.5km` regenerate an individual level and update its statistics. Mapshaper runs offline, not during browser interaction. Spatial tiling is not implemented.
 
 ## 验证
 

@@ -11,16 +11,12 @@ const count = (maps: FeatureCollection<Geometry>[]) => maps.reduce((n, map) => n
 const key = (p: Position) => `${p[0] === -180 ? 180 : p[0]},${p[1]}`;
 const edge = (a: Position, b: Position) => [key(a), key(b)].sort().join('|');
 
-describe('Generated coastline budgets', () => {
+describe('Generated coastline levels', () => {
   const report = read('lod-stats.json');
-  for (const [level, parent] of [['medium', 'fine']] as const) {
-    it(`${level} retains one quarter of ${parent} and matches its metadata`, () => {
-      const maps = load(level), total = count(maps), previous = count(load(parent));
-      expect(Math.abs(total / previous - 0.25)).toBeLessThan(0.005);
-      expect(report.levels[level].totalPoints).toBe(total);
-      expect(report.levels[level].errorEstimateMeters).toBe(config[`${level}ToleranceMeters`]);
-      expect(report.levels[level].errorEstimateMeters).toBe(Math.ceil(config[`${parent}ToleranceMeters`] + report.levels[level].simplifyIntervalMeters));
-      expect(report.levels[level].errorEstimateMeters).toBeGreaterThan(config[`${parent}ToleranceMeters`]);
+  for (const level of ['10km', '5km', '2km', '1km', '0.5km'] as const) {
+    it(`${level} matches its generated metadata`, () => {
+      expect(report.levels[level].totalPoints).toBe(count(load(level)));
+      expect(report.levels[level].toleranceMeters).toBe(config.tolerancesMeters[level]);
     });
     it(`${level} has closed land rings and no orphan coastline edges`, () => {
       const [land, coast] = load(level), edges = new Set<string>();

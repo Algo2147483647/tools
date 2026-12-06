@@ -1,4 +1,4 @@
-param([int]$Port = 5190)
+param([int]$Port = 5173, [switch]$NoOpen)
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 $nodeCandidates = @()
@@ -13,6 +13,8 @@ foreach ($candidate in $nodeCandidates) {
     }
 }
 if (-not $atlasNode) { throw 'Install Node.js 22.12 or newer, then run npm ci.' }
-if (-not (Test-Path -LiteralPath 'node_modules/vite/bin/vite.js')) { throw 'Dependencies are missing. Run npm ci with Node.js 22.12 or newer first.' }
 $env:PATH = (Split-Path -Parent $atlasNode) + [IO.Path]::PathSeparator + $env:PATH
-& $atlasNode node_modules/vite/bin/vite.js --host 127.0.0.1 --port $Port --strictPort
+$launchArgs = @('scripts/start.mjs', "$Port")
+if ($NoOpen) { $launchArgs += '--no-open' }
+& $atlasNode @launchArgs
+exit $LASTEXITCODE
