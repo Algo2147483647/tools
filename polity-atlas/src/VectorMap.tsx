@@ -1,9 +1,10 @@
-import { useMemo, useRef } from 'react';
+import { useRef, useState } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
-import type { MultiLineString } from 'geojson';
 import type { PerspectiveCamera } from 'three';
 import type { Region } from './domain';
-import { sphericalGeometry, vectorToLonLat } from './geo';
+import { useTerritoryLayers } from './useTerritoryLayers';
+import { selectTerritoryLevel, type TerritoryLevel } from './territoryLod';
+import { vectorToLonLat } from './geo';
 import { mapLevels, pixelsPerMeter, selectMapLod, toleranceMeters, type MapLod } from './mapLod';
 import { drawMap, prepareBasemap, type Basemap, type MapFrame, type PreparedBasemap } from './mapRenderer';
 
@@ -12,20 +13,21 @@ export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions,
   timingOutput: HTMLOutputElement | null;
   onDetailNeeded: (level: MapLod) => void; regions: Region[]; selected: string;
 }) {
-  const { camera, size } = useThree();
+  const { camera, size, invalidate } = useThree();
+  const [territoryLevel, setTerritoryLevel] = useState<TerritoryLevel>('10km');
   const currentLod = useRef<MapLod>('10km');
   const lastDraw = useRef<{ key: string; map: Basemap | null; layers: unknown } | null>(null);
   const cache = useRef(new WeakMap<Basemap, PreparedBasemap>());
-  const layers = useMemo(() => [...regions].sort((a, b) => Number(a.polityId === selected) - Number(b.polityId === selected)).map(r => {
-    const geometry = sphericalGeometry(r.territory.geometry);
-    const lines: MultiLineString = { type: 'MultiLineString', coordinates: geometry.type === 'Polygon' ? geometry.coordinates : geometry.coordinates.flat() };
-    return { ...r, geometry, lines };
-  }), [regions, selected]);
+  const { layers, profile } = useTerritoryLayers(regions, selected, territoryLevel, invalidate);
 
   useFrame(() => {
     if (!canvas) return;
     const distance = camera.position.length();
     const scale = pixelsPerMeter(distance, size.height, (camera as PerspectiveCamera).fov);
+    const nextTerritoryLevel = selectTerritoryLevel(scale, territoryLevel);
+    if (nextTerritoryLevel !== territoryLevel) setTerritoryLevel(nextTerritoryLevel);
+    canvas.dataset.territoryLodTarget = nextTerritoryLevel;
+    canvas.dataset.territoryProfile = JSON.stringify(profile);
     currentLod.current = selectMapLod(scale, currentLod.current);
     const desiredLod = currentLod.current;
     if (desiredLod !== '10km' && !maps[desiredLod]) onDetailNeeded(desiredLod);

@@ -8,11 +8,13 @@
     "dev": "vite --host 127.0.0.1",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "vitest run"
+    "test": "vitest run",
+    "data:externalize": "node scripts/externalize-geometries.mjs"
   },
   "dependencies": {
     "@react-three/fiber": "^9.0.0",
     "d3-geo": "^3.1.1",
+    "geos-wasm": "^3.1.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "three": "^0.180.0",

@@ -1,7 +1,8 @@
+import { resolvedDataset } from './resolvedDataset';
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
-import { activeAt, datasetSchema, mergeDatasets } from '../src/domain';
-const read = (file: string) => datasetSchema.parse(JSON.parse(readFileSync(`public/data/${file}`, 'utf8')));
+import { activeAt, mergeDatasets } from '../src/domain';
+const read = (file: string) => resolvedDataset(JSON.parse(readFileSync(`public/data/${file}`, 'utf8')));
 const polity = read('iran.json').polities[0];
 it('registers Iran once with seven continuous original-source intervals', () => {
   const manifest = JSON.parse(readFileSync('public/data/index.json', 'utf8'));

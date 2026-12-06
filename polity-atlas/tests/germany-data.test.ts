@@ -1,9 +1,10 @@
+import { resolvedDataset } from './resolvedDataset';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { geoContains } from 'd3-geo';
-import { activeAt, datasetSchema, type HistoricalDate } from '../src/domain';
+import { activeAt, type HistoricalDate } from '../src/domain';
 import { sphericalGeometry } from '../src/geo';
-const polity = datasetSchema.parse(JSON.parse(readFileSync('public/data/deutsches-reich.json', 'utf8'))).polities[0];
+const polity = resolvedDataset(JSON.parse(readFileSync('public/data/deutsches-reich.json', 'utf8'))).polities[0];
 const hits = (date: HistoricalDate, point: [number, number]) => polity.territories.filter(t => activeAt(t.period, date) && geoContains(sphericalGeometry(t.geometry), point));
 describe('Imported German geometry', () => {
   it('preserves event identity and has no rendering-specific source fields', () => {

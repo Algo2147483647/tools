@@ -1,7 +1,8 @@
+import { resolvedDataset } from './resolvedDataset';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { activeAt, datasetSchema, dayNumber, dateFromDayNumber } from '../src/domain';
-const polity = datasetSchema.parse(JSON.parse(readFileSync('public/data/republic-of-china.json','utf8'))).polities[0];
+import { activeAt, dayNumber, dateFromDayNumber } from '../src/domain';
+const polity = resolvedDataset(JSON.parse(readFileSync('public/data/republic-of-china.json','utf8'))).polities[0];
 const mainland=polity.territories.filter(t=>t.id.startsWith('mainland-'));
 describe('ROC Cliopatria coverage',()=>{
  it('keeps one polity, 27 source intervals and eight curated island records',()=>{

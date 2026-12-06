@@ -1,9 +1,10 @@
+import { resolvedDataset } from './resolvedDataset';
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
-import { activeAt, datasetSchema } from '../src/domain';
+import { activeAt } from '../src/domain';
 import { geoContains } from 'd3-geo';
 import { sphericalGeometry } from '../src/geo';
-const p = datasetSchema.parse(JSON.parse(readFileSync('public/data/chinese-communist-polity.json', 'utf8'))).polities[0];
+const p = resolvedDataset(JSON.parse(readFileSync('public/data/chinese-communist-polity.json', 'utf8'))).polities[0];
 const hk = p.territories.find(t => t.id === 'hong-kong')!;
 const mac = p.territories.find(t => t.id === 'macao')!;
 it('activates each SAR exactly on its handover day', () => {

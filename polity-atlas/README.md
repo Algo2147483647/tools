@@ -1,6 +1,6 @@
 # Polity Atlas
 
-React / TypeScript 历史政权与点事件地球。白色背景、白色大陆、黑色海岸线、浅灰海洋；按日期显示政权管控区域，以独立时间窗浏览事件。所有历史实体与 GeoJSON 均位于 `public/data/`，应用源码不包含政权或二战实例专用分支。
+React / TypeScript 历史政权与点事件地球。白色背景、白色大陆、黑色海岸线、浅灰海洋；按日期显示政权管控区域，以独立时间窗浏览事件。历史实体位于 `public/data/`，原始疆域 GeoJSON 位于 `public/geometries/`，应用源码不包含政权或二战实例专用分支。
 
 事件能力与格式见 [docs/events.md](docs/events.md)。二战首个实例收录 13 个代表性点事件，史料与地点精度说明见 [docs/world-war-ii.md](docs/world-war-ii.md)。Events / Polities 标签页分别浏览；事件组不设置时间或地理边界。
 
@@ -35,11 +35,11 @@ npm run preview
 
 1. 将符合格式的 JSON 放入 `public/data/`。一个文件可包含多个政权；同一政权的所有记录在同一文件中。
 2. 在 `public/data/index.json` 的 `files` 加入文件名。文件名仅允许英文字母、数字、下划线和连字符，以 `.json` 结尾。
-3. 刷新页面即可，无须修改 TS/React 文件。生产环境对应修改 `dist/data/` 的清单及数据即可；从源码重新构建会以 `public/data/` 为准。
+3. 将原始几何放入 `public/geometries/` 并使用相对路径引用；同一几何可以被多个区间复用。生产部署同时更新 `data/` 和 `geometries/`。刷新页面即可，无须修改 TS/React 文件。
 
 可运行 `npm test` 校验清单中的数据。运行时也会做相同格式验证，包括跨文件重复 ID、日期、区间、坐标范围及闭合环。
 
-示例结构（以下坐标仅用于说明格式，不是历史数据）：
+示例结构（几何路径相对于本 JSON 文件）：
 
 ```json
 {
@@ -62,10 +62,7 @@ npm run preview
             "end": { "year": 1020 }
           },
           "controlType": "direct",
-          "geometry": {
-            "type": "Polygon",
-            "coordinates": [[[10, 10], [12, 10], [12, 12], [10, 12], [10, 10]]]
-          }
+          "geometry": "../geometries/example.geojson"
         }
       ]
     }
@@ -113,7 +110,7 @@ npm run preview
 - 疆域来源为 [Cliopatria / Seshat Global History Databank](https://github.com/Seshat-Global-History-Databank/cliopatria)，选取 Wikidata `Q17427` 及 `Q148` 对应的 16 条记录，另有香港、澳门两条独立疆域记录。
 - 覆盖 1928—2024 年：1928—1949 年为中共相关记录，1950—2024 年为中华人民共和国记录。原始年区间是闭区间，因此将原来的 ToYear 转为下一年起始的排他结束边界。1938—1939 年记录已移除源数据中的新疆独立多边形，其余几何坐标保留，不扩张或重画。
 - 1949 年原始数据仍归在中共记录，1950 年才切换到中华人民共和国记录；这里不据此推断中华人民共和国成立日期，也没有自行插入 1949 年 10 月 1 日的疆域。
-- 1927 年无疆域记录，不向前回填。大陆已恢复原有 Cliopatria 几何和时间区间，最后一条从 2000 年起开放结束。geoBoundaries ADM3 详细轮廓另存于 `archives/mainland-adm3.geojson`，不参与页面加载；港澳仍为独立疆域区块。存档说明见 [mainland-data.md](docs/mainland-data.md)。
+- 1927 年无疆域记录，不向前回填。大陆完整几何从 1999-12-20 起使用 `public/geometries/communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson`；此前保留历史边界，港澳仍为独立疆域区块。原始存档保留用于核对，见 [mainland-data.md](docs/mainland-data.md)。
 - 原始数据没有逐条说明实际控制／主张／争夺，因此这些记录为 `unknown`，不能作为精确实控范围使用。1938—1939 年记录原有两个独立多边形，现删除新疆部分（188 个坐标点），保留陕北附近部分（40 个坐标点）；这项删除不代表其他时期的疆域遗漏已补齐。
 - 资料是低分辨率研究重建，不能作为完整、逐日、测绘级或无争议的历史疆界。需要更精细资料时直接替换 JSON 里的相应区间和几何即可。
 
@@ -134,7 +131,7 @@ npm run preview
 
 GeoJSON 采用 WGS84 `[经度, 纬度]`，支持 Polygon、MultiPolygon、洞、岛屿、跨日期变更线和极区。D3 使用与 Three.js 相同的相机位置、视场角和透视关系，将矢量直接投影到当前画面的 2D Canvas。画布按每个 CSS 像素 2—3 个物理像素采样，不再把整个地球压成固定分辨率贴图。点选用球面包含判定。小面积外环会转换为 D3 所需方向，不改写保存数据。单个外环表示小于半个地球的区域；更大区域应拆分为 MultiPolygon。
 
-The coastline uses six levels: `10km`, `5km`, `2km`, `1km`, `0.5km`, and `original`. Each simplified level is generated directly from the original Natural Earth 1:10m land and coastline, using spherical Douglas-Peucker simplification with shared topology. Natural Earth's 10m denotes a 1:10,000,000 map scale, not ten-metre spatial accuracy. Historical territory geometry is unchanged.
+The coastline uses six levels: `10km`, `5km`, `2km`, `1km`, `0.5km`, and `original`. Each simplified level is generated directly from the original Natural Earth 1:10m land and coastline, using spherical Douglas-Peucker simplification with shared topology. Natural Earth's 10m denotes a 1:10,000,000 map scale, not ten-metre spatial accuracy. Source territory coordinates are preserved in separate GeoJSON files; runtime simplification does not rewrite them.
 
 | Level | Land coordinates | Coastline coordinates | Total |
 | --- | ---: | ---: | ---: |
@@ -169,3 +166,17 @@ Unresolved withdrawal stages remain geographic gaps. The correction and its
 historical cross-check are documented in [Israel data notes](docs/israel.md).
 
 United States of America and Confederate States of America are separate datasets. The United States has 84 intervals covering 1776–2024, with the final footprint carried forward to the present; the Confederacy has five annual geometries for 1861–1865, clipped to its government existence. Source geometry is unchanged. See [data notes](docs/american-polities.md).
+
+## Runtime territory geometry and cache
+
+Territories use four levels: 10 km, 2 km, 0.5 km and original. The existing six coastline levels are independent. A 2 CSS-pixel estimated error upgrades detail; 1.5 pixels permits downgrading. All shipped territory records reference original GeoJSON via paths relative to their dataset file. A geometry file contains a Polygon/MultiPolygon, a Feature, or a one-feature FeatureCollection. Only currently active, enabled territories are loaded. Original geometry is also used for selection and centering.
+
+A module Worker performs GEOS 3.13 topology-preserving simplification and validity checks on complete polygons. Islands and holes are preserved. An invertible local equirectangular projection provides nominal metre tolerances, not a rigorous global error guarantee. Wide, polar, antimeridian, invalid-source or failed simplification cases retain original geometry. Originals are never repaired silently. Different polities are simplified independently; shared cross-polity boundaries are not jointly constrained.
+
+The original geometry cache and derived render cache each have a 64 MiB estimated budget (nested arrays estimated at four times packed storage); active React render references can exceed these budgets until no longer needed. Worker jobs run serially; cancelled queued jobs are skipped, and stale results cannot replace the current view. An in-flight computation may finish after a date or zoom change.
+
+IndexedDB `polity-atlas-territories` stores compact Float64 coordinates and ring/polygon indices, already prepared with display winding. Keys include SHA-256 of the original geometry, algorithm version, and level. Only valid derived results are saved; the original remains a project file. Writes are deferred for 600 ms after computation activity, retaining the latest pending level per geometry. The 200 MiB persistent budget evicts least-recently-used entries; old algorithm versions are removed on writes. Changed source hashes cannot hit stale entries, which remain eligible for eviction. There is no fixed expiry. Storage denial, eviction or quota errors fall back to calculation. This is an optimization, not authoritative storage.
+
+Inspect `canvas.vector-map`: `data-territory-lod-target` and `data-territory-profile` show per-territory actual level, cache source, computation/read timings, persistence status/write duration and fallback reason. Timing excludes file download, initial parsing and final GPU presentation.
+
+After running an older historical import script that emits embedded geometry, run `npm run data:externalize`. Identical geometry shares a GeoJSON file with a meaningful name and a six-character random suffix. The current detailed mainland uses `communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson` starting 1999-12-20; Hong Kong and Macao stay separate records. The archive is retained unchanged.

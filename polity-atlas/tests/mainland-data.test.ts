@@ -1,19 +1,21 @@
+import { resolvedDataset } from './resolvedDataset';
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { geoContains } from 'd3-geo';
-import { activeAt, datasetSchema } from '../src/domain';
+import { activeAt } from '../src/domain';
 import { sphericalGeometry } from '../src/geo';
-const p = datasetSchema.parse(JSON.parse(readFileSync('public/data/chinese-communist-polity.json', 'utf8'))).polities[0];
+const p = resolvedDataset(JSON.parse(readFileSync('public/data/chinese-communist-polity.json', 'utf8'))).polities[0];
 
-it('restores the previous mainland intervals and keeps ADM3 out of live data', () => {
+it('loads the detailed mainland from the Macao handover with no interval overlap', () => {
   const old = p.territories.find(t => t.id === 'extent-1992-1999')!;
-  const modern = p.territories.find(t => t.id === 'extent-2000-present')!;
-  expect(activeAt(old.period, {year:1999,month:12,day:31})).toBe(true);
-  expect(activeAt(modern.period, {year:1999,month:12,day:31})).toBe(false);
+  const modern = p.territories.find(t => t.id === 'mainland-1999-present')!;
+  expect(activeAt(old.period, {year:1999,month:12,day:19})).toBe(true);
+  expect(activeAt(modern.period, {year:1999,month:12,day:20})).toBe(true);
   expect(activeAt(old.period, {year:2000})).toBe(false);
   expect(activeAt(modern.period, {year:2000})).toBe(true);
   expect(modern.period.end).toBeNull();
-  expect(p.territories.some(t => t.id === 'mainland-1999-present')).toBe(false);
+  expect(activeAt(old.period, {year:1999,month:12,day:20})).toBe(false);
+  expect(modern.geometry).toEqual(JSON.parse(readFileSync('archives/mainland-adm3.geojson', 'utf8')).features[0].geometry);
 });
 
 it('preserves the detailed geometry in a separate GeoJSON archive', () => {

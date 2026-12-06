@@ -46,7 +46,7 @@ const ring = z.array(position).min(4).superRefine((r, ctx) => {
   if (r[0][0] !== r[r.length - 1][0] || r[0][1] !== r[r.length - 1][1]) ctx.addIssue({ code: 'custom', message: 'GeoJSON rings must be closed' });
 });
 const polygon = z.array(ring).min(1);
-const geometrySchema = z.discriminatedUnion('type', [
+export const geometrySchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('Polygon'), coordinates: polygon }).strict(),
   z.object({ type: z.literal('MultiPolygon'), coordinates: z.array(polygon).min(1) }).strict(),
 ]);
@@ -59,7 +59,7 @@ export const datasetSchema = z.object({
       if (p.status === 'ongoing' && p.end) ctx.addIssue({ code: 'custom', message: 'An ongoing polity cannot have an end date' });
       if (p.status === 'ended' && !p.end) ctx.addIssue({ code: 'custom', message: 'An ended polity requires an end date' });
     }),
-    territories: z.array(z.object({ id: z.string().min(1), period: periodSchema, controlType: z.enum(CONTROL_TYPES), geometry: geometrySchema }).strict()),
+    territories: z.array(z.object({ id: z.string().min(1), period: periodSchema, controlType: z.enum(CONTROL_TYPES), geometry: z.union([geometrySchema, z.string().min(1)]) }).strict()),
   }).strict()).min(1),
 }).strict().superRefine((d, ctx) => {
   const ids = new Set<string>();
@@ -79,7 +79,8 @@ export const datasetSchema = z.object({
 export type Dataset = z.infer<typeof datasetSchema>;
 export type Polity = Dataset['polities'][number];
 export type Territory = Polity['territories'][number];
-export type Region = { key: string; polityId: string; color: string; territory: Territory };
+export type RegionReference = { key: string; polityId: string; color: string; territory: Territory };
+export type Region = Omit<RegionReference, 'territory'> & { territory: Omit<Territory, 'geometry'> & { geometry: Geometry } };
 export type Geometry = Polygon | MultiPolygon;
 const dataFileName = z.string().regex(/^[a-zA-Z0-9_-]+\.json$/);
 export const manifestSchema = z.object({ files: z.array(dataFileName).min(1), eventFiles: z.array(dataFileName).default([]), title: z.string(), notice: z.string().optional(), attribution: z.string().optional(), attributionUrl: z.string().url().optional() });
@@ -93,7 +94,7 @@ export function activeAt(p: { start: HistoricalDate; end: HistoricalDate | null 
   const t = dayNumber(date);
   return t >= dayNumber(p.start) && (!p.end || t < dayNumber(p.end));
 }
-export function activeRegions(polities: Polity[], date: HistoricalDate, enabled: Set<string>, controls: Set<ControlType>): Region[] {
+export function activeRegions(polities: Polity[], date: HistoricalDate, enabled: Set<string>, controls: Set<ControlType>): RegionReference[] {
   return polities.filter(p => enabled.has(p.id) && activeAt(p.existence, date)).flatMap(p => p.territories
     .filter(t => activeAt(t.period, date) && controls.has(t.controlType))
     .map(t => ({ key: JSON.stringify([p.id, t.id]), polityId: p.id, color: p.color, territory: t })));

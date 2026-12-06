@@ -1,6 +1,6 @@
 # Modern mainland geometry
 
-This geometry is archived in `archives/mainland-adm3.geojson` and is not loaded by the application. The previous live mainland data and its original intervals have been restored. Hong Kong and Macao remain separate live records. The archive preserves the proposed 1999-12-20 start date as feature metadata.
+The full corrected geometry is now loaded from `public/geometries/communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson`, referenced by the mainland interval starting 1999-12-20. Earlier historical intervals remain unchanged except for closing the preceding interval at that date. Hong Kong and Macao remain separate territory records. `archives/mainland-adm3.geojson` is retained as the original archive. The live file contains the same 384,308 coordinates, 316 polygon components and 87 holes; display simplification happens in a Worker and does not alter this file.
 
 ## Data and processing
 

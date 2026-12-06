@@ -1,10 +1,11 @@
+import { resolvedDataset } from './resolvedDataset';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { geoContains } from 'd3-geo';
-import { activeAt, datasetSchema, mergeDatasets } from '../src/domain';
+import { activeAt, mergeDatasets } from '../src/domain';
 import { sphericalGeometry } from '../src/geo';
 
-const read = (name: string) => datasetSchema.parse(JSON.parse(readFileSync(`public/data/${name}`, 'utf8')));
+const read = (name: string) => resolvedDataset(JSON.parse(readFileSync(`public/data/${name}`, 'utf8')));
 const us = read('united-states.json').polities[0];
 const csa = read('confederate-states.json').polities[0];
 

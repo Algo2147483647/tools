@@ -7,6 +7,7 @@ import { emptyEvents, eventDatasetSchema, filterEvents, mergeEventDatasets, type
 import { EventsPanel, EventDetails } from './EventPanels';
 import { Timeline } from './Timeline';
 import { localToday } from './calendar';
+import { resolveGeometryPath, useResolvedRegions } from './geometryLoader';
 
 const allControls = new Set<ControlType>(CONTROL_TYPES);
 
@@ -41,7 +42,13 @@ export default function App() {
     (async () => {
       const m = manifestSchema.parse(await readJSON(`${import.meta.env.BASE_URL}data/index.json`));
       const loaded = await Promise.all(m.files.map(async file => {
-        try { return datasetSchema.parse(await readJSON(`${import.meta.env.BASE_URL}data/${file}`)); }
+        try {
+          const url = new URL(`${import.meta.env.BASE_URL}data/${file}`, location.href).href;
+          const data = datasetSchema.parse(await readJSON(url));
+          for (const p of data.polities) for (const t of p.territories)
+            if (typeof t.geometry === 'string') t.geometry = resolveGeometryPath(t.geometry, url);
+          return data;
+        }
         catch (e) { throw new Error(`${file}\n${errorText(e)}`); }
       }));
       const all = mergeDatasets(loaded);
@@ -57,7 +64,8 @@ export default function App() {
     })().catch(e => { if (!cancelled) setError(errorText(e)); });
     return () => { cancelled = true; };
   }, []);
-  const active = useMemo(() => activeRegions(polities, date, enabled, allControls), [polities, date, enabled]);
+  const references = useMemo(() => activeRegions(polities, date, enabled, allControls), [polities, date, enabled]);
+  const { regions: active, error: geometryError } = useResolvedRegions(references);
   const polity = polities.find(p => p.id === selected);
   const filteredEvents = useMemo(() => filterEvents(catalog.events, eventFilters, date), [catalog.events, eventFilters, date]);
   const selectedEvent = filteredEvents.find(e => e.id === eventId);
@@ -93,7 +101,7 @@ export default function App() {
         <button className="icon-button" aria-label={`${enabled.has(p.id) ? 'Hide' : 'Show'} ${p.name}`} aria-pressed={enabled.has(p.id)} onClick={() => { setEnabled(s => toggle(s, p.id)); setPicked(null); }}><Eye closed={!enabled.has(p.id)}/></button>
       </div>)}{!shown.length && <p className="muted">No matching polities.</p>}</div>
       </>}
-      {error && <div className="error catalog-error" role="alert"><button aria-label="Dismiss error" onClick={() => setError('')}>×</button>{error}</div>}
+      {(error || geometryError) && <div className="error catalog-error" role="alert"><button aria-label="Dismiss error" onClick={() => setError('')}>×</button>{error || geometryError}</div>}
       </div>
     </aside>
     {(selectedEvent || selectedPolityIsCurrent) && <aside className={`inspector panel ${details ? '' : 'collapsed'}`} aria-label={selectedEvent ? 'Selected event' : 'Selected polity'}>

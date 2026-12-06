@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from geometry_io import read_geometry
 from shapely import make_valid, get_num_coordinates
 from shapely.geometry import shape, mapping, MultiPolygon, Point
 from shapely.geometry.polygon import orient
@@ -43,7 +44,7 @@ def main():
     target = ROOT/'public/data/chinese-communist-polity.json'
     data = json.loads(target.read_text(encoding='utf8'))
     records = data['polities'][0]['territories']
-    sar = [shape(t['geometry']) for t in records if t['id'] in ('hong-kong', 'macao')]
+    sar = [shape(read_geometry(t['geometry'], target)) for t in records if t['id'] in ('hong-kong', 'macao')]
     assert len(sar) == 2
     mainland = mainland.difference(unary_union([hk]+sar))
     mainland = MultiPolygon([orient(p) for p in parts(make_valid(mainland))])

@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from geometry_io import read_geometry
 from shapely import make_valid
 from shapely.geometry import shape, mapping, box, MultiPolygon
 from shapely.geometry.polygon import orient
@@ -56,7 +57,7 @@ def main():
     # all source records so they cannot appear before handover or overlap later.
     masks = unary_union([hk, mac])
     for t in territories:
-        g = shape(t['geometry'])
+        g = shape(read_geometry(t['geometry'], target))
         if g.intersects(masks):
             t['geometry'] = encoded(g.difference(masks))
     for id, date, geometry in [('hong-kong', dict(year=1997, month=7, day=1), hk_land), ('macao', dict(year=1999, month=12, day=20), mac_land)]:

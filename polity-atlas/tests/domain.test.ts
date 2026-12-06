@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { activeAt, activeRegions, datasetSchema, dateSchema, dayNumber, dateFromDayNumber, formatYear, formatPeriod, mergeDatasets, type Dataset } from '../src/domain';
 
-const fixture = (): Dataset => ({ schemaVersion: 1, polities: [{ id: 'example', name: 'Example', color: '#123456', existence: { start: { year: -10 }, end: null, status: 'ongoing' }, territories: [
+const fixture = (): Omit<Dataset, 'polities'> & { polities: (Omit<Dataset['polities'][number], 'territories'> & { territories: (Omit<Dataset['polities'][number]['territories'][number], 'geometry'> & { geometry: Exclude<Dataset['polities'][number]['territories'][number]['geometry'], string> })[] })[] } => ({ schemaVersion: 1, polities: [{ id: 'example', name: 'Example', color: '#123456', existence: { start: { year: -10 }, end: null, status: 'ongoing' }, territories: [
   { id: 'a', period: { start: { year: 1900 }, end: { year: 1901 } }, controlType: 'direct', geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]] } },
   { id: 'b', period: { start: { year: 1901 }, end: { year: 1902 } }, controlType: 'contested', geometry: { type: 'Polygon', coordinates: [[[0, 0], [20, 0], [20, 10], [0, 10], [0, 0]]] } },
 ] }] });

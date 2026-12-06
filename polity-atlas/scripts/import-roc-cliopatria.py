@@ -1,6 +1,7 @@
 """Import the ROC mainland-era annual geometries; retain separately curated island records."""
 import argparse,hashlib,json,zipfile
 from pathlib import Path
+from geometry_io import read_geometry
 from shapely.geometry import shape,mapping,MultiPolygon,box
 from shapely.geometry.polygon import orient
 from shapely import make_valid
@@ -16,7 +17,7 @@ def main():
   data=json.loads(z.read(next(n for n in z.namelist() if n.endswith('.geojson'))))
  target=ROOT/'public/data/republic-of-china.json';output=json.loads(target.read_text());polity=output['polities'][0]
  islands=[t for t in polity['territories'] if not t['id'].startswith('mainland-')]
- footprints=[shape(t['geometry']) for t in islands];records=[];covered=set()
+ footprints=[shape(read_geometry(t['geometry'], target)) for t in islands];records=[];covered=set()
  for f in data['features']:
   p=f['properties'];start=max(1912,p['FromYear']);end=min(1949,p['ToYear'])
   if p['Wikidata'] not in config['geometryEntityIds'] or start>end:continue
