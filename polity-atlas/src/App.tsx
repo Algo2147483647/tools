@@ -65,7 +65,7 @@ export default function App() {
     return () => { cancelled = true; };
   }, []);
   const references = useMemo(() => activeRegions(polities, date, enabled, allControls), [polities, date, enabled]);
-  const { regions: active, error: geometryError } = useResolvedRegions(references);
+  const { regions: active, error: geometryError, pending: geometryPending } = useResolvedRegions(references, enabled);
   const polity = polities.find(p => p.id === selected);
   const filteredEvents = useMemo(() => filterEvents(catalog.events, eventFilters, date), [catalog.events, eventFilters, date]);
   const selectedEvent = filteredEvents.find(e => e.id === eventId);
@@ -87,6 +87,7 @@ export default function App() {
       const hits = regionsAt(active, point); setPicked(point);
       if (hits[0]) { setSelected(hits.find(h => h.polityId === selected)?.polityId ?? hits[0].polityId); setDetails(true); }
     }} />
+    <div className="map-status" role="status">{geometryPending ? (geometryError ? '疆域加载失败，保留上一画面' : '正在准备疆域，暂时保留上一画面…') : ''}</div>
     <aside className={`catalog panel ${catalogOpen ? '' : 'collapsed'}`} aria-label="Atlas sidebar">
       <div className="catalog-header">
         {catalogOpen && <div className="catalog-tabs" role="tablist" aria-label="Atlas layers"><button role="tab" aria-selected={pane === 'polities'} onClick={() => setPane('polities')}>Polities <small>{currentPolities.length}</small></button><button role="tab" aria-selected={pane === 'events'} onClick={() => setPane('events')}>Events <small>{catalog.events.length}</small></button></div>}
@@ -117,3 +118,4 @@ export default function App() {
     <Timeline date={date} today={today} coordinates={picked} onChange={setTime}/>
   </main>;
 }
+
