@@ -26,7 +26,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-shared-y1u07a.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-shared-y1u07a.json"
         },
         {
           "id": "mainland-cliopatria-1913-1913",
@@ -39,7 +39,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-shared-y1u07a.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-shared-y1u07a.json"
         },
         {
           "id": "mainland-cliopatria-1914-1915",
@@ -52,7 +52,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1914-to-1915-o9sg9b.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1914-to-1915-o9sg9b.json"
         },
         {
           "id": "mainland-cliopatria-1916-1916",
@@ -65,7 +65,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1916-pnk9s4.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1916-pnk9s4.json"
         },
         {
           "id": "mainland-cliopatria-1917-1917",
@@ -78,7 +78,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1917-0c24r0.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1917-0c24r0.json"
         },
         {
           "id": "mainland-cliopatria-1918-1919",
@@ -91,7 +91,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1918-to-1919-up0mtp.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1918-to-1919-up0mtp.json"
         },
         {
           "id": "mainland-cliopatria-1920-1921",
@@ -104,7 +104,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1920-to-1921-deu8pq.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1920-to-1921-deu8pq.json"
         },
         {
           "id": "mainland-cliopatria-1922-1923",
@@ -117,7 +117,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1922-to-1923-d0bhdv.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1922-to-1923-d0bhdv.json"
         },
         {
           "id": "mainland-cliopatria-1924-1925",
@@ -130,7 +130,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1924-to-1925-gabxqw.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1924-to-1925-gabxqw.json"
         },
         {
           "id": "mainland-cliopatria-1926-1926",
@@ -143,7 +143,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1926-t7o7jn.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1926-t7o7jn.json"
         },
         {
           "id": "mainland-cliopatria-1927-1927",
@@ -156,7 +156,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1927-co0dyw.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1927-co0dyw.json"
         },
         {
           "id": "mainland-cliopatria-1928-1928",
@@ -169,7 +169,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1928-5wbjhp.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1928-5wbjhp.json"
         },
         {
           "id": "mainland-cliopatria-1929-1929",
@@ -182,7 +182,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1929-wx6c1s.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1929-wx6c1s.json"
         },
         {
           "id": "mainland-cliopatria-1930-1931",
@@ -195,7 +195,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1930-to-1931-8q6byg.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1930-to-1931-8q6byg.json"
         },
         {
           "id": "mainland-cliopatria-1932-1935",
@@ -208,7 +208,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1932-to-1935-etlq4z.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1932-to-1935-etlq4z.json"
         },
         {
           "id": "mainland-cliopatria-1936-1937",
@@ -221,7 +221,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1936-to-1937-iu0lti.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1936-to-1937-iu0lti.json"
         },
         {
           "id": "mainland-cliopatria-1938-1938",
@@ -234,7 +234,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1938-68zhgw.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1938-68zhgw.json"
         },
         {
           "id": "mainland-cliopatria-1939-1939",
@@ -247,7 +247,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1939-5wfihq.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1939-5wfihq.json"
         },
         {
           "id": "mainland-cliopatria-1940-1940",
@@ -260,7 +260,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1940-nrrq53.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1940-nrrq53.json"
         },
         {
           "id": "mainland-cliopatria-1941-1942",
@@ -273,7 +273,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1941-to-1942-sm9bvx.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1941-to-1942-sm9bvx.json"
         },
         {
           "id": "mainland-cliopatria-1943-1943",
@@ -286,7 +286,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1943-b8ensp.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1943-b8ensp.json"
         },
         {
           "id": "mainland-cliopatria-1944-1944",
@@ -299,7 +299,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1944-jciyh0.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1944-jciyh0.json"
         },
         {
           "id": "mainland-cliopatria-1945-1945",
@@ -312,7 +312,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1945-7aqyko.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1945-7aqyko.json"
         },
         {
           "id": "kinmen-postwar",
@@ -325,7 +325,7 @@
             "end": null
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-kinmen-postwar-1945-10-03-to-present-xzheuk.geojson"
+          "geometry": "../geometries/republic-of-china-kinmen-postwar-1945-10-03-to-present-xzheuk.json"
         },
         {
           "id": "taiwan-postwar",
@@ -338,7 +338,7 @@
             "end": null
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-taiwan-postwar-1945-10-25-to-present-gepdgo.geojson"
+          "geometry": "../geometries/republic-of-china-taiwan-postwar-1945-10-25-to-present-gepdgo.json"
         },
         {
           "id": "penghu-postwar",
@@ -351,7 +351,7 @@
             "end": null
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-penghu-postwar-1945-12-01-to-present-cy4fsa.geojson"
+          "geometry": "../geometries/republic-of-china-penghu-postwar-1945-12-01-to-present-cy4fsa.json"
         },
         {
           "id": "mainland-cliopatria-1946-1946",
@@ -364,7 +364,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1946-ef3ubq.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1946-ef3ubq.json"
         },
         {
           "id": "pratas-postwar",
@@ -377,7 +377,7 @@
             "end": null
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-pratas-postwar-1946-09-12-to-present-iqnzht.geojson"
+          "geometry": "../geometries/republic-of-china-pratas-postwar-1946-09-12-to-present-iqnzht.json"
         },
         {
           "id": "taiping-first-garrison",
@@ -393,7 +393,7 @@
             }
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-shared-kqfdue.geojson"
+          "geometry": "../geometries/republic-of-china-shared-kqfdue.json"
         },
         {
           "id": "mainland-cliopatria-1947-1947",
@@ -406,7 +406,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1947-nppjmr.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1947-nppjmr.json"
         },
         {
           "id": "mainland-cliopatria-1948-1948",
@@ -419,7 +419,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1948-kkgjw2.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1948-kkgjw2.json"
         },
         {
           "id": "mainland-cliopatria-1949-1949",
@@ -432,7 +432,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/republic-of-china-mainland-1949-mejzh1.geojson"
+          "geometry": "../geometries/republic-of-china-mainland-1949-mejzh1.json"
         },
         {
           "id": "wuqiu-administered",
@@ -444,7 +444,7 @@
             "end": null
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-wuqiu-administered-1954-06-to-present-8m8j9r.geojson"
+          "geometry": "../geometries/republic-of-china-wuqiu-administered-1954-06-to-present-8m8j9r.json"
         },
         {
           "id": "matsu-administered",
@@ -456,7 +456,7 @@
             "end": null
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-matsu-administered-1956-07-to-present-vmnwpk.geojson"
+          "geometry": "../geometries/republic-of-china-matsu-administered-1956-07-to-present-vmnwpk.json"
         },
         {
           "id": "taiping-restored-garrison",
@@ -469,7 +469,7 @@
             "end": null
           },
           "controlType": "direct",
-          "geometry": "../geometries/republic-of-china-shared-kqfdue.geojson"
+          "geometry": "../geometries/republic-of-china-shared-kqfdue.json"
         }
       ]
     }

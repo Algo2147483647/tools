@@ -1,8 +1,8 @@
 # Data attribution
 
-## Archived modern Chinese mainland territory
+## Modern Chinese mainland territory
 
-The archive `archives/mainland-adm3.geojson` uses full-resolution geoBoundaries CHN ADM3 (2017), attributed to geoBoundaries, Lee Beryman and OpenStreetMap contributors, under ODbL 1.0. County geometries are dissolved, other countries' Natural Earth de facto land polygons are subtracted, and separate Hong Kong/Macao footprints are excluded. No spatial simplification is applied. The same full geometry is loaded from `public/geometries/communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson` for the mainland interval starting 1999-12-20; earlier intervals retain Cliopatria geometry. The archive remains a verification copy. See [mainland sources and audit](docs/mainland-data.md).
+The mainland source geometry uses full-resolution geoBoundaries CHN ADM3 (2017), attributed to geoBoundaries, Lee Beryman and OpenStreetMap contributors, under ODbL 1.0. County geometries are dissolved, other countries' Natural Earth de facto land polygons are subtracted, and separate Hong Kong/Macao footprints are excluded. No spatial simplification is applied. The live geometry references baseline Natural Earth coastlines through `public/geometries/china-mainland-oj2vsr.json` for the mainland interval starting 1999-12-20; earlier intervals retain Cliopatria geometry. The pre-migration verification copy is stored outside the project. See [mainland sources and audit](docs/mainland-data.md).
 
 ## Hong Kong and Macao territory blocks
 
@@ -24,7 +24,7 @@ The date/place facts in `public/data/world-war-ii.json` were compiled from insti
 
 ## Cliopatria
 
-`public/data/iran.json` uses seven unchanged Islamic Republic of Iran source
+`public/data/iran.json` uses seven Islamic Republic of Iran source
 geometries under CC BY 4.0. Adaptations: identity/color metadata, half-open
 interval conversion, clipping to the proclamation date, and carrying the final
 footprint forward. See [Iran data notes](docs/iran.md).
@@ -35,7 +35,7 @@ and extraction/removal of the Sinai component to correct chronology. Unresolved
 withdrawal stages remain gaps. See [Israel data notes](docs/israel.md).
 
 `public/data/united-states.json` and `public/data/confederate-states.json` use
-unchanged Cliopatria geometry (CC BY 4.0), selected for 1776–2024 and 1861–1865
+Cliopatria-derived geometry (CC BY 4.0), selected for 1776–2024 and 1861–1865
 respectively. Changes are limited to record selection, half-open interval
 conversion, existence-date clipping and application identity/color metadata.
 The final US geometry is carried forward with an open end for present-day display.
@@ -50,18 +50,17 @@ The historical geometry in `public/data/chinese-communist-polity.json` is adapte
 - Downloaded from the repository's `main/cliopatria.geojson.zip` on 2026-12-06 (Asia/Shanghai).
 - Downloaded archive SHA-256: `20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003`.
 
-Changes: extracted 16 records with Wikidata Q17427 or Q148, grouped them under one editorial polity, replaced source record properties with the application's minimal schema, converted inclusive annual end dates to exclusive next-year boundaries, and assigned a display color and an unspecified control category. The separate Xinjiang polygon (188 coordinate positions) was removed from the 1938–1939 record at the user's request; the remaining polygon and all other geometry coordinates are retained. At the user’s request, the last interval beginning in 2000 now has an open end, carrying the existing geometry forward; the source still ends in 2024 and no new boundary verification is implied. Existence metadata is an editorial addition. There is no affiliation or endorsement implied. See README for uncertainties and coverage limits.
+Changes: extracted 16 records with Wikidata Q17427 or Q148, grouped them under one editorial polity, replaced source record properties with the application's minimal schema, converted inclusive annual end dates to exclusive next-year boundaries, and assigned a display color and an unspecified control category. The separate Xinjiang polygon (188 coordinate positions) was removed from the 1938–1939 record at the user's request; the remaining polygon and other source records are retained before coastal normalization. At the user’s request, the last interval beginning in 2000 now has an open end, carrying the existing geometry forward; the source still ends in 2024 and no new boundary verification is implied. Existence metadata is an editorial addition. There is no affiliation or endorsement implied. See README for uncertainties and coverage limits.
 
 ## Natural Earth
 
-`public/basemap/land.geojson` and `coastline.geojson` are the original Natural Earth 1:10m land and coastline datasets. Downloaded on 2026-12-06 from:
+`public/basemap/coastline.geojson` supplies both land fill and coastline strokes from Natural Earth 1:10m. Downloaded on 2026-12-06 from:
 
-- https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson
 - https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_coastline.geojson
 
 Feature properties not used by the renderer have been removed; the original layer's geometry coordinates have been retained. The resolution label refers to cartographic scale (1:10,000,000), not distances in metres.
 
-`land-medium.geojson`, `coastline-medium.geojson`, `land-fine.geojson` and `coastline-fine.geojson` are generated derivatives of these same original files. Mapshaper jointly simplifies their shared topology with spherical Douglas–Peucker (6,000 metre threshold for medium, 2,000 metres for fine), keeps island polygons, and cleans resulting intersections. Both levels are generated directly from the originals. Original source files are not rewritten. The older independent 1:50m preview layer has been removed. Reproduction: `npm run build:basemap`.
+The six display levels are 10 km, 5 km, 2 km, 1 km, 0.5 km and original. Mapshaper simplifies the source coastline. The renderer joins its directed rings for land fill. `coast-index.json` records original source-line identities and retained-vertex mappings, independently of polity data. Original source coordinates are not rewritten. Reproduction: `npm run build:basemap`.
 
 Natural Earth data is public domain: https://www.naturalearthdata.com/about/terms-of-use/
 
@@ -84,3 +83,7 @@ See docs/deutsches-reich.md and scripts/germany-cliopatria.json for selection an
 ## Runtime geometry engine
 
 GEOS-WASM 3.1.1 (GEOS 3.13.0), LGPL-3.0-or-later. The unmodified package is bundled into the territory Worker. Source and build instructions: https://github.com/chrispahm/geos-wasm ; upstream GEOS: https://github.com/libgeos/geos . Exact package versions are recorded in package-lock.json. Geometry data retains its original license independently of runtime display simplification.
+
+## Shared coastline normalization
+
+All shipped territories now use TerritoryGeometry documents. Coast-aligned source edges are replaced with references to the independent Natural Earth coastline, and polygons are clipped to its land coverage. Inland boundaries and record dates retain their source semantics. Ambiguous nearby control edges remain local. Small components absent from the baseline may have no displayed polygon. This adaptation does not establish survey-grade accuracy or historical shoreline reconstruction. Source licenses above continue to apply to derived territory documents; Natural Earth remains public domain.

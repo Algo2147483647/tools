@@ -1,6 +1,6 @@
 # Polity Atlas
 
-React / TypeScript 历史政权与点事件地球。白色背景、白色大陆、黑色海岸线、浅灰海洋；按日期显示政权管控区域，以独立时间窗浏览事件。历史实体位于 `public/data/`，原始疆域 GeoJSON 位于 `public/geometries/`，应用源码不包含政权或二战实例专用分支。
+React / TypeScript 历史政权与点事件地球。白色背景、白色大陆、黑色海岸线、浅灰海洋；按日期显示政权管控区域，以独立时间窗浏览事件。历史实体位于 `public/data/`，疆域引用文档位于 `public/geometries/`，应用源码不包含政权或二战实例专用分支。
 
 事件能力与格式见 [docs/events.md](docs/events.md)。二战首个实例收录 13 个代表性点事件，史料与地点精度说明见 [docs/world-war-ii.md](docs/world-war-ii.md)。Events / Polities 标签页分别浏览；事件组不设置时间或地理边界。
 
@@ -62,7 +62,7 @@ npm run preview
             "end": { "year": 1020 }
           },
           "controlType": "direct",
-          "geometry": "../geometries/example.geojson"
+          "geometry": "../geometries/example-a3k9m2.json"
         }
       ]
     }
@@ -110,7 +110,7 @@ npm run preview
 - 疆域来源为 [Cliopatria / Seshat Global History Databank](https://github.com/Seshat-Global-History-Databank/cliopatria)，选取 Wikidata `Q17427` 及 `Q148` 对应的 16 条记录，另有香港、澳门两条独立疆域记录。
 - 覆盖 1928—2024 年：1928—1949 年为中共相关记录，1950—2024 年为中华人民共和国记录。原始年区间是闭区间，因此将原来的 ToYear 转为下一年起始的排他结束边界。1938—1939 年记录已移除源数据中的新疆独立多边形，其余几何坐标保留，不扩张或重画。
 - 1949 年原始数据仍归在中共记录，1950 年才切换到中华人民共和国记录；这里不据此推断中华人民共和国成立日期，也没有自行插入 1949 年 10 月 1 日的疆域。
-- 1927 年无疆域记录，不向前回填。大陆完整几何从 1999-12-20 起使用 `public/geometries/communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson`；此前保留历史边界，港澳仍为独立疆域区块。原始存档保留用于核对，见 [mainland-data.md](docs/mainland-data.md)。
+- 1927 年无疆域记录，不向前回填。大陆完整几何从 1999-12-20 起使用 `public/geometries/china-mainland-oj2vsr.json`；此前保留历史边界，港澳仍为独立疆域区块。原始存档已移至项目外暂存目录，见 [mainland-data.md](docs/mainland-data.md)。
 - 原始数据没有逐条说明实际控制／主张／争夺，因此这些记录为 `unknown`，不能作为精确实控范围使用。1938—1939 年记录原有两个独立多边形，现删除新疆部分（188 个坐标点），保留陕北附近部分（40 个坐标点）；这项删除不代表其他时期的疆域遗漏已补齐。
 - 资料是低分辨率研究重建，不能作为完整、逐日、测绘级或无争议的历史疆界。需要更精细资料时直接替换 JSON 里的相应区间和几何即可。
 
@@ -165,18 +165,22 @@ Cliopatria source geometries with conservative Sinai chronology corrections.
 Unresolved withdrawal stages remain geographic gaps. The correction and its
 historical cross-check are documented in [Israel data notes](docs/israel.md).
 
-United States of America and Confederate States of America are separate datasets. The United States has 84 intervals covering 1776–2024, with the final footprint carried forward to the present; the Confederacy has five annual geometries for 1861–1865, clipped to its government existence. Source geometry is unchanged. See [data notes](docs/american-polities.md).
+United States of America and Confederate States of America are separate datasets. The United States has 84 intervals covering 1776–2024, with the final footprint carried forward to the present; the Confederacy has five annual geometries for 1861–1865, clipped to its government existence. Coastal display geometry is normalized to the independent basemap. See [data notes](docs/american-polities.md).
 
-## Runtime territory geometry and cache
+## Territory geometry and cache
 
-Territories use four levels: 10 km, 2 km, 0.5 km and original. The existing six coastline levels are independent. A 2 CSS-pixel estimated error upgrades detail; 1.5 pixels permits downgrading. All shipped territory records reference original GeoJSON via paths relative to their dataset file. A geometry file contains a Polygon/MultiPolygon, a Feature, or a one-feature FeatureCollection. Only currently active, enabled territories are loaded. Original geometry is also used for selection and centering.
+Every territory references a `TerritoryGeometry` JSON document through a path relative to its dataset. Filenames combine a meaningful name with a six-character random suffix; identical documents can be shared across periods. Embedded geometry and runtime GeoJSON input are no longer supported. Internal rendering still uses assembled GeoJSON polygons.
 
-A module Worker performs GEOS 3.13 topology-preserving simplification and validity checks on complete polygons. Islands and holes are preserved. An invertible local equirectangular projection provides nominal metre tolerances, not a rigorous global error guarantee. Wide, polar, antimeridian, invalid-source or failed simplification cases retain original geometry. Originals are never repaired silently. Different polities are simplified independently; shared cross-polity boundaries are not jointly constrained.
+The independent `public/basemap/coast-index.json` indexes existing source lines and the retained vertices at six display levels. It contains no polity metadata or polity-driven splits. Territory coast parts reference a line, traversal direction and start/end segment fractions; full islands may reference a whole closed line. Local boundary parts store coordinates or intermediate points between inherited coast anchors. Inland-only rings retain their coordinates. See [the geometry contract](docs/territory-geometry.md).
 
-The original geometry cache and derived render cache each have a 64 MiB estimated budget (nested arrays estimated at four times packed storage); active React render references can exceed these budgets until no longer needed. Worker jobs run serially; cancelled queued jobs are skipped, and stale results cannot replace the current view. An in-flight computation may finish after a date or zoom change.
+Territory inland paths have four levels: 10 km, 2 km, 0.5 km and original. Coastal paths always follow the displayed basemap level. Detail increases above an estimated 2 CSS pixels and decreases below 1.5 pixels. These are nominal screen-error estimates, not guaranteed global bounds. Small islands absent from the basemap are not reconstructed from old territory outlines.
 
-IndexedDB `polity-atlas-territories` stores compact Float64 coordinates and ring/polygon indices, already prepared with display winding. Keys include SHA-256 of the original geometry, algorithm version, and level. Only valid derived results are saved; the original remains a project file. Writes are deferred for 600 ms after computation activity, retaining the latest pending level per geometry. The 200 MiB persistent budget evicts least-recently-used entries; old algorithm versions are removed on writes. Changed source hashes cannot hit stale entries, which remain eligible for eviction. There is no fixed expiry. Storage denial, eviction or quota errors fall back to calculation. This is an optimization, not authoritative storage.
+A module Worker fetches and hashes documents, shares baseline sources and coastal paths, assembles rings, simplifies inland paths with fixed endpoints, and validates topology using GEOS. Intersections introduced by coarse coast chords are noded and non-polygon remnants removed. Failed results are reported instead of drawing invalid original geometry. The current coherent basemap/territory pair remains interactive during zoom preparation, and the new pair replaces it together. Changing the date never retains a previous date's territory pair.
 
-Inspect `canvas.vector-map`: `data-territory-lod-target` and `data-territory-profile` show per-territory actual level, cache source, computation/read timings, persistence status/write duration and fallback reason. Timing excludes file download, initial parsing and final GPU presentation.
+Source and derived main-thread caches each have a 64 MiB estimated budget. The Worker caches documents with a separate 64 MiB budget and shared coast paths with a 16 MiB budget. Active render references and the baseline itself are additional memory. Cancelled queued jobs are skipped; an in-flight job may finish but cannot overwrite a newer view.
 
-After running an older historical import script that emits embedded geometry, run `npm run data:externalize`. Identical geometry shares a GeoJSON file with a meaningful name and a six-character random suffix. The current detailed mainland uses `communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson` starting 1999-12-20; Hong Kong and Macao stay separate records. The archive is retained unchanged.
+IndexedDB `polity-atlas-territories` stores validated derived packed coordinates, with a 200 MiB LRU budget and no fixed expiry. Keys include document content, baseline source version, baseline LOD fingerprint, both display levels and algorithm version. Original geometry is not persisted. Writes are deferred 600 ms; unavailable storage falls back to computation. Cache data is never authoritative.
+
+Inspect `canvas.vector-map`: `data-territory-profile` exposes actual levels, computation/read times and cache source; `data-map-preparing` distinguishes pending preparation from drawing. `data-draw-ms` measures CPU drawing, not file loading or screen presentation.
+
+Source importers call `scripts/territory_export.py` to publish the same format, deduplicate documents and prune only superseded unreferenced files. Python conversion requires Shapely 2 and NumPy. `npm run build:basemap` also rebuilds the coast index. Changing original baseline coordinates requires regenerating territory references; mismatched versions are rejected.

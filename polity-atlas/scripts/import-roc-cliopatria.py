@@ -1,4 +1,5 @@
 """Import the ROC mainland-era annual geometries; retain separately curated island records."""
+from territory_export import write_dataset
 import argparse,hashlib,json,zipfile
 from pathlib import Path
 from geometry_io import read_geometry
@@ -29,6 +30,6 @@ def main():
   covered.update(range(start,end+1))
  if covered!=set(range(1912,1950)):raise ValueError('Incomplete source coverage: '+str(sorted(set(range(1912,1950))-covered)))
  polity['territories']=sorted(records+islands,key=lambda t:tuple(t['period']['start'].get(k,1) for k in ['year','month','day']))
- target.write_text(json.dumps(output,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
+ write_dataset(output,target)
  print(f'Imported {len(records)} mainland intervals, 1912–1949; retained {len(islands)} island records')
 if __name__=='__main__':main()

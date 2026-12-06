@@ -9,7 +9,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "test": "vitest run",
-    "data:externalize": "node scripts/externalize-geometries.mjs"
+    "build:coast-index": "python scripts/build-coast-index.py"
   },
   "dependencies": {
     "@react-three/fiber": "^9.0.0",

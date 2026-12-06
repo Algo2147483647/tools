@@ -28,7 +28,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1948-05-14-to-1948-jo8sbj.geojson"
+          "geometry": "../geometries/state-of-israel-1948-05-14-to-1948-jo8sbj.json"
         },
         {
           "id": "cliopatria-1949-1952",
@@ -41,7 +41,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1949-to-1952-ipklf1.geojson"
+          "geometry": "../geometries/state-of-israel-1949-to-1952-ipklf1.json"
         },
         {
           "id": "cliopatria-1953-1955",
@@ -54,7 +54,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1953-to-1955-ntld6i.geojson"
+          "geometry": "../geometries/state-of-israel-1953-to-1955-ntld6i.json"
         },
         {
           "id": "cliopatria-1956-1957",
@@ -67,7 +67,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1956-to-1957-yl33f4.geojson"
+          "geometry": "../geometries/state-of-israel-1956-to-1957-yl33f4.json"
         },
         {
           "id": "cliopatria-1958-1960",
@@ -80,7 +80,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-u0a5i5.geojson"
+          "geometry": "../geometries/state-of-israel-shared-u0a5i5.json"
         },
         {
           "id": "cliopatria-1961-1962",
@@ -93,7 +93,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1961-to-1962-583npf.geojson"
+          "geometry": "../geometries/state-of-israel-1961-to-1962-583npf.json"
         },
         {
           "id": "cliopatria-1963-1966",
@@ -106,7 +106,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-u0a5i5.geojson"
+          "geometry": "../geometries/state-of-israel-shared-u0a5i5.json"
         },
         {
           "id": "cliopatria-1967-1972",
@@ -119,7 +119,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1967-to-1972-8k66mi.geojson"
+          "geometry": "../geometries/state-of-israel-1967-to-1972-8k66mi.json"
         },
         {
           "id": "cliopatria-1973-1975",
@@ -132,7 +132,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1973-to-1975-nho3qv.geojson"
+          "geometry": "../geometries/state-of-israel-1973-to-1975-nho3qv.json"
         },
         {
           "id": "sinai-prewar-1973",
@@ -147,7 +147,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/state-of-israel-sinai-prewar-1973-to-1973-10-05-aundj1.geojson"
+          "geometry": "../geometries/state-of-israel-sinai-prewar-1973-to-1973-10-05-aundj1.json"
         },
         {
           "id": "sinai-repair-1976-1982",
@@ -162,7 +162,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-bnbg0j.geojson"
+          "geometry": "../geometries/state-of-israel-shared-bnbg0j.json"
         },
         {
           "id": "sinai-withdrawal-1982",
@@ -177,7 +177,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-bnbg0j.geojson"
+          "geometry": "../geometries/state-of-israel-shared-bnbg0j.json"
         },
         {
           "id": "cliopatria-1983-1986",
@@ -190,7 +190,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1983-to-1986-szwau6.geojson"
+          "geometry": "../geometries/state-of-israel-1983-to-1986-szwau6.json"
         },
         {
           "id": "cliopatria-1987-2005",
@@ -203,7 +203,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1987-to-2005-npgem5.geojson"
+          "geometry": "../geometries/state-of-israel-1987-to-2005-npgem5.json"
         },
         {
           "id": "cliopatria-2006-2013",
@@ -216,7 +216,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-2006-to-2013-hef1t1.geojson"
+          "geometry": "../geometries/state-of-israel-2006-to-2013-hef1t1.json"
         },
         {
           "id": "cliopatria-2014-2024",
@@ -227,7 +227,7 @@
             "end": null
           },
           "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-2014-to-present-9384y2.geojson"
+          "geometry": "../geometries/state-of-israel-2014-to-present-9384y2.json"
         }
       ]
     }

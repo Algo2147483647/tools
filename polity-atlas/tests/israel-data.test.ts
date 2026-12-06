@@ -10,7 +10,7 @@ const israel = read('israel.json').polities[0];
 describe('Israel source import and Sinai corrections', () => {
   it('registers a unique independent polity', () => {
     const manifest = JSON.parse(readFileSync('public/data/index.json', 'utf8'));
-    expect(mergeDatasets(manifest.files.map(read)).filter(p => p.id === 'israel')).toHaveLength(1);
+    expect(mergeDatasets(manifest.files.map((f:string)=>JSON.parse(readFileSync('public/data/'+f,'utf8')))).filter(p => p.id === 'israel')).toHaveLength(1);
     expect(israel.territories).toHaveLength(16);
   });
   it('has continuous annual recall and preserves declaration and half-open boundaries', () => {

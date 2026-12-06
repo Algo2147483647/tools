@@ -19,8 +19,7 @@ async function loadBasemap(suffix: string, signal: AbortSignal): Promise<Basemap
     if (!response.ok) throw new Error(`Basemap ${file}: HTTP ${response.status}`);
     return response.json();
   };
-  const [land, coast] = await Promise.all([load('land'), load('coastline')]);
-  return { land, coast };
+  return { coast: await load('coastline') };
 }
 
 function Controls({ focus }: { focus: [number, number] | null }) {

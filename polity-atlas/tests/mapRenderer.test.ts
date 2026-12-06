@@ -22,7 +22,7 @@ describe('Conservative coastline culling', () => {
   });
   it('preserves the visible paths of the complete original map across views', () => {
     const read = (name: string) => JSON.parse(readFileSync(new URL(`../public/basemap/${name}.geojson`, import.meta.url), 'utf8'));
-    const prepared = prepareBasemap({ land: read('land'), coast: read('coastline') });
+    const prepared = prepareBasemap({ coast: read('coastline') });
     for (const [lon, lat, distance] of [[116, 40, 3.15], [180, 0, 1.25], [0, 89, 3.15], [-70, -80, 3.15]]) {
       const f = { ...frame, lon, lat, distance };
       const p = geoProjection((a, b) => { const c = Math.cos(b), k = (distance - 1) / (distance - c * Math.cos(a)); return [k * c * Math.sin(a), k * Math.sin(b)]; })

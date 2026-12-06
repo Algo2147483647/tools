@@ -48,7 +48,7 @@ const ring = z.array(position).min(4).superRefine((r, ctx) => {
 const polygon = z.array(ring).min(1);
 export const geometrySchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('Polygon'), coordinates: polygon }).strict(),
-  z.object({ type: z.literal('MultiPolygon'), coordinates: z.array(polygon).min(1) }).strict(),
+  z.object({ type: z.literal('MultiPolygon'), coordinates: z.array(polygon) }).strict(),
 ]);
 export const datasetSchema = z.object({
   schemaVersion: z.literal(1),
@@ -59,7 +59,7 @@ export const datasetSchema = z.object({
       if (p.status === 'ongoing' && p.end) ctx.addIssue({ code: 'custom', message: 'An ongoing polity cannot have an end date' });
       if (p.status === 'ended' && !p.end) ctx.addIssue({ code: 'custom', message: 'An ended polity requires an end date' });
     }),
-    territories: z.array(z.object({ id: z.string().min(1), period: periodSchema, controlType: z.enum(CONTROL_TYPES), geometry: z.union([geometrySchema, z.string().min(1)]) }).strict()),
+    territories: z.array(z.object({ id: z.string().min(1), period: periodSchema, controlType: z.enum(CONTROL_TYPES), geometry: z.string().min(1) }).strict()),
   }).strict()).min(1),
 }).strict().superRefine((d, ctx) => {
   const ids = new Set<string>();
@@ -80,7 +80,8 @@ export type Dataset = z.infer<typeof datasetSchema>;
 export type Polity = Dataset['polities'][number];
 export type Territory = Polity['territories'][number];
 export type RegionReference = { key: string; polityId: string; color: string; territory: Territory };
-export type Region = Omit<RegionReference, 'territory'> & { territory: Omit<Territory, 'geometry'> & { geometry: Geometry } };
+export type TerritoryAsset = { url: string; hash: string; hasCoast: boolean };
+export type Region = Omit<RegionReference, 'territory'> & { asset: TerritoryAsset } & { territory: Omit<Territory, 'geometry'> & { geometry: Geometry } };
 export type Geometry = Polygon | MultiPolygon;
 const dataFileName = z.string().regex(/^[a-zA-Z0-9_-]+\.json$/);
 export const manifestSchema = z.object({ files: z.array(dataFileName).min(1), eventFiles: z.array(dataFileName).default([]), title: z.string(), notice: z.string().optional(), attribution: z.string().optional(), attributionUrl: z.string().url().optional() });

@@ -34,7 +34,7 @@
             }
           },
           "controlType": "direct",
-          "geometry": "../geometries/deutsches-reich-europe-1933-01-30-to-1935-12-31-f67s5k.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1933-01-30-to-1935-12-31-f67s5k.json"
         },
         {
           "id": "cliopatria-1936-europe",
@@ -51,7 +51,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1936-01-01-to-1937-12-31-k5bfwy.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1936-01-01-to-1937-12-31-k5bfwy.json"
         },
         {
           "id": "cliopatria-1938-europe",
@@ -68,7 +68,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1938-01-01-to-1938-12-31-qb4e87.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1938-01-01-to-1938-12-31-qb4e87.json"
         },
         {
           "id": "cliopatria-1939-europe",
@@ -85,7 +85,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1939-01-01-to-1939-12-31-p9ze6m.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1939-01-01-to-1939-12-31-p9ze6m.json"
         },
         {
           "id": "cliopatria-1940-europe",
@@ -102,7 +102,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1940-01-01-to-1940-12-31-wwpk7f.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1940-01-01-to-1940-12-31-wwpk7f.json"
         },
         {
           "id": "vichy-indirect-1940",
@@ -119,7 +119,7 @@
             }
           },
           "controlType": "indirect",
-          "geometry": "../geometries/deutsches-reich-vichy-indirect-shared-d4c3tl.geojson"
+          "geometry": "../geometries/deutsches-reich-vichy-indirect-shared-d4c3tl.json"
         },
         {
           "id": "cliopatria-1941-europe",
@@ -136,7 +136,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1941-01-01-to-1941-12-31-tdwsvq.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1941-01-01-to-1941-12-31-tdwsvq.json"
         },
         {
           "id": "vichy-indirect-1941",
@@ -153,7 +153,7 @@
             }
           },
           "controlType": "indirect",
-          "geometry": "../geometries/deutsches-reich-vichy-indirect-shared-d4c3tl.geojson"
+          "geometry": "../geometries/deutsches-reich-vichy-indirect-shared-d4c3tl.json"
         },
         {
           "id": "cliopatria-1941-africa",
@@ -170,7 +170,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-africa-1941-02-12-to-1941-12-31-zzi9c2.geojson"
+          "geometry": "../geometries/deutsches-reich-africa-1941-02-12-to-1941-12-31-zzi9c2.json"
         },
         {
           "id": "cliopatria-1941-libya",
@@ -187,7 +187,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-libya-1941-02-12-to-1941-12-31-0r2h8f.geojson"
+          "geometry": "../geometries/deutsches-reich-libya-1941-02-12-to-1941-12-31-0r2h8f.json"
         },
         {
           "id": "cliopatria-1942-europe",
@@ -204,7 +204,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1942-01-01-to-1942-12-31-aooyht.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1942-01-01-to-1942-12-31-aooyht.json"
         },
         {
           "id": "cliopatria-1942-libya",
@@ -221,7 +221,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-libya-1942-01-01-to-1942-12-31-iud244.geojson"
+          "geometry": "../geometries/deutsches-reich-libya-1942-01-01-to-1942-12-31-iud244.json"
         },
         {
           "id": "vichy-indirect-1942",
@@ -238,7 +238,7 @@
             }
           },
           "controlType": "indirect",
-          "geometry": "../geometries/deutsches-reich-vichy-indirect-1942-01-01-to-1942-11-10-zn7q5n.geojson"
+          "geometry": "../geometries/deutsches-reich-vichy-indirect-1942-01-01-to-1942-11-10-zn7q5n.json"
         },
         {
           "id": "cliopatria-1943-africa",
@@ -255,7 +255,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-africa-1943-01-01-to-1943-05-12-sbakhy.geojson"
+          "geometry": "../geometries/deutsches-reich-africa-1943-01-01-to-1943-05-12-sbakhy.json"
         },
         {
           "id": "cliopatria-1943-europe",
@@ -272,7 +272,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1943-01-01-to-1943-12-31-o3jhv4.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1943-01-01-to-1943-12-31-o3jhv4.json"
         },
         {
           "id": "cliopatria-1943-libya",
@@ -289,7 +289,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-libya-1943-01-01-to-1943-01-22-t91tg4.geojson"
+          "geometry": "../geometries/deutsches-reich-libya-1943-01-01-to-1943-01-22-t91tg4.json"
         },
         {
           "id": "cliopatria-1944-europe",
@@ -306,7 +306,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1944-01-01-to-1944-12-31-rf2902.geojson"
+          "geometry": "../geometries/deutsches-reich-europe-1944-01-01-to-1944-12-31-rf2902.json"
         },
         {
           "id": "bornholm-occupied",
@@ -323,7 +323,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-bornholm-occupied-1945-01-01-to-1945-05-08-3yqe2y.geojson"
+          "geometry": "../geometries/deutsches-reich-bornholm-occupied-1945-01-01-to-1945-05-08-3yqe2y.json"
         },
         {
           "id": "denmark-occupied",
@@ -340,7 +340,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-denmark-occupied-1945-01-01-to-1945-05-04-smls5w.geojson"
+          "geometry": "../geometries/deutsches-reich-denmark-occupied-1945-01-01-to-1945-05-04-smls5w.json"
         },
         {
           "id": "front-1945-03-01",
@@ -357,7 +357,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-front-1945-03-01-pltdqk.geojson"
+          "geometry": "../geometries/deutsches-reich-front-1945-03-01-pltdqk.json"
         },
         {
           "id": "front-1945-05-01",
@@ -374,7 +374,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-front-1945-05-01-mdor4u.geojson"
+          "geometry": "../geometries/deutsches-reich-front-1945-05-01-mdor4u.json"
         }
       ]
     }

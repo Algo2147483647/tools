@@ -1,4 +1,5 @@
 """Import Cliopatria with conservative, documented Sinai chronology repairs."""
+from territory_export import write_dataset
 import argparse
 import hashlib
 import json
@@ -78,8 +79,7 @@ def main():
         'existence': {'start': {'year': 1948, 'month': 5, 'day': 14}, 'end': None, 'status': 'ongoing'},
         'territories': territories,
     }
-    (ROOT / 'public/data/israel.json').write_text(
-        json.dumps({'schemaVersion': 1, 'polities': [polity]}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf8')
+    write_dataset({'schemaVersion':1,'polities':[polity]},ROOT/'public/data/israel.json')
     print(f'Imported {len(territories)} records with Sinai repairs; withdrawal-stage gaps remain documented.')
 
 

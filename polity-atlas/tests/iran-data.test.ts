@@ -6,7 +6,7 @@ const read = (file: string) => resolvedDataset(JSON.parse(readFileSync(`public/d
 const polity = read('iran.json').polities[0];
 it('registers Iran once with seven continuous original-source intervals', () => {
   const manifest = JSON.parse(readFileSync('public/data/index.json', 'utf8'));
-  expect(mergeDatasets(manifest.files.map(read)).filter(p => p.id === polity.id)).toHaveLength(1);
+  expect(mergeDatasets(manifest.files.map((f:string)=>JSON.parse(readFileSync('public/data/'+f,'utf8')))).filter(p => p.id === polity.id)).toHaveLength(1);
   expect(polity.territories).toHaveLength(7);
   for (let year = 1979; year <= 2026; year++) expect(polity.territories.filter(t => activeAt(t.period, {year,month:7,day:1}))).toHaveLength(1);
   expect(polity.territories.at(-1)?.period).toEqual({start:{year:2006},end:null});

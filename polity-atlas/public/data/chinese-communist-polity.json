@@ -24,7 +24,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1928-to-1931-rzbd42.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1928-to-1931-rzbd42.json"
         },
         {
           "id": "extent-1932-1935",
@@ -37,7 +37,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1932-to-1935-54kils.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1932-to-1935-54kils.json"
         },
         {
           "id": "extent-1936-1937",
@@ -50,7 +50,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1936-to-1937-fn9hh1.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1936-to-1937-fn9hh1.json"
         },
         {
           "id": "extent-1938-1939",
@@ -63,7 +63,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1938-to-1939-mnytie.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1938-to-1939-mnytie.json"
         },
         {
           "id": "extent-1940-1945",
@@ -76,7 +76,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1940-to-1945-ci3dxh.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1940-to-1945-ci3dxh.json"
         },
         {
           "id": "extent-1946-1946",
@@ -89,7 +89,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1946-ipd2w6.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1946-ipd2w6.json"
         },
         {
           "id": "extent-1947-1947",
@@ -102,7 +102,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1947-yfwate.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1947-yfwate.json"
         },
         {
           "id": "extent-1948-1948",
@@ -115,7 +115,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1948-jg1k97.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1948-jg1k97.json"
         },
         {
           "id": "extent-1949-1949",
@@ -128,7 +128,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1949-716sma.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1949-716sma.json"
         },
         {
           "id": "extent-1950-1952",
@@ -141,7 +141,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1950-to-1952-suhfba.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1950-to-1952-suhfba.json"
         },
         {
           "id": "extent-1953-1955",
@@ -154,7 +154,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1953-to-1955-mxksca.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1953-to-1955-mxksca.json"
         },
         {
           "id": "extent-1956-1962",
@@ -167,7 +167,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1956-to-1962-c8u6mt.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1956-to-1962-c8u6mt.json"
         },
         {
           "id": "extent-1963-1986",
@@ -180,7 +180,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1963-to-1986-lbfdx3.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1963-to-1986-lbfdx3.json"
         },
         {
           "id": "extent-1987-1991",
@@ -193,7 +193,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1987-to-1991-b68w9y.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1987-to-1991-b68w9y.json"
         },
         {
           "id": "extent-1992-1999",
@@ -208,7 +208,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-1992-to-1999-12-19-dswdkn.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-1992-to-1999-12-19-dswdkn.json"
         },
         {
           "id": "mainland-1999-present",
@@ -221,7 +221,7 @@
             "end": null
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson"
+          "geometry": "../geometries/china-mainland-oj2vsr.json"
         },
         {
           "id": "hong-kong",
@@ -234,7 +234,7 @@
             "end": null
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-hong-kong-1997-07-01-to-present-fonebz.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-hong-kong-1997-07-01-to-present-fonebz.json"
         },
         {
           "id": "macao",
@@ -247,7 +247,7 @@
             "end": null
           },
           "controlType": "unknown",
-          "geometry": "../geometries/communist-party-of-china-cpc-macao-1999-12-20-to-present-yjpkee.geojson"
+          "geometry": "../geometries/communist-party-of-china-cpc-macao-1999-12-20-to-present-yjpkee.json"
         }
       ]
     }

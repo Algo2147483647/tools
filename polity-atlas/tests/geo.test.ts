@@ -37,7 +37,7 @@ describe('Spherical geometry', () => {
       const [x, y, z] = lonLatToVector(lon, lat), result = vectorToLonLat({ x, y, z });
       expect(result[0]).toBeCloseTo(lon); expect(result[1]).toBeCloseTo(lat);
     }
-    const r: Region = { key: 'a', polityId: 'a', color: '#ffffff', territory: { id: 'x', period: { start: { year: 1 }, end: null }, controlType: 'contested', geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]] } } };
+    const r: Region = { asset: {url:'https://example.test/g.json',hash:'test',hasCoast:false}, key: 'a', polityId: 'a', color: '#ffffff', territory: { id: 'x', period: { start: { year: 1 }, end: null }, controlType: 'contested', geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]] } } };
     expect(regionsAt([r, { ...r, key: 'b', polityId: 'b' }], [5, 5])).toHaveLength(2);
   });
 });

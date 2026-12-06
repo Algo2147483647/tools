@@ -3,7 +3,7 @@ import type { Feature, FeatureCollection, MultiLineString } from 'geojson';
 import type { Geometry, Region } from './domain';
 import { lonLatToVector, sphericalGeometry } from './geo';
 
-export type Basemap = { land: FeatureCollection; coast: FeatureCollection };
+export type Basemap = { coast: FeatureCollection };
 export type DrawLayer = Region & { geometry: Geometry; lines: MultiLineString };
 export type MapFrame = {
   width: number; height: number; dpr: number; distance: number; fov: number;
@@ -29,11 +29,25 @@ export function capFeature(feature: Feature): CappedFeature {
 }
 
 export function prepareBasemap(map: Basemap): PreparedBasemap {
-  return {
-    land: map.land.features.map(f => capFeature(f.geometry.type === 'Polygon' || f.geometry.type === 'MultiPolygon'
-      ? { ...f, geometry: sphericalGeometry(f.geometry) } : f)),
-    coast: map.coast.features.map(capFeature),
-  };
+  const lines = map.coast.features.flatMap(({ geometry: g }) => g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : []);
+  const key = ([lon, lat]: number[]) => (lon === -180 ? 180 : lon) + ',' + lat;
+  const remaining = new Map(lines.map(line => [key(line[0]), line]));
+  const land: CappedFeature[] = [];
+  while (remaining.size) {
+    const first = remaining.values().next().value!;
+    const ring = first.slice();
+    remaining.delete(key(first[0]));
+    while (key(ring[0]) !== key(ring[ring.length - 1])) {
+      const end = key(ring[ring.length - 1]);
+      const next = remaining.get(end);
+      if (!next) throw new Error('Open coastline at ' + end);
+      remaining.delete(end);
+      for (let i = 1; i < next.length; i++) ring.push(next[i]);
+    }
+    ring[ring.length - 1] = ring[0];
+    land.push(capFeature({type:'Feature', properties:{}, geometry:sphericalGeometry({type:'Polygon',coordinates:[ring]})}));
+  }
+  return { land, coast: map.coast.features.map(capFeature) };
 }
 
 export function visibleFeatures(features: CappedFeature[], frame: MapFrame): FeatureCollection {
@@ -63,7 +77,7 @@ export function drawMap(ctx: Context, map: PreparedBasemap | null, layers: DrawL
   const path = geoPath(projection, ctx);
   const trace = (g: GeoPermissibleObjects) => { ctx.beginPath(); path(g); };
   let phaseStart = performance.now();
-  ctx.fillStyle = '#fff'; trace(visibleFeatures(map.land, frame)); ctx.fill();
+  ctx.fillStyle = '#fff'; trace(visibleFeatures(map.land, frame)); ctx.fill('evenodd');
   timings.landMs = performance.now() - phaseStart;
   phaseStart = performance.now();
   ctx.strokeStyle = '#272725'; ctx.lineWidth = 0.75 * dpr; ctx.lineJoin = 'round'; ctx.lineCap = 'round';

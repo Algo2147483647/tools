@@ -12,7 +12,7 @@ const csa = read('confederate-states.json').polities[0];
 describe('American historical datasets', () => {
   it('registers independent identities without breaking existing event references', () => {
     const manifest = JSON.parse(readFileSync('public/data/index.json', 'utf8'));
-    const all = mergeDatasets(manifest.files.map(read));
+    const all = mergeDatasets(manifest.files.map((f:string)=>JSON.parse(readFileSync('public/data/'+f,'utf8'))));
     expect(all.filter(p => p.id === 'united-states')).toHaveLength(1);
     expect(all.filter(p => p.id === 'confederate-states')).toHaveLength(1);
     expect(us.territories).toHaveLength(84);

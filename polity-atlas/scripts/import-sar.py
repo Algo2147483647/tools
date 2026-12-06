@@ -3,6 +3,7 @@
 Usage: python scripts/import-sar.py --cache PATH
 The cache contains hk-districts.json, chn-adm3.geojson and gshhg.zip.
 """
+from territory_export import write_dataset
 import argparse
 import hashlib
 import json
@@ -39,7 +40,7 @@ def main():
         land = unary_union([make_valid(shape(s.__geo_interface__)).intersection(bounds) for s in reader.iterShapes(bbox=list(bounds.bounds))])
     # Select the four named OSM Macao divisions by stable source IDs, not bbox.
     mac_ids = {'62558664B36300803449517', '62558664B22080335511958'}
-    mac_features = [f for f in read('chn-adm3.geojson')['features'] if f['properties']['shapeID'] in mac_ids or any(n in f['properties']['shapeName'] for n in ('São Francisco Xavier', 'Nossa Senhora do Carmo'))]
+    mac_features = [f for f in read('chn-adm3.geojson')['features'] if f['properties']['shapeID'] in mac_ids or any(n in f['properties']['shapeName'] for n in ('S茫o Francisco Xavier', 'Nossa Senhora do Carmo'))]
     assert len(mac_features) == 4
     mac = unary_union([make_valid(shape(f['geometry'])) for f in mac_features])
     hk_land, mac_land = hk.intersection(land), mac
@@ -62,7 +63,7 @@ def main():
             t['geometry'] = encoded(g.difference(masks))
     for id, date, geometry in [('hong-kong', dict(year=1997, month=7, day=1), hk_land), ('macao', dict(year=1999, month=12, day=20), mac_land)]:
         territories.append(dict(id=id, period=dict(start=date, end=None), controlType='unknown', geometry=encoded(geometry)))
-    target.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':'))+'\n', encoding='utf8')
+    write_dataset(data,target,junction_tolerance=.005)
     provenance = dict(files={n: hashlib.sha256((args.cache/n).read_bytes()).hexdigest() for n in ['hk-districts.json','chn-adm3.geojson','gshhg.zip']}, areaKm2=dict(hongKong=area(hk_land), macao=area(mac_land)))
     (ROOT / 'scripts/sar-sources.json').write_text(json.dumps(provenance, indent=2)+'\n', encoding='utf8')
     print(json.dumps(provenance))

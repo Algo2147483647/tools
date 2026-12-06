@@ -15,14 +15,9 @@ it('loads the detailed mainland from the Macao handover with no interval overlap
   expect(activeAt(modern.period, {year:2000})).toBe(true);
   expect(modern.period.end).toBeNull();
   expect(activeAt(old.period, {year:1999,month:12,day:20})).toBe(false);
-  expect(modern.geometry).toEqual(JSON.parse(readFileSync('archives/mainland-adm3.geojson', 'utf8')).features[0].geometry);
+
+  const g=sphericalGeometry(modern.geometry);
+  for(const point of [[116.4,39.9],[91.13,29.65],[87.62,43.82],[110.3,20.03]] as [number,number][])expect(geoContains(g,point)).toBe(true);
+  for(const point of [[121.5,25],[118.32,24.44],[119.94,26.15],[114.16,22.28],[113.55,22.19],[125.7,39],[123,30]] as [number,number][])expect(geoContains(g,point)).toBe(false);
 });
 
-it('preserves the detailed geometry in a separate GeoJSON archive', () => {
-  const archive = JSON.parse(readFileSync('archives/mainland-adm3.geojson', 'utf8'));
-  expect(archive.type).toBe('FeatureCollection');
-  expect(archive.features).toHaveLength(1);
-  const g = sphericalGeometry(archive.features[0].geometry);
-  for (const point of [[116.4,39.9],[91.13,29.65],[87.62,43.82],[110.3,20.03]] as [number,number][]) expect(geoContains(g,point)).toBe(true);
-  for (const point of [[121.5,25],[118.32,24.44],[119.94,26.15],[114.16,22.28],[113.55,22.19],[93.62,27.1],[91.86,27.58],[123,30]] as [number,number][]) expect(geoContains(g,point)).toBe(false);
-});

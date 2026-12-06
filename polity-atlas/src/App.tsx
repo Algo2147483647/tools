@@ -46,7 +46,7 @@ export default function App() {
           const url = new URL(`${import.meta.env.BASE_URL}data/${file}`, location.href).href;
           const data = datasetSchema.parse(await readJSON(url));
           for (const p of data.polities) for (const t of p.territories)
-            if (typeof t.geometry === 'string') t.geometry = resolveGeometryPath(t.geometry, url);
+            t.geometry = resolveGeometryPath(t.geometry, url);
           return data;
         }
         catch (e) { throw new Error(`${file}\n${errorText(e)}`); }
@@ -82,7 +82,7 @@ export default function App() {
 
   if (!polities.length) return <main className="loading"><p role={error ? 'alert' : 'status'}>{error || 'Loading historical boundaries…'}</p>{error && <button onClick={() => location.reload()}>Retry</button>}</main>;
   return <main className="atlas">
-    <Globe regions={active} selected={selected} focusRegion={active.find(r => r.polityId === selected)} events={eventsShown ? filteredEvents : []} selectedEvent={selectedEvent} onEvent={selectEvent} onPick={point => {
+    <Globe regions={active} selected={selected} focusRegion={active.find(r => r.polityId === selected && r.territory.geometry.coordinates.length > 0)} events={eventsShown ? filteredEvents : []} selectedEvent={selectedEvent} onEvent={selectEvent} onPick={point => {
       setEventId('');
       const hits = regionsAt(active, point); setPicked(point);
       if (hits[0]) { setSelected(hits.find(h => h.polityId === selected)?.polityId ?? hits[0].polityId); setDetails(true); }

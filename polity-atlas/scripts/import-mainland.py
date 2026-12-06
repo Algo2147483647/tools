@@ -1,7 +1,8 @@
-"""Rebuild the archived geoBoundaries ADM3 geometry without changing live data.
+"""Rebuild the mainland source and publish it using the unified territory format.
 
 python scripts/import-mainland.py --cache PATH
 """
+from territory_export import write_dataset
 import argparse
 import hashlib
 import json
@@ -54,20 +55,14 @@ def main():
     for name, pt in cfg['outsidePoints'].items():
         assert not mainland.covers(Point(pt)), name
     assert all(mainland.intersection(g).area < 1e-10 for g in sar)
-    start = dict(year=1999, month=12, day=20)
-    archive = ROOT/'archives'
-    archive.mkdir(exist_ok=True)
-    feature = dict(type='Feature', id='mainland-1999-present',
-                   properties=dict(polityId=data['polities'][0]['id'], period=dict(start=start, end=None),
-                                   controlType='unknown', license='ODbL-1.0'), geometry=mapping(mainland))
-    (archive/'mainland-adm3.geojson').write_text(json.dumps(dict(type='FeatureCollection', features=[feature]),
-                                              ensure_ascii=False, separators=(',', ':'))+'\n', encoding='utf8')
+    next(t for t in records if t['id']=='mainland-1999-present')['geometry']=mapping(mainland)
+    write_dataset(data,target)
     geod = Geod(ellps='WGS84')
     report = dict(sourceFeatures=len(source), sourceCoordinates=int(get_num_coordinates(merged)),
                   outputCoordinates=int(get_num_coordinates(mainland)),
                   areaKm2=sum(abs(geod.geometry_area_perimeter(p)[0]) for p in mainland.geoms)/1e6,
                   valid=mainland.is_valid, insideChecks=len(cfg['insidePoints']), outsideChecks=len(cfg['outsidePoints']))
-    (ROOT/'scripts/mainland-audit.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf8')
+    (args.cache/'mainland-audit.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf8')
     print(json.dumps(report))
 
 if __name__ == '__main__':

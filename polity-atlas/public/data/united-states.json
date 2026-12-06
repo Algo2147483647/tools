@@ -28,7 +28,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1776-07-04-to-1777-9r4efw.geojson"
+          "geometry": "../geometries/united-states-of-america-1776-07-04-to-1777-9r4efw.json"
         },
         {
           "id": "cliopatria-1778-1779",
@@ -41,7 +41,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1778-to-1779-fjqt0j.geojson"
+          "geometry": "../geometries/united-states-of-america-1778-to-1779-fjqt0j.json"
         },
         {
           "id": "cliopatria-1780-1780",
@@ -54,7 +54,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1780-foaku6.geojson"
+          "geometry": "../geometries/united-states-of-america-1780-foaku6.json"
         },
         {
           "id": "cliopatria-1781-1782",
@@ -67,7 +67,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1781-to-1782-1w0sdd.geojson"
+          "geometry": "../geometries/united-states-of-america-1781-to-1782-1w0sdd.json"
         },
         {
           "id": "cliopatria-1783-1787",
@@ -80,7 +80,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1783-to-1787-ni4tf4.geojson"
+          "geometry": "../geometries/united-states-of-america-1783-to-1787-ni4tf4.json"
         },
         {
           "id": "cliopatria-1788-1790",
@@ -93,7 +93,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1788-to-1790-6xaenu.geojson"
+          "geometry": "../geometries/united-states-of-america-1788-to-1790-6xaenu.json"
         },
         {
           "id": "cliopatria-1791-1791",
@@ -106,7 +106,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1791-c2o36y.geojson"
+          "geometry": "../geometries/united-states-of-america-1791-c2o36y.json"
         },
         {
           "id": "cliopatria-1792-1793",
@@ -119,7 +119,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1792-to-1793-x093a7.geojson"
+          "geometry": "../geometries/united-states-of-america-1792-to-1793-x093a7.json"
         },
         {
           "id": "cliopatria-1794-1795",
@@ -132,7 +132,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1794-to-1795-3dldup.geojson"
+          "geometry": "../geometries/united-states-of-america-1794-to-1795-3dldup.json"
         },
         {
           "id": "cliopatria-1796-1796",
@@ -145,7 +145,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1796-qcgd8z.geojson"
+          "geometry": "../geometries/united-states-of-america-1796-qcgd8z.json"
         },
         {
           "id": "cliopatria-1797-1798",
@@ -158,7 +158,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1797-to-1798-koha64.geojson"
+          "geometry": "../geometries/united-states-of-america-1797-to-1798-koha64.json"
         },
         {
           "id": "cliopatria-1799-1799",
@@ -171,7 +171,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1799-zc2tei.geojson"
+          "geometry": "../geometries/united-states-of-america-1799-zc2tei.json"
         },
         {
           "id": "cliopatria-1800-1802",
@@ -184,7 +184,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1800-to-1802-2ozubx.geojson"
+          "geometry": "../geometries/united-states-of-america-1800-to-1802-2ozubx.json"
         },
         {
           "id": "cliopatria-1803-1804",
@@ -197,7 +197,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1803-to-1804-c8z9vt.geojson"
+          "geometry": "../geometries/united-states-of-america-1803-to-1804-c8z9vt.json"
         },
         {
           "id": "cliopatria-1805-1805",
@@ -210,7 +210,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1805-uoikh4.geojson"
+          "geometry": "../geometries/united-states-of-america-1805-uoikh4.json"
         },
         {
           "id": "cliopatria-1806-1806",
@@ -223,7 +223,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1806-5hx9gc.geojson"
+          "geometry": "../geometries/united-states-of-america-1806-5hx9gc.json"
         },
         {
           "id": "cliopatria-1807-1808",
@@ -236,7 +236,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1807-to-1808-6snlm6.geojson"
+          "geometry": "../geometries/united-states-of-america-1807-to-1808-6snlm6.json"
         },
         {
           "id": "cliopatria-1809-1810",
@@ -249,7 +249,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1809-to-1810-cz07c9.geojson"
+          "geometry": "../geometries/united-states-of-america-1809-to-1810-cz07c9.json"
         },
         {
           "id": "cliopatria-1811-1811",
@@ -262,7 +262,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1811-wh6a61.geojson"
+          "geometry": "../geometries/united-states-of-america-1811-wh6a61.json"
         },
         {
           "id": "cliopatria-1812-1813",
@@ -275,7 +275,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1812-to-1813-hwvpcf.geojson"
+          "geometry": "../geometries/united-states-of-america-1812-to-1813-hwvpcf.json"
         },
         {
           "id": "cliopatria-1814-1814",
@@ -288,7 +288,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1814-zk124d.geojson"
+          "geometry": "../geometries/united-states-of-america-1814-zk124d.json"
         },
         {
           "id": "cliopatria-1815-1819",
@@ -301,7 +301,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1815-to-1819-cph9tm.geojson"
+          "geometry": "../geometries/united-states-of-america-1815-to-1819-cph9tm.json"
         },
         {
           "id": "cliopatria-1820-1821",
@@ -314,7 +314,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1820-to-1821-qkm45w.geojson"
+          "geometry": "../geometries/united-states-of-america-1820-to-1821-qkm45w.json"
         },
         {
           "id": "cliopatria-1822-1823",
@@ -327,7 +327,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1822-to-1823-91124u.geojson"
+          "geometry": "../geometries/united-states-of-america-1822-to-1823-91124u.json"
         },
         {
           "id": "cliopatria-1824-1824",
@@ -340,7 +340,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1824-8iq15s.geojson"
+          "geometry": "../geometries/united-states-of-america-1824-8iq15s.json"
         },
         {
           "id": "cliopatria-1825-1827",
@@ -353,7 +353,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1825-to-1827-pkafn6.geojson"
+          "geometry": "../geometries/united-states-of-america-1825-to-1827-pkafn6.json"
         },
         {
           "id": "cliopatria-1828-1829",
@@ -366,7 +366,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1828-to-1829-hz6ha9.geojson"
+          "geometry": "../geometries/united-states-of-america-1828-to-1829-hz6ha9.json"
         },
         {
           "id": "cliopatria-1830-1833",
@@ -379,7 +379,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1830-to-1833-al69db.geojson"
+          "geometry": "../geometries/united-states-of-america-1830-to-1833-al69db.json"
         },
         {
           "id": "cliopatria-1834-1835",
@@ -392,7 +392,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1834-to-1835-ldfadx.geojson"
+          "geometry": "../geometries/united-states-of-america-1834-to-1835-ldfadx.json"
         },
         {
           "id": "cliopatria-1836-1839",
@@ -405,7 +405,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1836-to-1839-bceobq.geojson"
+          "geometry": "../geometries/united-states-of-america-1836-to-1839-bceobq.json"
         },
         {
           "id": "cliopatria-1840-1841",
@@ -418,7 +418,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1840-to-1841-nzad0y.geojson"
+          "geometry": "../geometries/united-states-of-america-1840-to-1841-nzad0y.json"
         },
         {
           "id": "cliopatria-1842-1845",
@@ -431,7 +431,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1842-to-1845-yrs2cz.geojson"
+          "geometry": "../geometries/united-states-of-america-1842-to-1845-yrs2cz.json"
         },
         {
           "id": "cliopatria-1846-1847",
@@ -444,7 +444,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1846-to-1847-fnmw3o.geojson"
+          "geometry": "../geometries/united-states-of-america-1846-to-1847-fnmw3o.json"
         },
         {
           "id": "cliopatria-1848-1848",
@@ -457,7 +457,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1848-ajwcia.geojson"
+          "geometry": "../geometries/united-states-of-america-1848-ajwcia.json"
         },
         {
           "id": "cliopatria-1849-1852",
@@ -470,7 +470,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1849-to-1852-9nippp.geojson"
+          "geometry": "../geometries/united-states-of-america-1849-to-1852-9nippp.json"
         },
         {
           "id": "cliopatria-1853-1855",
@@ -483,7 +483,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1853-to-1855-fcpup2.geojson"
+          "geometry": "../geometries/united-states-of-america-1853-to-1855-fcpup2.json"
         },
         {
           "id": "cliopatria-1856-1858",
@@ -496,7 +496,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1856-to-1858-o8jbhi.geojson"
+          "geometry": "../geometries/united-states-of-america-1856-to-1858-o8jbhi.json"
         },
         {
           "id": "cliopatria-1859-1860",
@@ -509,7 +509,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1859-to-1860-hj1sxw.geojson"
+          "geometry": "../geometries/united-states-of-america-1859-to-1860-hj1sxw.json"
         },
         {
           "id": "cliopatria-1861-1861",
@@ -522,7 +522,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1861-a2h0k5.geojson"
+          "geometry": "../geometries/united-states-of-america-1861-a2h0k5.json"
         },
         {
           "id": "cliopatria-1862-1862",
@@ -535,7 +535,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1862-9tlyef.geojson"
+          "geometry": "../geometries/united-states-of-america-1862-9tlyef.json"
         },
         {
           "id": "cliopatria-1863-1863",
@@ -548,7 +548,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1863-fkolbk.geojson"
+          "geometry": "../geometries/united-states-of-america-1863-fkolbk.json"
         },
         {
           "id": "cliopatria-1864-1864",
@@ -561,7 +561,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1864-7azn8l.geojson"
+          "geometry": "../geometries/united-states-of-america-1864-7azn8l.json"
         },
         {
           "id": "cliopatria-1865-1865",
@@ -574,7 +574,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1865-w2y6m6.geojson"
+          "geometry": "../geometries/united-states-of-america-1865-w2y6m6.json"
         },
         {
           "id": "cliopatria-1866-1867",
@@ -587,7 +587,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1866-to-1867-wate15.geojson"
+          "geometry": "../geometries/united-states-of-america-1866-to-1867-wate15.json"
         },
         {
           "id": "cliopatria-1868-1869",
@@ -600,7 +600,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1868-to-1869-2ibv6j.geojson"
+          "geometry": "../geometries/united-states-of-america-1868-to-1869-2ibv6j.json"
         },
         {
           "id": "cliopatria-1870-1870",
@@ -613,7 +613,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1870-i6f9g4.geojson"
+          "geometry": "../geometries/united-states-of-america-1870-i6f9g4.json"
         },
         {
           "id": "cliopatria-1871-1872",
@@ -626,7 +626,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1871-to-1872-3c2b06.geojson"
+          "geometry": "../geometries/united-states-of-america-1871-to-1872-3c2b06.json"
         },
         {
           "id": "cliopatria-1873-1876",
@@ -639,7 +639,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1873-to-1876-fmjc3n.geojson"
+          "geometry": "../geometries/united-states-of-america-1873-to-1876-fmjc3n.json"
         },
         {
           "id": "cliopatria-1877-1879",
@@ -652,7 +652,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1877-to-1879-2asl03.geojson"
+          "geometry": "../geometries/united-states-of-america-1877-to-1879-2asl03.json"
         },
         {
           "id": "cliopatria-1880-1889",
@@ -665,7 +665,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1880-to-1889-v4205c.geojson"
+          "geometry": "../geometries/united-states-of-america-1880-to-1889-v4205c.json"
         },
         {
           "id": "cliopatria-1890-1897",
@@ -678,7 +678,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1890-to-1897-qvvfa1.geojson"
+          "geometry": "../geometries/united-states-of-america-1890-to-1897-qvvfa1.json"
         },
         {
           "id": "cliopatria-1898-1899",
@@ -691,7 +691,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1898-to-1899-ys35g2.geojson"
+          "geometry": "../geometries/united-states-of-america-1898-to-1899-ys35g2.json"
         },
         {
           "id": "cliopatria-1900-1904",
@@ -704,7 +704,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1900-to-1904-0imeo4.geojson"
+          "geometry": "../geometries/united-states-of-america-1900-to-1904-0imeo4.json"
         },
         {
           "id": "cliopatria-1905-1907",
@@ -717,7 +717,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-shared-n4g59t.geojson"
+          "geometry": "../geometries/united-states-of-america-shared-n4g59t.json"
         },
         {
           "id": "cliopatria-1908-1910",
@@ -730,7 +730,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1908-to-1910-bmb7ap.geojson"
+          "geometry": "../geometries/united-states-of-america-1908-to-1910-bmb7ap.json"
         },
         {
           "id": "cliopatria-1911-1912",
@@ -743,7 +743,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-shared-n4g59t.geojson"
+          "geometry": "../geometries/united-states-of-america-shared-n4g59t.json"
         },
         {
           "id": "cliopatria-1913-1913",
@@ -756,7 +756,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-shared-g40kf9.geojson"
+          "geometry": "../geometries/united-states-of-america-shared-g40kf9.json"
         },
         {
           "id": "cliopatria-1914-1914",
@@ -769,7 +769,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1914-6pcgtz.geojson"
+          "geometry": "../geometries/united-states-of-america-1914-6pcgtz.json"
         },
         {
           "id": "cliopatria-1915-1915",
@@ -782,7 +782,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-shared-g40kf9.geojson"
+          "geometry": "../geometries/united-states-of-america-shared-g40kf9.json"
         },
         {
           "id": "cliopatria-1916-1917",
@@ -795,7 +795,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1916-to-1917-uo8ilt.geojson"
+          "geometry": "../geometries/united-states-of-america-1916-to-1917-uo8ilt.json"
         },
         {
           "id": "cliopatria-1918-1918",
@@ -808,7 +808,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1918-d1e4ba.geojson"
+          "geometry": "../geometries/united-states-of-america-1918-d1e4ba.json"
         },
         {
           "id": "cliopatria-1919-1919",
@@ -821,7 +821,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1919-zdn367.geojson"
+          "geometry": "../geometries/united-states-of-america-1919-zdn367.json"
         },
         {
           "id": "cliopatria-1920-1923",
@@ -834,7 +834,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1920-to-1923-unlj2l.geojson"
+          "geometry": "../geometries/united-states-of-america-1920-to-1923-unlj2l.json"
         },
         {
           "id": "cliopatria-1924-1925",
@@ -847,7 +847,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1924-to-1925-4u27w0.geojson"
+          "geometry": "../geometries/united-states-of-america-1924-to-1925-4u27w0.json"
         },
         {
           "id": "cliopatria-1926-1935",
@@ -860,7 +860,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1926-to-1935-kig6qb.geojson"
+          "geometry": "../geometries/united-states-of-america-1926-to-1935-kig6qb.json"
         },
         {
           "id": "cliopatria-1936-1940",
@@ -873,7 +873,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1936-to-1940-hqf46g.geojson"
+          "geometry": "../geometries/united-states-of-america-1936-to-1940-hqf46g.json"
         },
         {
           "id": "cliopatria-1941-1941",
@@ -886,7 +886,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1941-xu8tff.geojson"
+          "geometry": "../geometries/united-states-of-america-1941-xu8tff.json"
         },
         {
           "id": "cliopatria-1942-1942",
@@ -899,7 +899,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1942-q8o9vs.geojson"
+          "geometry": "../geometries/united-states-of-america-1942-q8o9vs.json"
         },
         {
           "id": "cliopatria-1943-1943",
@@ -912,7 +912,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1943-7nd62y.geojson"
+          "geometry": "../geometries/united-states-of-america-1943-7nd62y.json"
         },
         {
           "id": "cliopatria-1944-1944",
@@ -925,7 +925,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1944-wnmlu2.geojson"
+          "geometry": "../geometries/united-states-of-america-1944-wnmlu2.json"
         },
         {
           "id": "cliopatria-1945-1945",
@@ -938,7 +938,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1945-i51pws.geojson"
+          "geometry": "../geometries/united-states-of-america-1945-i51pws.json"
         },
         {
           "id": "cliopatria-1946-1946",
@@ -951,7 +951,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1946-ytie93.geojson"
+          "geometry": "../geometries/united-states-of-america-1946-ytie93.json"
         },
         {
           "id": "cliopatria-1947-1947",
@@ -964,7 +964,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1947-hajv9g.geojson"
+          "geometry": "../geometries/united-states-of-america-1947-hajv9g.json"
         },
         {
           "id": "cliopatria-1948-1949",
@@ -977,7 +977,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1948-to-1949-4htuh6.geojson"
+          "geometry": "../geometries/united-states-of-america-1948-to-1949-4htuh6.json"
         },
         {
           "id": "cliopatria-1950-1952",
@@ -990,7 +990,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1950-to-1952-axcciw.geojson"
+          "geometry": "../geometries/united-states-of-america-1950-to-1952-axcciw.json"
         },
         {
           "id": "cliopatria-1953-1966",
@@ -1003,7 +1003,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1953-to-1966-wjgvd8.geojson"
+          "geometry": "../geometries/united-states-of-america-1953-to-1966-wjgvd8.json"
         },
         {
           "id": "cliopatria-1967-1972",
@@ -1016,7 +1016,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1967-to-1972-f9ykvg.geojson"
+          "geometry": "../geometries/united-states-of-america-1967-to-1972-f9ykvg.json"
         },
         {
           "id": "cliopatria-1973-1986",
@@ -1029,7 +1029,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1973-to-1986-yz2gyt.geojson"
+          "geometry": "../geometries/united-states-of-america-1973-to-1986-yz2gyt.json"
         },
         {
           "id": "cliopatria-1987-1990",
@@ -1042,7 +1042,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1987-to-1990-45r7sy.geojson"
+          "geometry": "../geometries/united-states-of-america-1987-to-1990-45r7sy.json"
         },
         {
           "id": "cliopatria-1991-1995",
@@ -1055,7 +1055,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1991-to-1995-hoj5yb.geojson"
+          "geometry": "../geometries/united-states-of-america-1991-to-1995-hoj5yb.json"
         },
         {
           "id": "cliopatria-1996-1999",
@@ -1068,7 +1068,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-1996-to-1999-rzqiad.geojson"
+          "geometry": "../geometries/united-states-of-america-1996-to-1999-rzqiad.json"
         },
         {
           "id": "cliopatria-2000-2005",
@@ -1081,7 +1081,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-shared-n2kmgv.geojson"
+          "geometry": "../geometries/united-states-of-america-2000-to-2005-c10873.json"
         },
         {
           "id": "cliopatria-2006-2013",
@@ -1094,7 +1094,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-2006-to-2013-wss2ls.geojson"
+          "geometry": "../geometries/united-states-of-america-2006-to-2013-wss2ls.json"
         },
         {
           "id": "cliopatria-2014-2024",
@@ -1105,7 +1105,7 @@
             "end": null
           },
           "controlType": "unknown",
-          "geometry": "../geometries/united-states-of-america-shared-n2kmgv.geojson"
+          "geometry": "../geometries/united-states-of-america-shared-n2kmgv.json"
         }
       ]
     }

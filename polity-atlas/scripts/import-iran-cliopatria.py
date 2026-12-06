@@ -1,4 +1,5 @@
 """Import the Islamic Republic of Iran with unchanged Cliopatria geometry."""
+from territory_export import write_dataset
 import argparse
 import hashlib
 import json
@@ -39,7 +40,7 @@ def main():
         'existence': {'start': {'year': 1979, 'month': 4, 'day': 1}, 'end': None, 'status': 'ongoing'},
         'territories': territories,
     }
-    (ROOT / 'public/data/iran.json').write_text(json.dumps({'schemaVersion': 1, 'polities': [polity]}, separators=(',', ':')) + '\n', encoding='utf8')
+    write_dataset({'schemaVersion':1,'polities':[polity]}, ROOT/'public/data/iran.json')
     print('Imported 7 unchanged Iran geometries; final record has an open end.')
 
 

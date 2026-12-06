@@ -1,4 +1,5 @@
 """Offline source geometry import. Dates/identity policy lives in germany-cliopatria.json."""
+from territory_export import write_dataset
 import argparse
 from datetime import date
 import hashlib
@@ -89,7 +90,7 @@ def main():
             add(t['id'], start, end, shape(t['geometry']), t['controlType'])
     records.sort(key=lambda t: (iso(t['period']['start']), t['id']))
     polity = dict(cfg['polity'], territories=records)
-    (ROOT / 'public/data/deutsches-reich.json').write_text(json.dumps(dict(schemaVersion=1, polities=[polity]), ensure_ascii=False, separators=(',', ':'))+'\n', encoding='utf8')
+    write_dataset(dict(schemaVersion=1,polities=[polity]), ROOT/'public/data/deutsches-reich.json')
     print(f'Imported {len(records)} records')
 
 if __name__ == '__main__':

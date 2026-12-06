@@ -1,6 +1,10 @@
 # Modern mainland geometry
 
-The full corrected geometry is now loaded from `public/geometries/communist-party-of-china-cpc-mainland-1999-12-20-to-present-4w3lch.geojson`, referenced by the mainland interval starting 1999-12-20. Earlier historical intervals remain unchanged except for closing the preceding interval at that date. Hong Kong and Macao remain separate territory records. `archives/mainland-adm3.geojson` is retained as the original archive. The live file contains the same 384,308 coordinates, 316 polygon components and 87 holes; display simplification happens in a Worker and does not alter this file.
+The live mainland interval starting 1999-12-20 uses `public/geometries/china-mainland-oj2vsr.json`. Its inland boundary comes from the detailed archive; coastal outlines and islands use the independent Natural Earth basemap. Hong Kong and Macao remain separate, excluded territory blocks. Earlier historical intervals retain their dates and inland control boundaries, with coastal normalization applied consistently.
+
+The pre-migration full geometry (384,308 coordinates) was backed up outside the project. It is no longer a shipped runtime asset. The source checks below describe the imported inland data, before coastline normalization.
+
+The mainland uses the same TerritoryGeometry contract, converter and Worker as every other territory. No mainland-specific browser branch remains. Source coastal components absent from the basemap are not copied back; Hong Kong and Macao remain separate blocks. See [the geometry contract](territory-geometry.md).
 
 ## Data and processing
 
@@ -18,6 +22,6 @@ The raw dissolved source has 321 components, 87 interior rings and 431,155 coord
 
 ## Reproduction and license
 
-Run `python scripts/import-mainland.py --cache PATH` to rebuild the archive only. Exact source URLs and SHA-256 hashes are in `scripts/mainland-sources.json`; audit results are in `scripts/mainland-audit.json`. The script does not replace the live polity JSON.
+Run `python scripts/import-mainland.py --cache PATH` to rebuild and publish the mainland record through the generic territory converter. Exact source URLs and hashes are in `scripts/mainland-sources.json`; the audit is written to the supplied external cache directory.
 
 Attribution: geoBoundaries, Lee Beryman, OpenStreetMap contributors (ODbL); Natural Earth (public domain); Hong Kong SAR Government, Home Affairs Department and DATA.GOV.HK (boundary mask). The modern mainland derived geometry is distributed under ODbL. See THIRD_PARTY_NOTICES.md.

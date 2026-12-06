@@ -28,7 +28,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/islamic-republic-of-iran-shared-hjwxl3.geojson"
+          "geometry": "../geometries/islamic-republic-of-iran-shared-hjwxl3.json"
         },
         {
           "id": "cliopatria-1983-1986",
@@ -41,7 +41,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/islamic-republic-of-iran-1983-to-1986-6esta3.geojson"
+          "geometry": "../geometries/islamic-republic-of-iran-1983-to-1986-6esta3.json"
         },
         {
           "id": "cliopatria-1987-1989",
@@ -54,7 +54,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/islamic-republic-of-iran-1987-to-1989-gldrbp.geojson"
+          "geometry": "../geometries/islamic-republic-of-iran-1987-to-1989-gldrbp.json"
         },
         {
           "id": "cliopatria-1990-1991",
@@ -67,7 +67,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/islamic-republic-of-iran-shared-hjwxl3.geojson"
+          "geometry": "../geometries/islamic-republic-of-iran-shared-hjwxl3.json"
         },
         {
           "id": "cliopatria-1992-1995",
@@ -80,7 +80,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/islamic-republic-of-iran-1992-to-1995-mmnivv.geojson"
+          "geometry": "../geometries/islamic-republic-of-iran-1992-to-1995-mmnivv.json"
         },
         {
           "id": "cliopatria-1996-2005",
@@ -93,7 +93,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/islamic-republic-of-iran-1996-to-2005-rg3eq1.geojson"
+          "geometry": "../geometries/islamic-republic-of-iran-1996-to-2005-rg3eq1.json"
         },
         {
           "id": "cliopatria-2006-2024",
@@ -104,7 +104,7 @@
             "end": null
           },
           "controlType": "unknown",
-          "geometry": "../geometries/islamic-republic-of-iran-2006-to-present-2ey2q4.geojson"
+          "geometry": "../geometries/islamic-republic-of-iran-2006-to-present-2ey2q4.json"
         }
       ]
     }

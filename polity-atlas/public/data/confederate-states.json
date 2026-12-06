@@ -32,7 +32,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/confederate-states-of-america-1861-02-04-to-1861-0ij51j.geojson"
+          "geometry": "../geometries/confederate-states-of-america-1861-02-04-to-1861-0ij51j.json"
         },
         {
           "id": "cliopatria-1862-1862",
@@ -45,7 +45,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/confederate-states-of-america-1862-lsdzmu.geojson"
+          "geometry": "../geometries/confederate-states-of-america-1862-lsdzmu.json"
         },
         {
           "id": "cliopatria-1863-1863",
@@ -58,7 +58,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/confederate-states-of-america-1863-hocwfj.geojson"
+          "geometry": "../geometries/confederate-states-of-america-1863-hocwfj.json"
         },
         {
           "id": "cliopatria-1864-1864",
@@ -71,7 +71,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/confederate-states-of-america-1864-l20dok.geojson"
+          "geometry": "../geometries/confederate-states-of-america-1864-l20dok.json"
         },
         {
           "id": "cliopatria-1865-1865",
@@ -86,7 +86,7 @@
             }
           },
           "controlType": "unknown",
-          "geometry": "../geometries/confederate-states-of-america-1865-to-1865-05-04-x3fkz0.geojson"
+          "geometry": "../geometries/confederate-states-of-america-1865-to-1865-05-04-x3fkz0.json"
         }
       ]
     }

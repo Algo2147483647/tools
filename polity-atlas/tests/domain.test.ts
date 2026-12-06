@@ -2,9 +2,9 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { activeAt, activeRegions, datasetSchema, dateSchema, dayNumber, dateFromDayNumber, formatYear, formatPeriod, mergeDatasets, type Dataset } from '../src/domain';
 
-const fixture = (): Omit<Dataset, 'polities'> & { polities: (Omit<Dataset['polities'][number], 'territories'> & { territories: (Omit<Dataset['polities'][number]['territories'][number], 'geometry'> & { geometry: Exclude<Dataset['polities'][number]['territories'][number]['geometry'], string> })[] })[] } => ({ schemaVersion: 1, polities: [{ id: 'example', name: 'Example', color: '#123456', existence: { start: { year: -10 }, end: null, status: 'ongoing' }, territories: [
-  { id: 'a', period: { start: { year: 1900 }, end: { year: 1901 } }, controlType: 'direct', geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]]] } },
-  { id: 'b', period: { start: { year: 1901 }, end: { year: 1902 } }, controlType: 'contested', geometry: { type: 'Polygon', coordinates: [[[0, 0], [20, 0], [20, 10], [0, 10], [0, 0]]] } },
+const fixture = (): Dataset => ({ schemaVersion: 1, polities: [{ id: 'example', name: 'Example', color: '#123456', existence: { start: { year: -10 }, end: null, status: 'ongoing' }, territories: [
+  { id: 'a', period: { start: { year: 1900 }, end: { year: 1901 } }, controlType: 'direct', geometry: '../geometries/example-a.json' },
+  { id: 'b', period: { start: { year: 1901 }, end: { year: 1902 } }, controlType: 'contested', geometry: '../geometries/example-b.json' },
 ] }] });
 describe('Historical time', () => {
   it('includes starts and excludes ends for day, month and year boundaries', () => {
@@ -77,16 +77,15 @@ describe('Data validation', () => {
   });
   it('rejects duplicate IDs across files and incomplete geometry', () => {
     expect(() => mergeDatasets([fixture(), fixture()])).toThrow(/Duplicate polity/);
-    const bad = fixture(); bad.polities[0].territories[0].geometry.coordinates = [];
+    const bad = fixture(); bad.polities[0].territories[0].geometry = ''; 
     expect(datasetSchema.safeParse(bad).success).toBe(false);
   });
   it('rejects invalid dates, unclosed rings, reversed intervals, and unwanted fields', () => {
     const bad = fixture(); bad.polities[0].territories[0].period.end = { year: 1800 };
     expect(datasetSchema.safeParse(bad).success).toBe(false);
     expect(dateSchema.safeParse({ year: 2000, day: 10 }).success).toBe(false);
-    const geometry = fixture(); const g = geometry.polities[0].territories[0].geometry;
-    if (g.type === 'Polygon') g.coordinates[0].pop();
-    expect(datasetSchema.safeParse(geometry).success).toBe(false);
+    const embedded = {...fixture(), polities: fixture().polities.map(p => ({...p, territories:p.territories.map(t=>({...t,geometry:{type:'Polygon',coordinates:[]}}))}))};
+    expect(datasetSchema.safeParse(embedded).success).toBe(false);
     expect(datasetSchema.safeParse({ ...fixture(), stages: [] }).success).toBe(false);
   });
 });

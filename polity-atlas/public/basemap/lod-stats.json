@@ -3,23 +3,33 @@
   "levels": {
     "10km": {
       "toleranceMeters": 10000,
-      "totalPoints": 38491
+      "cycles": 4090,
+      "totalPoints": 37309,
+      "coastPoints": 37309
     },
     "5km": {
       "toleranceMeters": 5000,
-      "totalPoints": 78951
+      "cycles": 4090,
+      "totalPoints": 48381,
+      "coastPoints": 48381
     },
     "2km": {
       "toleranceMeters": 2000,
-      "totalPoints": 172801
+      "cycles": 4090,
+      "totalPoints": 87966,
+      "coastPoints": 87966
     },
     "1km": {
       "toleranceMeters": 1000,
-      "totalPoints": 284041
+      "cycles": 4090,
+      "totalPoints": 139669,
+      "coastPoints": 139669
     },
     "0.5km": {
       "toleranceMeters": 500,
-      "totalPoints": 427436
+      "cycles": 4090,
+      "totalPoints": 208014,
+      "coastPoints": 208014
     }
   }
 }

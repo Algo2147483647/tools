@@ -3,6 +3,7 @@
 Requires numpy, Pillow, OpenCV, pyproj and shapely 2.x. See
 docs/deutsches-reich.md for coverage, source licences and reproduction.
 """
+from territory_export import write_dataset
 import argparse
 from datetime import date, timedelta
 import hashlib
@@ -187,7 +188,7 @@ def main():
     records.sort(key=lambda t: (t['period']['start']['year'], t['period']['start']['month'], t['period']['start']['day'], t['id']))
     polity = dict(id='germany-nazi-government', name='Deutsches Reich', color='#64717e',
                   existence=dict(start=d('1933-01-30'), end=d('1945-05-23'), status='ended'), territories=records)
-    (ROOT / 'public/data/deutsches-reich.json').write_text(json.dumps(dict(schemaVersion=1, polities=[polity]), ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    write_dataset(dict(schemaVersion=1,polities=[polity]), ROOT/'public/data/deutsches-reich.json')
     (args.audit / 'calibration.json').write_text(json.dumps(audits, indent=2))
     print(json.dumps(dict(records=len(records), calibration=audits), indent=2))
 

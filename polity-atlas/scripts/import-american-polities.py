@@ -1,4 +1,5 @@
 """Import unmodified Cliopatria geometry for the United States and Confederacy."""
+from territory_export import write_dataset
 import argparse
 import hashlib
 import json
@@ -59,8 +60,7 @@ def main():
             # Display the final source footprint through the present without
             # claiming new observations after the source's 2024 cutoff.
             polity['territories'][-1]['period']['end'] = None
-        (ROOT / 'public/data' / filename).write_text(
-            json.dumps({'schemaVersion': 1, 'polities': [polity]}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf8')
+        write_dataset({'schemaVersion':1,'polities':[polity]}, ROOT/'public/data'/filename)
         print(f"{filename}: {len(polity['territories'])} intervals")
 
 
