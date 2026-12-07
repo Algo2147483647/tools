@@ -1,0 +1,2448 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "us-declaration": {
+      "name": "Declaration of Independence adopted",
+      "time": {
+        "type": "Point",
+        "at": "1776-07-04"
+      },
+      "polity_ids": [
+        "united-states",
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -75.16,
+          39.95
+        ]
+      }
+    },
+    "us-articles-adopted": {
+      "name": "Articles of Confederation adopted",
+      "time": {
+        "type": "Point",
+        "at": "1777-11-15"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -76.73,
+          39.96
+        ]
+      }
+    },
+    "us-french-alliance": {
+      "name": "Treaties of alliance and commerce signed with France",
+      "time": {
+        "type": "Point",
+        "at": "1778-02-06"
+      },
+      "polity_ids": [
+        "united-states",
+        "kingdom-of-france"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          2.35,
+          48.86
+        ]
+      }
+    },
+    "us-articles-effective": {
+      "name": "Articles of Confederation enter into force",
+      "time": {
+        "type": "Point",
+        "at": "1781-03-01"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -75.16,
+          39.95
+        ]
+      }
+    },
+    "us-yorktown": {
+      "name": "British forces surrender at Yorktown",
+      "time": {
+        "type": "Point",
+        "at": "1781-10-19"
+      },
+      "polity_ids": [
+        "united-states",
+        "kingdom-of-great-britain",
+        "kingdom-of-france"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -76.51,
+          37.23
+        ]
+      }
+    },
+    "us-paris1783": {
+      "name": "Treaty of Paris recognizes U.S. independence",
+      "time": {
+        "type": "Point",
+        "at": "1783-09-03"
+      },
+      "polity_ids": [
+        "united-states",
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          2.35,
+          48.86
+        ]
+      }
+    },
+    "us-northwest-ordinance": {
+      "name": "Northwest Ordinance adopted",
+      "time": {
+        "type": "Point",
+        "at": "1787-07-13"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "us-constitution-signed": {
+      "name": "U.S. Constitution signed",
+      "time": {
+        "type": "Point",
+        "at": "1787-09-17"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -75.16,
+          39.95
+        ]
+      }
+    },
+    "us-constitution-ratified": {
+      "name": "New Hampshire becomes the ninth state to ratify the Constitution",
+      "time": {
+        "type": "Point",
+        "at": "1788-06-21"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -71.54,
+          43.21
+        ]
+      }
+    },
+    "us-first-congress": {
+      "name": "First Congress under the Constitution convenes",
+      "time": {
+        "type": "Point",
+        "at": "1789-03-04"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "us-washington-inauguration": {
+      "name": "George Washington inaugurated as the first President",
+      "time": {
+        "type": "Point",
+        "at": "1789-04-30"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "us-judiciary-act": {
+      "name": "Judiciary Act establishes the federal court system",
+      "time": {
+        "type": "Point",
+        "at": "1789-09-24"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "us-first-bank": {
+      "name": "First Bank of the United States chartered",
+      "time": {
+        "type": "Point",
+        "at": "1791-02-25"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -75.16,
+          39.95
+        ]
+      }
+    },
+    "us-bill-of-rights": {
+      "name": "Bill of Rights ratified",
+      "time": {
+        "type": "Point",
+        "at": "1791-12-15"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-sedition-act": {
+      "name": "Sedition Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1798-07-14"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -75.16,
+          39.95
+        ]
+      }
+    },
+    "us-jefferson-election": {
+      "name": "House of Representatives elects Thomas Jefferson President",
+      "time": {
+        "type": "Point",
+        "at": "1801-02-17"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-marbury": {
+      "name": "Marbury v. Madison establishes judicial review",
+      "time": {
+        "type": "Point",
+        "at": "1803-02-24"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-louisiana-purchase": {
+      "name": "Louisiana Purchase treaty concluded",
+      "time": {
+        "type": "Point",
+        "at": "1803-04-30"
+      },
+      "polity_ids": [
+        "united-states",
+        "french-first-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          2.35,
+          48.86
+        ]
+      }
+    },
+    "us-slave-import-ban": {
+      "name": "Federal prohibition on importing enslaved people takes effect",
+      "time": {
+        "type": "Point",
+        "at": "1808-01-01"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-war1812": {
+      "name": "United States declares war on the United Kingdom",
+      "time": {
+        "type": "Point",
+        "at": "1812-06-18"
+      },
+      "polity_ids": [
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-ghent": {
+      "name": "Treaty of Ghent signed",
+      "time": {
+        "type": "Point",
+        "at": "1814-12-24"
+      },
+      "polity_ids": [
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          3.73,
+          51.05
+        ]
+      }
+    },
+    "us-missouri-compromise": {
+      "name": "Missouri Compromise signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1820-03-06"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-monroe-doctrine": {
+      "name": "Monroe Doctrine announced to Congress",
+      "time": {
+        "type": "Point",
+        "at": "1823-12-02"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-indian-removal": {
+      "name": "Indian Removal Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1830-05-28"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-cherokee-removal": {
+      "name": "Forced removal of the Cherokee on the Trail of Tears",
+      "time": {
+        "type": "Period",
+        "start": "1838",
+        "end": "1839"
+      },
+      "polity_ids": [
+        "united-states",
+        "cherokee-nation"
+      ],
+      "notes": []
+    },
+    "us-texas-admission": {
+      "name": "Texas admitted as the 28th state",
+      "time": {
+        "type": "Point",
+        "at": "1845-12-29"
+      },
+      "polity_ids": [
+        "united-states",
+        "republic-of-texas"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-mexico-war": {
+      "name": "United States declares war on Mexico",
+      "time": {
+        "type": "Point",
+        "at": "1846-05-13"
+      },
+      "polity_ids": [
+        "united-states",
+        "centralist-republic-of-mexico"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-guadalupe-hidalgo": {
+      "name": "Treaty of Guadalupe Hidalgo signed",
+      "time": {
+        "type": "Point",
+        "at": "1848-02-02"
+      },
+      "polity_ids": [
+        "united-states",
+        "mexican-second-federal-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -99.13,
+          19.43
+        ]
+      }
+    },
+    "us-seneca-falls": {
+      "name": "Seneca Falls Convention on women's rights",
+      "time": {
+        "type": "Period",
+        "start": "1848-07-19",
+        "end": "1848-07-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -76.8,
+          42.91
+        ]
+      }
+    },
+    "us-fugitive-slave-act": {
+      "name": "Fugitive Slave Act of 1850 signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1850-09-18"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-kansas-nebraska": {
+      "name": "Kansas-Nebraska Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1854-05-30"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-dred-scott": {
+      "name": "Supreme Court issues Dred Scott v. Sandford decision",
+      "time": {
+        "type": "Point",
+        "at": "1857-03-06"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-lincoln-elected": {
+      "name": "Abraham Lincoln wins the presidential election",
+      "time": {
+        "type": "Point",
+        "at": "1860-11-06"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-fort-sumter": {
+      "name": "Confederate forces bombard Fort Sumter",
+      "time": {
+        "type": "Period",
+        "start": "1861-04-12",
+        "end": "1861-04-13"
+      },
+      "polity_ids": [
+        "united-states",
+        "confederate-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -79.93,
+          32.81
+        ]
+      }
+    },
+    "us-homestead": {
+      "name": "Homestead Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1862-05-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-morrill": {
+      "name": "Morrill Land-Grant College Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1862-07-02"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-emancipation": {
+      "name": "Emancipation Proclamation issued",
+      "time": {
+        "type": "Point",
+        "at": "1863-01-01"
+      },
+      "polity_ids": [
+        "united-states",
+        "confederate-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-appomattox": {
+      "name": "Robert E. Lee surrenders the Army of Northern Virginia",
+      "time": {
+        "type": "Point",
+        "at": "1865-04-09"
+      },
+      "polity_ids": [
+        "united-states",
+        "confederate-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -78.8,
+          37.38
+        ]
+      }
+    },
+    "us-lincoln-assassination": {
+      "name": "Abraham Lincoln is shot at Ford's Theatre",
+      "time": {
+        "type": "Point",
+        "at": "1865-04-14"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-lincoln-death": {
+      "name": "Abraham Lincoln dies; Andrew Johnson becomes President",
+      "time": {
+        "type": "Point",
+        "at": "1865-04-15"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-amendment13": {
+      "name": "Thirteenth Amendment abolishing slavery ratified",
+      "time": {
+        "type": "Point",
+        "at": "1865-12-06"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-reconstruction-act": {
+      "name": "First Reconstruction Act enacted over a presidential veto",
+      "time": {
+        "type": "Point",
+        "at": "1867-03-02"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-alaska-purchase": {
+      "name": "Alaska Purchase treaty signed",
+      "time": {
+        "type": "Point",
+        "at": "1867-03-30"
+      },
+      "polity_ids": [
+        "united-states",
+        "russian-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-johnson-impeachment": {
+      "name": "House of Representatives impeaches Andrew Johnson",
+      "time": {
+        "type": "Point",
+        "at": "1868-02-24"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-johnson-acquittal": {
+      "name": "Senate acquits Andrew Johnson and ends his impeachment trial",
+      "time": {
+        "type": "Point",
+        "at": "1868-05-26"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-amendment14": {
+      "name": "Fourteenth Amendment ratified",
+      "time": {
+        "type": "Point",
+        "at": "1868-07-09"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-transcontinental-railroad": {
+      "name": "First transcontinental railroad completed at Promontory Summit",
+      "time": {
+        "type": "Point",
+        "at": "1869-05-10"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -112.55,
+          41.62
+        ]
+      }
+    },
+    "us-amendment15": {
+      "name": "Fifteenth Amendment ratified",
+      "time": {
+        "type": "Point",
+        "at": "1870-02-03"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-yellowstone": {
+      "name": "Yellowstone National Park established by law",
+      "time": {
+        "type": "Point",
+        "at": "1872-03-01"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-chinese-exclusion": {
+      "name": "Chinese Exclusion Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1882-05-06"
+      },
+      "polity_ids": [
+        "united-states",
+        "qing-dynasty"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-pendleton": {
+      "name": "Pendleton Civil Service Reform Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1883-01-16"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-sherman": {
+      "name": "Sherman Antitrust Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1890-07-02"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-plessy": {
+      "name": "Supreme Court upholds racial segregation in Plessy v. Ferguson",
+      "time": {
+        "type": "Point",
+        "at": "1896-05-18"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-spain-war": {
+      "name": "United States declares war on Spain, retroactive to April 21",
+      "time": {
+        "type": "Point",
+        "at": "1898-04-25"
+      },
+      "polity_ids": [
+        "united-states",
+        "spain-restoration"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-hawaii-resolution": {
+      "name": "Newlands Resolution authorizing annexation of Hawaii signed",
+      "time": {
+        "type": "Point",
+        "at": "1898-07-07"
+      },
+      "polity_ids": [
+        "united-states",
+        "republic-of-hawaii"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-paris1898": {
+      "name": "Treaty of Paris ending the Spanish-American War signed",
+      "time": {
+        "type": "Point",
+        "at": "1898-12-10"
+      },
+      "polity_ids": [
+        "united-states",
+        "spain-restoration"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          2.35,
+          48.86
+        ]
+      }
+    },
+    "us-pure-food": {
+      "name": "Pure Food and Drugs Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1906-06-30"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-amendment16": {
+      "name": "Sixteenth Amendment authorizing federal income tax ratified",
+      "time": {
+        "type": "Point",
+        "at": "1913-02-03"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-amendment17": {
+      "name": "Seventeenth Amendment establishing direct election of senators ratified",
+      "time": {
+        "type": "Point",
+        "at": "1913-04-08"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-federal-reserve": {
+      "name": "Federal Reserve Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1913-12-23"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-ww1-entry": {
+      "name": "United States declares war on Germany",
+      "time": {
+        "type": "Point",
+        "at": "1917-04-06"
+      },
+      "polity_ids": [
+        "united-states",
+        "german-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-fourteen-points": {
+      "name": "Woodrow Wilson presents the Fourteen Points",
+      "time": {
+        "type": "Point",
+        "at": "1918-01-08"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-prohibition": {
+      "name": "Eighteenth Amendment ratified",
+      "time": {
+        "type": "Point",
+        "at": "1919-01-16"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-amendment19": {
+      "name": "Nineteenth Amendment prohibiting sex-based voting restrictions ratified",
+      "time": {
+        "type": "Point",
+        "at": "1920-08-18"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-indian-citizenship": {
+      "name": "Indian Citizenship Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1924-06-02"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-black-tuesday": {
+      "name": "Black Tuesday stock market crash",
+      "time": {
+        "type": "Point",
+        "at": "1929-10-29"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "us-fdr-inauguration": {
+      "name": "Franklin D. Roosevelt inaugurated as President",
+      "time": {
+        "type": "Point",
+        "at": "1933-03-04"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-banking-act": {
+      "name": "Banking Act of 1933 establishes the FDIC",
+      "time": {
+        "type": "Point",
+        "at": "1933-06-16"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-prohibition-repeal": {
+      "name": "Twenty-first Amendment repealing Prohibition ratified",
+      "time": {
+        "type": "Point",
+        "at": "1933-12-05"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-wagner-act": {
+      "name": "National Labor Relations Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1935-07-05"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-social-security": {
+      "name": "Social Security Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1935-08-14"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-fair-labor": {
+      "name": "Fair Labor Standards Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1938-06-25"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-pearl-harbor": {
+      "name": "Japanese forces attack Pearl Harbor",
+      "time": {
+        "type": "Point",
+        "at": "1941-12-07"
+      },
+      "polity_ids": [
+        "united-states",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -157.98,
+          21.37
+        ]
+      }
+    },
+    "us-japan-war": {
+      "name": "United States declares war on Japan",
+      "time": {
+        "type": "Point",
+        "at": "1941-12-08"
+      },
+      "polity_ids": [
+        "united-states",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-order9066": {
+      "name": "Executive Order 9066 authorizes military exclusion zones",
+      "time": {
+        "type": "Point",
+        "at": "1942-02-19"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-gi-bill": {
+      "name": "GI Bill signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1944-06-22"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-hiroshima": {
+      "name": "United States drops an atomic bomb on Hiroshima",
+      "time": {
+        "type": "Point",
+        "at": "1945-08-06"
+      },
+      "polity_ids": [
+        "united-states",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          132.45,
+          34.39
+        ]
+      }
+    },
+    "us-nagasaki": {
+      "name": "United States drops an atomic bomb on Nagasaki",
+      "time": {
+        "type": "Point",
+        "at": "1945-08-09"
+      },
+      "polity_ids": [
+        "united-states",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          129.87,
+          32.74
+        ]
+      }
+    },
+    "us-truman-doctrine": {
+      "name": "Truman announces aid to Greece and Turkey",
+      "time": {
+        "type": "Point",
+        "at": "1947-03-12"
+      },
+      "polity_ids": [
+        "united-states",
+        "kingdom-of-greece",
+        "republic-of-turkey"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-national-security-act": {
+      "name": "National Security Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1947-07-26"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-marshall-plan": {
+      "name": "Economic Cooperation Act authorizing the Marshall Plan signed",
+      "time": {
+        "type": "Point",
+        "at": "1948-04-03"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-armed-forces-integration": {
+      "name": "Executive Order 9981 orders equal treatment in the armed forces",
+      "time": {
+        "type": "Point",
+        "at": "1948-07-26"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-nato": {
+      "name": "North Atlantic Treaty signed",
+      "time": {
+        "type": "Point",
+        "at": "1949-04-04"
+      },
+      "polity_ids": [
+        "united-states",
+        "united-kingdom",
+        "french-fourth-republic",
+        "canada",
+        "kingdom-of-belgium",
+        "kingdom-of-netherlands",
+        "grand-duchy-of-luxembourg",
+        "kingdom-of-denmark",
+        "kingdom-of-norway",
+        "iceland",
+        "italian-republic",
+        "portugal-estado-novo"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-korea-intervention": {
+      "name": "Truman orders U.S. air and naval forces to support South Korea",
+      "time": {
+        "type": "Point",
+        "at": "1950-06-27"
+      },
+      "polity_ids": [
+        "united-states",
+        "republic-of-korea",
+        "democratic-peoples-republic-of-korea"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-amendment22": {
+      "name": "Twenty-second Amendment limiting presidential terms ratified",
+      "time": {
+        "type": "Point",
+        "at": "1951-02-27"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-brown": {
+      "name": "Brown v. Board of Education rules school segregation unconstitutional",
+      "time": {
+        "type": "Point",
+        "at": "1954-05-17"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-montgomery-boycott": {
+      "name": "Montgomery bus boycott",
+      "time": {
+        "type": "Period",
+        "start": "1955-12-05",
+        "end": "1956-12-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -86.3,
+          32.37
+        ]
+      }
+    },
+    "us-interstate-highways": {
+      "name": "Federal-Aid Highway Act of 1956 signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1956-06-29"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-nasa-act": {
+      "name": "National Aeronautics and Space Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1958-07-29"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-march-washington": {
+      "name": "March on Washington for Jobs and Freedom",
+      "time": {
+        "type": "Point",
+        "at": "1963-08-28"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-kennedy-assassination": {
+      "name": "John F. Kennedy assassinated in Dallas",
+      "time": {
+        "type": "Point",
+        "at": "1963-11-22"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -96.81,
+          32.78
+        ]
+      }
+    },
+    "us-civil-rights1964": {
+      "name": "Civil Rights Act of 1964 signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1964-07-02"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-tonkin-resolution": {
+      "name": "Gulf of Tonkin Resolution enacted",
+      "time": {
+        "type": "Point",
+        "at": "1964-08-10"
+      },
+      "polity_ids": [
+        "united-states",
+        "democratic-republic-of-vietnam"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-medicare-medicaid": {
+      "name": "Medicare and Medicaid legislation signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1965-07-30"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -94.41,
+          39.09
+        ]
+      }
+    },
+    "us-voting-rights": {
+      "name": "Voting Rights Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1965-08-06"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-immigration1965": {
+      "name": "Immigration and Nationality Act abolishes the national-origins quota system",
+      "time": {
+        "type": "Point",
+        "at": "1965-10-03"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "us-mlk-assassination": {
+      "name": "Martin Luther King Jr. assassinated",
+      "time": {
+        "type": "Point",
+        "at": "1968-04-04"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -90.05,
+          35.15
+        ]
+      }
+    },
+    "us-fair-housing": {
+      "name": "Fair Housing Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1968-04-11"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-apollo11": {
+      "name": "Apollo 11 lands humans on the Moon",
+      "time": {
+        "type": "Point",
+        "at": "1969-07-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-epa": {
+      "name": "Environmental Protection Agency begins operations",
+      "time": {
+        "type": "Point",
+        "at": "1970-12-02"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-amendment26": {
+      "name": "Twenty-sixth Amendment lowering the voting age to 18 ratified",
+      "time": {
+        "type": "Point",
+        "at": "1971-07-01"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-gold-window": {
+      "name": "Nixon suspends dollar convertibility into gold",
+      "time": {
+        "type": "Point",
+        "at": "1971-08-15"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-watergate-break-in": {
+      "name": "Watergate break-in and arrests",
+      "time": {
+        "type": "Point",
+        "at": "1972-06-17"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-title-ix": {
+      "name": "Title IX enacted as part of the Education Amendments",
+      "time": {
+        "type": "Point",
+        "at": "1972-06-23"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-roe": {
+      "name": "Supreme Court issues Roe v. Wade decision",
+      "time": {
+        "type": "Point",
+        "at": "1973-01-22"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-paris-vietnam": {
+      "name": "Paris Peace Accords on Vietnam signed",
+      "time": {
+        "type": "Point",
+        "at": "1973-01-27"
+      },
+      "polity_ids": [
+        "united-states",
+        "democratic-republic-of-vietnam",
+        "republic-of-vietnam",
+        "south-vietnam-provisional-revolutionary-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          2.35,
+          48.86
+        ]
+      }
+    },
+    "us-vietnam-withdrawal": {
+      "name": "Last U.S. combat troops leave South Vietnam",
+      "time": {
+        "type": "Point",
+        "at": "1973-03-29"
+      },
+      "polity_ids": [
+        "united-states",
+        "republic-of-vietnam"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          106.7,
+          10.78
+        ]
+      }
+    },
+    "us-war-powers": {
+      "name": "War Powers Resolution enacted over a presidential veto",
+      "time": {
+        "type": "Point",
+        "at": "1973-11-07"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-nixon-resigns": {
+      "name": "Richard Nixon resigns; Gerald Ford becomes President",
+      "time": {
+        "type": "Point",
+        "at": "1974-08-09"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-camp-david": {
+      "name": "Camp David Accords signed at the White House",
+      "time": {
+        "type": "Point",
+        "at": "1978-09-17"
+      },
+      "polity_ids": [
+        "united-states",
+        "israel",
+        "arab-republic-of-egypt"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-reagan-inauguration": {
+      "name": "Ronald Reagan inaugurated as President",
+      "time": {
+        "type": "Point",
+        "at": "1981-01-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-reagan-tax-act": {
+      "name": "Economic Recovery Tax Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1981-08-13"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-ada": {
+      "name": "Americans with Disabilities Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "1990-07-26"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-desert-storm": {
+      "name": "U.S. forces begin Operation Desert Storm",
+      "time": {
+        "type": "Point",
+        "at": "1991-01-17"
+      },
+      "polity_ids": [
+        "united-states",
+        "iraq-baathist-government",
+        "kuwait",
+        "saudi-arabia"
+      ],
+      "notes": []
+    },
+    "us-nafta": {
+      "name": "North American Free Trade Agreement enters into force",
+      "time": {
+        "type": "Point",
+        "at": "1994-01-01"
+      },
+      "polity_ids": [
+        "united-states",
+        "canada",
+        "united-mexican-states"
+      ],
+      "notes": []
+    },
+    "us-clinton-impeachment": {
+      "name": "House of Representatives impeaches Bill Clinton",
+      "time": {
+        "type": "Point",
+        "at": "1998-12-19"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-clinton-acquittal": {
+      "name": "Senate acquits Bill Clinton on both articles of impeachment",
+      "time": {
+        "type": "Point",
+        "at": "1999-02-12"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-bush-gore": {
+      "name": "Supreme Court issues Bush v. Gore decision",
+      "time": {
+        "type": "Point",
+        "at": "2000-12-12"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-september11": {
+      "name": "September 11 attacks",
+      "time": {
+        "type": "Point",
+        "at": "2001-09-11"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": []
+    },
+    "us-afghanistan-strikes": {
+      "name": "U.S. and British forces begin strikes in Afghanistan",
+      "time": {
+        "type": "Point",
+        "at": "2001-10-07"
+      },
+      "polity_ids": [
+        "united-states",
+        "united-kingdom",
+        "islamic-emirate-of-afghanistan-1996"
+      ],
+      "notes": []
+    },
+    "us-patriot-act": {
+      "name": "USA PATRIOT Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "2001-10-26"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-iraq-invasion": {
+      "name": "U.S.-led invasion of Iraq begins",
+      "time": {
+        "type": "Point",
+        "at": "2003-03-20"
+      },
+      "polity_ids": [
+        "united-states",
+        "iraq-baathist-government",
+        "united-kingdom",
+        "australia",
+        "polish-third-republic",
+        "kingdom-of-denmark"
+      ],
+      "notes": []
+    },
+    "us-emergency-stabilization": {
+      "name": "Emergency Economic Stabilization Act establishes TARP",
+      "time": {
+        "type": "Point",
+        "at": "2008-10-03"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-obama-inauguration": {
+      "name": "Barack Obama inaugurated as President",
+      "time": {
+        "type": "Point",
+        "at": "2009-01-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-affordable-care": {
+      "name": "Patient Protection and Affordable Care Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "2010-03-23"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-dodd-frank": {
+      "name": "Dodd-Frank Wall Street Reform and Consumer Protection Act signed",
+      "time": {
+        "type": "Point",
+        "at": "2010-07-21"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-obergefell": {
+      "name": "Obergefell v. Hodges recognizes a constitutional right to same-sex marriage",
+      "time": {
+        "type": "Point",
+        "at": "2015-06-26"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-trump-inauguration": {
+      "name": "Donald Trump inaugurated as President",
+      "time": {
+        "type": "Point",
+        "at": "2017-01-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-trump-impeachment1": {
+      "name": "House of Representatives impeaches Donald Trump for the first time",
+      "time": {
+        "type": "Point",
+        "at": "2019-12-18"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-trump-acquittal1": {
+      "name": "Senate acquits Donald Trump in his first impeachment trial",
+      "time": {
+        "type": "Point",
+        "at": "2020-02-05"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-cares": {
+      "name": "CARES Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "2020-03-27"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-usmca": {
+      "name": "United States-Mexico-Canada Agreement enters into force",
+      "time": {
+        "type": "Point",
+        "at": "2020-07-01"
+      },
+      "polity_ids": [
+        "united-states",
+        "canada",
+        "united-mexican-states"
+      ],
+      "notes": []
+    },
+    "us-capitol-attack": {
+      "name": "Attack on the U.S. Capitol interrupts electoral vote certification",
+      "time": {
+        "type": "Point",
+        "at": "2021-01-06"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-trump-impeachment2": {
+      "name": "House of Representatives impeaches Donald Trump for the second time",
+      "time": {
+        "type": "Point",
+        "at": "2021-01-13"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-biden-inauguration": {
+      "name": "Joe Biden inaugurated as President",
+      "time": {
+        "type": "Point",
+        "at": "2021-01-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-trump-acquittal2": {
+      "name": "Senate acquits Donald Trump in his second impeachment trial",
+      "time": {
+        "type": "Point",
+        "at": "2021-02-13"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-afghanistan-withdrawal": {
+      "name": "Last U.S. military flight departs Kabul, completing the withdrawal",
+      "time": {
+        "type": "Point",
+        "at": "2021-08-30"
+      },
+      "polity_ids": [
+        "united-states",
+        "islamic-emirate-of-afghanistan-2021"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          69.18,
+          34.53
+        ]
+      }
+    },
+    "us-dobbs": {
+      "name": "Dobbs v. Jackson overturns Roe v. Wade and Planned Parenthood v. Casey",
+      "time": {
+        "type": "Point",
+        "at": "2022-06-24"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-chips": {
+      "name": "CHIPS and Science Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "2022-08-09"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-inflation-reduction": {
+      "name": "Inflation Reduction Act signed into law",
+      "time": {
+        "type": "Point",
+        "at": "2022-08-16"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "us-trump-second-inauguration": {
+      "name": "Donald Trump inaugurated for a second, nonconsecutive term",
+      "time": {
+        "type": "Point",
+        "at": "2025-01-20"
+      },
+      "polity_ids": [
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    }
+  }
+}

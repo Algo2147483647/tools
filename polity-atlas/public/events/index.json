@@ -5,13 +5,15 @@
     "iran.events.json",
     "roc.events.json",
     "germany.events.json",
-    "union-of-soviet-socialist-republics.events.json"
+    "union-of-soviet-socialist-republics.events.json",
+    "united-states.events.json"
   ],
   "edgeFiles": [
     "ccp.edges.json",
     "iran.edges.json",
     "roc.edges.json",
     "germany.edges.json",
-    "union-of-soviet-socialist-republics.edges.json"
+    "union-of-soviet-socialist-republics.edges.json",
+    "united-states.edges.json"
   ]
 }

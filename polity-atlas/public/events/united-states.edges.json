@@ -1,0 +1,2225 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "us:sequence:us-declaration:us-articles-adopted": {
+      "source": "us-declaration",
+      "target": "us-articles-adopted",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-articles-adopted:us-articles-effective": {
+      "source": "us-articles-adopted",
+      "target": "us-articles-effective",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-articles-effective:us-constitution-signed": {
+      "source": "us-articles-effective",
+      "target": "us-constitution-signed",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-constitution-signed:us-constitution-ratified": {
+      "source": "us-constitution-signed",
+      "target": "us-constitution-ratified",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-constitution-ratified:us-first-congress": {
+      "source": "us-constitution-ratified",
+      "target": "us-first-congress",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-first-congress:us-judiciary-act": {
+      "source": "us-first-congress",
+      "target": "us-judiciary-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-judiciary-act:us-bill-of-rights": {
+      "source": "us-judiciary-act",
+      "target": "us-bill-of-rights",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-bill-of-rights:us-marbury": {
+      "source": "us-bill-of-rights",
+      "target": "us-marbury",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-marbury:us-amendment13": {
+      "source": "us-marbury",
+      "target": "us-amendment13",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment13:us-amendment14": {
+      "source": "us-amendment13",
+      "target": "us-amendment14",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment14:us-amendment15": {
+      "source": "us-amendment14",
+      "target": "us-amendment15",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment15:us-pendleton": {
+      "source": "us-amendment15",
+      "target": "us-pendleton",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-pendleton:us-amendment16": {
+      "source": "us-pendleton",
+      "target": "us-amendment16",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment16:us-amendment17": {
+      "source": "us-amendment16",
+      "target": "us-amendment17",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment17:us-prohibition": {
+      "source": "us-amendment17",
+      "target": "us-prohibition",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-prohibition:us-amendment19": {
+      "source": "us-prohibition",
+      "target": "us-amendment19",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment19:us-prohibition-repeal": {
+      "source": "us-amendment19",
+      "target": "us-prohibition-repeal",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-prohibition-repeal:us-national-security-act": {
+      "source": "us-prohibition-repeal",
+      "target": "us-national-security-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-national-security-act:us-amendment22": {
+      "source": "us-national-security-act",
+      "target": "us-amendment22",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment22:us-amendment26": {
+      "source": "us-amendment22",
+      "target": "us-amendment26",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-amendment26:us-war-powers": {
+      "source": "us-amendment26",
+      "target": "us-war-powers",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-war-powers:us-bush-gore": {
+      "source": "us-war-powers",
+      "target": "us-bush-gore",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-bush-gore:us-patriot-act": {
+      "source": "us-bush-gore",
+      "target": "us-patriot-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-patriot-act:us-capitol-attack": {
+      "source": "us-patriot-act",
+      "target": "us-capitol-attack",
+      "kind": "sequence",
+      "value": "Chronological sequence of constitution events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-french-alliance:us-paris1783": {
+      "source": "us-french-alliance",
+      "target": "us-paris1783",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-paris1783:us-ghent": {
+      "source": "us-paris1783",
+      "target": "us-ghent",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-ghent:us-monroe-doctrine": {
+      "source": "us-ghent",
+      "target": "us-monroe-doctrine",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-monroe-doctrine:us-paris1898": {
+      "source": "us-monroe-doctrine",
+      "target": "us-paris1898",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-paris1898:us-fourteen-points": {
+      "source": "us-paris1898",
+      "target": "us-fourteen-points",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-fourteen-points:us-truman-doctrine": {
+      "source": "us-fourteen-points",
+      "target": "us-truman-doctrine",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-truman-doctrine:us-marshall-plan": {
+      "source": "us-truman-doctrine",
+      "target": "us-marshall-plan",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-marshall-plan:us-nato": {
+      "source": "us-marshall-plan",
+      "target": "us-nato",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-nato:us-camp-david": {
+      "source": "us-nato",
+      "target": "us-camp-david",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-northwest-ordinance:us-louisiana-purchase": {
+      "source": "us-northwest-ordinance",
+      "target": "us-louisiana-purchase",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-louisiana-purchase:us-indian-removal": {
+      "source": "us-louisiana-purchase",
+      "target": "us-indian-removal",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-indian-removal:us-cherokee-removal": {
+      "source": "us-indian-removal",
+      "target": "us-cherokee-removal",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-cherokee-removal:us-texas-admission": {
+      "source": "us-cherokee-removal",
+      "target": "us-texas-admission",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-texas-admission:us-guadalupe-hidalgo": {
+      "source": "us-texas-admission",
+      "target": "us-guadalupe-hidalgo",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-guadalupe-hidalgo:us-homestead": {
+      "source": "us-guadalupe-hidalgo",
+      "target": "us-homestead",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-homestead:us-alaska-purchase": {
+      "source": "us-homestead",
+      "target": "us-alaska-purchase",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-alaska-purchase:us-hawaii-resolution": {
+      "source": "us-alaska-purchase",
+      "target": "us-hawaii-resolution",
+      "kind": "sequence",
+      "value": "Chronological sequence of territory events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-washington-inauguration:us-jefferson-election": {
+      "source": "us-washington-inauguration",
+      "target": "us-jefferson-election",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-jefferson-election:us-lincoln-elected": {
+      "source": "us-jefferson-election",
+      "target": "us-lincoln-elected",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-lincoln-elected:us-lincoln-assassination": {
+      "source": "us-lincoln-elected",
+      "target": "us-lincoln-assassination",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-lincoln-assassination:us-lincoln-death": {
+      "source": "us-lincoln-assassination",
+      "target": "us-lincoln-death",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-lincoln-death:us-johnson-impeachment": {
+      "source": "us-lincoln-death",
+      "target": "us-johnson-impeachment",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-johnson-impeachment:us-fdr-inauguration": {
+      "source": "us-johnson-impeachment",
+      "target": "us-fdr-inauguration",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-fdr-inauguration:us-kennedy-assassination": {
+      "source": "us-fdr-inauguration",
+      "target": "us-kennedy-assassination",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-kennedy-assassination:us-watergate-break-in": {
+      "source": "us-kennedy-assassination",
+      "target": "us-watergate-break-in",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-watergate-break-in:us-nixon-resigns": {
+      "source": "us-watergate-break-in",
+      "target": "us-nixon-resigns",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-nixon-resigns:us-reagan-inauguration": {
+      "source": "us-nixon-resigns",
+      "target": "us-reagan-inauguration",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-reagan-inauguration:us-clinton-impeachment": {
+      "source": "us-reagan-inauguration",
+      "target": "us-clinton-impeachment",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-clinton-impeachment:us-obama-inauguration": {
+      "source": "us-clinton-impeachment",
+      "target": "us-obama-inauguration",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-obama-inauguration:us-trump-inauguration": {
+      "source": "us-obama-inauguration",
+      "target": "us-trump-inauguration",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-trump-inauguration:us-trump-impeachment1": {
+      "source": "us-trump-inauguration",
+      "target": "us-trump-impeachment1",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-trump-impeachment1:us-trump-impeachment2": {
+      "source": "us-trump-impeachment1",
+      "target": "us-trump-impeachment2",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-trump-impeachment2:us-biden-inauguration": {
+      "source": "us-trump-impeachment2",
+      "target": "us-biden-inauguration",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-biden-inauguration:us-trump-second-inauguration": {
+      "source": "us-biden-inauguration",
+      "target": "us-trump-second-inauguration",
+      "kind": "sequence",
+      "value": "Chronological sequence of presidency events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-first-bank:us-transcontinental-railroad": {
+      "source": "us-first-bank",
+      "target": "us-transcontinental-railroad",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-transcontinental-railroad:us-sherman": {
+      "source": "us-transcontinental-railroad",
+      "target": "us-sherman",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-sherman:us-federal-reserve": {
+      "source": "us-sherman",
+      "target": "us-federal-reserve",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-federal-reserve:us-black-tuesday": {
+      "source": "us-federal-reserve",
+      "target": "us-black-tuesday",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-black-tuesday:us-banking-act": {
+      "source": "us-black-tuesday",
+      "target": "us-banking-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-banking-act:us-wagner-act": {
+      "source": "us-banking-act",
+      "target": "us-wagner-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-wagner-act:us-fair-labor": {
+      "source": "us-wagner-act",
+      "target": "us-fair-labor",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-fair-labor:us-interstate-highways": {
+      "source": "us-fair-labor",
+      "target": "us-interstate-highways",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-interstate-highways:us-gold-window": {
+      "source": "us-interstate-highways",
+      "target": "us-gold-window",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-gold-window:us-reagan-tax-act": {
+      "source": "us-gold-window",
+      "target": "us-reagan-tax-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-reagan-tax-act:us-nafta": {
+      "source": "us-reagan-tax-act",
+      "target": "us-nafta",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-nafta:us-emergency-stabilization": {
+      "source": "us-nafta",
+      "target": "us-emergency-stabilization",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-emergency-stabilization:us-dodd-frank": {
+      "source": "us-emergency-stabilization",
+      "target": "us-dodd-frank",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-dodd-frank:us-cares": {
+      "source": "us-dodd-frank",
+      "target": "us-cares",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-cares:us-usmca": {
+      "source": "us-cares",
+      "target": "us-usmca",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-usmca:us-inflation-reduction": {
+      "source": "us-usmca",
+      "target": "us-inflation-reduction",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-sedition-act:us-slave-import-ban": {
+      "source": "us-sedition-act",
+      "target": "us-slave-import-ban",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-slave-import-ban:us-missouri-compromise": {
+      "source": "us-slave-import-ban",
+      "target": "us-missouri-compromise",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-missouri-compromise:us-seneca-falls": {
+      "source": "us-missouri-compromise",
+      "target": "us-seneca-falls",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-seneca-falls:us-fugitive-slave-act": {
+      "source": "us-seneca-falls",
+      "target": "us-fugitive-slave-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-fugitive-slave-act:us-kansas-nebraska": {
+      "source": "us-fugitive-slave-act",
+      "target": "us-kansas-nebraska",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-kansas-nebraska:us-dred-scott": {
+      "source": "us-kansas-nebraska",
+      "target": "us-dred-scott",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-dred-scott:us-emancipation": {
+      "source": "us-dred-scott",
+      "target": "us-emancipation",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-emancipation:us-reconstruction-act": {
+      "source": "us-emancipation",
+      "target": "us-reconstruction-act",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-reconstruction-act:us-chinese-exclusion": {
+      "source": "us-reconstruction-act",
+      "target": "us-chinese-exclusion",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-chinese-exclusion:us-plessy": {
+      "source": "us-chinese-exclusion",
+      "target": "us-plessy",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-plessy:us-indian-citizenship": {
+      "source": "us-plessy",
+      "target": "us-indian-citizenship",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-indian-citizenship:us-order9066": {
+      "source": "us-indian-citizenship",
+      "target": "us-order9066",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-order9066:us-armed-forces-integration": {
+      "source": "us-order9066",
+      "target": "us-armed-forces-integration",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-armed-forces-integration:us-brown": {
+      "source": "us-armed-forces-integration",
+      "target": "us-brown",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-brown:us-montgomery-boycott": {
+      "source": "us-brown",
+      "target": "us-montgomery-boycott",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-montgomery-boycott:us-march-washington": {
+      "source": "us-montgomery-boycott",
+      "target": "us-march-washington",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-march-washington:us-civil-rights1964": {
+      "source": "us-march-washington",
+      "target": "us-civil-rights1964",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-civil-rights1964:us-voting-rights": {
+      "source": "us-civil-rights1964",
+      "target": "us-voting-rights",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-voting-rights:us-immigration1965": {
+      "source": "us-voting-rights",
+      "target": "us-immigration1965",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-immigration1965:us-mlk-assassination": {
+      "source": "us-immigration1965",
+      "target": "us-mlk-assassination",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-mlk-assassination:us-fair-housing": {
+      "source": "us-mlk-assassination",
+      "target": "us-fair-housing",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-fair-housing:us-title-ix": {
+      "source": "us-fair-housing",
+      "target": "us-title-ix",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-title-ix:us-roe": {
+      "source": "us-title-ix",
+      "target": "us-roe",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-roe:us-ada": {
+      "source": "us-roe",
+      "target": "us-ada",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-ada:us-obergefell": {
+      "source": "us-ada",
+      "target": "us-obergefell",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-obergefell:us-dobbs": {
+      "source": "us-obergefell",
+      "target": "us-dobbs",
+      "kind": "sequence",
+      "value": "Chronological sequence of rights events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-war1812:us-mexico-war": {
+      "source": "us-war1812",
+      "target": "us-mexico-war",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-mexico-war:us-fort-sumter": {
+      "source": "us-mexico-war",
+      "target": "us-fort-sumter",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-fort-sumter:us-appomattox": {
+      "source": "us-fort-sumter",
+      "target": "us-appomattox",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-appomattox:us-spain-war": {
+      "source": "us-appomattox",
+      "target": "us-spain-war",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-spain-war:us-ww1-entry": {
+      "source": "us-spain-war",
+      "target": "us-ww1-entry",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-ww1-entry:us-pearl-harbor": {
+      "source": "us-ww1-entry",
+      "target": "us-pearl-harbor",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-pearl-harbor:us-japan-war": {
+      "source": "us-pearl-harbor",
+      "target": "us-japan-war",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-japan-war:us-hiroshima": {
+      "source": "us-japan-war",
+      "target": "us-hiroshima",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-hiroshima:us-nagasaki": {
+      "source": "us-hiroshima",
+      "target": "us-nagasaki",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-nagasaki:us-korea-intervention": {
+      "source": "us-nagasaki",
+      "target": "us-korea-intervention",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-korea-intervention:us-tonkin-resolution": {
+      "source": "us-korea-intervention",
+      "target": "us-tonkin-resolution",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-tonkin-resolution:us-desert-storm": {
+      "source": "us-tonkin-resolution",
+      "target": "us-desert-storm",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-desert-storm:us-september11": {
+      "source": "us-desert-storm",
+      "target": "us-september11",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-september11:us-afghanistan-strikes": {
+      "source": "us-september11",
+      "target": "us-afghanistan-strikes",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-afghanistan-strikes:us-iraq-invasion": {
+      "source": "us-afghanistan-strikes",
+      "target": "us-iraq-invasion",
+      "kind": "sequence",
+      "value": "Chronological sequence of military events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-morrill:us-yellowstone": {
+      "source": "us-morrill",
+      "target": "us-yellowstone",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-yellowstone:us-pure-food": {
+      "source": "us-yellowstone",
+      "target": "us-pure-food",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-pure-food:us-social-security": {
+      "source": "us-pure-food",
+      "target": "us-social-security",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-social-security:us-gi-bill": {
+      "source": "us-social-security",
+      "target": "us-gi-bill",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-gi-bill:us-medicare-medicaid": {
+      "source": "us-gi-bill",
+      "target": "us-medicare-medicaid",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-medicare-medicaid:us-epa": {
+      "source": "us-medicare-medicaid",
+      "target": "us-epa",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-epa:us-affordable-care": {
+      "source": "us-epa",
+      "target": "us-affordable-care",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-nasa-act:us-apollo11": {
+      "source": "us-nasa-act",
+      "target": "us-apollo11",
+      "kind": "sequence",
+      "value": "Chronological sequence of science events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:sequence:us-apollo11:us-chips": {
+      "source": "us-apollo11",
+      "target": "us-chips",
+      "kind": "sequence",
+      "value": "Chronological sequence of science events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-declaration:us-paris1783": {
+      "source": "us-declaration",
+      "target": "us-paris1783",
+      "kind": "reference",
+      "value": "Declaration of independence and subsequent British recognition",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-articles-adopted:us-articles-effective": {
+      "source": "us-articles-adopted",
+      "target": "us-articles-effective",
+      "kind": "reference",
+      "value": "Adoption and completion of ratification",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-articles-effective:us-constitution-signed": {
+      "source": "us-articles-effective",
+      "target": "us-constitution-signed",
+      "kind": "reference",
+      "value": "Confederation and replacement constitutional framework",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-constitution-signed:us-constitution-ratified": {
+      "source": "us-constitution-signed",
+      "target": "us-constitution-ratified",
+      "kind": "reference",
+      "value": "Signing and the ninth state ratification",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-constitution-ratified:us-first-congress": {
+      "source": "us-constitution-ratified",
+      "target": "us-first-congress",
+      "kind": "reference",
+      "value": "Ratification followed by the new federal government",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-judiciary-act:us-marbury": {
+      "source": "us-judiciary-act",
+      "target": "us-marbury",
+      "kind": "reference",
+      "value": "Federal judiciary legislation and constitutional review",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-missouri-compromise:us-kansas-nebraska": {
+      "source": "us-missouri-compromise",
+      "target": "us-kansas-nebraska",
+      "kind": "reference",
+      "value": "The Kansas-Nebraska Act repeals the territorial restriction",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-indian-removal:us-cherokee-removal": {
+      "source": "us-indian-removal",
+      "target": "us-cherokee-removal",
+      "kind": "reference",
+      "value": "Removal legislation and subsequent forced Cherokee relocation",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-mexico-war:us-guadalupe-hidalgo": {
+      "source": "us-mexico-war",
+      "target": "us-guadalupe-hidalgo",
+      "kind": "reference",
+      "value": "War declaration and negotiated peace",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-lincoln-elected:us-fort-sumter": {
+      "source": "us-lincoln-elected",
+      "target": "us-fort-sumter",
+      "kind": "reference",
+      "value": "Election followed by secession and armed conflict",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-fort-sumter:us-emancipation": {
+      "source": "us-fort-sumter",
+      "target": "us-emancipation",
+      "kind": "reference",
+      "value": "Civil War and wartime emancipation policy",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-emancipation:us-amendment13": {
+      "source": "us-emancipation",
+      "target": "us-amendment13",
+      "kind": "reference",
+      "value": "Wartime emancipation and constitutional abolition",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-amendment13:us-amendment14": {
+      "source": "us-amendment13",
+      "target": "us-amendment14",
+      "kind": "reference",
+      "value": "Reconstruction amendments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-amendment14:us-amendment15": {
+      "source": "us-amendment14",
+      "target": "us-amendment15",
+      "kind": "reference",
+      "value": "Reconstruction amendments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-reconstruction-act:us-johnson-impeachment": {
+      "source": "us-reconstruction-act",
+      "target": "us-johnson-impeachment",
+      "kind": "reference",
+      "value": "Conflict between Congress and the President over Reconstruction",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-plessy:us-brown": {
+      "source": "us-plessy",
+      "target": "us-brown",
+      "kind": "reference",
+      "value": "School segregation and the reversal of separate-but-equal in public education",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-brown:us-civil-rights1964": {
+      "source": "us-brown",
+      "target": "us-civil-rights1964",
+      "kind": "reference",
+      "value": "Judicial and legislative changes in civil rights",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-amendment15:us-voting-rights": {
+      "source": "us-amendment15",
+      "target": "us-voting-rights",
+      "kind": "reference",
+      "value": "Constitutional voting protections and federal enforcement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-seneca-falls:us-amendment19": {
+      "source": "us-seneca-falls",
+      "target": "us-amendment19",
+      "kind": "reference",
+      "value": "Women's rights organizing and constitutional voting protection",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-black-tuesday:us-fdr-inauguration": {
+      "source": "us-black-tuesday",
+      "target": "us-fdr-inauguration",
+      "kind": "reference",
+      "value": "The economic crisis and presidential transition",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-fdr-inauguration:us-banking-act": {
+      "source": "us-fdr-inauguration",
+      "target": "us-banking-act",
+      "kind": "reference",
+      "value": "Banking legislation during the New Deal",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-fdr-inauguration:us-social-security": {
+      "source": "us-fdr-inauguration",
+      "target": "us-social-security",
+      "kind": "reference",
+      "value": "Social insurance legislation during the New Deal",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-pearl-harbor:us-japan-war": {
+      "source": "us-pearl-harbor",
+      "target": "us-japan-war",
+      "kind": "reference",
+      "value": "Attack followed by a declaration of war",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-pearl-harbor:us-order9066": {
+      "source": "us-pearl-harbor",
+      "target": "us-order9066",
+      "kind": "reference",
+      "value": "Wartime military exclusion policy following the attack",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-nasa-act:us-apollo11": {
+      "source": "us-nasa-act",
+      "target": "us-apollo11",
+      "kind": "reference",
+      "value": "Civilian space agency legislation and the lunar landing",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-watergate-break-in:us-nixon-resigns": {
+      "source": "us-watergate-break-in",
+      "target": "us-nixon-resigns",
+      "kind": "reference",
+      "value": "Watergate investigation and presidential resignation",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-social-security:us-medicare-medicaid": {
+      "source": "us-social-security",
+      "target": "us-medicare-medicaid",
+      "kind": "reference",
+      "value": "Expansion of federal social insurance and medical assistance",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-nafta:us-usmca": {
+      "source": "us-nafta",
+      "target": "us-usmca",
+      "kind": "reference",
+      "value": "USMCA replaces NAFTA",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-september11:us-afghanistan-strikes": {
+      "source": "us-september11",
+      "target": "us-afghanistan-strikes",
+      "kind": "reference",
+      "value": "Attacks and subsequent U.S.-British military operations",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-september11:us-patriot-act": {
+      "source": "us-september11",
+      "target": "us-patriot-act",
+      "kind": "reference",
+      "value": "Post-attack national security legislation",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-emergency-stabilization:us-dodd-frank": {
+      "source": "us-emergency-stabilization",
+      "target": "us-dodd-frank",
+      "kind": "reference",
+      "value": "Financial crisis response and subsequent regulatory reform",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-roe:us-dobbs": {
+      "source": "us-roe",
+      "target": "us-dobbs",
+      "kind": "reference",
+      "value": "Dobbs overturns Roe",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-capitol-attack:us-trump-impeachment2": {
+      "source": "us-capitol-attack",
+      "target": "us-trump-impeachment2",
+      "kind": "reference",
+      "value": "Capitol attack and the subsequent impeachment",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-ww1-entry:washington-conference": {
+      "source": "us-ww1-entry",
+      "target": "washington-conference",
+      "kind": "reference",
+      "value": "World War I and postwar Pacific diplomacy",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-japan-war:de-us-war": {
+      "source": "us-japan-war",
+      "target": "de-us-war",
+      "kind": "reference",
+      "value": "Declarations of war in December 1941",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-japan-war:cairo-conference": {
+      "source": "us-japan-war",
+      "target": "cairo-conference",
+      "kind": "reference",
+      "value": "Pacific war and Allied planning",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:cairo-conference:su-tehran": {
+      "source": "cairo-conference",
+      "target": "su-tehran",
+      "kind": "reference",
+      "value": "Allied conferences in November 1943",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:su-tehran:de-normandy": {
+      "source": "su-tehran",
+      "target": "de-normandy",
+      "kind": "reference",
+      "value": "Allied planning and the opening of the Normandy front",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:de-berlin-surrender:su-potsdam": {
+      "source": "de-berlin-surrender",
+      "target": "su-potsdam",
+      "kind": "reference",
+      "value": "German surrender and postwar arrangements",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:su-potsdam:us-hiroshima": {
+      "source": "su-potsdam",
+      "target": "us-hiroshima",
+      "kind": "reference",
+      "value": "Events at the end of the Pacific war",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-truman-doctrine:su-berlin-blockade": {
+      "source": "us-truman-doctrine",
+      "target": "su-berlin-blockade",
+      "kind": "reference",
+      "value": "Early Cold War diplomacy and the Berlin crisis",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-korea-intervention:korean-armistice": {
+      "source": "us-korea-intervention",
+      "target": "korean-armistice",
+      "kind": "reference",
+      "value": "U.S. intervention and the Korean armistice",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:su-cuban-crisis:su-partial-test-ban": {
+      "source": "su-cuban-crisis",
+      "target": "su-partial-test-ban",
+      "kind": "reference",
+      "value": "Nuclear confrontation and subsequent arms-control agreement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-nasa-act:su-apollo-soyuz": {
+      "source": "us-nasa-act",
+      "target": "su-apollo-soyuz",
+      "kind": "reference",
+      "value": "U.S. space program and joint Soviet-American mission",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:nixon-visit:su-salt1": {
+      "source": "nixon-visit",
+      "target": "su-salt1",
+      "kind": "reference",
+      "value": "U.S. diplomacy with China and the Soviet Union in 1972",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-camp-david:iran-hostage-crisis": {
+      "source": "us-camp-david",
+      "target": "iran-hostage-crisis",
+      "kind": "reference",
+      "value": "U.S. Middle East diplomacy and the Iran hostage crisis",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-reagan-inauguration:iran-hostages-released": {
+      "source": "us-reagan-inauguration",
+      "target": "iran-hostages-released",
+      "kind": "reference",
+      "value": "Presidential transition and release on the same date",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:su-inf-treaty:su-start1": {
+      "source": "su-inf-treaty",
+      "target": "su-start1",
+      "kind": "reference",
+      "value": "Nuclear arms-control treaties",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-obama-inauguration:iran-jcpoa": {
+      "source": "us-obama-inauguration",
+      "target": "iran-jcpoa",
+      "kind": "reference",
+      "value": "Presidential administration and Iran nuclear diplomacy",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-trump-inauguration:trade-war2018": {
+      "source": "us-trump-inauguration",
+      "target": "trade-war2018",
+      "kind": "reference",
+      "value": "Presidential administration and U.S.-China tariffs",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-trump-inauguration:iran-us-jcpoa-exit": {
+      "source": "us-trump-inauguration",
+      "target": "iran-us-jcpoa-exit",
+      "kind": "reference",
+      "value": "Presidential administration and withdrawal from the Iran nuclear agreement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-trump-second-inauguration:geneva-trade2025": {
+      "source": "us-trump-second-inauguration",
+      "target": "geneva-trade2025",
+      "kind": "reference",
+      "value": "Presidential administration and U.S.-China tariff negotiations",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-johnson-impeachment:us-johnson-acquittal": {
+      "source": "us-johnson-impeachment",
+      "target": "us-johnson-acquittal",
+      "kind": "reference",
+      "value": "House impeachment followed by the Senate trial outcome",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-clinton-impeachment:us-clinton-acquittal": {
+      "source": "us-clinton-impeachment",
+      "target": "us-clinton-acquittal",
+      "kind": "reference",
+      "value": "House impeachment followed by the Senate trial outcome",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-trump-impeachment1:us-trump-acquittal1": {
+      "source": "us-trump-impeachment1",
+      "target": "us-trump-acquittal1",
+      "kind": "reference",
+      "value": "House impeachment followed by the Senate trial outcome",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-trump-impeachment2:us-trump-acquittal2": {
+      "source": "us-trump-impeachment2",
+      "target": "us-trump-acquittal2",
+      "kind": "reference",
+      "value": "House impeachment followed by the Senate trial outcome",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-french-alliance:us-yorktown": {
+      "source": "us-french-alliance",
+      "target": "us-yorktown",
+      "kind": "reference",
+      "value": "French-American alliance and the joint campaign at Yorktown",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-yorktown:us-paris1783": {
+      "source": "us-yorktown",
+      "target": "us-paris1783",
+      "kind": "reference",
+      "value": "Military surrender and subsequent peace treaty",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-tonkin-resolution:us-paris-vietnam": {
+      "source": "us-tonkin-resolution",
+      "target": "us-paris-vietnam",
+      "kind": "reference",
+      "value": "Congressional war authorization and subsequent peace negotiations",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-paris-vietnam:us-vietnam-withdrawal": {
+      "source": "us-paris-vietnam",
+      "target": "us-vietnam-withdrawal",
+      "kind": "reference",
+      "value": "Peace agreement and withdrawal of U.S. combat forces",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us:reference:us-afghanistan-strikes:us-afghanistan-withdrawal": {
+      "source": "us-afghanistan-strikes",
+      "target": "us-afghanistan-withdrawal",
+      "kind": "reference",
+      "value": "Start of U.S. military operations and completion of withdrawal",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "kingdom-of-great-britain",
+      "name": "Kingdom of Great Britain",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1707,
+          "month": 5,
+          "day": 1
+        },
+        "end": {
+          "year": 1801,
+          "month": 1,
+          "day": 1
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-france",
+      "name": "Kingdom of France (Ancien Regime)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 987
+        },
+        "end": {
+          "year": 1792,
+          "month": 9,
+          "day": 21
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "french-first-republic",
+      "name": "French First Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1792,
+          "month": 9,
+          "day": 22
+        },
+        "end": {
+          "year": 1804,
+          "month": 5,
+          "day": 18
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "cherokee-nation",
+      "name": "Cherokee Nation (Constitutional government)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1827,
+          "month": 7,
+          "day": 26
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "republic-of-texas",
+      "name": "Republic of Texas",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1836,
+          "month": 3,
+          "day": 2
+        },
+        "end": {
+          "year": 1846,
+          "month": 2,
+          "day": 19
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "centralist-republic-of-mexico",
+      "name": "Centralist Republic of Mexico",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1835,
+          "month": 10,
+          "day": 23
+        },
+        "end": {
+          "year": 1846,
+          "month": 8,
+          "day": 22
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "mexican-second-federal-republic",
+      "name": "Second Federal Republic of Mexico",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1846,
+          "month": 8,
+          "day": 22
+        },
+        "end": {
+          "year": 1863
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "russian-empire",
+      "name": "Russian Empire",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1721,
+          "month": 11,
+          "day": 2
+        },
+        "end": {
+          "year": 1917,
+          "month": 3,
+          "day": 15
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "spain-restoration",
+      "name": "Spain (Bourbon Restoration)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1874,
+          "month": 12,
+          "day": 29
+        },
+        "end": {
+          "year": 1931,
+          "month": 4,
+          "day": 14
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "republic-of-hawaii",
+      "name": "Republic of Hawaii",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1894,
+          "month": 7,
+          "day": 4
+        },
+        "end": {
+          "year": 1898,
+          "month": 8,
+          "day": 12
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "republic-of-turkey",
+      "name": "Republic of Turkey",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1923,
+          "month": 10,
+          "day": 29
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "iceland",
+      "name": "Republic of Iceland",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1944,
+          "month": 6,
+          "day": 17
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "italian-republic",
+      "name": "Italian Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1946,
+          "month": 6,
+          "day": 2
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "portugal-estado-novo",
+      "name": "Portugal (Estado Novo)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1933,
+          "month": 4,
+          "day": 11
+        },
+        "end": {
+          "year": 1974,
+          "month": 4,
+          "day": 25
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "republic-of-korea",
+      "name": "Republic of Korea",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1948,
+          "month": 8,
+          "day": 15
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "democratic-peoples-republic-of-korea",
+      "name": "Democratic People's Republic of Korea",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1948,
+          "month": 9,
+          "day": 9
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "democratic-republic-of-vietnam",
+      "name": "Democratic Republic of Vietnam",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1945,
+          "month": 9,
+          "day": 2
+        },
+        "end": {
+          "year": 1976,
+          "month": 7,
+          "day": 2
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "arab-republic-of-egypt",
+      "name": "Arab Republic of Egypt",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1971,
+          "month": 9,
+          "day": 2
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kuwait",
+      "name": "State of Kuwait",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1961,
+          "month": 6,
+          "day": 19
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "united-mexican-states",
+      "name": "United Mexican States (Restored Republic)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1867,
+          "month": 7,
+          "day": 15
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "islamic-emirate-of-afghanistan-1996",
+      "name": "Islamic Emirate of Afghanistan (1996–2001)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1996,
+          "month": 9,
+          "day": 27
+        },
+        "end": {
+          "year": 2001,
+          "month": 12,
+          "day": 17
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "australia",
+      "name": "Commonwealth of Australia",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1901,
+          "month": 1,
+          "day": 1
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "polish-third-republic",
+      "name": "Republic of Poland (Third Republic)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1989,
+          "month": 12,
+          "day": 31
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "republic-of-vietnam",
+      "name": "Republic of Vietnam",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1955,
+          "month": 10,
+          "day": 26
+        },
+        "end": {
+          "year": 1975,
+          "month": 4,
+          "day": 30
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "south-vietnam-provisional-revolutionary-government",
+      "name": "Provisional Revolutionary Government of the Republic of South Vietnam",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1969,
+          "month": 6,
+          "day": 8
+        },
+        "end": {
+          "year": 1976,
+          "month": 7,
+          "day": 2
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "islamic-emirate-of-afghanistan-2021",
+      "name": "Islamic Emirate of Afghanistan (2021–present)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 2021,
+          "month": 8,
+          "day": 15
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    }
+  ]
+}
