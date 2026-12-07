@@ -4,7 +4,7 @@ import { expect, it } from 'vitest';
 import { geoContains } from 'd3-geo';
 import { activeAt } from '../src/domain';
 import { sphericalGeometry } from '../src/geo';
-const p = resolvedDataset(JSON.parse(readFileSync('public/data/chinese-communist-polity.json', 'utf8'))).polities[0];
+const p = resolvedDataset(JSON.parse(readFileSync('public/data/communist-party-of-china.json', 'utf8'))).polities[0];
 
 it('loads the detailed mainland from the Macao handover with no interval overlap', () => {
   const old = p.territories.find(t => t.id === 'extent-1992-1999')!;

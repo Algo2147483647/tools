@@ -2,7 +2,7 @@
 
 ## 独立历史事件时间轴（新协议）
 
-政权详情的“历史事件”按钮在新标签页打开 `events.html?polity=<ID>`。该页面使用独立入口 `src/event-page/main.tsx`、独立样式和布局 Worker，不导入主页面、地球、疆域组件或共享应用状态。旧的地图点事件协议仍用于主页面 Events 图层；两套数据加载互不依赖。
+政权详情的“历史事件”按钮在新标签页打开 `events.html?polity=<ID>`。该页面使用独立入口 `src/event-page/main.tsx`、独立样式和布局 Worker，不导入主页面、地球、疆域组件或共享应用状态。主图与独立时间轴共用事件数据协议，但分别加载、筛选和绘制，不共享页面状态。
 
 新页面读取 `public/events/index.json` 的 `eventFiles`、`edgeFiles`，分别合并 `{schemaVersion:1,events:{ID:事件}}` 与 `{schemaVersion:1,edges:{ID:关系}}`。`ccp.migration.json` 不是输入数据，不登记到清单中。事件按 `polity_ids` 精确匹配，关系只保留两个端点都被召回的边；孤立事件保留，不按政权存续日期裁剪。政权名称、颜色从 `data/index.json` 登记的政权文件读取，不下载几何资产。
 
@@ -16,64 +16,12 @@
 
 Settings 包含 Layout、Points、Periods、Text、Connections 与 Time range，设置和固定位置保存在按政权 ID 区分的 `polity-timeline:<ID>` 本地存储中，不修改事件 JSON。颜色、线宽等只重绘；字体、方向、间距等触发 Worker 重新布局。`gestures.ts` 维护锚定缩放与多指手势，`Ruler.tsx` 根据当前视口动态选择日历刻度。
 
-事件与政权是独立的数据对象。事件文件由 `public/data/index.json` 的 `eventFiles` 加载；政权文件继续由 `files` 加载。文件名可任意命名，只需符合清单的安全文件名规则。生产目录也可以直接更新 `dist/data/`，不需要重新编译应用。
+## 主图事件
 
-```json
-{
-  "schemaVersion": 1,
-  "eventGroups": [
-    { "id": "example-group", "name": "Example event group" }
-  ],
-  "events": [
-    {
-      "id": "example-signing",
-      "name": "Example treaty signed",
-      "time": { "year": 1050, "month": 5, "day": 1 },
-      "geometry": { "type": "Point", "coordinates": [11, 11] },
-      "polityIds": ["example-polity"],
-      "groupIds": ["example-group"]
-    }
-  ]
-}
-```
+主图从 `public/events/index.json` 的 `eventFiles` 加载最新事件，仅召回具有有效 `space` 的事件。没有空间信息的事件仍可在独立时间轴查看。主图不加载 edges，不依赖时间轴页面组件。
 
-这个格式示例中的 `example-polity` 对应 README 的虚构政权示例，不能单独导入而省略政权定义。
+`space` 使用 Point，经纬度顺序为 `[longitude, latitude]`。Point 与 Period 时间均参与窗口筛选；时期按区间相交召回，开放终点持续至今，日期显示保留原始精度。事件不按关联政权存续期裁剪。
 
-## 数据约束
+主图提供 Current year、All recorded events、Custom range，以及政权和文字筛选。点击事件只选择并定位，不修改疆域时间。事件与疆域图层独立开关。
 
-- 事件组严格只包含 `id`、`name`，不含时间、空间、父组或其他推断出来的边界。多个组可以出现在同一文件中。
-- 点事件必须包含 `id`、`name`、`time`、`geometry`、`polityIds`、`groupIds`。事件 ID 在整个事件集合中唯一；事件组 ID 在整个组集合中唯一。不同实体类型的 ID 使用不同命名空间。
-- `polityIds` 至少一个，表示涉及关系，不表示领土归属或参与角色；`groupIds` 可以为空，也可有多个。事件平铺保存，不重复嵌套进不同组。
-- 几何仅允许 WGS84 `Point`，数组顺序为经度、纬度。多日行动通过“开始”“签署”等具体节点表达，不把整个战役当作瞬时事实。
-- 时间沿用 `{year, month?, day?}`。日级日期采用事件发生地的日历日期；当前不表达时分秒或 UTC 时区。只有年份／月份的数据保持原精度，不补成伪精确的事件日期。
-- 事件不能引用缺失政权或缺失组，也不能完全落在关联政权的存在区间之外。日期精度低时使用可能日期范围重叠判定。
-- 可以跨文件引用组、政权。加载与导入先汇总整批对象，再验证引用，所以文件顺序不影响结果。
-- 政权和事件文件通过数据清单加载，并检查重复 ID 和悬空引用。仅提供事件组时 `events` 可为空，仅引用其他文件组时 `eventGroups` 可为空。
-- 事件组不通过子事件反推出“战争起止”。首次加载的事件日期、时间轴显示范围只是浏览界面行为，不写回组数据。
-
-## 时间窗与疆域日期
-
-Events 标签页提供三个时间窗：
-
-1. **Current year**：包含当前疆域日期所属年份内的事件。
-2. **All recorded events**：取消事件时间筛选，仍应用组、政权、文本筛选。
-3. **Custom range**：输入 `YYYY`、`YYYY-MM` 或 `YYYY-MM-DD`，点击 Apply range。统一采用 `[From, To)`，开始包含、结束不包含。例如 From `1945-05-07` / To `1945-05-08` 只召回 5 月 7 日；From `1945` / To `1946` 召回整个 1945 年。年、月边界按其第一天计算；结束必须晚于开始。
-
-公元前年份用天文学编号：0 为公元前 1 年，-1 为公元前 2 年。界面详情仍显示 BCE。
-
-年级／月级事件在其可能日期范围与时间窗相交时显示，并在详情中标明 Precision；这不表示确知事件发生在窗口中的某一天。
-
-点击列表或地球点只选择事件并定位相机，**不修改时间轴**。时间轴独立固定为 1800 年至今天，默认今天，不读取事件或政权的时间范围。事件根据选定时间及事件筛选条件召回；事件详情保留原始日期精度，没有反向跳转时间的入口。更改筛选后不可见的事件会取消选择。
-
-事件点图层与政权疆域的眼睛开关互相独立。球背面的事件点会遮挡，点击不会穿透地球；同地点或相近点可通过事件列表分别选择。政权详情可从事件的 Involved polities 跳转。
-
-刷新后默认进入 Polities 页，选择第一个有疆域记录的政权，并将时间设为它最早的疆域记录开始日期；没有疆域记录时回退到政权存在开始日期。不自动选中事件。没有疆域的引用政权不会把时间轴扩大到数百年前，时间轴优先采用已有疆域和事件覆盖范围。
-
-## 模块
-
-- `src/events.ts`：格式、跨文件引用、精度区间、筛选、合并。
-- `src/EventMarkers.tsx`：球面点、相机遮挡、缩放时稳定的视觉尺寸。
-- `src/EventPanels.tsx`：事件列表、时间窗、详情和关联政权。
-- `src/App.tsx`：从清单加载；没有二战事件专用判断。
-
-新增其他战争、签约或政变，只需增加独立数据文件并登记清单，不修改上述模块。首次二战实例的史料与编排说明见 [world-war-ii.md](world-war-ii.md)。
+协议定义在 `src/eventProtocol.ts`，主图适配与筛选在 `src/events.ts`，独立时间轴组件保持在 `src/event-page/`。

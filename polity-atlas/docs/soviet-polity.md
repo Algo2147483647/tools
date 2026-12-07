@@ -7,7 +7,7 @@
 一个展示实例，保留既有 `union-of-soviet-socialist-republics` ID，因此原有二战事件关联不变。
 这个编排不意味着苏联在 1917 年已经成立。
 
-运行数据在 `public/data/soviet-polity.json`；逐条处理依据、来源年份、
+运行数据在 `public/data/union-of-soviet-socialist-republics.json`；逐条处理依据、来源年份、
 精度说明和来源文件 SHA-256 在 `scripts/soviet-provenance.json`。
 来源与解释不混入政权实体。地图仍使用项目统一的 TerritoryGeometry 格式，
 共享底图海岸线、局部内陆边界、半开时间区间和原有分层缓存。

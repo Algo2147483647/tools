@@ -1,3 +1,5 @@
+> Historical archive: the standalone WWII event dataset was removed. The globe now reads public/events/index.json.
+
 # Second World War — first event dataset
 
 This is a curated set of **13 representative point events**, not a complete chronology, an exhaustive participant roster, or a reconstruction of military fronts. All UI content is English. No event-specific names, dates, IDs or coordinates occur in application source code.

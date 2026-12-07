@@ -13,7 +13,7 @@ from shapely.validation import explain_validity
 
 class SovietGeometry(unittest.TestCase):
     def test_published_polygons_are_valid(self):
-        dataset = ROOT / 'public/data/soviet-polity.json'
+        dataset = ROOT / 'public/data/union-of-soviet-socialist-republics.json'
         records = json.loads(dataset.read_text(encoding='utf8'))['polities'][0]['territories']
         for ref in sorted({t['geometry'] for t in records}):
             with self.subTest(geometry=ref):

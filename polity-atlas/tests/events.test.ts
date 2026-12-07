@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { datasetSchema, manifestSchema, mergeDatasets, type Polity } from '../src/domain';
-import { dateExtent, eventDatasetSchema, eventWindowExtent, filterEvents, mergeEventDatasets, parseEventBoundary, type EventDataset, type EventFilters, type PointEvent } from '../src/events';
+import { mapEventCatalog, dateExtent, eventDatasetSchema, eventWindowExtent, filterEvents, mergeEventDatasets, parseEventBoundary, type EventDataset, type EventFilters, type PointEvent } from '../src/events';
 
 const polity: Polity = { id: 'p', name: 'Independent polity', color: '#123456', existence: { start: { year: -5 }, end: { year: 1950 }, status: 'ended' }, territories: [] };
 const event = (id = 'e'): PointEvent => ({ id, name: 'Independent event', time: { year: 1945, month: 5, day: 7 }, geometry: { type: 'Point', coordinates: [4.03, 49.26] }, polityIds: ['p'], groupIds: ['g', 'other'] });
@@ -69,11 +69,27 @@ describe('Manifest event files', () => {
   it('validates every file and reference without any instance-specific branch', () => {
     const manifest = manifestSchema.parse(JSON.parse(readFileSync('public/data/index.json', 'utf8')));
     const polities = mergeDatasets(manifest.files.map(f => datasetSchema.parse(JSON.parse(readFileSync(`public/data/${f}`, 'utf8')))));
-    const catalog = mergeEventDatasets(manifest.eventFiles.map(f => eventDatasetSchema.parse(JSON.parse(readFileSync(`public/data/${f}`, 'utf8')))), polities);
+    const eventsManifest = JSON.parse(readFileSync('public/events/index.json', 'utf8'));
+    const catalog = mapEventCatalog(eventsManifest.eventFiles.map((f: string) => JSON.parse(readFileSync(`public/events/${f}`, 'utf8'))));
+    expect(catalog.events.every(e => e.polityIds.every(id => polities.some(p => p.id === id)))).toBe(true);
     expect(catalog.events.length).toBeGreaterThan(0);
     expect(catalog.eventGroups.every(g => Object.keys(g).sort().join() === 'id,name')).toBe(true);
   });
   it('continues to load old manifests without event files', () => {
     expect(manifestSchema.parse({ files: ['old.json'], title: 'Old atlas' }).eventFiles).toEqual([]);
   });
+});
+
+it('maps only spatial events and preserves period overlap and original dates', () => {
+  const base = { name: 'Event', polity_ids: ['p'], notes: [] };
+  const space = { type: 'Point', coordinates: [116.4, 39.9] };
+  const catalog = mapEventCatalog([{ schemaVersion: 1, events: {
+    hidden: { ...base, time: { type: 'Point', at: '1940' } },
+    period: { ...base, space, time: { type: 'Period', start: '1937-07-07', end: '1945-09-02' } },
+    open: { ...base, space, time: { type: 'Period', start: '1950', end: null } },
+  } }]);
+  expect(catalog.events.map(e => e.id)).toEqual(['period', 'open']);
+  expect(filterEvents(catalog.events, filters, { year: 1940 }).map(e => e.id)).toEqual(['period']);
+  expect(filterEvents(catalog.events, filters, { year: 2026 }).map(e => e.id)).toEqual(['open']);
+  expect(catalog.events[0].timeLabel).toBe('1937-07-07 → 1945-09-02');
 });

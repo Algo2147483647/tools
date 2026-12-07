@@ -24,7 +24,14 @@
         "islamic-republic-of-iran",
         "imperial-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.3136,
+          35.6892
+        ]
+      }
     },
     "iran-khomeini-return": {
       "name": "霍梅尼返回伊朗",
@@ -36,7 +43,14 @@
         "islamic-republic-of-iran",
         "imperial-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.3136,
+          35.6892
+        ]
+      }
     },
     "iran-monarchy-collapse": {
       "name": "巴列维君主制垮台",
@@ -132,7 +146,14 @@
         "islamic-republic-of-iran",
         "united-states"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.3136,
+          35.6892
+        ]
+      }
     },
     "iran-bani-sadr-dismissal": {
       "name": "霍梅尼罢免总统巴尼萨德尔",
@@ -143,7 +164,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-party-bombing": {
       "name": "伊斯兰共和党总部爆炸案",
@@ -154,7 +182,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-presidency-bombing": {
       "name": "总统拉贾伊与总理巴霍纳尔遇袭身亡",
@@ -165,7 +200,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-khamenei-president": {
       "name": "阿里·哈梅内伊当选总统",
@@ -212,7 +254,14 @@
         "islamic-republic-of-iran",
         "united-kingdom"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-montazeri-dismissal": {
       "name": "霍梅尼致信解除蒙塔泽里继承人地位",
@@ -223,7 +272,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-khomeini-death": {
       "name": "霍梅尼逝世",
@@ -234,7 +290,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-khamenei-leader": {
       "name": "阿里·哈梅内伊获选最高领袖",
@@ -245,7 +308,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-rafsanjani-election": {
       "name": "拉夫桑贾尼当选总统",
@@ -290,7 +360,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-election2009": {
       "name": "艾哈迈迪内贾德争议性连任选举",
@@ -340,7 +417,14 @@
         "russian-federation",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          16.3766,
+          48.2059
+        ]
+      }
     },
     "iran-jcpoa-implementation": {
       "name": "伊朗核协议进入执行日",
@@ -368,7 +452,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          59.54,
+          36.33
+        ]
+      }
     },
     "iran-us-jcpoa-exit": {
       "name": "美国宣布退出伊朗核协议",
@@ -380,7 +471,14 @@
         "islamic-republic-of-iran",
         "united-states"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.0364,
+          38.8978
+        ]
+      }
     },
     "iran-fuel-protests": {
       "name": "燃油涨价引发伊朗全国抗议",
@@ -403,7 +501,14 @@
         "islamic-republic-of-iran",
         "united-states"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          44.2561,
+          33.2581
+        ]
+      }
     },
     "iran-raisi-election": {
       "name": "莱希赢得总统选举",
@@ -425,7 +530,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
     },
     "iran-woman-life-freedom": {
       "name": "女性、生命、自由抗议爆发",
@@ -449,7 +561,14 @@
         "saudi-arabia",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "iran-raisi-death": {
       "name": "总统莱希在直升机坠毁中身亡",
@@ -460,7 +579,14 @@
       "polity_ids": [
         "islamic-republic-of-iran"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          46.6547,
+          38.7189
+        ]
+      }
     },
     "iran-pezeshkian-election": {
       "name": "佩泽希齐扬当选总统的结果公布",

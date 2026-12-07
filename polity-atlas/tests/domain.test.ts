@@ -94,7 +94,7 @@ describe('Shipped datasets', () => {
   const datasets = manifest.files.map((f: string) => datasetSchema.parse(JSON.parse(readFileSync(`public/data/${f}`, 'utf8'))));
   it('validates every manifest file and cross-file ID', () => { expect(mergeDatasets(datasets).length).toBeGreaterThan(0); });
   it('keeps the latest CPC geometry open while preserving earlier gaps', () => {
-    const sample = datasetSchema.parse(JSON.parse(readFileSync('public/data/chinese-communist-polity.json', 'utf8')));
+    const sample = datasetSchema.parse(JSON.parse(readFileSync('public/data/communist-party-of-china.json', 'utf8')));
     const all = sample.polities, enabled = new Set(all.map(p => p.id));
     expect(activeRegions(all, { year: 2024, month: 12, day: 31 }, enabled, new Set(['unknown']))).toHaveLength(3);
     expect(activeRegions(all, { year: 2026, month: 12, day: 6 }, enabled, new Set(['unknown']))).toHaveLength(3);

@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { dateSchema, dayNumber, type HistoricalDate, type Polity } from './domain';
+import { mergeCatalog, parseTime } from './eventProtocol';
 
 const ids = z.array(z.string().min(1)).refine(a => new Set(a).size === a.length, 'Duplicate reference');
 export const eventGroupSchema = z.object({ id: z.string().min(1), name: z.string().min(1) }).strict();
@@ -9,7 +10,7 @@ export const eventSchema = z.object({
   polityIds: ids.refine(a => a.length > 0, 'At least one involved polity is required'), groupIds: ids,
 }).strict();
 export const eventDatasetSchema = z.object({ schemaVersion: z.literal(1), eventGroups: z.array(eventGroupSchema), events: z.array(eventSchema) }).strict();
-export type PointEvent = z.infer<typeof eventSchema>;
+export type PointEvent = z.infer<typeof eventSchema> & { extent?: [number, number]; timeLabel?: string };
 export type EventGroup = z.infer<typeof eventGroupSchema>;
 export type EventDataset = z.infer<typeof eventDatasetSchema>;
 export type EventCatalog = { eventGroups: EventGroup[]; events: PointEvent[] };
@@ -41,10 +42,35 @@ export function filterEvents(events: PointEvent[], filters: EventFilters, date: 
   const [start, end] = eventWindowExtent(filters, date);
   const query = filters.query.trim().toLowerCase();
   return events.filter(e => {
-    const [a, b] = dateExtent(e.time);
+    const [a, b] = e.extent ?? dateExtent(e.time);
     return a < end && b > start && (!filters.groupId || e.groupIds.includes(filters.groupId))
       && (!filters.polityId || e.polityIds.includes(filters.polityId)) && (!query || `${e.name} ${e.id}`.toLowerCase().includes(query));
   }).sort((a, b) => dayNumber(a.time) - dayNumber(b.time) || a.id.localeCompare(b.id));
+}
+// The globe uses only spatial events; the timeline retains the complete catalog.
+export function mapEventCatalog(files: unknown[]): EventCatalog {
+  const { events } = mergeCatalog(files, []);
+  const epoch = dayNumber({ year: 1970, month: 1, day: 1 });
+  const timeValue = (value: string) => parseTime(value) / 86400000 + epoch;
+  const calendar = (value: string): HistoricalDate => {
+    const m = /^([+-]?\d{4,6})(?:-(\d{2})(?:-(\d{2}))?)?/.exec(value)!;
+    return { year: Number(m[1]), ...(m[2] ? { month: Number(m[2]) } : {}), ...(m[3] ? { day: Number(m[3]) } : {}) };
+  };
+  const endValue = (value: string) => value.length <= 10 ? dateExtent(calendar(value))[1] : timeValue(value) + 1 / 86400000;
+  return { eventGroups: [], events: events.flatMap(e => {
+    if (!e.space) return [];
+    const start = e.time.type === 'Point' ? e.time.at : e.time.start;
+    const end = e.time.type === 'Point' ? start : e.time.end;
+    return [{ id: e.id, name: e.name, time: calendar(start), geometry: e.space,
+      polityIds: e.polity_ids, groupIds: [], extent: [timeValue(start), end === null ? Infinity : endValue(end)] as [number, number],
+      timeLabel: e.time.type === 'Point' ? start : `${start} → ${end ?? 'ongoing'}` }];
+  }) };
+}
+export async function loadMapEvents(): Promise<EventCatalog> {
+  const base = import.meta.env.BASE_URL;
+  const read = async (url: string) => { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`); return r.json(); };
+  const manifest = z.object({ schemaVersion: z.literal(1), eventFiles: z.array(z.string().regex(/^[a-zA-Z0-9_-]+(?:\.[a-zA-Z0-9_-]+)*\.json$/)) }).parse(await read(`${base}events/index.json`));
+  return mapEventCatalog(await Promise.all(manifest.eventFiles.map(f => read(`${base}events/${f}`))));
 }
 export function mergeEventDatasets(datasets: EventDataset[], polities: Polity[]): EventCatalog {
   const eventGroups = datasets.flatMap(d => d.eventGroups), events = datasets.flatMap(d => d.events);

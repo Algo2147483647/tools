@@ -11,7 +11,14 @@
         "communist-party-of-china",
         "republic-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          121.4707,
+          31.2221
+        ]
+      }
     },
     "kmt-reorganization": {
       "name": "国民党一大与国共合作",
@@ -25,7 +32,14 @@
         "communist-party-of-china",
         "union-of-soviet-socialist-republics"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          113.2717,
+          23.1267
+        ]
+      }
     },
     "whampoa": {
       "name": "黄埔军校举行开学典礼",
@@ -38,7 +52,14 @@
         "communist-party-of-china",
         "union-of-soviet-socialist-republics"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          113.4203,
+          23.0886
+        ]
+      }
     },
     "northern-expedition": {
       "name": "北伐战争（主要阶段）",
@@ -77,7 +98,14 @@
         "republic-of-china",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          121.47,
+          31.23
+        ]
+      }
     },
     "wuhan-split": {
       "name": "武汉分共",
@@ -89,7 +117,14 @@
         "republic-of-china",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.3,
+          30.59
+        ]
+      }
     },
     "nanchang": {
       "name": "南昌起义",
@@ -101,7 +136,14 @@
         "republic-of-china",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          115.86,
+          28.68
+        ]
+      }
     },
     "chinese-soviet": {
       "name": "中华苏维埃共和国临时中央政府成立",
@@ -112,7 +154,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.03,
+          25.89
+        ]
+      }
     },
     "long-march": {
       "name": "红军长征（各路主力阶段）",
@@ -137,7 +186,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          106.9161,
+          27.6914
+        ]
+      }
     },
     "xian-incident": {
       "name": "西安事变",
@@ -149,7 +205,14 @@
         "republic-of-china",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          108.94,
+          34.26
+        ]
+      }
     },
     "resistance": {
       "name": "全面抗日战争阶段",
@@ -211,7 +274,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          109.49,
+          36.65
+        ]
+      }
     },
     "chongqing-talks": {
       "name": "重庆谈判与双十协定",
@@ -224,7 +294,14 @@
         "republic-of-china",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          106.55,
+          29.56
+        ]
+      }
     },
     "victory": {
       "name": "日本签署投降书与抗日战争胜利",
@@ -237,7 +314,14 @@
         "communist-party-of-china",
         "japanese-empire"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          139.76,
+          35.3547
+        ]
+      }
     },
     "civil-war": {
       "name": "国共内战（全面战争阶段）",
@@ -262,7 +346,14 @@
         "republic-of-china",
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          118.7878,
+          32.0458
+        ]
+      }
     },
     "three-campaigns": {
       "name": "辽沈、淮海、平津三大战役",
@@ -300,7 +391,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3777,
+          39.9153
+        ]
+      }
     },
     "prc": {
       "name": "中华人民共和国成立",
@@ -311,7 +409,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3911,
+          39.9073
+        ]
+      }
     },
     "roc-relocation": {
       "name": "中华民国政府迁台",
@@ -347,7 +452,14 @@
         "communist-party-of-china",
         "union-of-soviet-socialist-republics"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.6178,
+          55.7517
+        ]
+      }
     },
     "marriage-law": {
       "name": "婚姻法公布",
@@ -392,7 +504,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3805,
+          39.9113
+        ]
+      }
     },
     "first-five-year-plan": {
       "name": "第一个五年计划",
@@ -416,7 +535,14 @@
         "communist-party-of-china",
         "united-states"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          126.6645,
+          37.9611
+        ]
+      }
     },
     "constitution1954": {
       "name": "1954年宪法通过",
@@ -427,7 +553,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3777,
+          39.9153
+        ]
+      }
     },
     "bandung": {
       "name": "万隆会议",
@@ -439,7 +572,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          107.6092,
+          -6.9211
+        ]
+      }
     },
     "hundred-flowers": {
       "name": "双百方针正式提出",
@@ -450,7 +590,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "socialist-transformation": {
       "name": "社会主义改造基本完成",
@@ -518,7 +665,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          115.9722,
+          29.5618
+        ]
+      }
     },
     "tibet-uprising": {
       "name": "拉萨起义、镇压与达赖喇嘛出走",
@@ -553,7 +707,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "sino-indian-war": {
       "name": "中印边境战争爆发",
@@ -575,7 +736,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          89.79,
+          40.8125
+        ]
+      }
     },
     "cultural-revolution": {
       "name": "文化大革命",
@@ -610,7 +778,14 @@
         "communist-party-of-china",
         "union-of-soviet-socialist-republics"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          133.8444,
+          46.4856
+        ]
+      }
     },
     "dong-fang-hong": {
       "name": "东方红一号发射",
@@ -632,7 +807,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          111.25,
+          47.7
+        ]
+      }
     },
     "un-representation": {
       "name": "联合国中国代表权更替",
@@ -644,7 +826,14 @@
         "communist-party-of-china",
         "republic-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -73.9678,
+          40.75
+        ]
+      }
     },
     "nixon-visit": {
       "name": "尼克松访华与上海公报",
@@ -667,7 +856,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          118.1,
+          39.63
+        ]
+      }
     },
     "mao-death": {
       "name": "毛泽东逝世",
@@ -678,7 +874,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3805,
+          39.9113
+        ]
+      }
     },
     "gang-four-arrest": {
       "name": "四人帮被捕",
@@ -689,7 +892,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "gaokao-restored": {
       "name": "国务院批准恢复高考",
@@ -711,7 +921,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3681,
+          39.9061
+        ]
+      }
     },
     "third-plenum1978": {
       "name": "十一届三中全会",
@@ -722,7 +939,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3128,
+          39.9053
+        ]
+      }
     },
     "us-normalization": {
       "name": "中美正式建交",
@@ -767,7 +991,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "historical-resolution1981": {
       "name": "第二个历史决议通过",
@@ -778,7 +1009,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "constitution1982": {
       "name": "1982年宪法通过",
@@ -789,7 +1027,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "sino-british-declaration": {
       "name": "中英联合声明签署",
@@ -801,7 +1046,14 @@
         "communist-party-of-china",
         "united-kingdom"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "protests1989": {
       "name": "1989年学生与市民抗议",
@@ -824,7 +1076,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "june-fourth": {
       "name": "六四：军队镇压与平民伤亡",
@@ -835,7 +1094,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "southern-tour": {
       "name": "邓小平南方谈话",
@@ -870,7 +1136,14 @@
         "communist-party-of-china",
         "united-kingdom"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.1728,
+          22.2837
+        ]
+      }
     },
     "falun-gong-ban": {
       "name": "取缔法轮功与镇压开始",
@@ -892,7 +1165,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          113.5541,
+          22.1899
+        ]
+      }
     },
     "wto-accession": {
       "name": "中国加入世界贸易组织",
@@ -970,7 +1250,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          103.367,
+          31.021
+        ]
+      }
     },
     "beijing-olympics": {
       "name": "北京奥运会开幕",
@@ -981,7 +1268,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3906,
+          39.9917
+        ]
+      }
     },
     "urumqi2009": {
       "name": "乌鲁木齐七五事件及后续拘押",
@@ -992,7 +1286,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          87.61,
+          43.82
+        ]
+      }
     },
     "liu-nobel": {
       "name": "刘晓波获诺贝尔和平奖",
@@ -1003,7 +1304,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          10.7222,
+          59.9153
+        ]
+      }
     },
     "xi-general-secretary": {
       "name": "习近平当选中共中央总书记",
@@ -1014,7 +1322,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "belt-road": {
       "name": "丝绸之路经济带与海上丝路倡议",
@@ -1037,7 +1352,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "hong-kong-umbrella": {
       "name": "香港雨伞运动",
@@ -1049,7 +1371,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.2,
+          22.3
+        ]
+      }
     },
     "two-child-policy": {
       "name": "全面二孩政策决定",
@@ -1060,7 +1389,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "lawyers709": {
       "name": "709律师大抓捕",
@@ -1105,7 +1441,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "hong-kong-protests2019": {
       "name": "香港反修例抗议",
@@ -1116,7 +1459,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.2,
+          22.3
+        ]
+      }
     },
     "covid-reported": {
       "name": "武汉不明原因肺炎公开通报",
@@ -1127,7 +1477,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.3,
+          30.59
+        ]
+      }
     },
     "wuhan-lockdown": {
       "name": "武汉封城",
@@ -1138,7 +1495,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.3,
+          30.59
+        ]
+      }
     },
     "li-wenliang-death": {
       "name": "李文亮逝世与疫情预警争议",
@@ -1149,7 +1513,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.3,
+          30.59
+        ]
+      }
     },
     "hong-kong-nsl": {
       "name": "香港国安法生效",
@@ -1160,7 +1531,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.2,
+          22.3
+        ]
+      }
     },
     "poverty-announcement": {
       "name": "宣布完成现行标准下脱贫目标",
@@ -1171,7 +1549,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "shanghai-reopening": {
       "name": "上海结束全市性封控阶段",
@@ -1182,7 +1567,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          121.47,
+          31.23
+        ]
+      }
     },
     "xinjiang-report2022": {
       "name": "联合国发布新疆人权评估",
@@ -1204,7 +1596,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "white-paper-protests": {
       "name": "白纸运动与反封控抗议",
@@ -1237,7 +1636,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "hong-kong-article23": {
       "name": "香港《维护国家安全条例》生效",
@@ -1248,7 +1654,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.2,
+          22.3
+        ]
+      }
     },
     "change-six-return": {
       "name": "嫦娥六号月背样品返回",
@@ -1270,7 +1683,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "geneva-trade2025": {
       "name": "中美日内瓦关税阶段性安排",
@@ -1282,7 +1702,14 @@
         "communist-party-of-china",
         "united-states"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          6.15,
+          46.2
+        ]
+      }
     },
     "fifteenth-plan": {
       "name": "十五五规划纲要获批准",
@@ -1293,7 +1720,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "congress2": {
       "name": "中共二大",
@@ -1305,7 +1739,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          121.4622,
+          31.2261
+        ]
+      }
     },
     "congress3": {
       "name": "中共三大与国共合作决策",
@@ -1317,7 +1758,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          113.2908,
+          23.1214
+        ]
+      }
     },
     "august7-conference": {
       "name": "八七会议",
@@ -1328,7 +1776,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.2944,
+          30.589
+        ]
+      }
     },
     "sanwan-reorganization": {
       "name": "三湾改编开始",
@@ -1339,7 +1794,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          113.9678,
+          26.8475
+        ]
+      }
     },
     "gutian-conference": {
       "name": "古田会议",
@@ -1351,7 +1813,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.8328,
+          25.2228
+        ]
+      }
     },
     "wayaobao-conference": {
       "name": "瓦窑堡会议",
@@ -1363,7 +1832,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          109.68,
+          37.14
+        ]
+      }
     },
     "historical-resolution1945": {
       "name": "第一个历史决议通过",
@@ -1374,7 +1850,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          109.49,
+          36.65
+        ]
+      }
     },
     "congress7": {
       "name": "中共七大",
@@ -1386,7 +1869,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          109.49,
+          36.65
+        ]
+      }
     },
     "second-plenum1949": {
       "name": "七届二中全会",
@@ -1398,7 +1888,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          114.0127,
+          38.3176
+        ]
+      }
     },
     "three-anti-campaign": {
       "name": "三反运动（全国展开阶段）",
@@ -1457,7 +1954,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3577,
+          39.9183
+        ]
+      }
     },
     "socialist-education-decision": {
       "name": "中央工作会议部署社会主义教育运动（四清）",
@@ -1469,7 +1973,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "may16-notification": {
       "name": "五一六通知通过",
@@ -1480,7 +1991,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "sixteen-points": {
       "name": "文革“十六条”通过",
@@ -1491,7 +2009,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "january-power-seizure": {
       "name": "上海一月夺权",
@@ -1502,7 +2027,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          121.47,
+          31.23
+        ]
+      }
     },
     "revolutionary-committees1968": {
       "name": "省级革命委员会在大陆各省区市普遍建立",
@@ -1524,7 +2056,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "april5-incident": {
       "name": "四五天安门事件",
@@ -1535,7 +2074,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3917,
+          39.9033
+        ]
+      }
     },
     "truth-criterion-article": {
       "name": "《实践是检验真理的唯一标准》公开发表",
@@ -1557,7 +2103,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "leadership-reform-speech": {
       "name": "《党和国家领导制度的改革》讲话",
@@ -1568,7 +2121,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "hu-yaobang-chairman": {
       "name": "胡耀邦当选中共中央主席",
@@ -1579,7 +2139,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "congress12": {
       "name": "中共十二大与领导制度调整",
@@ -1591,7 +2158,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "hu-yaobang-general-secretary": {
       "name": "十二届一中全会选举胡耀邦为总书记",
@@ -1603,7 +2177,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "hu-resignation-zhao-acting": {
       "name": "胡耀邦辞职、赵紫阳代理总书记",
@@ -1614,7 +2195,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "congress13": {
       "name": "中共十三大",
@@ -1626,7 +2214,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "zhao-general-secretary": {
       "name": "赵紫阳当选中共中央总书记",
@@ -1637,7 +2232,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "fourth-plenum1989": {
       "name": "十三届四中全会与领导层变动",
@@ -1649,7 +2251,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3128,
+          39.9053
+        ]
+      }
     },
     "jiang-general-secretary": {
       "name": "江泽民当选中共中央总书记",
@@ -1660,7 +2269,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3128,
+          39.9053
+        ]
+      }
     },
     "congress14": {
       "name": "中共十四大与社会主义市场经济目标",
@@ -1672,7 +2288,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "congress15": {
       "name": "中共十五大与邓小平理论写入党章",
@@ -1684,7 +2307,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "congress16": {
       "name": "中共十六大",
@@ -1696,7 +2326,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "hu-jintao-general-secretary": {
       "name": "胡锦涛当选中共中央总书记",
@@ -1707,7 +2344,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "hu-jintao-cmc-chairman": {
       "name": "江泽民辞去中共中央军委主席、胡锦涛接任",
@@ -1718,7 +2362,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "eight-point-rules": {
       "name": "中央八项规定通过",
@@ -1729,7 +2380,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "ccdi-plenum2013": {
       "name": "十八届中央纪委二次全会与反腐部署",
@@ -1741,7 +2399,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "third-plenum2013": {
       "name": "十八届三中全会",
@@ -1753,7 +2418,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3128,
+          39.9053
+        ]
+      }
     },
     "xu-caihou-expelled": {
       "name": "徐才厚被开除党籍并移送司法",
@@ -1787,7 +2459,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "five-theater-commands": {
       "name": "解放军五大战区成立",
@@ -1798,7 +2477,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "supervision-law2018": {
       "name": "监察法通过并施行",
@@ -1809,7 +2495,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.3875,
+          39.9033
+        ]
+      }
     },
     "national-supervision-commission": {
       "name": "国家监察委员会挂牌",
@@ -1820,7 +2513,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "historical-resolution2021": {
       "name": "第三个历史决议通过",
@@ -1831,7 +2531,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     },
     "third-plenum2024": {
       "name": "二十届三中全会",
@@ -1843,7 +2550,14 @@
       "polity_ids": [
         "communist-party-of-china"
       ],
-      "notes": []
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          116.4,
+          39.91
+        ]
+      }
     }
   }
 }

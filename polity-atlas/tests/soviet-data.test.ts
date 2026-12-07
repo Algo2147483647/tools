@@ -5,7 +5,7 @@ import { activeAt, mergeDatasets, type HistoricalDate } from '../src/domain';
 import { sphericalGeometry } from '../src/geo';
 import { resolvedDataset } from './resolvedDataset';
 
-const raw = JSON.parse(readFileSync('public/data/soviet-polity.json', 'utf8'));
+const raw = JSON.parse(readFileSync('public/data/union-of-soviet-socialist-republics.json', 'utf8'));
 const polity = resolvedDataset(raw).polities[0];
 const hits = (date: HistoricalDate, point: [number, number]) => polity.territories
   .filter(t => activeAt(t.period, date) && geoContains(sphericalGeometry(t.geometry), point));

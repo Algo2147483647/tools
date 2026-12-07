@@ -2,7 +2,7 @@
 
 React / TypeScript 历史政权与点事件地球。白色背景、白色大陆、黑色海岸线、浅灰海洋；按日期显示政权管控区域，以独立时间窗浏览事件。历史实体位于 `public/data/`，疆域引用文档位于 `public/geometries/`，应用源码不包含政权或二战实例专用分支。
 
-事件能力与格式见 [docs/events.md](docs/events.md)。二战首个实例收录 13 个代表性点事件，史料与地点精度说明见 [docs/world-war-ii.md](docs/world-war-ii.md)。Events / Polities 标签页分别浏览；事件组不设置时间或地理边界。
+事件格式见 [docs/events.md](docs/events.md)。主图从 public/events/index.json 读取事件，仅显示有 space 的记录。
 
 ## 运行
 
@@ -104,7 +104,7 @@ npm run preview
 
 ## 中国共产党实例的范围
 
-`public/data/chinese-communist-polity.json` 将中国共产党领导的区域政权及中华人民共和国记录作为一个连续展示实例。这个分组是本项目的数据编排，不等同于把党组织、所有历史政府及国家法律身份视为同一个概念。
+`public/data/communist-party-of-china.json` 将中国共产党领导的区域政权及中华人民共和国记录作为一个连续展示实例。这个分组是本项目的数据编排，不等同于把党组织、所有历史政府及国家法律身份视为同一个概念。
 
 - 存在开始采用 1927 年，表示井冈山等早期根据地政权形成的年份，不把 1921 年建党视为已有疆域。依据见[中国共产党新闻网：创建井冈山革命根据地](https://cpc.people.com.cn/GB/33837/2534140.html)。这是年度精度，不伪造日级边界。
 - 疆域来源为 [Cliopatria / Seshat Global History Databank](https://github.com/Seshat-Global-History-Databank/cliopatria)，选取 Wikidata `Q17427` 及 `Q148` 对应的 16 条记录，另有香港、澳门两条独立疆域记录。
@@ -169,7 +169,7 @@ historical cross-check are documented in [Israel data notes](docs/israel.md).
 
 ## 苏维埃政权资料
 
-`public/data/soviet-polity.json` 保留 `union-of-soviet-socialist-republics` 事件关联 ID，将苏维埃俄国与苏联作为连续展示实例，存在区间为 1917-11-07—1991-12-26。主体、境外军事占领与部分从属政权的间接控制分别记录；来源不明的早期记录保留 `unknown`。本数据以年度概略轮廓为基础，**不是全部战争的逐日实控地图**：1917 年、部分内战与战役阶段、撤军阶段和解体最后五天有明确缺口。范围、逐条依据、许可及重建命令见[苏维埃政权数据说明](docs/soviet-polity.md)。
+`public/data/union-of-soviet-socialist-republics.json` 保留 `union-of-soviet-socialist-republics` 事件关联 ID，将苏维埃俄国与苏联作为连续展示实例，存在区间为 1917-11-07—1991-12-26。主体、境外军事占领与部分从属政权的间接控制分别记录；来源不明的早期记录保留 `unknown`。本数据以年度概略轮廓为基础，**不是全部战争的逐日实控地图**：1917 年、部分内战与战役阶段、撤军阶段和解体最后五天有明确缺口。范围、逐条依据、许可及重建命令见[苏维埃政权数据说明](docs/soviet-polity.md)。
 
 ## Territory geometry and cache
 

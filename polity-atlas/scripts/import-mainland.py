@@ -42,7 +42,7 @@ def main():
     neighbors = [g for g in neighbors if g.intersects(merged)]
     mainland = merged.difference(unary_union(neighbors))
     hk = unary_union([shape(f['geometry']) for f in read('hongKong')['features']])
-    target = ROOT/'public/data/chinese-communist-polity.json'
+    target = ROOT/'public/data/communist-party-of-china.json'
     data = json.loads(target.read_text(encoding='utf8'))
     records = data['polities'][0]['territories']
     sar = [shape(read_geometry(t['geometry'], target)) for t in records if t['id'] in ('hong-kong', 'macao')]

@@ -50,7 +50,7 @@ def main():
     area = lambda g: sum(abs(geod.geometry_area_perimeter(orient(p))[0]) for p in polygons(g))/1e6
     assert 900 < area(hk_land) < 1300, area(hk_land)
     assert 20 < area(mac_land) < 50, area(mac_land)
-    target = ROOT / 'public/data/chinese-communist-polity.json'
+    target = ROOT / 'public/data/communist-party-of-china.json'
     data = json.loads(target.read_text(encoding='utf8'))
     territories = data['polities'][0]['territories']
     territories[:] = [t for t in territories if t['id'] not in ('hong-kong', 'macao')]

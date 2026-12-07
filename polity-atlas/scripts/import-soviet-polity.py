@@ -379,7 +379,7 @@ def main():
     (ROOT / 'scripts/soviet-provenance.json').write_text(json.dumps(dict(
         sourceSHA256=PINS, records=provenance), ensure_ascii=False, indent=2) + '\n', encoding='utf8')
     if not args.prepare_only:
-        cached_publish(data, ROOT / 'public/data/soviet-polity.json', args.audit)
+        cached_publish(data, ROOT / 'public/data/union-of-soviet-socialist-republics.json', args.audit)
     print(f'Prepared {len(records)} records; published={not args.prepare_only}', flush=True)
 
 

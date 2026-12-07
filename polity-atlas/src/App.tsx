@@ -3,7 +3,7 @@ import { Globe } from './Globe';
 import { CONTROL_TYPES, activeAt, activeRegions, datasetSchema, dayNumber, errorText, formatDate, formatPeriod, manifestSchema, mergeDatasets } from './domain';
 import type { ControlType, HistoricalDate, Polity } from './domain';
 import { regionsAt } from './geo';
-import { emptyEvents, eventDatasetSchema, filterEvents, mergeEventDatasets, type EventCatalog, type EventFilters, type PointEvent } from './events';
+import { emptyEvents, loadMapEvents, filterEvents, type EventCatalog, type EventFilters, type PointEvent } from './events';
 import { EventsPanel, EventDetails } from './EventPanels';
 import { Timeline } from './Timeline';
 import { localToday } from './calendar';
@@ -52,11 +52,7 @@ export default function App() {
         catch (e) { throw new Error(`${file}\n${errorText(e)}`); }
       }));
       const all = mergeDatasets(loaded);
-      const eventFiles = await Promise.all(m.eventFiles.map(async file => {
-        try { return eventDatasetSchema.parse(await readJSON(`${import.meta.env.BASE_URL}data/${file}`)); }
-        catch (e) { throw new Error(`${file}\n${errorText(e)}`); }
-      }));
-      const events = mergeEventDatasets(eventFiles, all);
+      const events = await loadMapEvents();
       if (cancelled) return;
       const initialPolity = all.find(p => p.territories.length) ?? all[0];
       setPolities(all); setSelected(initialPolity.id); setEnabled(new Set(all.filter(p => p.territories.length).map(p => p.id)));

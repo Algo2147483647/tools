@@ -36,7 +36,7 @@ withdrawal stages remain gaps. See [Israel data notes](docs/israel.md).
 
 `public/data/united-states.json` adapts Cliopatria (CC BY 4.0) and Natural Earth country, administrative, map-unit and populated-place data (public domain). Changes include regional partitioning, control classification, dated transfers, exclusion of Confederate-held areas, coast normalization and deduplication. Two single-day Korean occupation observations are independently traced from US Military Academy Korea map 14, with source checksums, georeferencing and US-led UN Command attribution recorded separately. The separate Confederate dataset and registration remain unchanged (Cliopatria, CC BY 4.0). Historical coverage remains incomplete. See [American polity data](docs/american-polities.md).
 
-The historical geometry in `public/data/chinese-communist-polity.json` is adapted from **Cliopatria — A geospatial database of world-wide political entities from 3400 BCE to 2024 CE**, Seshat Global History Databank. Dataset editors include Ed Chalstrey, James Bennett and Erin Mutch.
+The historical geometry in `public/data/communist-party-of-china.json` is adapted from **Cliopatria — A geospatial database of world-wide political entities from 3400 BCE to 2024 CE**, Seshat Global History Databank. Dataset editors include Ed Chalstrey, James Bennett and Erin Mutch.
 
 - Repository: https://github.com/Seshat-Global-History-Databank/cliopatria
 - Dataset and license record: https://doi.org/10.5281/zenodo.13363121
@@ -77,7 +77,7 @@ See docs/deutsches-reich.md and scripts/germany-cliopatria.json for selection an
 
 ## Soviet polity control atlas
 
-`public/data/soviet-polity.json` and its referenced geometry documents combine
+`public/data/union-of-soviet-socialist-republics.json` and its referenced geometry documents combine
 Cliopatria / Seshat (CC BY 4.0), CShapes 2.0 / ETH Zurich (CC BY-NC-SA 4.0),
 and Natural Earth (public domain). The CShapes-derived adaptations are distributed
 under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).

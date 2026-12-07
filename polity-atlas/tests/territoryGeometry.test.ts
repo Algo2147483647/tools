@@ -3,7 +3,7 @@ import { resolve, dirname } from 'node:path';
 import { expect, it } from 'vitest';
 import { assembleTerritoryPlan, buildTerritoryPlan, validateTerritoryDocument, type CoastSource } from '../src/territoryGeometry';
 import { mapLevels } from '../src/mapLod';
-const data=JSON.parse(readFileSync('public/data/chinese-communist-polity.json','utf8'));
+const data=JSON.parse(readFileSync('public/data/communist-party-of-china.json','utf8'));
 const file=resolve('public/data',data.polities[0].territories.find((t:{id:string})=>t.id==='mainland-1999-present').geometry);
 const doc=validateTerritoryDocument(JSON.parse(readFileSync(file,'utf8')));
 const indexFile=resolve(dirname(file),doc.basemap.file),index=JSON.parse(readFileSync(indexFile,'utf8'));
