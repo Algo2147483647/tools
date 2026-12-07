@@ -1,6 +1,6 @@
 # Territory geometry contract
 
-All 186 territory records reference 177 documents, shared where identical. Dataset dates, identifiers and control types are independent of geometry. Geometry files use meaningful names plus six random characters. The runtime accepts this single format; external source GeoJSON is converted offline.
+Territory records reference external documents, shared where identical. Dataset dates, identifiers and control types are independent of geometry. Geometry files use meaningful names plus six random characters. The runtime accepts TerritoryGeometry **schema version 2**; external source GeoJSON is converted offline. Version 1 is only an intermediate exporter representation, not an accepted runtime document.
 
 ## Document
 
@@ -9,21 +9,22 @@ The following illustrates a partial coast joined by a local inland path. Replace
 ```json
 {
   "type": "TerritoryGeometry",
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "basemap": {"file": "../basemap/coast-index.json", "version": "SOURCE_SHA256"},
   "polygons": [{
-    "outer": [
-      {"type": "coast", "lineId": "coast-278-0", "from": {"segment": 3, "fraction": 0.5}, "to": {"segment": 20, "fraction": 0}, "direction": "forward", "wrap": false},
-      {"type": "boundary", "interiorCoordinates": [[115, 30], [116, 31]]}
-    ],
+    "outer": {"cuts": [{
+      "start": {"lineId": "coast-278-0", "segment": 20, "fraction": 0},
+      "interior": [[115, 30], [116, 31]],
+      "end": {"lineId": "coast-278-0", "segment": 3, "fraction": 0.5}
+    }]},
     "holes": []
   }]
 }
 ```
 
-`segment: 3, fraction: 0.5` means halfway from original vertex 3 to vertex 4. Addresses refer to source vertex order, never a simplified level. `reverse` reverses traversal; `wrap` crosses the closure of a closed line. A complete baseline island can use `{type: "coast", lineId, whole: true, direction: "forward"}`. It forms its own polygon, not a polity-specific basemap feature.
+`segment: 3, fraction: 0.5` means halfway from original vertex 3 to vertex 4. Addresses refer to source vertex order, never a simplified level. Each cut follows its local boundary from `start`, through `interior`, to `end`; the following coast path runs from that `end` to the next cut's `start`. Coast adjacency comes from the independent baseline. Optional `back: true` reverses that following coast traversal. A complete baseline island uses a ring `{ "island": "coast-278-0" }`; it is not a polity-specific basemap feature.
 
-A boundary between coast parts inherits the preceding end and following start. `interiorCoordinates: []` is a direct connection. A ring with no coast references uses one boundary with explicit closed `coordinates`. Multiple polygons and interior holes are supported. `polygons: []` means no drawable land exists in this basemap, not that the polity had no territory. Its temporal record remains present.
+A boundary inherits its endpoints from coast anchors. `interior: []` is a direct connection. An inland ring uses `{ "coordinates": [...] }` with explicit closed coordinates. Outer and hole rings use the same three alternatives: `cuts`, `island`, or `coordinates`. Multiple polygons and interior holes are supported. `polygons: []` means no drawable land exists in this basemap, not that the polity had no territory. Its temporal record remains present.
 
 ## Basemap ownership
 

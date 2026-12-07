@@ -1,28 +1,6 @@
 {
   "schemaVersion": 1,
   "edges": {
-    "part-of:prc-period:prc": {
-      "source": "prc",
-      "target": "prc-period",
-      "kind": "part-of",
-      "value": "政权存续起点：中华人民共和国成立",
-      "metadata": {
-        "timeline": {
-          "targetTime": "1949-10-01"
-        }
-      }
-    },
-    "part-of:prc-period:fifteenth-plan": {
-      "source": "fifteenth-plan",
-      "target": "prc-period",
-      "kind": "part-of",
-      "value": "政权存续期内的规划批准事件，不代表存续终点",
-      "metadata": {
-        "timeline": {
-          "targetTime": "2026-03-12"
-        }
-      }
-    },
     "reference:ccp:resistance": {
       "source": "ccp",
       "target": "resistance",
@@ -1596,6 +1574,877 @@
       "target": "new-fourth-army-incident",
       "kind": "sequence",
       "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:ccp:congress2": {
+      "source": "ccp",
+      "target": "congress2",
+      "kind": "reference",
+      "value": "建党后的纲领和组织制度建设",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress2:congress3": {
+      "source": "congress2",
+      "target": "congress3",
+      "kind": "reference",
+      "value": "早期党代会与政治路线发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress3:kmt-reorganization": {
+      "source": "congress3",
+      "target": "kmt-reorganization",
+      "kind": "reference",
+      "value": "个人加入国民党的决策与后续国共合作",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:wuhan-split:august7-conference": {
+      "source": "wuhan-split",
+      "target": "august7-conference",
+      "kind": "reference",
+      "value": "国共合作破裂后的路线调整",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:august7-conference:autumn-harvest": {
+      "source": "august7-conference",
+      "target": "autumn-harvest",
+      "kind": "reference",
+      "value": "武装斗争方针与秋收起义",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:autumn-harvest:sanwan-reorganization": {
+      "source": "autumn-harvest",
+      "target": "sanwan-reorganization",
+      "kind": "reference",
+      "value": "起义部队转移途中的组织改编",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:sanwan-reorganization:gutian-conference": {
+      "source": "sanwan-reorganization",
+      "target": "gutian-conference",
+      "kind": "reference",
+      "value": "党与军队组织建设的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:gutian-conference:chinese-soviet": {
+      "source": "gutian-conference",
+      "target": "chinese-soviet",
+      "kind": "reference",
+      "value": "革命根据地的军队和政权建设",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:zunyi:wayaobao-conference": {
+      "source": "zunyi",
+      "target": "wayaobao-conference",
+      "kind": "reference",
+      "value": "1935年的军事与政治路线会议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:wayaobao-conference:second-united-front": {
+      "source": "wayaobao-conference",
+      "target": "second-united-front",
+      "kind": "reference",
+      "value": "抗日统一战线政策的后续发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:yanan-rectification:historical-resolution1945": {
+      "source": "yanan-rectification",
+      "target": "historical-resolution1945",
+      "kind": "reference",
+      "value": "整风后的党史与路线总结",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:historical-resolution1945:congress7": {
+      "source": "historical-resolution1945",
+      "target": "congress7",
+      "kind": "reference",
+      "value": "七大前通过的历史决议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress7:second-plenum1949": {
+      "source": "congress7",
+      "target": "second-plenum1949",
+      "kind": "reference",
+      "value": "从七大到全国执政准备",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:second-plenum1949:cppcc": {
+      "source": "second-plenum1949",
+      "target": "cppcc",
+      "kind": "reference",
+      "value": "筹建新政权与政治协商会议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:three-anti-campaign": {
+      "source": "prc",
+      "target": "three-anti-campaign",
+      "kind": "reference",
+      "value": "建国后的党政机关整治",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:three-anti-campaign:five-anti-campaign": {
+      "source": "three-anti-campaign",
+      "target": "five-anti-campaign",
+      "kind": "reference",
+      "value": "同期先后开展的不同对象运动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:five-anti-campaign:socialist-transformation": {
+      "source": "five-anti-campaign",
+      "target": "socialist-transformation",
+      "kind": "reference",
+      "value": "工商业政策演变中的不同阶段",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hu-feng-case:internal-purge1955": {
+      "source": "hu-feng-case",
+      "target": "internal-purge1955",
+      "kind": "reference",
+      "value": "胡风案与随后开展的内部肃反",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:suppress-counterrevolutionaries:internal-purge1955": {
+      "source": "suppress-counterrevolutionaries",
+      "target": "internal-purge1955",
+      "kind": "reference",
+      "value": "不同阶段的镇反与内部肃反，非同一运动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress8:socialist-transformation": {
+      "source": "congress8",
+      "target": "socialist-transformation",
+      "kind": "reference",
+      "value": "八大对社会主义改造和国内任务的判断",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:seven-thousand:socialist-education-decision": {
+      "source": "seven-thousand",
+      "target": "socialist-education-decision",
+      "kind": "reference",
+      "value": "经济调整时期之后的政治运动部署",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:socialist-education-decision:may16-notification": {
+      "source": "socialist-education-decision",
+      "target": "may16-notification",
+      "kind": "reference",
+      "value": "文革前的政治运动背景",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:may16-notification:sixteen-points": {
+      "source": "may16-notification",
+      "target": "sixteen-points",
+      "kind": "reference",
+      "value": "文革发动阶段的两份中央文件",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:sixteen-points:january-power-seizure": {
+      "source": "sixteen-points",
+      "target": "january-power-seizure",
+      "kind": "reference",
+      "value": "群众动员与随后夺权的阶段联系",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:january-power-seizure:revolutionary-committees1968": {
+      "source": "january-power-seizure",
+      "target": "revolutionary-committees1968",
+      "kind": "reference",
+      "value": "夺权后地方权力机构重组",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:revolutionary-committees1968:liu-shaoqi-expelled": {
+      "source": "revolutionary-committees1968",
+      "target": "liu-shaoqi-expelled",
+      "kind": "reference",
+      "value": "文革时期机构重组与高层清洗",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:april5-incident:gang-four-arrest": {
+      "source": "april5-incident",
+      "target": "gang-four-arrest",
+      "kind": "reference",
+      "value": "1976年的重要政治事件",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:gang-four-arrest:truth-criterion-article": {
+      "source": "gang-four-arrest",
+      "target": "truth-criterion-article",
+      "kind": "reference",
+      "value": "文革结束后的思想路线讨论",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:truth-criterion-article:third-plenum1978": {
+      "source": "truth-criterion-article",
+      "target": "third-plenum1978",
+      "kind": "reference",
+      "value": "三中全会前的思想讨论",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:third-plenum1978:four-cardinal-principles": {
+      "source": "third-plenum1978",
+      "target": "four-cardinal-principles",
+      "kind": "reference",
+      "value": "改革初期政治原则的阐述",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:third-plenum1978:leadership-reform-speech": {
+      "source": "third-plenum1978",
+      "target": "leadership-reform-speech",
+      "kind": "reference",
+      "value": "改革初期的领导制度讨论",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:leadership-reform-speech:congress12": {
+      "source": "leadership-reform-speech",
+      "target": "congress12",
+      "kind": "reference",
+      "value": "领导制度改革与党章调整",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:historical-resolution1981:hu-yaobang-chairman": {
+      "source": "historical-resolution1981",
+      "target": "hu-yaobang-chairman",
+      "kind": "reference",
+      "value": "同次全会的历史决议和人事决定",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hu-yaobang-chairman:congress12": {
+      "source": "hu-yaobang-chairman",
+      "target": "congress12",
+      "kind": "reference",
+      "value": "主席制调整为总书记制",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress12:hu-yaobang-general-secretary": {
+      "source": "congress12",
+      "target": "hu-yaobang-general-secretary",
+      "kind": "reference",
+      "value": "大会后的中央全会选举",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hu-yaobang-general-secretary:hu-resignation-zhao-acting": {
+      "source": "hu-yaobang-general-secretary",
+      "target": "hu-resignation-zhao-acting",
+      "kind": "reference",
+      "value": "总书记职务交接",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hu-resignation-zhao-acting:zhao-general-secretary": {
+      "source": "hu-resignation-zhao-acting",
+      "target": "zhao-general-secretary",
+      "kind": "reference",
+      "value": "代理职务到正式当选",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress13:zhao-general-secretary": {
+      "source": "congress13",
+      "target": "zhao-general-secretary",
+      "kind": "reference",
+      "value": "大会后的中央全会选举",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:four-cardinal-principles:congress13": {
+      "source": "four-cardinal-principles",
+      "target": "congress13",
+      "kind": "reference",
+      "value": "社会主义初级阶段基本路线的政治原则",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:zhao-general-secretary:fourth-plenum1989": {
+      "source": "zhao-general-secretary",
+      "target": "fourth-plenum1989",
+      "kind": "reference",
+      "value": "1989年的中央领导层变动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:june-fourth:fourth-plenum1989": {
+      "source": "june-fourth",
+      "target": "fourth-plenum1989",
+      "kind": "reference",
+      "value": "六四后召开的中央全会",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:southern-tour:congress14": {
+      "source": "southern-tour",
+      "target": "congress14",
+      "kind": "reference",
+      "value": "南方谈话后确立市场经济改革目标",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress14:tax-sharing": {
+      "source": "congress14",
+      "target": "tax-sharing",
+      "kind": "reference",
+      "value": "市场经济改革背景下的财税制度变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress14:congress15": {
+      "source": "congress14",
+      "target": "congress15",
+      "kind": "reference",
+      "value": "经济体制与指导思想的后续发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress15:congress16": {
+      "source": "congress15",
+      "target": "congress16",
+      "kind": "reference",
+      "value": "党代会及指导思想变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:congress16:hu-jintao-general-secretary": {
+      "source": "congress16",
+      "target": "hu-jintao-general-secretary",
+      "kind": "reference",
+      "value": "大会后的中央全会选举",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:jiang-general-secretary:hu-jintao-general-secretary": {
+      "source": "jiang-general-secretary",
+      "target": "hu-jintao-general-secretary",
+      "kind": "reference",
+      "value": "总书记职务交接",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hu-jintao-general-secretary:hu-jintao-cmc-chairman": {
+      "source": "hu-jintao-general-secretary",
+      "target": "hu-jintao-cmc-chairman",
+      "kind": "reference",
+      "value": "党和军委领导职务分阶段交接",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hu-jintao-general-secretary:xi-general-secretary": {
+      "source": "hu-jintao-general-secretary",
+      "target": "xi-general-secretary",
+      "kind": "reference",
+      "value": "总书记职务交接",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:xi-general-secretary:eight-point-rules": {
+      "source": "xi-general-secretary",
+      "target": "eight-point-rules",
+      "kind": "reference",
+      "value": "新一届领导层的作风规定",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:eight-point-rules:ccdi-plenum2013": {
+      "source": "eight-point-rules",
+      "target": "ccdi-plenum2013",
+      "kind": "reference",
+      "value": "作风规定落实与反腐部署",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:ccdi-plenum2013:xu-caihou-expelled": {
+      "source": "ccdi-plenum2013",
+      "target": "xu-caihou-expelled",
+      "kind": "reference",
+      "value": "反腐背景下的军队高层处分",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:ccdi-plenum2013:zhou-yongkang-investigation": {
+      "source": "ccdi-plenum2013",
+      "target": "zhou-yongkang-investigation",
+      "kind": "reference",
+      "value": "反腐背景下的高层审查",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:xi-general-secretary:third-plenum2013": {
+      "source": "xi-general-secretary",
+      "target": "third-plenum2013",
+      "kind": "reference",
+      "value": "新一届中央的改革部署",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:third-plenum2013:reeducation-abolished": {
+      "source": "third-plenum2013",
+      "target": "reeducation-abolished",
+      "kind": "reference",
+      "value": "全会改革部署与后续废止劳教决定",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:third-plenum2013:military-reform-conference": {
+      "source": "third-plenum2013",
+      "target": "military-reform-conference",
+      "kind": "reference",
+      "value": "全面改革部署中的国防和军队改革",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:military-reform-conference:five-theater-commands": {
+      "source": "military-reform-conference",
+      "target": "five-theater-commands",
+      "kind": "reference",
+      "value": "指挥体制改革的实施节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:ccdi-plenum2013:supervision-law2018": {
+      "source": "ccdi-plenum2013",
+      "target": "supervision-law2018",
+      "kind": "reference",
+      "value": "反腐工作与国家监察制度建设",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:supervision-law2018:national-supervision-commission": {
+      "source": "supervision-law2018",
+      "target": "national-supervision-commission",
+      "kind": "reference",
+      "value": "法律施行后国家监委挂牌",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:historical-resolution1945:historical-resolution1981": {
+      "source": "historical-resolution1945",
+      "target": "historical-resolution1981",
+      "kind": "reference",
+      "value": "先后通过的党史决议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:historical-resolution1981:historical-resolution2021": {
+      "source": "historical-resolution1981",
+      "target": "historical-resolution2021",
+      "kind": "reference",
+      "value": "第二与第三个历史决议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:historical-resolution2021:xi-third-party-term": {
+      "source": "historical-resolution2021",
+      "target": "xi-third-party-term",
+      "kind": "reference",
+      "value": "十九届六中全会与随后中央领导层换届",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:third-plenum2013:third-plenum2024": {
+      "source": "third-plenum2013",
+      "target": "third-plenum2024",
+      "kind": "reference",
+      "value": "两次进一步推进改革的中央全会",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:xi-third-party-term:third-plenum2024": {
+      "source": "xi-third-party-term",
+      "target": "third-plenum2024",
+      "kind": "reference",
+      "value": "二十届中央任期内的改革会议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "part-of:may16-notification:cultural-revolution": {
+      "source": "may16-notification",
+      "target": "cultural-revolution",
+      "kind": "part-of",
+      "value": "文化大革命期间的具体政治节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "targetTime": "1966-05-16"
+        }
+      }
+    },
+    "part-of:sixteen-points:cultural-revolution": {
+      "source": "sixteen-points",
+      "target": "cultural-revolution",
+      "kind": "part-of",
+      "value": "文化大革命期间的具体政治节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "targetTime": "1966-08-08"
+        }
+      }
+    },
+    "part-of:january-power-seizure:cultural-revolution": {
+      "source": "january-power-seizure",
+      "target": "cultural-revolution",
+      "kind": "part-of",
+      "value": "文化大革命期间的具体政治节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "targetTime": "1967-01"
+        }
+      }
+    },
+    "part-of:revolutionary-committees1968:cultural-revolution": {
+      "source": "revolutionary-committees1968",
+      "target": "cultural-revolution",
+      "kind": "part-of",
+      "value": "文化大革命期间的具体政治节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "targetTime": "1968-09-05"
+        }
+      }
+    },
+    "part-of:liu-shaoqi-expelled:cultural-revolution": {
+      "source": "liu-shaoqi-expelled",
+      "target": "cultural-revolution",
+      "kind": "part-of",
+      "value": "文化大革命期间的具体政治节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "targetTime": "1968-10-31"
+        }
+      }
+    },
+    "part-of:april5-incident:cultural-revolution": {
+      "source": "april5-incident",
+      "target": "cultural-revolution",
+      "kind": "part-of",
+      "value": "文化大革命期间的具体政治节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "targetTime": "1976-04-05"
+        }
+      }
+    },
+    "part-of:jiang-general-secretary:fourth-plenum1989": {
+      "source": "jiang-general-secretary",
+      "target": "fourth-plenum1989",
+      "kind": "part-of",
+      "value": "全会闭幕日的总书记选举",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "targetTime": "1989-06-24"
+        }
+      }
+    },
+    "reference:constitution1982:supervision-law2018": {
+      "source": "constitution1982",
+      "target": "supervision-law2018",
+      "kind": "reference",
+      "value": "宪法制度背景下的国家监察立法",
       "metadata": {
         "timeline": {
           "sourceAnchor": "start",

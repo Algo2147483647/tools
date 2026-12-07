@@ -1,0 +1,33 @@
+{
+  "sampleRate": 8000,
+  "duration": 3,
+  "channels": 1,
+  "format": "PCM16",
+  "origin": "Deterministically synthesized locally; no external recordings",
+  "samples": [
+    {
+      "id": "chords",
+      "name": "玻璃和弦",
+      "subtitle": "纯音 → 三和弦 → 和弦变化",
+      "description": "少量频率组成的声音，适合观察频域稀疏性。",
+      "difficulty": "稀疏 · 入门",
+      "color": "#83e5c0"
+    },
+    {
+      "id": "pluck",
+      "name": "拨弦小调",
+      "subtitle": "泛音 · 衰减 · 连续音符",
+      "description": "合成拨弦旋律，泛音和起音使重建更有挑战。",
+      "difficulty": "近似稀疏 · 进阶",
+      "color": "#b6a0ff"
+    },
+    {
+      "id": "transients",
+      "name": "频率穿越",
+      "subtitle": "线性扫频 → 鼓点 → 噪声",
+      "description": "频率变化与宽带瞬态，展示稀疏模型的局限。",
+      "difficulty": "宽带 · 挑战",
+      "color": "#f7b16c"
+    }
+  ]
+}

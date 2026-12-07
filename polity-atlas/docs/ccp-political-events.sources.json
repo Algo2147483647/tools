@@ -1,0 +1,354 @@
+{
+  "checkedOn": "2026-12-07",
+  "scope": "本轮重要政治事件补充；不声称穷尽中共政治史。",
+  "datePolicy": "具体会议用起止日；决议、选举、公开发布用对应节点。只能核实到月份的时间保留 YYYY-MM，不补造具体日。",
+  "polityPolicy": "现有目录以 communist-party-of-china 连续表示中共及其执政实例，并无独立 PRC ID。本批均属其内部政治和国内制度事件；国共合作实际多方事件沿用已有事件的多政权列表。共产国际不等于苏联政府。",
+  "relationshipPolicy": "reference 表示说明文字所述主题联系，不自动推断因果；part-of 从子事件指向区间，targetTime 对齐子事件日期。",
+  "events": {
+    "congress2": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress3": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "中共内部会议；国民党并非该会议的共同决策主体。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "august7-conference": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "中央紧急会议举行日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "sanwan-reorganization": {
+      "sources": [
+        "https://www.mod.gov.cn/gfbw/jmsd/4880278.html"
+      ],
+      "dateBasis": "以到达三湾并开始改编为节点，不把改编全过程压为一天。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "gutian-conference": {
+      "sources": [
+        "https://news.12371.cn/2014/11/02/ARTI1414918445604943.shtml"
+      ],
+      "dateBasis": "红四军第九次党代表大会起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "wayaobao-conference": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/64162/64165/74856/74968/index.html"
+      ],
+      "dateBasis": "中央政治局会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "historical-resolution1945": {
+      "sources": [
+        "https://www.12371.cn/2021/11/09/ARTI1636455732201149.shtml"
+      ],
+      "dateBasis": "通过日，非公开出版日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress7": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "second-plenum1949": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/33837/2534639.html"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "three-anti-campaign": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "以中央决定为起点；结束仅核实到月份。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "five-anti-campaign": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "以中央指示为起点；结束仅核实到月份。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "hu-feng-case": {
+      "sources": [
+        "https://cpc.people.com.cn/BIG5/64162/64164/4416033.html"
+      ],
+      "dateBasis": "案件升级为公开政治批判的节点，不表示整个案件当日开始或结束。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "internal-purge1955": {
+      "sources": [
+        "https://cpc.people.com.cn/BIG5/64162/64164/4416033.html"
+      ],
+      "dateBasis": "以中央指示为起点；年末基本结束以月份精度记录，地方延续情况不作统一日界定。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress8": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "socialist-education-decision": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "记录部署会议，避免给各地进度不同的整个运动虚构统一结束日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "may16-notification": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/64162/64165/79703/79794/index.html"
+      ],
+      "dateBasis": "通知通过日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "sixteen-points": {
+      "sources": [
+        "https://dang.ic.cas.cn/dsjc/200308/t20030818_284154.html"
+      ],
+      "dateBasis": "通过日；报纸刊登为次日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "january-power-seizure": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/33837/2534822.html"
+      ],
+      "dateBasis": "月份精度；各报社和党政机关夺权发生于不同日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "revolutionary-committees1968": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/64162/64164/4416085.html"
+      ],
+      "dateBasis": "西藏、新疆革命委员会成立，标志大陆29个省区市全部建立；不包含台湾。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "liu-shaoqi-expelled": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/64162/64164/4416085.html"
+      ],
+      "dateBasis": "八届十二中全会闭幕公报日期；1980年相关决定获撤销。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "april5-incident": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "北京事件节点，先前多地悼念活动不压为同一天。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "truth-criterion-article": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "5月10日内部刊物先刊；采用光明日报公开发表日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "four-cardinal-principles": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "理论工作务虚会讲话日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "leadership-reform-speech": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "中央政治局扩大会议讲话日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "hu-yaobang-chairman": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "十一届六中全会选举日，与6月27日历史决议区分。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress12": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "大会通过新党章，取消中央主席职务。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "hu-yaobang-general-secretary": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "来源记载两日会议，保留会议区间而不臆定选举时点。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "hu-resignation-zhao-acting": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/64162/64168/64565/65382/4429510.html"
+      ],
+      "dateBasis": "政治局扩大会议决定日，不等同正式当选。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress13": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "zhao-general-secretary": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "十三届一中全会选举日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "fourth-plenum1989": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议区间；赵紫阳被撤职、江泽民当选总书记。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "jiang-general-secretary": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "选举节点，属于十三届四中全会。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress14": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress15": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "congress16": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "hu-jintao-general-secretary": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "十六届一中全会选举日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "hu-jintao-cmc-chairman": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "十六届四中全会闭幕决定日；不与2005年国家军委交接混同。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "eight-point-rules": {
+      "sources": [
+        "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/s7093/s7414/s7469/201307/t20130723_154479.html"
+      ],
+      "dateBasis": "政治局会议通过日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "ccdi-plenum2013": {
+      "sources": [
+        "https://fuwu.12371.cn/2013/01/23/ARTI1358905772932123_all.shtml"
+      ],
+      "dateBasis": "用可核实的部署会议记录反腐行动节点，不虚构整个行动统一起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "third-plenum2013": {
+      "sources": [
+        "https://news.12371.cn/2013/11/12/ARTI1384256165544326.shtml"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "xu-caihou-expelled": {
+      "sources": [
+        "https://www.spp.gov.cn/spp/zdgz/201501/t20150126_88945.shtml"
+      ],
+      "dateBasis": "党纪处分及移送决定日，不代表刑事定罪。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "zhou-yongkang-investigation": {
+      "sources": [
+        "https://www.spp.gov.cn/spp/zdgz/201407/t20140730_77426.shtml"
+      ],
+      "dateBasis": "新华社公布日，不推定秘密调查起点。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "military-reform-conference": {
+      "sources": [
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "会议区间；11月28日另印发改革意见。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "five-theater-commands": {
+      "sources": [
+        "https://www.mod.gov.cn/gfbw/gfjy_index/4860772.html"
+      ],
+      "dateBasis": "成立大会日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "supervision-law2018": {
+      "sources": [
+        "https://zgjjjc.ccdi.gov.cn/bqml/bqxx/201902/t20190228_189443.html"
+      ],
+      "dateBasis": "法律通过及施行日，不与3月11日修宪混同。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "national-supervision-commission": {
+      "sources": [
+        "https://www.ccdi.gov.cn/special/bwzp/wqhg_bwzp/201803/t20180327_167477.html"
+      ],
+      "dateBasis": "挂牌日期，不表示该日才获宪法授权。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "historical-resolution2021": {
+      "sources": [
+        "https://jx.mof.gov.cn/zt/jgdj/xxjl/202111/t20211117_3766468.htm"
+      ],
+      "dateBasis": "通过日；全文公布为11月16日。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    },
+    "third-plenum2024": {
+      "sources": [
+        "https://cpc.people.com.cn/n1/2024/0719/c459166-40280788.html"
+      ],
+      "dateBasis": "会议起止日期。",
+      "polityBasis": "中共内部组织、人事或其领导的国内政治及制度事件；不因发生地或背景关联自动加入其他政权。"
+    }
+  },
+  "updatedExistingEvents": {
+    "cultural-revolution": {
+      "sources": [
+        "https://cpc.people.com.cn/GB/64162/64165/79703/79794/index.html",
+        "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm"
+      ],
+      "dateBasis": "将原有1966—1976年度区间细化为五一六通知至四人帮被捕，避免1976被解析为1月1日而排除四五事件等子事件。"
+    }
+  }
+}

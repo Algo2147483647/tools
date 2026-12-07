@@ -1,0 +1,5646 @@
+{
+  "sample_rate": 8000,
+  "samples_per_clip": 8000,
+  "frames_per_clip": 8,
+  "splits": {
+    "train": [
+      {
+        "id": "train-0000",
+        "seed": 10000,
+        "kind": "harmonic",
+        "frame_starts": [
+          640,
+          7040,
+          5376,
+          512,
+          4096,
+          5760,
+          2688,
+          4736
+        ],
+        "sha256": "f88c5edf4e317decdf2ea0622ff9bf459f2d0ab39c3c14a6f7722cd99cad1d3d"
+      },
+      {
+        "id": "train-0001",
+        "seed": 10001,
+        "kind": "pluck",
+        "frame_starts": [
+          4352,
+          2688,
+          0,
+          6016,
+          2432,
+          1536,
+          3072,
+          4608
+        ],
+        "sha256": "13bae5848931a2ead443a56a7cb3f7792f7bbba5a49e86b58d2b92f38dc70369"
+      },
+      {
+        "id": "train-0002",
+        "seed": 10002,
+        "kind": "chirp",
+        "frame_starts": [
+          7680,
+          3072,
+          3328,
+          1920,
+          1152,
+          3584,
+          2816,
+          3200
+        ],
+        "sha256": "4b4744af8020e8fb767f9fd67466d1156a0049de88dff5cc202ce0fc87d5c01e"
+      },
+      {
+        "id": "train-0003",
+        "seed": 10003,
+        "kind": "transient",
+        "frame_starts": [
+          7040,
+          4480,
+          3456,
+          5376,
+          1024,
+          6272,
+          128,
+          2176
+        ],
+        "sha256": "1e25691827d5fc2dd5327a5dbfeb6b9ac22fe3b4a10783aade1f4e9a1f6251c0"
+      },
+      {
+        "id": "train-0004",
+        "seed": 10004,
+        "kind": "harmonic",
+        "frame_starts": [
+          4736,
+          640,
+          4608,
+          5632,
+          6016,
+          2816,
+          1152,
+          7040
+        ],
+        "sha256": "bcb8f8cfe23c9a3d24930efcfc4da07e0217ee731df43ddca96267c5f0631778"
+      },
+      {
+        "id": "train-0005",
+        "seed": 10005,
+        "kind": "pluck",
+        "frame_starts": [
+          2048,
+          3200,
+          1792,
+          3584,
+          6784,
+          4480,
+          2688,
+          5888
+        ],
+        "sha256": "3c72fbcb430e0119ffb1cd5064aff6ad98555cea4ec7543123ebb21d4c3e9ab9"
+      },
+      {
+        "id": "train-0006",
+        "seed": 10006,
+        "kind": "chirp",
+        "frame_starts": [
+          4480,
+          2176,
+          4736,
+          4096,
+          2560,
+          5248,
+          1792,
+          2944
+        ],
+        "sha256": "63420799159952ff3aac39ad48f175e6e7f930a89fa0d22c975085cd39e1a6f0"
+      },
+      {
+        "id": "train-0007",
+        "seed": 10007,
+        "kind": "transient",
+        "frame_starts": [
+          2432,
+          7552,
+          1024,
+          768,
+          3968,
+          1152,
+          3072,
+          2048
+        ],
+        "sha256": "57359e4121b863ca0c3522b6a5cf4a2a8ef6e7656efbb03d6e18f4f919a2258b"
+      },
+      {
+        "id": "train-0008",
+        "seed": 10008,
+        "kind": "harmonic",
+        "frame_starts": [
+          0,
+          896,
+          5888,
+          3968,
+          6400,
+          6272,
+          6784,
+          512
+        ],
+        "sha256": "d1ed8aa1baa404f3c48ce2e75c982e0d8ab28b4ccb0ad064cd6dadb3aee35d17"
+      },
+      {
+        "id": "train-0009",
+        "seed": 10009,
+        "kind": "pluck",
+        "frame_starts": [
+          3456,
+          5376,
+          1792,
+          5248,
+          7296,
+          4352,
+          3968,
+          4992
+        ],
+        "sha256": "1b06f50690d7548cfefc7aff23b4121335dce844e32180d7bb9e0e323fd475b6"
+      },
+      {
+        "id": "train-0010",
+        "seed": 10010,
+        "kind": "chirp",
+        "frame_starts": [
+          1152,
+          4480,
+          2688,
+          7424,
+          4608,
+          5632,
+          2176,
+          4864
+        ],
+        "sha256": "82aa63265f2eef3432e7fe27e84726ebd22987436626996536d796df84438fdc"
+      },
+      {
+        "id": "train-0011",
+        "seed": 10011,
+        "kind": "transient",
+        "frame_starts": [
+          1792,
+          384,
+          5120,
+          1152,
+          4992,
+          128,
+          4736,
+          3456
+        ],
+        "sha256": "45fdb8872dd7875b720bddc16ea6b2e6c5ce171de01dbb9db3ab40ffe512853d"
+      },
+      {
+        "id": "train-0012",
+        "seed": 10012,
+        "kind": "harmonic",
+        "frame_starts": [
+          5248,
+          1024,
+          2432,
+          384,
+          3712,
+          3968,
+          6016,
+          128
+        ],
+        "sha256": "57e95e973afa8c271985de2af49b9f15252a50e0f226d850cd42266112e6f49d"
+      },
+      {
+        "id": "train-0013",
+        "seed": 10013,
+        "kind": "pluck",
+        "frame_starts": [
+          3456,
+          7168,
+          2816,
+          3200,
+          7296,
+          3072,
+          5248,
+          7680
+        ],
+        "sha256": "e75821622ee2323a3ae974cb032eabd75204ee373a434413b0a8e7bc2221a544"
+      },
+      {
+        "id": "train-0014",
+        "seed": 10014,
+        "kind": "chirp",
+        "frame_starts": [
+          2304,
+          3584,
+          7424,
+          6400,
+          1408,
+          6912,
+          4224,
+          4096
+        ],
+        "sha256": "1b91dd9e3537e8ffb58f8f31227b0be732a8c3b6c07795fac10cb2205110966c"
+      },
+      {
+        "id": "train-0015",
+        "seed": 10015,
+        "kind": "transient",
+        "frame_starts": [
+          6656,
+          7168,
+          3968,
+          4224,
+          2176,
+          7296,
+          4992,
+          6528
+        ],
+        "sha256": "c3a701b247bfb47bd8f96cd6d18a974ee6db2760d467807fe0beb442bbc74d59"
+      },
+      {
+        "id": "train-0016",
+        "seed": 10016,
+        "kind": "harmonic",
+        "frame_starts": [
+          6656,
+          6912,
+          128,
+          4096,
+          7296,
+          3200,
+          4608,
+          5760
+        ],
+        "sha256": "36aceeb2be097f04e9022c5b196ba5e5743124bcff8a819897b72361e78a677e"
+      },
+      {
+        "id": "train-0017",
+        "seed": 10017,
+        "kind": "pluck",
+        "frame_starts": [
+          1920,
+          896,
+          2560,
+          7680,
+          4992,
+          1024,
+          5888,
+          5376
+        ],
+        "sha256": "5b52cec941a05e3cf0a1f5441357d974ba8b948db50522c72dc7f7a7d4419817"
+      },
+      {
+        "id": "train-0018",
+        "seed": 10018,
+        "kind": "chirp",
+        "frame_starts": [
+          4096,
+          5248,
+          1792,
+          2176,
+          4608,
+          5760,
+          5632,
+          7680
+        ],
+        "sha256": "6da3343d10e708e87a11e99aa811c126605f7ec30dee977b9c54bd0bba022b3f"
+      },
+      {
+        "id": "train-0019",
+        "seed": 10019,
+        "kind": "transient",
+        "frame_starts": [
+          2688,
+          3712,
+          1536,
+          3456,
+          6144,
+          1152,
+          4608,
+          256
+        ],
+        "sha256": "e70debfa546252739a31b680c0b1e3c405dbb4dd4000b8629ab17056a4edaec2"
+      },
+      {
+        "id": "train-0020",
+        "seed": 10020,
+        "kind": "harmonic",
+        "frame_starts": [
+          5248,
+          1024,
+          2304,
+          3968,
+          4480,
+          6016,
+          768,
+          7168
+        ],
+        "sha256": "f791151f446371e9c469b470c32699af830427ac167e7f9631d664624639e334"
+      },
+      {
+        "id": "train-0021",
+        "seed": 10021,
+        "kind": "pluck",
+        "frame_starts": [
+          1536,
+          7040,
+          7552,
+          2304,
+          3328,
+          512,
+          3072,
+          3840
+        ],
+        "sha256": "5a307176f71d81b6d66a5c53a866e50b896cf1b424935111d320a1ba48bf16d5"
+      },
+      {
+        "id": "train-0022",
+        "seed": 10022,
+        "kind": "chirp",
+        "frame_starts": [
+          384,
+          6656,
+          6784,
+          4224,
+          768,
+          128,
+          7040,
+          6528
+        ],
+        "sha256": "76c64df0f629356e24aa17f0d58ad0dcc11dd119da1ce641fa4cf796a8ea9b1d"
+      },
+      {
+        "id": "train-0023",
+        "seed": 10023,
+        "kind": "transient",
+        "frame_starts": [
+          1664,
+          6272,
+          1408,
+          3456,
+          2432,
+          7424,
+          4864,
+          6528
+        ],
+        "sha256": "755fe36ace829866764a1e39da2a42a1faa1c964e1a0956a514d8ece66fe7b81"
+      },
+      {
+        "id": "train-0024",
+        "seed": 10024,
+        "kind": "harmonic",
+        "frame_starts": [
+          6784,
+          3968,
+          4992,
+          6528,
+          5504,
+          1280,
+          2560,
+          384
+        ],
+        "sha256": "b53395fd390b1ff6f5d9522a9d97db62c857884c188a8dd4e71c9711b65b12bd"
+      },
+      {
+        "id": "train-0025",
+        "seed": 10025,
+        "kind": "pluck",
+        "frame_starts": [
+          2560,
+          2816,
+          6912,
+          3712,
+          5888,
+          4608,
+          3584,
+          5760
+        ],
+        "sha256": "a7fdb997c54cdeff3093ea77e109c5ae53e448886f52a6a65a27e73aee8fa64d"
+      },
+      {
+        "id": "train-0026",
+        "seed": 10026,
+        "kind": "chirp",
+        "frame_starts": [
+          4224,
+          1920,
+          5376,
+          6656,
+          5760,
+          1664,
+          4608,
+          640
+        ],
+        "sha256": "13d2eff033645ae3bd376eade9a31edba0ae50c7f7a0062581ec3debd5ea7f5d"
+      },
+      {
+        "id": "train-0027",
+        "seed": 10027,
+        "kind": "transient",
+        "frame_starts": [
+          0,
+          4608,
+          7552,
+          7680,
+          2176,
+          6016,
+          1408,
+          3328
+        ],
+        "sha256": "af0fbbc91e7a007ab5f231ee11b4d1325e9e31ffb43a5ba0231a1d9d31a5c712"
+      },
+      {
+        "id": "train-0028",
+        "seed": 10028,
+        "kind": "harmonic",
+        "frame_starts": [
+          5632,
+          5248,
+          3712,
+          7296,
+          1024,
+          4096,
+          512,
+          2176
+        ],
+        "sha256": "5c16e07404bafc7f62bee9db3df1cd105420c70e29a45148765a998646fd903a"
+      },
+      {
+        "id": "train-0029",
+        "seed": 10029,
+        "kind": "pluck",
+        "frame_starts": [
+          6016,
+          3200,
+          5632,
+          512,
+          128,
+          7424,
+          7168,
+          7040
+        ],
+        "sha256": "4565806168d8626c6234712c0bef357886ad7862bd58018b4500483e998b7208"
+      },
+      {
+        "id": "train-0030",
+        "seed": 10030,
+        "kind": "chirp",
+        "frame_starts": [
+          5248,
+          4480,
+          5888,
+          128,
+          6144,
+          7680,
+          1792,
+          7424
+        ],
+        "sha256": "a789eec9bfee09a008ebce08f681b8076facee553448623c7ea655c4a1044ac1"
+      },
+      {
+        "id": "train-0031",
+        "seed": 10031,
+        "kind": "transient",
+        "frame_starts": [
+          4736,
+          4096,
+          3456,
+          6400,
+          1408,
+          768,
+          6784,
+          2560
+        ],
+        "sha256": "493c90a83111b4411109135a8cad4fd1d6d322c77dab1038569c95e49bdbe361"
+      },
+      {
+        "id": "train-0032",
+        "seed": 10032,
+        "kind": "harmonic",
+        "frame_starts": [
+          3200,
+          3456,
+          1664,
+          3584,
+          4224,
+          2560,
+          896,
+          4352
+        ],
+        "sha256": "8f6c8191db4856f9490b2d9d6e67a69366be8d878655446f5b32ec54f46d1eba"
+      },
+      {
+        "id": "train-0033",
+        "seed": 10033,
+        "kind": "pluck",
+        "frame_starts": [
+          4224,
+          1792,
+          4864,
+          128,
+          6272,
+          6784,
+          1664,
+          5376
+        ],
+        "sha256": "b2395446897a09b85a2c660bcb05754e990855b0ac393debb1a1f6f19e6d055f"
+      },
+      {
+        "id": "train-0034",
+        "seed": 10034,
+        "kind": "chirp",
+        "frame_starts": [
+          3456,
+          4224,
+          7680,
+          4736,
+          128,
+          7168,
+          3840,
+          4992
+        ],
+        "sha256": "e30e2ca115bc074d89ff93d5f2132cff145ee33f18e884f970b0cebb56816752"
+      },
+      {
+        "id": "train-0035",
+        "seed": 10035,
+        "kind": "transient",
+        "frame_starts": [
+          6400,
+          2560,
+          2176,
+          640,
+          6016,
+          6528,
+          7040,
+          3584
+        ],
+        "sha256": "a4f13a7afde316773dfd2c46e89938e71c8e6804b888ce0fea0af4ef8a9778d9"
+      },
+      {
+        "id": "train-0036",
+        "seed": 10036,
+        "kind": "harmonic",
+        "frame_starts": [
+          5760,
+          384,
+          768,
+          6912,
+          4096,
+          1536,
+          7040,
+          2432
+        ],
+        "sha256": "a3795401e5033b200f58bc4787716334d05a43cae44f2bfb69e09ca073f13c31"
+      },
+      {
+        "id": "train-0037",
+        "seed": 10037,
+        "kind": "pluck",
+        "frame_starts": [
+          128,
+          7168,
+          5248,
+          2560,
+          3968,
+          3584,
+          7680,
+          6528
+        ],
+        "sha256": "46d5e878aa136f87bb00b376139bef8891b5d7d2b3c10b1f96b799589b3a4c8b"
+      },
+      {
+        "id": "train-0038",
+        "seed": 10038,
+        "kind": "chirp",
+        "frame_starts": [
+          384,
+          5248,
+          2432,
+          1408,
+          4608,
+          1024,
+          896,
+          7424
+        ],
+        "sha256": "cdb1bd0f0ed4114cf45e6326eb3859f49385346d196fb700858081b572da5896"
+      },
+      {
+        "id": "train-0039",
+        "seed": 10039,
+        "kind": "transient",
+        "frame_starts": [
+          6528,
+          6784,
+          896,
+          3584,
+          1792,
+          5888,
+          2560,
+          3072
+        ],
+        "sha256": "da2bc7750731ef8ae182cbd1667834af954e83a2c8d2dc94e33c79596514b7b8"
+      },
+      {
+        "id": "train-0040",
+        "seed": 10040,
+        "kind": "harmonic",
+        "frame_starts": [
+          3968,
+          5888,
+          1408,
+          4608,
+          6016,
+          7040,
+          5632,
+          1536
+        ],
+        "sha256": "0c657640b3ed3b80d356a55d63fbd5a31d30cbc906dfd7987fd8f8ebe6c4c6a4"
+      },
+      {
+        "id": "train-0041",
+        "seed": 10041,
+        "kind": "pluck",
+        "frame_starts": [
+          128,
+          4352,
+          768,
+          6528,
+          3968,
+          4992,
+          0,
+          6400
+        ],
+        "sha256": "3de8604edb6946441f48f96af078af3ea3eacdbe5c1f6a8aecad89f363f34075"
+      },
+      {
+        "id": "train-0042",
+        "seed": 10042,
+        "kind": "chirp",
+        "frame_starts": [
+          6784,
+          2560,
+          1408,
+          2304,
+          7040,
+          7296,
+          1536,
+          5888
+        ],
+        "sha256": "93b56d2ba7d483a66fe7106dbe998b5f5709b55bef8005d999d1f1f0fd9e2c64"
+      },
+      {
+        "id": "train-0043",
+        "seed": 10043,
+        "kind": "transient",
+        "frame_starts": [
+          640,
+          3072,
+          1280,
+          7168,
+          1664,
+          3200,
+          7680,
+          2304
+        ],
+        "sha256": "0e6036b4cf867994ce481ba45413e88c79abff7c656a824314c95791b8cc06ca"
+      },
+      {
+        "id": "train-0044",
+        "seed": 10044,
+        "kind": "harmonic",
+        "frame_starts": [
+          5504,
+          512,
+          4992,
+          2432,
+          5888,
+          7424,
+          2688,
+          640
+        ],
+        "sha256": "9e7475c2cec0cfec67043e1f4f381058cf5ab6b62e6af07f2c2a1ed9ace21595"
+      },
+      {
+        "id": "train-0045",
+        "seed": 10045,
+        "kind": "pluck",
+        "frame_starts": [
+          6016,
+          3968,
+          512,
+          7680,
+          7296,
+          5632,
+          2816,
+          4992
+        ],
+        "sha256": "6ef86a58c7dc909c1a1ea0401bd2450478bfe16713eac1a91ea52e1822fc02b2"
+      },
+      {
+        "id": "train-0046",
+        "seed": 10046,
+        "kind": "chirp",
+        "frame_starts": [
+          6016,
+          7168,
+          1408,
+          6784,
+          6912,
+          7552,
+          4864,
+          4352
+        ],
+        "sha256": "4c027de7651550c01b16857324764dbc53cb980ddd75adec7e95f2c713b6991c"
+      },
+      {
+        "id": "train-0047",
+        "seed": 10047,
+        "kind": "transient",
+        "frame_starts": [
+          1536,
+          2432,
+          1664,
+          5888,
+          896,
+          512,
+          1024,
+          384
+        ],
+        "sha256": "76941e7f77ce8611b014de9c249a58c423157a227519385dfe71cea30e7cf470"
+      },
+      {
+        "id": "train-0048",
+        "seed": 10048,
+        "kind": "harmonic",
+        "frame_starts": [
+          5888,
+          4480,
+          7040,
+          1152,
+          7296,
+          1408,
+          6656,
+          0
+        ],
+        "sha256": "85ff033174a429bedac8eb87965975e73d4d35e60d49040641c4164d7eff2fb1"
+      },
+      {
+        "id": "train-0049",
+        "seed": 10049,
+        "kind": "pluck",
+        "frame_starts": [
+          4992,
+          1792,
+          2560,
+          4224,
+          5248,
+          7552,
+          3072,
+          7296
+        ],
+        "sha256": "0ec8ba46b215543c6f5f232beb52e0cb64601c72548e06f5d881099e6c4bf841"
+      },
+      {
+        "id": "train-0050",
+        "seed": 10050,
+        "kind": "chirp",
+        "frame_starts": [
+          4992,
+          4480,
+          4096,
+          6016,
+          3328,
+          7552,
+          2560,
+          3968
+        ],
+        "sha256": "9aa6131b743caf0d10ba96690c62bc5ba4bd157024a8804f85a35db3fd14dc46"
+      },
+      {
+        "id": "train-0051",
+        "seed": 10051,
+        "kind": "transient",
+        "frame_starts": [
+          7552,
+          3328,
+          4480,
+          3072,
+          1536,
+          384,
+          5120,
+          5760
+        ],
+        "sha256": "224412bb655cb37af187251754216ae05cd4a566062a21645795eb09768a4120"
+      },
+      {
+        "id": "train-0052",
+        "seed": 10052,
+        "kind": "harmonic",
+        "frame_starts": [
+          6656,
+          6016,
+          5632,
+          1536,
+          128,
+          2944,
+          2432,
+          7168
+        ],
+        "sha256": "3dd59115d531498083768a1f7f07c951485f8664a248ae16f930ec20a7a6cf30"
+      },
+      {
+        "id": "train-0053",
+        "seed": 10053,
+        "kind": "pluck",
+        "frame_starts": [
+          896,
+          3456,
+          6784,
+          7680,
+          4096,
+          4608,
+          2304,
+          1152
+        ],
+        "sha256": "3387cd3e8e748d9b264d2c6c0ff03cb2102fdd39a3942c4beec6b053cf819675"
+      },
+      {
+        "id": "train-0054",
+        "seed": 10054,
+        "kind": "chirp",
+        "frame_starts": [
+          1920,
+          7552,
+          3968,
+          5120,
+          384,
+          6016,
+          1536,
+          3328
+        ],
+        "sha256": "62969bb41b381ea018aec40d1a479100ad94f9c1d12a4d22a2d84eaae011865f"
+      },
+      {
+        "id": "train-0055",
+        "seed": 10055,
+        "kind": "transient",
+        "frame_starts": [
+          3712,
+          1024,
+          3456,
+          6912,
+          512,
+          5760,
+          1152,
+          5248
+        ],
+        "sha256": "9f72fbd4e1a90138ee6355f5a933bcc5c5044b07ad5b1b87d242baf3b8dc2f4e"
+      },
+      {
+        "id": "train-0056",
+        "seed": 10056,
+        "kind": "harmonic",
+        "frame_starts": [
+          5504,
+          256,
+          768,
+          6016,
+          5632,
+          640,
+          7168,
+          1152
+        ],
+        "sha256": "b85e9e6ba9d37e7120d3645053158cfa8cd52b3dd8110a8a49f1511c9c0c41a2"
+      },
+      {
+        "id": "train-0057",
+        "seed": 10057,
+        "kind": "pluck",
+        "frame_starts": [
+          1152,
+          3328,
+          3840,
+          640,
+          6656,
+          7680,
+          7296,
+          768
+        ],
+        "sha256": "4a02d7768a10c0edab47ca01dc01274889e3addd0f63f415e1429ea2cfc3cd1e"
+      },
+      {
+        "id": "train-0058",
+        "seed": 10058,
+        "kind": "chirp",
+        "frame_starts": [
+          5376,
+          1920,
+          6272,
+          5760,
+          2432,
+          5248,
+          3072,
+          6016
+        ],
+        "sha256": "3dc714f0924dff0b8e2a633277fecd4b2d1825dec6014e001c5bb29ca34865f6"
+      },
+      {
+        "id": "train-0059",
+        "seed": 10059,
+        "kind": "transient",
+        "frame_starts": [
+          5632,
+          6144,
+          1664,
+          4736,
+          2688,
+          5248,
+          2560,
+          7296
+        ],
+        "sha256": "e05732a3bcf335aa034ba1aedf170f56df5d1c35d18c1576e1dc38d09976ced6"
+      },
+      {
+        "id": "train-0060",
+        "seed": 10060,
+        "kind": "harmonic",
+        "frame_starts": [
+          768,
+          5760,
+          4736,
+          0,
+          384,
+          2304,
+          4608,
+          6656
+        ],
+        "sha256": "6ca8b8dafd8da9506e69cefce79d9df7be6ae21db54373dd970d2ee012052b74"
+      },
+      {
+        "id": "train-0061",
+        "seed": 10061,
+        "kind": "pluck",
+        "frame_starts": [
+          768,
+          3072,
+          7552,
+          6144,
+          3968,
+          7168,
+          384,
+          2944
+        ],
+        "sha256": "a0c081158cb4af0438b076c825277e5754e4944a99537ee77a7d627329fc499e"
+      },
+      {
+        "id": "train-0062",
+        "seed": 10062,
+        "kind": "chirp",
+        "frame_starts": [
+          384,
+          3200,
+          7040,
+          512,
+          1408,
+          5504,
+          3584,
+          4736
+        ],
+        "sha256": "b02278e4a19f2ea0cabffd09bbb0487b718f04e508f3354604082e6670fd720a"
+      },
+      {
+        "id": "train-0063",
+        "seed": 10063,
+        "kind": "transient",
+        "frame_starts": [
+          3840,
+          256,
+          6016,
+          1152,
+          2048,
+          5760,
+          1408,
+          6144
+        ],
+        "sha256": "8a974bf85fe7db370655bc482b29ce4c08c4389329f21ab4f3ba566ac68d44d2"
+      },
+      {
+        "id": "train-0064",
+        "seed": 10064,
+        "kind": "harmonic",
+        "frame_starts": [
+          2560,
+          3328,
+          3456,
+          3072,
+          3712,
+          7552,
+          1280,
+          640
+        ],
+        "sha256": "f2bc4d66df5f25ce84c507cf71b31ae418d7c209306608008b77568a5593736c"
+      },
+      {
+        "id": "train-0065",
+        "seed": 10065,
+        "kind": "pluck",
+        "frame_starts": [
+          3840,
+          256,
+          1408,
+          2432,
+          384,
+          4608,
+          3456,
+          2048
+        ],
+        "sha256": "6a6f2953842d3ec6a1b8ecba8e36de7ab9c7476dd968f953420670711cc57965"
+      },
+      {
+        "id": "train-0066",
+        "seed": 10066,
+        "kind": "chirp",
+        "frame_starts": [
+          5504,
+          7296,
+          1408,
+          2560,
+          7168,
+          3584,
+          1536,
+          2432
+        ],
+        "sha256": "49c88721216bfd9cca8bba9dca08d31c1b89e905711b59f88acc5a951579ed8c"
+      },
+      {
+        "id": "train-0067",
+        "seed": 10067,
+        "kind": "transient",
+        "frame_starts": [
+          7168,
+          1024,
+          7040,
+          4480,
+          5504,
+          1408,
+          2304,
+          384
+        ],
+        "sha256": "761289c594ef59306dcdaeac0430ed9f4bb2d9e92beb2f0d4675340845199e0c"
+      },
+      {
+        "id": "train-0068",
+        "seed": 10068,
+        "kind": "harmonic",
+        "frame_starts": [
+          5760,
+          6656,
+          3968,
+          768,
+          3456,
+          4480,
+          2816,
+          1920
+        ],
+        "sha256": "11faad39cc8302299a36dcffbcfbf49eb586310bb9640cb4fad71bdcb1864ab7"
+      },
+      {
+        "id": "train-0069",
+        "seed": 10069,
+        "kind": "pluck",
+        "frame_starts": [
+          3584,
+          384,
+          4480,
+          2176,
+          2560,
+          2688,
+          2048,
+          3456
+        ],
+        "sha256": "fae0e752827f39ef7aa999da7ebd0f4ea8481aa12f14d6be918185cd1abbbe4b"
+      },
+      {
+        "id": "train-0070",
+        "seed": 10070,
+        "kind": "chirp",
+        "frame_starts": [
+          7680,
+          896,
+          1536,
+          2816,
+          3456,
+          1792,
+          3968,
+          6784
+        ],
+        "sha256": "7094e4a3de86f5d1291a55320555947ee898cbb7d10627f7f0f0edd902e4fbfd"
+      },
+      {
+        "id": "train-0071",
+        "seed": 10071,
+        "kind": "transient",
+        "frame_starts": [
+          3200,
+          640,
+          4224,
+          4096,
+          6016,
+          3968,
+          1536,
+          3712
+        ],
+        "sha256": "6c9d77f5c6e65144bf32cf00daee8f35228974680dab056bfd014bb2d09dd76a"
+      },
+      {
+        "id": "train-0072",
+        "seed": 10072,
+        "kind": "harmonic",
+        "frame_starts": [
+          6912,
+          1920,
+          4352,
+          7168,
+          1280,
+          5632,
+          6272,
+          5888
+        ],
+        "sha256": "04277b585a39bc3423078b29759976675ad21b9c8d8d91a8061c2589e8878491"
+      },
+      {
+        "id": "train-0073",
+        "seed": 10073,
+        "kind": "pluck",
+        "frame_starts": [
+          2560,
+          3840,
+          640,
+          512,
+          6272,
+          2048,
+          7296,
+          2304
+        ],
+        "sha256": "3e01b1e1c1843d7bc258e0586795d45a95d22af036c5d89ff1962172f623216d"
+      },
+      {
+        "id": "train-0074",
+        "seed": 10074,
+        "kind": "chirp",
+        "frame_starts": [
+          2560,
+          128,
+          2688,
+          6784,
+          640,
+          7040,
+          3328,
+          2432
+        ],
+        "sha256": "096073597188f68ee802d8a31829cdcefa7867a8d690abb97fa4d1f75b64bbe5"
+      },
+      {
+        "id": "train-0075",
+        "seed": 10075,
+        "kind": "transient",
+        "frame_starts": [
+          3840,
+          5248,
+          5632,
+          2688,
+          2816,
+          1280,
+          4096,
+          3072
+        ],
+        "sha256": "57ef71b4a5df290f0a35e32d232ac819168b9b275f07705ed869ce05cf5574d6"
+      },
+      {
+        "id": "train-0076",
+        "seed": 10076,
+        "kind": "harmonic",
+        "frame_starts": [
+          1536,
+          4352,
+          4224,
+          2816,
+          3840,
+          512,
+          6912,
+          1920
+        ],
+        "sha256": "bb029618b5e11dd0deaed1a3584284a885748432d0bce837f5f6e17c9bcd4595"
+      },
+      {
+        "id": "train-0077",
+        "seed": 10077,
+        "kind": "pluck",
+        "frame_starts": [
+          1408,
+          5376,
+          3200,
+          256,
+          5120,
+          7552,
+          768,
+          3328
+        ],
+        "sha256": "fadc813c65f34f2bb29345bcc42f7545762db25d9b12cb76a2f49411212dd0c2"
+      },
+      {
+        "id": "train-0078",
+        "seed": 10078,
+        "kind": "chirp",
+        "frame_starts": [
+          6528,
+          5504,
+          2432,
+          3840,
+          1280,
+          4736,
+          3584,
+          3712
+        ],
+        "sha256": "9bf75200e20aa0be905e17cec64d0c8a8fd307a4cc35fab7e9d114e9feaa8eb6"
+      },
+      {
+        "id": "train-0079",
+        "seed": 10079,
+        "kind": "transient",
+        "frame_starts": [
+          3712,
+          6656,
+          640,
+          4992,
+          5760,
+          7680,
+          3584,
+          6912
+        ],
+        "sha256": "c845b33644306c75c8b6323faad4593eac91d55d74d42b530be0a1d90a75e314"
+      },
+      {
+        "id": "train-0080",
+        "seed": 10080,
+        "kind": "harmonic",
+        "frame_starts": [
+          6016,
+          6144,
+          4096,
+          5248,
+          7552,
+          1920,
+          5888,
+          5504
+        ],
+        "sha256": "8b3ef37a7800f0a389885d3363089eed4ffffb81496b867c241a64e6e19e6496"
+      },
+      {
+        "id": "train-0081",
+        "seed": 10081,
+        "kind": "pluck",
+        "frame_starts": [
+          640,
+          896,
+          3456,
+          5760,
+          4352,
+          3200,
+          5376,
+          1024
+        ],
+        "sha256": "46be2f50a12b165da2a476313bec6d75fd84962df15148a5d2100f1d3e0d8275"
+      },
+      {
+        "id": "train-0082",
+        "seed": 10082,
+        "kind": "chirp",
+        "frame_starts": [
+          6144,
+          4864,
+          3328,
+          896,
+          6400,
+          4480,
+          3456,
+          5120
+        ],
+        "sha256": "5fc440477a2eaedebed64feb960827cc0bd3f647a3e7e3818ab4df9e1d9d36e7"
+      },
+      {
+        "id": "train-0083",
+        "seed": 10083,
+        "kind": "transient",
+        "frame_starts": [
+          7552,
+          2688,
+          7680,
+          3584,
+          4736,
+          768,
+          6784,
+          7168
+        ],
+        "sha256": "a7494755f9e561ffebef42b01f4cbad32f99bd96d02f8f26213052e5c4aa4097"
+      },
+      {
+        "id": "train-0084",
+        "seed": 10084,
+        "kind": "harmonic",
+        "frame_starts": [
+          3328,
+          1664,
+          3200,
+          6656,
+          512,
+          7296,
+          4224,
+          5888
+        ],
+        "sha256": "ce17380b825a996869bf8611e7d791be9032a53006788f662c8ccae2a0e96a67"
+      },
+      {
+        "id": "train-0085",
+        "seed": 10085,
+        "kind": "pluck",
+        "frame_starts": [
+          1152,
+          5888,
+          3072,
+          5248,
+          6912,
+          2432,
+          1792,
+          2304
+        ],
+        "sha256": "0d07734350b5222827407e4150e21cfeb4d98e4f715f0c12cb9f62629d99a65a"
+      },
+      {
+        "id": "train-0086",
+        "seed": 10086,
+        "kind": "chirp",
+        "frame_starts": [
+          1408,
+          5504,
+          3840,
+          7296,
+          5120,
+          7424,
+          1280,
+          1536
+        ],
+        "sha256": "bcc9cd019d9016a1c32849eab013e293451abb26faf88aa0620be98a0c7a7c61"
+      },
+      {
+        "id": "train-0087",
+        "seed": 10087,
+        "kind": "transient",
+        "frame_starts": [
+          4224,
+          1920,
+          4608,
+          5760,
+          3072,
+          512,
+          5504,
+          4736
+        ],
+        "sha256": "203e079ae1b90df1ca69fb4751034d8e79e6a7f8d001c54a5f18793c7a28008b"
+      },
+      {
+        "id": "train-0088",
+        "seed": 10088,
+        "kind": "harmonic",
+        "frame_starts": [
+          3456,
+          4352,
+          5504,
+          7424,
+          2304,
+          6784,
+          3328,
+          3712
+        ],
+        "sha256": "7565f0703bd459cf2861f724eea53c867a096fcabfccdf05a1f64c679fbb2e99"
+      },
+      {
+        "id": "train-0089",
+        "seed": 10089,
+        "kind": "pluck",
+        "frame_starts": [
+          2304,
+          2432,
+          4864,
+          5888,
+          6784,
+          2944,
+          3328,
+          7296
+        ],
+        "sha256": "1962e3b7e07f4f32c3ef7ef92f66eb5b920534543a3f9c6ef950bf5e4b18b760"
+      },
+      {
+        "id": "train-0090",
+        "seed": 10090,
+        "kind": "chirp",
+        "frame_starts": [
+          7168,
+          1920,
+          4992,
+          4864,
+          6016,
+          6912,
+          384,
+          6656
+        ],
+        "sha256": "0039f0bde42fa24ea44845298192e26241751e913a9f16eb0a8d39e48f276fc1"
+      },
+      {
+        "id": "train-0091",
+        "seed": 10091,
+        "kind": "transient",
+        "frame_starts": [
+          7680,
+          5888,
+          7168,
+          768,
+          1792,
+          4992,
+          128,
+          7424
+        ],
+        "sha256": "9091806d99bc9a94059ee42d60510ca5caf8ee028d5ba223383feba3a872b2ae"
+      },
+      {
+        "id": "train-0092",
+        "seed": 10092,
+        "kind": "harmonic",
+        "frame_starts": [
+          640,
+          1152,
+          4480,
+          1664,
+          896,
+          2816,
+          3840,
+          2944
+        ],
+        "sha256": "9de0c04fd227065e0ce483f6e57f7d3b329d0b21fdb0bb849fb34aff09a141e6"
+      },
+      {
+        "id": "train-0093",
+        "seed": 10093,
+        "kind": "pluck",
+        "frame_starts": [
+          512,
+          4352,
+          128,
+          5504,
+          7552,
+          1536,
+          6272,
+          1920
+        ],
+        "sha256": "2e00a5c353c5453753377df67d84f1dfedcd52e01f2bb7e221126e896dc4c1ca"
+      },
+      {
+        "id": "train-0094",
+        "seed": 10094,
+        "kind": "chirp",
+        "frame_starts": [
+          0,
+          2176,
+          1792,
+          3328,
+          2944,
+          256,
+          4992,
+          768
+        ],
+        "sha256": "c29f5c7615c86a30919bf1e39e41ccc62f4a8c4633d4ae0d87dc5df6677342a0"
+      },
+      {
+        "id": "train-0095",
+        "seed": 10095,
+        "kind": "transient",
+        "frame_starts": [
+          3968,
+          5888,
+          3584,
+          5760,
+          640,
+          7168,
+          7296,
+          3200
+        ],
+        "sha256": "04437d8a211bc76f93a4b97567f762be43ef41553aa8d522908e526762ee2318"
+      },
+      {
+        "id": "train-0096",
+        "seed": 10096,
+        "kind": "harmonic",
+        "frame_starts": [
+          3328,
+          4096,
+          6784,
+          3456,
+          1792,
+          3584,
+          128,
+          640
+        ],
+        "sha256": "de755b7d88f6f1075b2044487cbee2777a99b63771a2acadf359c0edf5f83d06"
+      },
+      {
+        "id": "train-0097",
+        "seed": 10097,
+        "kind": "pluck",
+        "frame_starts": [
+          6528,
+          2816,
+          1280,
+          640,
+          3456,
+          7040,
+          6144,
+          4480
+        ],
+        "sha256": "98ccf268554f85d5b9cd0416a1613158a3649d3696d1f35401f70a0a771fdff5"
+      },
+      {
+        "id": "train-0098",
+        "seed": 10098,
+        "kind": "chirp",
+        "frame_starts": [
+          4224,
+          6400,
+          512,
+          768,
+          4864,
+          1408,
+          3200,
+          3968
+        ],
+        "sha256": "166eea31dc9e9eef0bc78368c78f46f20774ba7e6196940bb9663e5ebc99cac2"
+      },
+      {
+        "id": "train-0099",
+        "seed": 10099,
+        "kind": "transient",
+        "frame_starts": [
+          5760,
+          3712,
+          3456,
+          5120,
+          1536,
+          1024,
+          4480,
+          7168
+        ],
+        "sha256": "b2083e73b6df272f80a8cf3f12eb5369841cd537c10a762c2fd19e24d2e10963"
+      },
+      {
+        "id": "train-0100",
+        "seed": 10100,
+        "kind": "harmonic",
+        "frame_starts": [
+          4608,
+          7168,
+          3456,
+          5760,
+          2304,
+          7552,
+          3968,
+          7296
+        ],
+        "sha256": "bc608b6a82159fb3aef3d3b8bec5ff18a79595f86f2ab0ca81c4a689c89a4b77"
+      },
+      {
+        "id": "train-0101",
+        "seed": 10101,
+        "kind": "pluck",
+        "frame_starts": [
+          2432,
+          2048,
+          6144,
+          3456,
+          4096,
+          4864,
+          2304,
+          384
+        ],
+        "sha256": "0ec3ff961c02eaa2ae041edc34b1c8e965819365a5f2ae045f990979d98a4285"
+      },
+      {
+        "id": "train-0102",
+        "seed": 10102,
+        "kind": "chirp",
+        "frame_starts": [
+          3328,
+          6400,
+          768,
+          2688,
+          0,
+          6656,
+          5504,
+          1280
+        ],
+        "sha256": "98f44d74468f16577e3889f925bd6221ec736e520ab3855808e853f7949deea4"
+      },
+      {
+        "id": "train-0103",
+        "seed": 10103,
+        "kind": "transient",
+        "frame_starts": [
+          2688,
+          4608,
+          512,
+          6528,
+          3840,
+          4864,
+          1408,
+          2560
+        ],
+        "sha256": "647d9aa5d53cadd2910b3dfd3acc8a7a14a3a8cb3ccdb75269a24932a89d3a5d"
+      },
+      {
+        "id": "train-0104",
+        "seed": 10104,
+        "kind": "harmonic",
+        "frame_starts": [
+          6400,
+          1408,
+          7168,
+          5504,
+          3712,
+          1152,
+          3840,
+          2688
+        ],
+        "sha256": "e6b1255c510ab2ad573711bd0235d2b03b45fa0b628e3b98f346e523b705875a"
+      },
+      {
+        "id": "train-0105",
+        "seed": 10105,
+        "kind": "pluck",
+        "frame_starts": [
+          4736,
+          2176,
+          6656,
+          5760,
+          4864,
+          4224,
+          6016,
+          6912
+        ],
+        "sha256": "8b61a136f7bf328075d223227261423b22433373c5ebebaea1d658c7a6a8faad"
+      },
+      {
+        "id": "train-0106",
+        "seed": 10106,
+        "kind": "chirp",
+        "frame_starts": [
+          3456,
+          5376,
+          0,
+          7680,
+          6400,
+          5632,
+          1792,
+          5504
+        ],
+        "sha256": "a4b74735c07b6f213d026f59bd22114459064292745a4f9686bf20a323220ba6"
+      },
+      {
+        "id": "train-0107",
+        "seed": 10107,
+        "kind": "transient",
+        "frame_starts": [
+          256,
+          6016,
+          6656,
+          2944,
+          6784,
+          1792,
+          2048,
+          3328
+        ],
+        "sha256": "7f96b989b6c3c609f94915e36753bfe6d544e714d22bf0487f759c7e28495917"
+      },
+      {
+        "id": "train-0108",
+        "seed": 10108,
+        "kind": "harmonic",
+        "frame_starts": [
+          7296,
+          3456,
+          7040,
+          2432,
+          2176,
+          5504,
+          2688,
+          4352
+        ],
+        "sha256": "6ba48462e67162e16f6db5b27a9a8f1e653624f4985b9809f592e278049c18ec"
+      },
+      {
+        "id": "train-0109",
+        "seed": 10109,
+        "kind": "pluck",
+        "frame_starts": [
+          7040,
+          5888,
+          1408,
+          6400,
+          1664,
+          4736,
+          7552,
+          7168
+        ],
+        "sha256": "45a7fce12368d6e75caa4a0462c04da8edaad478c2ba12a0b016cc85bf7d377f"
+      },
+      {
+        "id": "train-0110",
+        "seed": 10110,
+        "kind": "chirp",
+        "frame_starts": [
+          7680,
+          1920,
+          1024,
+          768,
+          2944,
+          3840,
+          128,
+          3968
+        ],
+        "sha256": "6d4b2e1da696f140cd2074a723979608c161a83cc97ed4089328a99aa67efcba"
+      },
+      {
+        "id": "train-0111",
+        "seed": 10111,
+        "kind": "transient",
+        "frame_starts": [
+          5888,
+          128,
+          2688,
+          2560,
+          6784,
+          7424,
+          2048,
+          4096
+        ],
+        "sha256": "83fbf56c975a7e1d13280cf370fea7d95941777abab57566391e1f9a04b69548"
+      },
+      {
+        "id": "train-0112",
+        "seed": 10112,
+        "kind": "harmonic",
+        "frame_starts": [
+          6144,
+          6528,
+          5248,
+          2688,
+          0,
+          896,
+          5376,
+          3328
+        ],
+        "sha256": "46371252bb23f468ac3fca9762d59b5b700e9c71f572992c048df62f994c8edd"
+      },
+      {
+        "id": "train-0113",
+        "seed": 10113,
+        "kind": "pluck",
+        "frame_starts": [
+          3584,
+          6784,
+          4352,
+          384,
+          1024,
+          2304,
+          2176,
+          2432
+        ],
+        "sha256": "e962b24a9101789b51eb18a4b2d0f365b1f703903e291a233198ad0fc055aadd"
+      },
+      {
+        "id": "train-0114",
+        "seed": 10114,
+        "kind": "chirp",
+        "frame_starts": [
+          6784,
+          3072,
+          6400,
+          2560,
+          512,
+          2304,
+          7040,
+          256
+        ],
+        "sha256": "ed8142e4b98b4b93987b87da868702188ae34b8dcd6cc922543299037fa2cf01"
+      },
+      {
+        "id": "train-0115",
+        "seed": 10115,
+        "kind": "transient",
+        "frame_starts": [
+          1408,
+          7552,
+          1792,
+          256,
+          384,
+          4992,
+          896,
+          768
+        ],
+        "sha256": "847743ffd673fa122743b4aed0f23d35f1e16d9c749d8557c4e4094ec1dafe67"
+      },
+      {
+        "id": "train-0116",
+        "seed": 10116,
+        "kind": "harmonic",
+        "frame_starts": [
+          1792,
+          4352,
+          2048,
+          0,
+          5376,
+          640,
+          6016,
+          6656
+        ],
+        "sha256": "5f3ade11bd1241e2139a906fdce0880185e8e09fe72e3db01530b1681badea4a"
+      },
+      {
+        "id": "train-0117",
+        "seed": 10117,
+        "kind": "pluck",
+        "frame_starts": [
+          6784,
+          1280,
+          4864,
+          7552,
+          4096,
+          2688,
+          5632,
+          4224
+        ],
+        "sha256": "87875aed1d8b8f1bcfe5b3cf138c310b30c3072c66974eaa2e4709734c4dd8bc"
+      },
+      {
+        "id": "train-0118",
+        "seed": 10118,
+        "kind": "chirp",
+        "frame_starts": [
+          2688,
+          3968,
+          4736,
+          3840,
+          768,
+          1408,
+          5376,
+          3072
+        ],
+        "sha256": "56222ee6ea3092ebfc65558f9a46d4c71452eaba23f9dc88f35df016e3c5e9b1"
+      },
+      {
+        "id": "train-0119",
+        "seed": 10119,
+        "kind": "transient",
+        "frame_starts": [
+          3328,
+          640,
+          2944,
+          5632,
+          4480,
+          7552,
+          7040,
+          1408
+        ],
+        "sha256": "4f1414da377403fdf565c943a2290a9500f92796bffabae88be9399388afe3ad"
+      },
+      {
+        "id": "train-0120",
+        "seed": 10120,
+        "kind": "harmonic",
+        "frame_starts": [
+          4864,
+          4096,
+          6400,
+          5632,
+          512,
+          2176,
+          6016,
+          2816
+        ],
+        "sha256": "e8d9d38a7996b091aa6c7cbd8d14234d5335ed0366f7e2809828d1a2ac1f88d8"
+      },
+      {
+        "id": "train-0121",
+        "seed": 10121,
+        "kind": "pluck",
+        "frame_starts": [
+          7552,
+          2304,
+          5376,
+          7040,
+          256,
+          4736,
+          7680,
+          896
+        ],
+        "sha256": "d68b7881ac7eef706f5b4444780d145d0ee40bd180be1d44b00d1555f86ef94c"
+      },
+      {
+        "id": "train-0122",
+        "seed": 10122,
+        "kind": "chirp",
+        "frame_starts": [
+          2688,
+          3968,
+          5888,
+          384,
+          6144,
+          5760,
+          3456,
+          256
+        ],
+        "sha256": "37112dc60be25a8b84d3abb838752dffc84b9cfda50f85b8dc838e67427056a6"
+      },
+      {
+        "id": "train-0123",
+        "seed": 10123,
+        "kind": "transient",
+        "frame_starts": [
+          2944,
+          2560,
+          3584,
+          5248,
+          1408,
+          6784,
+          1792,
+          7040
+        ],
+        "sha256": "619abefe3f0553e307a71327c11641007f4b68934f1447e82066f4cdaf07f572"
+      },
+      {
+        "id": "train-0124",
+        "seed": 10124,
+        "kind": "harmonic",
+        "frame_starts": [
+          7168,
+          4224,
+          3840,
+          5120,
+          6912,
+          3456,
+          2176,
+          7296
+        ],
+        "sha256": "9793187bda35b3158cb9d220be71b809ae5e032f5c591679c09a97f192216509"
+      },
+      {
+        "id": "train-0125",
+        "seed": 10125,
+        "kind": "pluck",
+        "frame_starts": [
+          7296,
+          2560,
+          5632,
+          3584,
+          2816,
+          512,
+          6912,
+          4992
+        ],
+        "sha256": "73dc0e99c871f70061b31659a2819a258e11ec5876e8167630e3165ea8c4f6bf"
+      },
+      {
+        "id": "train-0126",
+        "seed": 10126,
+        "kind": "chirp",
+        "frame_starts": [
+          4992,
+          7040,
+          5632,
+          4096,
+          6784,
+          2048,
+          2432,
+          3840
+        ],
+        "sha256": "ad3dd40fe496c2cd08db761431f21c39b0503639133a1947899e6c5221cf29f5"
+      },
+      {
+        "id": "train-0127",
+        "seed": 10127,
+        "kind": "transient",
+        "frame_starts": [
+          1024,
+          3456,
+          4352,
+          0,
+          512,
+          5888,
+          1792,
+          3072
+        ],
+        "sha256": "2633bdf1b00e3df71290aa7e64997b2402ab10113a67b0a1627ef94411216883"
+      },
+      {
+        "id": "train-0128",
+        "seed": 10128,
+        "kind": "harmonic",
+        "frame_starts": [
+          3200,
+          2816,
+          2688,
+          7296,
+          2304,
+          1280,
+          3456,
+          4736
+        ],
+        "sha256": "4cf7c1ae2171d4b401b8e8a4aaaf1e1af3f49bd2be451741339cd04467d9ca1d"
+      },
+      {
+        "id": "train-0129",
+        "seed": 10129,
+        "kind": "pluck",
+        "frame_starts": [
+          384,
+          4736,
+          6144,
+          6272,
+          2176,
+          512,
+          2432,
+          7040
+        ],
+        "sha256": "58e13b1d34bb1c09402520cced1570b935ecae34bbf85373f6056497c67920f3"
+      },
+      {
+        "id": "train-0130",
+        "seed": 10130,
+        "kind": "chirp",
+        "frame_starts": [
+          512,
+          1152,
+          2816,
+          5376,
+          1280,
+          768,
+          7552,
+          1664
+        ],
+        "sha256": "4f201eb1a7df97209e1da440bb8b41230c5a6501e32ddce1f18559306f386c2b"
+      },
+      {
+        "id": "train-0131",
+        "seed": 10131,
+        "kind": "transient",
+        "frame_starts": [
+          2688,
+          2816,
+          5504,
+          6528,
+          128,
+          6656,
+          6400,
+          3840
+        ],
+        "sha256": "5fde99c781570b46defd59e00a74a71eda3ffa640a5c398310e63e5dc1e24480"
+      },
+      {
+        "id": "train-0132",
+        "seed": 10132,
+        "kind": "harmonic",
+        "frame_starts": [
+          3072,
+          5888,
+          2560,
+          6272,
+          1152,
+          0,
+          1792,
+          3328
+        ],
+        "sha256": "131818d1dd7801ae97ef49867fa39eb1b1d6f6a0ba5ca3e2faf3db0d417a2154"
+      },
+      {
+        "id": "train-0133",
+        "seed": 10133,
+        "kind": "pluck",
+        "frame_starts": [
+          5120,
+          5376,
+          6016,
+          4992,
+          7040,
+          4608,
+          4224,
+          512
+        ],
+        "sha256": "c1da7f8e60ae87e551fdcfc75c35c194a52455fd7f8e34cd2170aebbd9c1cca0"
+      },
+      {
+        "id": "train-0134",
+        "seed": 10134,
+        "kind": "chirp",
+        "frame_starts": [
+          1920,
+          5248,
+          3456,
+          2560,
+          7040,
+          6784,
+          3840,
+          3712
+        ],
+        "sha256": "00c2d8767cf3f61b400de64f415bff354ce5780d7230f716b64e591f5a607ddb"
+      },
+      {
+        "id": "train-0135",
+        "seed": 10135,
+        "kind": "transient",
+        "frame_starts": [
+          2176,
+          7552,
+          5504,
+          2816,
+          5120,
+          6016,
+          2048,
+          3200
+        ],
+        "sha256": "ff0fca36f93db89b91577333e8bfdaa35329d7c7d7df15a887f550096687f937"
+      },
+      {
+        "id": "train-0136",
+        "seed": 10136,
+        "kind": "harmonic",
+        "frame_starts": [
+          2432,
+          2944,
+          6400,
+          256,
+          1920,
+          7680,
+          4224,
+          4864
+        ],
+        "sha256": "6e7fcf9f65fcf849945ae1f4c8c4371e7c54880c0a6dfa1d294e5d8aa5556edd"
+      },
+      {
+        "id": "train-0137",
+        "seed": 10137,
+        "kind": "pluck",
+        "frame_starts": [
+          3840,
+          6784,
+          7680,
+          3968,
+          5632,
+          3456,
+          1664,
+          2816
+        ],
+        "sha256": "57869ce56f2ee47c064e45a78331584d47d4149fb7f503a3fa74f413c31585f4"
+      },
+      {
+        "id": "train-0138",
+        "seed": 10138,
+        "kind": "chirp",
+        "frame_starts": [
+          6016,
+          6272,
+          1664,
+          1536,
+          640,
+          6912,
+          5376,
+          2688
+        ],
+        "sha256": "f0310b94973dda7d541d714088cbbf44f843913590021b595a262651ba02b24f"
+      },
+      {
+        "id": "train-0139",
+        "seed": 10139,
+        "kind": "transient",
+        "frame_starts": [
+          1664,
+          1792,
+          4096,
+          5504,
+          3072,
+          2304,
+          6400,
+          4224
+        ],
+        "sha256": "3b68fd05ca2db8dc8e98f1d6d2b67813dcc4ef467d8a2728b22136a06c70484d"
+      },
+      {
+        "id": "train-0140",
+        "seed": 10140,
+        "kind": "harmonic",
+        "frame_starts": [
+          4224,
+          1152,
+          2304,
+          3968,
+          1792,
+          256,
+          2688,
+          5248
+        ],
+        "sha256": "d134722512c8a6c1efcde39a04e81b023c108b1ce17020d01c9a61591a754d2c"
+      },
+      {
+        "id": "train-0141",
+        "seed": 10141,
+        "kind": "pluck",
+        "frame_starts": [
+          1280,
+          3584,
+          5632,
+          4352,
+          5376,
+          128,
+          7168,
+          3456
+        ],
+        "sha256": "6f279b8e0dd7e57ef3c1a85d8b632e0526a0c2afa3b61d54f1be89c938d36dbd"
+      },
+      {
+        "id": "train-0142",
+        "seed": 10142,
+        "kind": "chirp",
+        "frame_starts": [
+          6016,
+          1024,
+          3072,
+          6784,
+          4480,
+          2176,
+          2560,
+          4224
+        ],
+        "sha256": "8e5cbdbb43a67aa4e6b00a5a09bc635ab6c18ccf80dfbcc39a0a69633c0805bc"
+      },
+      {
+        "id": "train-0143",
+        "seed": 10143,
+        "kind": "transient",
+        "frame_starts": [
+          6016,
+          2688,
+          2304,
+          2816,
+          2560,
+          4096,
+          768,
+          7680
+        ],
+        "sha256": "cfb2999f667387ebd1b57f8e46dee9334fba6814bfc6f0e39fd739dff36d2832"
+      },
+      {
+        "id": "train-0144",
+        "seed": 10144,
+        "kind": "harmonic",
+        "frame_starts": [
+          3712,
+          6784,
+          1792,
+          4352,
+          7040,
+          5888,
+          2560,
+          6912
+        ],
+        "sha256": "9adf718bfaadf90682bfed4555bd213c4131e8e3119f9344130900de71c0cb3c"
+      },
+      {
+        "id": "train-0145",
+        "seed": 10145,
+        "kind": "pluck",
+        "frame_starts": [
+          2432,
+          4864,
+          2304,
+          6272,
+          2944,
+          128,
+          7552,
+          2688
+        ],
+        "sha256": "cae473b10cf2be8678e1a1c13c62ab9bd722be59e85a2502a1716ad8e57e156a"
+      },
+      {
+        "id": "train-0146",
+        "seed": 10146,
+        "kind": "chirp",
+        "frame_starts": [
+          384,
+          6912,
+          256,
+          1408,
+          1920,
+          1664,
+          3072,
+          3200
+        ],
+        "sha256": "ee86ded2d1e2f32b56c754356d6bb131549f013ddb67d7a8abdca3a032861b7f"
+      },
+      {
+        "id": "train-0147",
+        "seed": 10147,
+        "kind": "transient",
+        "frame_starts": [
+          2688,
+          5248,
+          6656,
+          2560,
+          7168,
+          1536,
+          1920,
+          6400
+        ],
+        "sha256": "865c4f105cdf029870b69906361ee8b8e1782068b2e1d552d8f0fce76dd117b1"
+      },
+      {
+        "id": "train-0148",
+        "seed": 10148,
+        "kind": "harmonic",
+        "frame_starts": [
+          4736,
+          6272,
+          6656,
+          1408,
+          4864,
+          3328,
+          6016,
+          1536
+        ],
+        "sha256": "04d065859c8b9983aab2c4beba47c537cba910465e031b7f371a2ab9981a3a7d"
+      },
+      {
+        "id": "train-0149",
+        "seed": 10149,
+        "kind": "pluck",
+        "frame_starts": [
+          5376,
+          3968,
+          6912,
+          896,
+          6528,
+          2944,
+          256,
+          5504
+        ],
+        "sha256": "fe2de71a46c2cb00f39b7fc4eda5eb2d4f11bc9dddfb6c27aa352b92f6462e40"
+      },
+      {
+        "id": "train-0150",
+        "seed": 10150,
+        "kind": "chirp",
+        "frame_starts": [
+          7680,
+          6272,
+          4992,
+          512,
+          256,
+          1792,
+          2944,
+          4864
+        ],
+        "sha256": "1c3f63e290a03b1753c7ddd922016863fda2112f504551e3235daf4dc926110d"
+      },
+      {
+        "id": "train-0151",
+        "seed": 10151,
+        "kind": "transient",
+        "frame_starts": [
+          6656,
+          2688,
+          2304,
+          4736,
+          3712,
+          128,
+          896,
+          1408
+        ],
+        "sha256": "96c255f72d73fd329152355916398b625e8bd3b4a6acc42a4fc8cdaad21103ec"
+      },
+      {
+        "id": "train-0152",
+        "seed": 10152,
+        "kind": "harmonic",
+        "frame_starts": [
+          4224,
+          7680,
+          3840,
+          5632,
+          2816,
+          7040,
+          4352,
+          2944
+        ],
+        "sha256": "47556900518b3cd0faa1dfa24f8fe8d3d346fd72c2c948d81dec8737da38b507"
+      },
+      {
+        "id": "train-0153",
+        "seed": 10153,
+        "kind": "pluck",
+        "frame_starts": [
+          896,
+          6016,
+          4096,
+          4480,
+          6144,
+          3328,
+          7424,
+          3712
+        ],
+        "sha256": "fef2f3ec50c52f533d55aa46f2a406f8b9e1b576ad02e4e419de9d8b97d851e7"
+      },
+      {
+        "id": "train-0154",
+        "seed": 10154,
+        "kind": "chirp",
+        "frame_starts": [
+          6784,
+          4864,
+          7296,
+          512,
+          5760,
+          1792,
+          768,
+          1280
+        ],
+        "sha256": "4cf55a40a63ffd8bc65bec1d9db0cc6ed05a22bd055d8cf78d839f9d9d0bf4f2"
+      },
+      {
+        "id": "train-0155",
+        "seed": 10155,
+        "kind": "transient",
+        "frame_starts": [
+          4480,
+          2176,
+          7040,
+          7680,
+          6912,
+          6016,
+          128,
+          3968
+        ],
+        "sha256": "b8a64c885ee45a891f9ed74c1e9b3e2b2f4771ace0e7777eaac2b026f835b2f3"
+      },
+      {
+        "id": "train-0156",
+        "seed": 10156,
+        "kind": "harmonic",
+        "frame_starts": [
+          1792,
+          256,
+          7424,
+          7296,
+          6144,
+          6016,
+          3840,
+          5376
+        ],
+        "sha256": "e96ec392f2afd4afe108fc0ac05980900939c5977a944801a729883098f48230"
+      },
+      {
+        "id": "train-0157",
+        "seed": 10157,
+        "kind": "pluck",
+        "frame_starts": [
+          5632,
+          7168,
+          256,
+          3712,
+          6016,
+          3072,
+          2944,
+          1152
+        ],
+        "sha256": "85f52dd98b3c1b606321c74fbd775f06b920558afe9be45715248aa6b81766a2"
+      },
+      {
+        "id": "train-0158",
+        "seed": 10158,
+        "kind": "chirp",
+        "frame_starts": [
+          1408,
+          6656,
+          3712,
+          3328,
+          5376,
+          512,
+          6784,
+          4224
+        ],
+        "sha256": "9e2708b42fafbba981e84d389fd011a2fec52230aad254328d15e5c1b028fbdc"
+      },
+      {
+        "id": "train-0159",
+        "seed": 10159,
+        "kind": "transient",
+        "frame_starts": [
+          3456,
+          4864,
+          2176,
+          5376,
+          4352,
+          3968,
+          7296,
+          2432
+        ],
+        "sha256": "3e0766affb90dd7cd96ecfec4fb893f21f6b26a053da9d5f0d7877aa81cad230"
+      },
+      {
+        "id": "train-0160",
+        "seed": 10160,
+        "kind": "harmonic",
+        "frame_starts": [
+          3712,
+          128,
+          1536,
+          6144,
+          4480,
+          6656,
+          1664,
+          3456
+        ],
+        "sha256": "9c465e4532aee841e6937c6dbfeb951776eb16b01e8108bbcc79d9726a1edf4f"
+      },
+      {
+        "id": "train-0161",
+        "seed": 10161,
+        "kind": "pluck",
+        "frame_starts": [
+          5504,
+          7296,
+          3200,
+          640,
+          4352,
+          6016,
+          4736,
+          7040
+        ],
+        "sha256": "3d58d46a9ba8118841a5b10424ea67584923347fb9cf97cc49cf9d177085677e"
+      },
+      {
+        "id": "train-0162",
+        "seed": 10162,
+        "kind": "chirp",
+        "frame_starts": [
+          3200,
+          7040,
+          1664,
+          0,
+          2816,
+          2944,
+          7168,
+          6144
+        ],
+        "sha256": "dcd6a5e35f8326df1f1ce9736370d0d6dc34a8a9ce95e3436330d959d7f890a8"
+      },
+      {
+        "id": "train-0163",
+        "seed": 10163,
+        "kind": "transient",
+        "frame_starts": [
+          4864,
+          3840,
+          4352,
+          3968,
+          0,
+          1920,
+          1152,
+          4096
+        ],
+        "sha256": "6f51846f9e9b2a529dd43cfd26866f557f4bbb2fa4d70222f8f2ecc79b5fd4b6"
+      },
+      {
+        "id": "train-0164",
+        "seed": 10164,
+        "kind": "harmonic",
+        "frame_starts": [
+          6016,
+          1664,
+          3328,
+          1280,
+          3712,
+          2048,
+          6400,
+          1920
+        ],
+        "sha256": "56705e2c4f094a8ef9f20afeeb41f58feeef1ca963340f66df2d68ff595416f7"
+      },
+      {
+        "id": "train-0165",
+        "seed": 10165,
+        "kind": "pluck",
+        "frame_starts": [
+          256,
+          3200,
+          1792,
+          5504,
+          2176,
+          2560,
+          7424,
+          1664
+        ],
+        "sha256": "9bf1c70ea546e1ca70e57b20d34d74b0eeafb74bb60fae8332cf82e00d1ac113"
+      },
+      {
+        "id": "train-0166",
+        "seed": 10166,
+        "kind": "chirp",
+        "frame_starts": [
+          4864,
+          3200,
+          1408,
+          384,
+          0,
+          2304,
+          4608,
+          4736
+        ],
+        "sha256": "a85eff90abb6130a96cb979c84721b263234a3ecafccbd8810584d5cfcc5f09c"
+      },
+      {
+        "id": "train-0167",
+        "seed": 10167,
+        "kind": "transient",
+        "frame_starts": [
+          1792,
+          6016,
+          6528,
+          6144,
+          4352,
+          7424,
+          640,
+          5888
+        ],
+        "sha256": "8c2cc7fd453a4eb884fdf4c58525e9290a5ccd1d421e54aa4790c0959894fb5d"
+      },
+      {
+        "id": "train-0168",
+        "seed": 10168,
+        "kind": "harmonic",
+        "frame_starts": [
+          5632,
+          4480,
+          7424,
+          2432,
+          1152,
+          768,
+          384,
+          2560
+        ],
+        "sha256": "1a43ea60eb457d33d23f68e1f587d77648f4487b559bd88ce2b518c1ff3e2111"
+      },
+      {
+        "id": "train-0169",
+        "seed": 10169,
+        "kind": "pluck",
+        "frame_starts": [
+          1152,
+          5888,
+          7424,
+          4992,
+          6272,
+          6528,
+          1408,
+          3968
+        ],
+        "sha256": "17c522af69fbc2724f2c5a7cc3bc56fd4091c8c16fa2b9cde5c72fe61491f2ee"
+      },
+      {
+        "id": "train-0170",
+        "seed": 10170,
+        "kind": "chirp",
+        "frame_starts": [
+          7296,
+          6016,
+          3968,
+          4736,
+          256,
+          768,
+          3328,
+          7168
+        ],
+        "sha256": "50dbd9c5a2571995a3d8ac76410943af1731f2f4a1e41cfb4988c5ce6ece60cb"
+      },
+      {
+        "id": "train-0171",
+        "seed": 10171,
+        "kind": "transient",
+        "frame_starts": [
+          5120,
+          512,
+          3328,
+          1792,
+          4736,
+          3072,
+          1024,
+          5504
+        ],
+        "sha256": "b2cf5a144320fcebb7208343db400d90f4b1e3de3941d42bc2bbc088bbb24294"
+      },
+      {
+        "id": "train-0172",
+        "seed": 10172,
+        "kind": "harmonic",
+        "frame_starts": [
+          5504,
+          1024,
+          1920,
+          3456,
+          6400,
+          3328,
+          4736,
+          3840
+        ],
+        "sha256": "2a6f626d523ba10a8af05ee306dad5a0a220a90993e6a9b288c582af79ccdac5"
+      },
+      {
+        "id": "train-0173",
+        "seed": 10173,
+        "kind": "pluck",
+        "frame_starts": [
+          1280,
+          6784,
+          1536,
+          5376,
+          512,
+          5760,
+          128,
+          4992
+        ],
+        "sha256": "3542fbbe40d576e945d65a6cdf124d0834b6d90b1c52493efbbb5664446d7c71"
+      },
+      {
+        "id": "train-0174",
+        "seed": 10174,
+        "kind": "chirp",
+        "frame_starts": [
+          1152,
+          1408,
+          4352,
+          3968,
+          7296,
+          2304,
+          6144,
+          4224
+        ],
+        "sha256": "3bc3b9edf73467bf487ea0d914fdc479e4427db758359b46750c61dff9b91080"
+      },
+      {
+        "id": "train-0175",
+        "seed": 10175,
+        "kind": "transient",
+        "frame_starts": [
+          7680,
+          3968,
+          4480,
+          2816,
+          5632,
+          2176,
+          7040,
+          384
+        ],
+        "sha256": "87a67184aee1051ba2ba8b454d73f26839022f09c078b51fedaa655d9dd0872a"
+      },
+      {
+        "id": "train-0176",
+        "seed": 10176,
+        "kind": "harmonic",
+        "frame_starts": [
+          1152,
+          6912,
+          512,
+          896,
+          4864,
+          7040,
+          6016,
+          384
+        ],
+        "sha256": "6bcbd112c6f2511a6d877c10d92c3f09102d935ef17209fdd1a4edc509333fe4"
+      },
+      {
+        "id": "train-0177",
+        "seed": 10177,
+        "kind": "pluck",
+        "frame_starts": [
+          1920,
+          1024,
+          2176,
+          3840,
+          6144,
+          4224,
+          4480,
+          2688
+        ],
+        "sha256": "6ad47c9290fc007bc8bfce72b916e952df1ac64c390b47f5ce39b3380be6f2c4"
+      },
+      {
+        "id": "train-0178",
+        "seed": 10178,
+        "kind": "chirp",
+        "frame_starts": [
+          6912,
+          4480,
+          1280,
+          6656,
+          6528,
+          4352,
+          7424,
+          2688
+        ],
+        "sha256": "5ee75cc5f0a7e9db617f52515019613528b7cfffa8bb0006f06e58bd9f237a59"
+      },
+      {
+        "id": "train-0179",
+        "seed": 10179,
+        "kind": "transient",
+        "frame_starts": [
+          6144,
+          5632,
+          2688,
+          1024,
+          6528,
+          6912,
+          4736,
+          1664
+        ],
+        "sha256": "0bf03a6400b6ea828d42c2de6c03593d2614331cf06db19fa53e5c21868c7cb9"
+      },
+      {
+        "id": "train-0180",
+        "seed": 10180,
+        "kind": "harmonic",
+        "frame_starts": [
+          3712,
+          896,
+          6912,
+          512,
+          384,
+          4736,
+          1280,
+          640
+        ],
+        "sha256": "e361cf3750fdc4c3004240702756f896553ad8722f0bd4d5548afcd6525ae560"
+      },
+      {
+        "id": "train-0181",
+        "seed": 10181,
+        "kind": "pluck",
+        "frame_starts": [
+          1152,
+          1408,
+          1792,
+          2944,
+          1536,
+          512,
+          2176,
+          1280
+        ],
+        "sha256": "e09e65d97d93cdc6aac5bce89bd891276d79e9889affa25f8fae892e7e50262b"
+      },
+      {
+        "id": "train-0182",
+        "seed": 10182,
+        "kind": "chirp",
+        "frame_starts": [
+          2816,
+          5888,
+          7552,
+          768,
+          1920,
+          3200,
+          512,
+          1280
+        ],
+        "sha256": "bc926c98ec0887f90e45b89013da72631950b312309d101f5605f7c5eb6c7447"
+      },
+      {
+        "id": "train-0183",
+        "seed": 10183,
+        "kind": "transient",
+        "frame_starts": [
+          7168,
+          1024,
+          6272,
+          512,
+          1408,
+          5632,
+          1536,
+          7424
+        ],
+        "sha256": "651817f3f59f5b81cf427bf3005fff7b07ef76402f1cc0f87eebc4f225fc9647"
+      },
+      {
+        "id": "train-0184",
+        "seed": 10184,
+        "kind": "harmonic",
+        "frame_starts": [
+          3840,
+          896,
+          3968,
+          5760,
+          6912,
+          2304,
+          1408,
+          2432
+        ],
+        "sha256": "ca06b1bdfa2550d25c53eed76f2bd9fd7c566b1508fee0b1742e1a66d4559f89"
+      },
+      {
+        "id": "train-0185",
+        "seed": 10185,
+        "kind": "pluck",
+        "frame_starts": [
+          1920,
+          2176,
+          7680,
+          4608,
+          6656,
+          4352,
+          4864,
+          4224
+        ],
+        "sha256": "278c597a92fdb850227610874b4f5580074f2a7c7a65df6234afa6f9f29a7b86"
+      },
+      {
+        "id": "train-0186",
+        "seed": 10186,
+        "kind": "chirp",
+        "frame_starts": [
+          5248,
+          4096,
+          3712,
+          1280,
+          4736,
+          4352,
+          5504,
+          2048
+        ],
+        "sha256": "6fd39725b9c591b93602e924d10661396a5306b2934b3ca1e7c2522d8841d693"
+      },
+      {
+        "id": "train-0187",
+        "seed": 10187,
+        "kind": "transient",
+        "frame_starts": [
+          6144,
+          5120,
+          1408,
+          5888,
+          2176,
+          2432,
+          2944,
+          6400
+        ],
+        "sha256": "1ffae97d17a8e1ac0a159524ea4acb5ba01f134f5d4adfc69af722771a82d3cb"
+      },
+      {
+        "id": "train-0188",
+        "seed": 10188,
+        "kind": "harmonic",
+        "frame_starts": [
+          1792,
+          3840,
+          3712,
+          4096,
+          1152,
+          7296,
+          2688,
+          3072
+        ],
+        "sha256": "b21d7ea89c81c61d19bb0d3f4cd3ae7f3cb7c8f79b67532f81c21ec635c40027"
+      },
+      {
+        "id": "train-0189",
+        "seed": 10189,
+        "kind": "pluck",
+        "frame_starts": [
+          6272,
+          512,
+          4224,
+          3840,
+          5248,
+          2432,
+          6144,
+          3712
+        ],
+        "sha256": "86e8fd2a89f6c14214bb2cfb5d4e143600b853474f9694104c4c83eb7a85bf7a"
+      },
+      {
+        "id": "train-0190",
+        "seed": 10190,
+        "kind": "chirp",
+        "frame_starts": [
+          1920,
+          3840,
+          3328,
+          6016,
+          2688,
+          5632,
+          1152,
+          4480
+        ],
+        "sha256": "4a47f0477493621aa8f5a547d4915e6229464ed53ccf6913500753f55b50c95c"
+      },
+      {
+        "id": "train-0191",
+        "seed": 10191,
+        "kind": "transient",
+        "frame_starts": [
+          5248,
+          3968,
+          2560,
+          1408,
+          896,
+          1664,
+          5504,
+          384
+        ],
+        "sha256": "025f6d6c3e9fa4a762b43fcc306cdcae7d1134ef02066c7b95f1e7fb692255ee"
+      },
+      {
+        "id": "train-0192",
+        "seed": 10192,
+        "kind": "harmonic",
+        "frame_starts": [
+          4992,
+          3328,
+          6784,
+          2688,
+          3072,
+          512,
+          3200,
+          1024
+        ],
+        "sha256": "c6a2458d2e68f7f09049f86891b547a49d3b46445a78c094c6be643fa8842f64"
+      },
+      {
+        "id": "train-0193",
+        "seed": 10193,
+        "kind": "pluck",
+        "frame_starts": [
+          6784,
+          5632,
+          0,
+          3072,
+          7040,
+          2176,
+          5760,
+          3456
+        ],
+        "sha256": "e6f4202b8669f3834265cd3adb39cdb6fc7bd3213faada93747138ed4e1217e7"
+      },
+      {
+        "id": "train-0194",
+        "seed": 10194,
+        "kind": "chirp",
+        "frame_starts": [
+          2304,
+          7040,
+          6784,
+          1920,
+          3200,
+          4096,
+          512,
+          4608
+        ],
+        "sha256": "d30228f708b6018cb9cd06266f00355c0d3161105014919b9f4e1d39e30444a5"
+      },
+      {
+        "id": "train-0195",
+        "seed": 10195,
+        "kind": "transient",
+        "frame_starts": [
+          5632,
+          128,
+          1280,
+          2816,
+          3328,
+          384,
+          2560,
+          6016
+        ],
+        "sha256": "4c73f26e0d9667e5aabfee9afed87a10cce090783bd5c1dba5f7b6673315fbab"
+      },
+      {
+        "id": "train-0196",
+        "seed": 10196,
+        "kind": "harmonic",
+        "frame_starts": [
+          768,
+          4864,
+          128,
+          4992,
+          1792,
+          6016,
+          7680,
+          256
+        ],
+        "sha256": "77dd082e4927559e24d251e357802e9f9f2ddeea5060070a56fe9af751dc57e7"
+      },
+      {
+        "id": "train-0197",
+        "seed": 10197,
+        "kind": "pluck",
+        "frame_starts": [
+          128,
+          1664,
+          4992,
+          3072,
+          896,
+          5504,
+          5120,
+          1280
+        ],
+        "sha256": "d930da87be409d4de16d9c938307896207cd4fc3e823c9d2470d388e8c8e26e9"
+      },
+      {
+        "id": "train-0198",
+        "seed": 10198,
+        "kind": "chirp",
+        "frame_starts": [
+          2048,
+          768,
+          6144,
+          1408,
+          6912,
+          4608,
+          5504,
+          3584
+        ],
+        "sha256": "75b9dcb1235e490a907a37944257d5e0bb651c94a498d55dd6a5ab36b47fc9e7"
+      },
+      {
+        "id": "train-0199",
+        "seed": 10199,
+        "kind": "transient",
+        "frame_starts": [
+          5120,
+          2176,
+          7424,
+          2304,
+          2688,
+          1280,
+          2944,
+          3840
+        ],
+        "sha256": "4b537f40d31129b415bcfdb65e4117eefe6cfb1b34d1c018ac358bab1b2d9547"
+      },
+      {
+        "id": "train-0200",
+        "seed": 10200,
+        "kind": "harmonic",
+        "frame_starts": [
+          6144,
+          2304,
+          6656,
+          2816,
+          5888,
+          4608,
+          1280,
+          4480
+        ],
+        "sha256": "ad2a60df022df5627c6ae6531091089b8eb21a77cf5c0d266de7924016b144b7"
+      },
+      {
+        "id": "train-0201",
+        "seed": 10201,
+        "kind": "pluck",
+        "frame_starts": [
+          2176,
+          2688,
+          512,
+          2432,
+          5760,
+          6912,
+          2816,
+          5376
+        ],
+        "sha256": "4f90f01addbe8530bc9f17fdd6b7901b67d2e46d5d52ea70a7ce681edcd721b0"
+      },
+      {
+        "id": "train-0202",
+        "seed": 10202,
+        "kind": "chirp",
+        "frame_starts": [
+          3456,
+          5120,
+          3968,
+          2176,
+          7680,
+          3712,
+          7040,
+          3072
+        ],
+        "sha256": "c5a3677e418b85a52dd61f7728d68c9696557e95593e918ed49d52adef590408"
+      },
+      {
+        "id": "train-0203",
+        "seed": 10203,
+        "kind": "transient",
+        "frame_starts": [
+          3840,
+          256,
+          1920,
+          5120,
+          1152,
+          3072,
+          0,
+          2944
+        ],
+        "sha256": "0b03503124c96b5c4488b84bed906f71e446341d5479b65edc94d7df0ec9defe"
+      },
+      {
+        "id": "train-0204",
+        "seed": 10204,
+        "kind": "harmonic",
+        "frame_starts": [
+          256,
+          2176,
+          512,
+          3584,
+          1920,
+          1280,
+          4224,
+          7168
+        ],
+        "sha256": "3ef69cfad045bb28ccbc943a9a7ea6d380900338bed696f55e1bc087ad424a57"
+      },
+      {
+        "id": "train-0205",
+        "seed": 10205,
+        "kind": "pluck",
+        "frame_starts": [
+          896,
+          6656,
+          7424,
+          4096,
+          2176,
+          4352,
+          4736,
+          3712
+        ],
+        "sha256": "4b40c5af182d542bda542862cc3b52d53d12285bba05cb06ed2c47334d2b7fd7"
+      },
+      {
+        "id": "train-0206",
+        "seed": 10206,
+        "kind": "chirp",
+        "frame_starts": [
+          5248,
+          7168,
+          2048,
+          1024,
+          384,
+          2560,
+          1152,
+          5632
+        ],
+        "sha256": "ade4c0d8824d55b22512b63071e2bc4a2b55c23964b9ec9614ab1150ddc9a739"
+      },
+      {
+        "id": "train-0207",
+        "seed": 10207,
+        "kind": "transient",
+        "frame_starts": [
+          1408,
+          7680,
+          6528,
+          3712,
+          4224,
+          512,
+          7552,
+          1920
+        ],
+        "sha256": "b1a155fae305216b34ec64cb8543ae59bacd0398bbc77e2ebe55e570409aeeaa"
+      },
+      {
+        "id": "train-0208",
+        "seed": 10208,
+        "kind": "harmonic",
+        "frame_starts": [
+          3200,
+          6912,
+          1024,
+          6784,
+          2944,
+          1408,
+          5120,
+          3456
+        ],
+        "sha256": "0f67703c3f3eb77cd002356cd589f9ea9046cb23b66b4f543fa0ab9e13bf42c8"
+      },
+      {
+        "id": "train-0209",
+        "seed": 10209,
+        "kind": "pluck",
+        "frame_starts": [
+          7424,
+          3840,
+          5888,
+          3712,
+          4736,
+          2432,
+          4480,
+          3328
+        ],
+        "sha256": "942e3aad090a50b9cc0ad71666bb4b9f2936545f951698a273118381b1647fd4"
+      },
+      {
+        "id": "train-0210",
+        "seed": 10210,
+        "kind": "chirp",
+        "frame_starts": [
+          7040,
+          5120,
+          768,
+          3968,
+          5888,
+          1536,
+          2688,
+          6528
+        ],
+        "sha256": "326fda0d39ade81029f2deae07baa3b5a70faa59c920cbac16f5699fe56d998d"
+      },
+      {
+        "id": "train-0211",
+        "seed": 10211,
+        "kind": "transient",
+        "frame_starts": [
+          896,
+          5888,
+          6144,
+          7552,
+          2816,
+          7296,
+          3968,
+          6016
+        ],
+        "sha256": "daca58f019b7c010f362ac5d4b075fdb57a4fc65a545d40fd9e6a277a110ee0c"
+      },
+      {
+        "id": "train-0212",
+        "seed": 10212,
+        "kind": "harmonic",
+        "frame_starts": [
+          1664,
+          4096,
+          7168,
+          3200,
+          7040,
+          3840,
+          6528,
+          2816
+        ],
+        "sha256": "9baf39337ad72117950591d6f0eb6b6455eaec43b5565f2bdb9bc6146673a644"
+      },
+      {
+        "id": "train-0213",
+        "seed": 10213,
+        "kind": "pluck",
+        "frame_starts": [
+          5376,
+          384,
+          5632,
+          6400,
+          4992,
+          2816,
+          3456,
+          6144
+        ],
+        "sha256": "a3fdbf555d3f3a0fcf6a62d19b6e972668f8d43675efdfbcf776ec7cdd3ed113"
+      },
+      {
+        "id": "train-0214",
+        "seed": 10214,
+        "kind": "chirp",
+        "frame_starts": [
+          5632,
+          5120,
+          1024,
+          768,
+          3968,
+          128,
+          5248,
+          4608
+        ],
+        "sha256": "3a35945742a35fac58e102ed62e6e00168c5b5c857e2a7a0dc5daf5cafe006cc"
+      },
+      {
+        "id": "train-0215",
+        "seed": 10215,
+        "kind": "transient",
+        "frame_starts": [
+          4864,
+          512,
+          1536,
+          5632,
+          6784,
+          5376,
+          7040,
+          2304
+        ],
+        "sha256": "dbeb5a8f1d9b3fce88d30dcaaadb511d8dd0cefe72b285d9b5edd85c928062c9"
+      },
+      {
+        "id": "train-0216",
+        "seed": 10216,
+        "kind": "harmonic",
+        "frame_starts": [
+          6016,
+          4608,
+          6272,
+          3072,
+          1024,
+          4096,
+          7296,
+          3968
+        ],
+        "sha256": "d16b003f535bf4d9da0e83574a9ec9c7ed24a40dec86d2791d77c93eaf4f3e37"
+      },
+      {
+        "id": "train-0217",
+        "seed": 10217,
+        "kind": "pluck",
+        "frame_starts": [
+          2816,
+          6912,
+          6016,
+          2688,
+          1536,
+          3072,
+          5888,
+          6400
+        ],
+        "sha256": "79af19812c621216d64ea7d3d35a78d9e2846850667439fc84da3684997b2701"
+      },
+      {
+        "id": "train-0218",
+        "seed": 10218,
+        "kind": "chirp",
+        "frame_starts": [
+          5120,
+          2560,
+          4608,
+          5888,
+          4480,
+          3968,
+          7168,
+          3712
+        ],
+        "sha256": "e8c07b8b4142e833175a08859e98ad29f8c285588c1ce21a0ddcbec37dfef9c8"
+      },
+      {
+        "id": "train-0219",
+        "seed": 10219,
+        "kind": "transient",
+        "frame_starts": [
+          7680,
+          4480,
+          5248,
+          3712,
+          4224,
+          1664,
+          6016,
+          7040
+        ],
+        "sha256": "217fe62d4f56c4b6446a69d18534ec6e0e90b0e540ec65b895b0d96f9e391a84"
+      },
+      {
+        "id": "train-0220",
+        "seed": 10220,
+        "kind": "harmonic",
+        "frame_starts": [
+          3328,
+          2176,
+          3584,
+          6912,
+          1024,
+          7296,
+          2304,
+          2048
+        ],
+        "sha256": "b45609f28abffba387d3a7547a7c98b085401275d612e1cba8ca39fc7f6cc5f3"
+      },
+      {
+        "id": "train-0221",
+        "seed": 10221,
+        "kind": "pluck",
+        "frame_starts": [
+          1792,
+          6400,
+          7424,
+          1280,
+          3840,
+          6784,
+          5120,
+          4864
+        ],
+        "sha256": "60b97a09f9f4ccbd71c4021be100a18787a1c56d9bcbedad146d738b30961ee2"
+      },
+      {
+        "id": "train-0222",
+        "seed": 10222,
+        "kind": "chirp",
+        "frame_starts": [
+          3968,
+          4608,
+          1920,
+          1408,
+          4224,
+          7296,
+          640,
+          5632
+        ],
+        "sha256": "d6b50f27a6cea3c2179b1c917aa2b1e716972b3257e84b362e02526112358cbe"
+      },
+      {
+        "id": "train-0223",
+        "seed": 10223,
+        "kind": "transient",
+        "frame_starts": [
+          1152,
+          640,
+          6272,
+          6528,
+          5760,
+          4352,
+          1792,
+          4608
+        ],
+        "sha256": "2324c40a90ee201000be2fc5ea3d7e98e08787432468436118a5f91e2eb4b7f9"
+      },
+      {
+        "id": "train-0224",
+        "seed": 10224,
+        "kind": "harmonic",
+        "frame_starts": [
+          6144,
+          7552,
+          4992,
+          4864,
+          1792,
+          6272,
+          4352,
+          1408
+        ],
+        "sha256": "98bca16bb837c4a0c07335c2c4c92aa0f2ed123e89ed0c8ca05aa6c1224b7c03"
+      },
+      {
+        "id": "train-0225",
+        "seed": 10225,
+        "kind": "pluck",
+        "frame_starts": [
+          7296,
+          3328,
+          3584,
+          3840,
+          4480,
+          1024,
+          2304,
+          4608
+        ],
+        "sha256": "9faf9f1f3c953cac2ea5b59b9e44b382d92dbb7d89006c54e53c220accb7a7ff"
+      },
+      {
+        "id": "train-0226",
+        "seed": 10226,
+        "kind": "chirp",
+        "frame_starts": [
+          2688,
+          5504,
+          2816,
+          5760,
+          5888,
+          640,
+          3584,
+          2304
+        ],
+        "sha256": "808b84a076b6ed663e8ab6445e45f6754f4724f7092830ee0f95ea66d7108bd8"
+      },
+      {
+        "id": "train-0227",
+        "seed": 10227,
+        "kind": "transient",
+        "frame_starts": [
+          5248,
+          5888,
+          7424,
+          0,
+          7680,
+          6016,
+          3584,
+          1024
+        ],
+        "sha256": "fdd70d19777de84ce61bc497761723718dcb98eabd61b045d4a88eac2bc1b318"
+      },
+      {
+        "id": "train-0228",
+        "seed": 10228,
+        "kind": "harmonic",
+        "frame_starts": [
+          3328,
+          2560,
+          4864,
+          6912,
+          2176,
+          3840,
+          4480,
+          4224
+        ],
+        "sha256": "86fe3424a1c52fe3386da5cb7132ef2a5385dd4f79fe3971926d67226d819180"
+      },
+      {
+        "id": "train-0229",
+        "seed": 10229,
+        "kind": "pluck",
+        "frame_starts": [
+          384,
+          3968,
+          5504,
+          0,
+          2944,
+          7680,
+          4992,
+          1280
+        ],
+        "sha256": "a010756e9a86f75867fea0ab247bb36057a9dfab623c7425bfc2535685be0f22"
+      },
+      {
+        "id": "train-0230",
+        "seed": 10230,
+        "kind": "chirp",
+        "frame_starts": [
+          256,
+          3840,
+          4096,
+          2304,
+          512,
+          7296,
+          4736,
+          5760
+        ],
+        "sha256": "053e85be5f355c862db632cb8cac24611601aef62305fae40886a21e05d4e674"
+      },
+      {
+        "id": "train-0231",
+        "seed": 10231,
+        "kind": "transient",
+        "frame_starts": [
+          7424,
+          5888,
+          6400,
+          4480,
+          128,
+          384,
+          4608,
+          6016
+        ],
+        "sha256": "7aa60e349f8deaad93e4064f56c8d3d6a500e765112854386f877dbdb0ac88b7"
+      },
+      {
+        "id": "train-0232",
+        "seed": 10232,
+        "kind": "harmonic",
+        "frame_starts": [
+          384,
+          1024,
+          640,
+          5632,
+          3840,
+          1792,
+          5760,
+          6912
+        ],
+        "sha256": "2b2960b3ac60323ceb775f6a7ef7b5809379a996dff42f42d6cccd6ad3ae2584"
+      },
+      {
+        "id": "train-0233",
+        "seed": 10233,
+        "kind": "pluck",
+        "frame_starts": [
+          4864,
+          6144,
+          7296,
+          1920,
+          3584,
+          1408,
+          1152,
+          4992
+        ],
+        "sha256": "2a793b35f1c38aa754fa7ee76a27cc099a4840a4977345f8a08fa5d4ebfaa6c1"
+      },
+      {
+        "id": "train-0234",
+        "seed": 10234,
+        "kind": "chirp",
+        "frame_starts": [
+          1152,
+          6528,
+          3456,
+          6144,
+          5632,
+          3840,
+          3200,
+          2176
+        ],
+        "sha256": "c5360a3f8b4590df9770c382db3faf9594f999c9028a83a1785522ad00910828"
+      },
+      {
+        "id": "train-0235",
+        "seed": 10235,
+        "kind": "transient",
+        "frame_starts": [
+          1664,
+          5888,
+          896,
+          1280,
+          6144,
+          6656,
+          6528,
+          1920
+        ],
+        "sha256": "7ed56c31a6ca8669d9130ca606537f12eab2d8bbb121ec6c42ff20d353ae4d5c"
+      },
+      {
+        "id": "train-0236",
+        "seed": 10236,
+        "kind": "harmonic",
+        "frame_starts": [
+          7040,
+          6016,
+          2432,
+          3584,
+          1280,
+          6272,
+          6528,
+          1920
+        ],
+        "sha256": "84b2d6ef618752bdbd3b763b70bb8d5dc85ddfb6d97ae9b8dc7702fbd266e53c"
+      },
+      {
+        "id": "train-0237",
+        "seed": 10237,
+        "kind": "pluck",
+        "frame_starts": [
+          768,
+          4992,
+          2688,
+          3840,
+          384,
+          6784,
+          6912,
+          2816
+        ],
+        "sha256": "0092773e58d3a30901c6c0a28ff87455d299417185636db0d2174368784d8ef5"
+      },
+      {
+        "id": "train-0238",
+        "seed": 10238,
+        "kind": "chirp",
+        "frame_starts": [
+          3584,
+          5248,
+          6656,
+          2816,
+          640,
+          5504,
+          1664,
+          2432
+        ],
+        "sha256": "1bf94a1bb8dc00075d7daa2468052cb88530a98904fba39b1e1bd9b065e5a501"
+      },
+      {
+        "id": "train-0239",
+        "seed": 10239,
+        "kind": "transient",
+        "frame_starts": [
+          768,
+          5248,
+          6912,
+          4736,
+          2688,
+          5504,
+          5376,
+          6656
+        ],
+        "sha256": "0cc4c996a9f7f2dc65086d115a56ef71ffd2f9eb4a4792297ddece4200c8e32a"
+      }
+    ],
+    "validation": [
+      {
+        "id": "validation-0000",
+        "seed": 20000,
+        "kind": "harmonic",
+        "frame_starts": [
+          1792,
+          5120,
+          6784,
+          5376,
+          3712,
+          4864,
+          3968,
+          7168
+        ],
+        "sha256": "17bfed46ab1a7c0474e2264297af1a73f096bb63223612169a44ab7025c1511a"
+      },
+      {
+        "id": "validation-0001",
+        "seed": 20001,
+        "kind": "pluck",
+        "frame_starts": [
+          4224,
+          4352,
+          4480,
+          1280,
+          2048,
+          7424,
+          4864,
+          2560
+        ],
+        "sha256": "08bc494e43f71df8b471a7474e8f39c66d0a2cdc8476cb6b6c47bcf4026b1154"
+      },
+      {
+        "id": "validation-0002",
+        "seed": 20002,
+        "kind": "chirp",
+        "frame_starts": [
+          3200,
+          7168,
+          3328,
+          6272,
+          7680,
+          2304,
+          7552,
+          4736
+        ],
+        "sha256": "120c2c93f6383e6782f4e2e6bdb30f8deac13fc5f9a4f2a92feaecd5cc1e8671"
+      },
+      {
+        "id": "validation-0003",
+        "seed": 20003,
+        "kind": "transient",
+        "frame_starts": [
+          6784,
+          5632,
+          2432,
+          2688,
+          7424,
+          2176,
+          3840,
+          5504
+        ],
+        "sha256": "a959a99c715ac07ebae2621dc5b45e8e651302673315ebbc44040d6c5b3f8f69"
+      },
+      {
+        "id": "validation-0004",
+        "seed": 20004,
+        "kind": "harmonic",
+        "frame_starts": [
+          3072,
+          5248,
+          2432,
+          7168,
+          2944,
+          2304,
+          1152,
+          6144
+        ],
+        "sha256": "3b4ee9af27a046af5a6ac840d95d9ee4c6d065429c04be1404ad0a5e1827064b"
+      },
+      {
+        "id": "validation-0005",
+        "seed": 20005,
+        "kind": "pluck",
+        "frame_starts": [
+          128,
+          2304,
+          2816,
+          4992,
+          4352,
+          896,
+          3456,
+          5888
+        ],
+        "sha256": "1d055928534fcc145e2ec30b4737a105fa6f7c071bca4ff64a76348a1399bcc2"
+      },
+      {
+        "id": "validation-0006",
+        "seed": 20006,
+        "kind": "chirp",
+        "frame_starts": [
+          768,
+          2304,
+          6144,
+          2688,
+          384,
+          7424,
+          7680,
+          1408
+        ],
+        "sha256": "e59aa24e59d4b6969a4ca0aa87a13b881d5ac8efa28e4395143888204f40a74e"
+      },
+      {
+        "id": "validation-0007",
+        "seed": 20007,
+        "kind": "transient",
+        "frame_starts": [
+          5632,
+          1920,
+          896,
+          2816,
+          5248,
+          5120,
+          384,
+          2304
+        ],
+        "sha256": "1b8e7a093d3900f08ffeae5fa5b01e699f16fc2c4829325b877c401609a3ed9a"
+      },
+      {
+        "id": "validation-0008",
+        "seed": 20008,
+        "kind": "harmonic",
+        "frame_starts": [
+          3840,
+          384,
+          2944,
+          4096,
+          6656,
+          7552,
+          256,
+          5248
+        ],
+        "sha256": "5a56034016f837c191168c4500bdefe0c8105511720ea16657d159209a30c7f9"
+      },
+      {
+        "id": "validation-0009",
+        "seed": 20009,
+        "kind": "pluck",
+        "frame_starts": [
+          2048,
+          5376,
+          5632,
+          6400,
+          6784,
+          512,
+          3328,
+          6912
+        ],
+        "sha256": "196ec7458c75a6a4f70234b210832785d98fd4f278c273d62d5284f8f6a3f271"
+      },
+      {
+        "id": "validation-0010",
+        "seed": 20010,
+        "kind": "chirp",
+        "frame_starts": [
+          2688,
+          3456,
+          4864,
+          6656,
+          3328,
+          7296,
+          2432,
+          6528
+        ],
+        "sha256": "63521effd435b2659d33c81787ce004769ec9a3bde7f7fb001835624c2639e39"
+      },
+      {
+        "id": "validation-0011",
+        "seed": 20011,
+        "kind": "transient",
+        "frame_starts": [
+          4736,
+          2944,
+          1408,
+          4992,
+          128,
+          6144,
+          7424,
+          6656
+        ],
+        "sha256": "8cec944490368c0b581f993e67bbc51afdb54ba4eb31ef2e77d0d861ed6e2662"
+      },
+      {
+        "id": "validation-0012",
+        "seed": 20012,
+        "kind": "harmonic",
+        "frame_starts": [
+          6272,
+          6656,
+          384,
+          1920,
+          7552,
+          2304,
+          1792,
+          2560
+        ],
+        "sha256": "8c5dbce745d8cc9793b2c248d6e33683d54aa180b14a037eddb6d2a8144305be"
+      },
+      {
+        "id": "validation-0013",
+        "seed": 20013,
+        "kind": "pluck",
+        "frame_starts": [
+          896,
+          4096,
+          2304,
+          7296,
+          5632,
+          5120,
+          1664,
+          5760
+        ],
+        "sha256": "58b6c3c1a05d61ee26fa7b77dfc2a2a0784ebdd0d3dbe67d2c2647c621f45650"
+      },
+      {
+        "id": "validation-0014",
+        "seed": 20014,
+        "kind": "chirp",
+        "frame_starts": [
+          2176,
+          4480,
+          5760,
+          128,
+          1664,
+          512,
+          6144,
+          3072
+        ],
+        "sha256": "8e920f5f919b9924f2c14275d207f91844dbc681a268a7df83a8434c840d1c40"
+      },
+      {
+        "id": "validation-0015",
+        "seed": 20015,
+        "kind": "transient",
+        "frame_starts": [
+          1536,
+          256,
+          7168,
+          2560,
+          6656,
+          6784,
+          384,
+          1920
+        ],
+        "sha256": "3eb78da192b4df85ae0df1dc8932c8ff56cbd2551b40e9d35262ffc9455a3c9e"
+      },
+      {
+        "id": "validation-0016",
+        "seed": 20016,
+        "kind": "harmonic",
+        "frame_starts": [
+          768,
+          4864,
+          6656,
+          2048,
+          5760,
+          1920,
+          6144,
+          1792
+        ],
+        "sha256": "0de374f1ffbdbcb2b1989ae310ae1928f144d2836bbc6ede86a6c14083c8cae4"
+      },
+      {
+        "id": "validation-0017",
+        "seed": 20017,
+        "kind": "pluck",
+        "frame_starts": [
+          1152,
+          0,
+          1920,
+          896,
+          128,
+          4736,
+          5120,
+          4352
+        ],
+        "sha256": "19d4ffad81bd17f2330548f059e28804767a20132f86493c35ea45d3ba1212db"
+      },
+      {
+        "id": "validation-0018",
+        "seed": 20018,
+        "kind": "chirp",
+        "frame_starts": [
+          3840,
+          4992,
+          5888,
+          1792,
+          0,
+          2304,
+          6528,
+          6656
+        ],
+        "sha256": "aa7953495fc894397b0959db00d99d0857780bb4d20a60ab7c8ffd5a25497984"
+      },
+      {
+        "id": "validation-0019",
+        "seed": 20019,
+        "kind": "transient",
+        "frame_starts": [
+          2944,
+          1280,
+          640,
+          3712,
+          6144,
+          4608,
+          5504,
+          4096
+        ],
+        "sha256": "6b083c5263c15f36da97d9dd1d349358f910d4a84e55c914528fc53279778d7a"
+      },
+      {
+        "id": "validation-0020",
+        "seed": 20020,
+        "kind": "harmonic",
+        "frame_starts": [
+          5760,
+          2176,
+          768,
+          4608,
+          5120,
+          3712,
+          4224,
+          1280
+        ],
+        "sha256": "0c4b2e7a452f61481d7a6b2c6ffc354d4ce824d05c22d0a5f58fc7d475673bf2"
+      },
+      {
+        "id": "validation-0021",
+        "seed": 20021,
+        "kind": "pluck",
+        "frame_starts": [
+          7424,
+          5248,
+          3200,
+          4096,
+          7552,
+          3072,
+          2304,
+          6144
+        ],
+        "sha256": "3821fd7cfdec38da9ab3e3b7614a442e31aca288bbe09774cdf7d35b03164d23"
+      },
+      {
+        "id": "validation-0022",
+        "seed": 20022,
+        "kind": "chirp",
+        "frame_starts": [
+          2432,
+          2816,
+          3328,
+          6656,
+          4480,
+          1792,
+          6912,
+          2304
+        ],
+        "sha256": "de510f697d1a0b56cd579b98cdb1a500edfbe0f79d217572d0a381b55f2761d0"
+      },
+      {
+        "id": "validation-0023",
+        "seed": 20023,
+        "kind": "transient",
+        "frame_starts": [
+          3456,
+          6528,
+          2560,
+          5888,
+          2816,
+          4224,
+          5376,
+          4992
+        ],
+        "sha256": "0cf279efe706b004b5f2ee129edafd9a75d9bf5ed44ff508d6b9ff3fbddac5ec"
+      },
+      {
+        "id": "validation-0024",
+        "seed": 20024,
+        "kind": "harmonic",
+        "frame_starts": [
+          7552,
+          2304,
+          768,
+          5632,
+          640,
+          7424,
+          3328,
+          4608
+        ],
+        "sha256": "c48bef84ea0b38c55f0fe835c86d057b8dc793828f0166251a0299ee99c5a32e"
+      },
+      {
+        "id": "validation-0025",
+        "seed": 20025,
+        "kind": "pluck",
+        "frame_starts": [
+          5760,
+          2176,
+          6272,
+          7552,
+          6016,
+          7168,
+          3200,
+          4096
+        ],
+        "sha256": "4ddf7e3226932f3a05a9581021a2e2364c3e23c156bdd30d9fbbe49f582b1f3c"
+      },
+      {
+        "id": "validation-0026",
+        "seed": 20026,
+        "kind": "chirp",
+        "frame_starts": [
+          7040,
+          2048,
+          1920,
+          7552,
+          4608,
+          5248,
+          5376,
+          4096
+        ],
+        "sha256": "782d544a88fe93b4a5f0383d76a138ad5e7ee4da92b05c13cf0ce25050a2b9c3"
+      },
+      {
+        "id": "validation-0027",
+        "seed": 20027,
+        "kind": "transient",
+        "frame_starts": [
+          7680,
+          3328,
+          896,
+          2432,
+          3968,
+          256,
+          4864,
+          4352
+        ],
+        "sha256": "5dbc5626fbe08ee8ff26342deb3f4d5c563a11df73c5991a4df1e453e8cbbafe"
+      },
+      {
+        "id": "validation-0028",
+        "seed": 20028,
+        "kind": "harmonic",
+        "frame_starts": [
+          6144,
+          896,
+          3584,
+          1536,
+          5504,
+          6528,
+          1408,
+          4096
+        ],
+        "sha256": "3b801f4cee6724dcf59e8945bd2936890ffb431f734a57b48f0f5610f5a58fb1"
+      },
+      {
+        "id": "validation-0029",
+        "seed": 20029,
+        "kind": "pluck",
+        "frame_starts": [
+          384,
+          1280,
+          1152,
+          640,
+          4096,
+          3584,
+          5248,
+          1536
+        ],
+        "sha256": "a24659c960d7975ef63008956239f2343dd2e3c4de310d7cd1e974b6b9ba9b70"
+      },
+      {
+        "id": "validation-0030",
+        "seed": 20030,
+        "kind": "chirp",
+        "frame_starts": [
+          3456,
+          896,
+          6528,
+          4096,
+          5376,
+          2560,
+          6400,
+          6784
+        ],
+        "sha256": "edda9fb6108111d1fe1cb42491586a4670d84ec047affe8c7e41d7577ad24ab4"
+      },
+      {
+        "id": "validation-0031",
+        "seed": 20031,
+        "kind": "transient",
+        "frame_starts": [
+          5248,
+          3968,
+          3712,
+          7168,
+          1280,
+          5760,
+          3840,
+          2688
+        ],
+        "sha256": "2d6f0903a5b36904dcd63ac86611d58c8c0f268b2c160c32d73681b1d783795e"
+      },
+      {
+        "id": "validation-0032",
+        "seed": 20032,
+        "kind": "harmonic",
+        "frame_starts": [
+          4736,
+          4480,
+          5632,
+          640,
+          2432,
+          3328,
+          0,
+          2560
+        ],
+        "sha256": "a05f1b5c35f100bf2296e22d9f37c4e7300ac455f9a52928cb387b5ac69c568c"
+      },
+      {
+        "id": "validation-0033",
+        "seed": 20033,
+        "kind": "pluck",
+        "frame_starts": [
+          3072,
+          1792,
+          6400,
+          4992,
+          2944,
+          2304,
+          6144,
+          3968
+        ],
+        "sha256": "862f71ceb3db7fbf24abca4c96fb206af32bc4bfa258e08b9ef7b01ea27c5eae"
+      },
+      {
+        "id": "validation-0034",
+        "seed": 20034,
+        "kind": "chirp",
+        "frame_starts": [
+          3328,
+          1664,
+          1280,
+          4736,
+          7168,
+          6528,
+          1408,
+          1792
+        ],
+        "sha256": "8154f8ad004669a51cfc3fae9a08d70d85b7d9bc1a884958a6424f8fa1c6d956"
+      },
+      {
+        "id": "validation-0035",
+        "seed": 20035,
+        "kind": "transient",
+        "frame_starts": [
+          6016,
+          1152,
+          6656,
+          5120,
+          2432,
+          3328,
+          896,
+          6784
+        ],
+        "sha256": "498be12cf86634bc7d5803a88ed8f80280336d80d7e33818dd7679fbede81bcb"
+      },
+      {
+        "id": "validation-0036",
+        "seed": 20036,
+        "kind": "harmonic",
+        "frame_starts": [
+          6272,
+          1280,
+          4352,
+          4736,
+          5632,
+          7040,
+          3712,
+          1664
+        ],
+        "sha256": "822a7d3fc6022fbe6992e1e23d2c4f221782faa10b516380550a5c43627601c8"
+      },
+      {
+        "id": "validation-0037",
+        "seed": 20037,
+        "kind": "pluck",
+        "frame_starts": [
+          5888,
+          1408,
+          6656,
+          1792,
+          512,
+          1920,
+          5376,
+          5504
+        ],
+        "sha256": "d994de764a478176cda333110fa39be56c226486b66f259195929b7a290bd50d"
+      },
+      {
+        "id": "validation-0038",
+        "seed": 20038,
+        "kind": "chirp",
+        "frame_starts": [
+          6784,
+          1920,
+          3968,
+          7424,
+          5760,
+          5632,
+          4864,
+          1792
+        ],
+        "sha256": "a0164d8f8657de33c3d61dce50aad1a1b3be1bcd85032f932cd6b4f80f4c568a"
+      },
+      {
+        "id": "validation-0039",
+        "seed": 20039,
+        "kind": "transient",
+        "frame_starts": [
+          6912,
+          4224,
+          2304,
+          1152,
+          1536,
+          7040,
+          1920,
+          7424
+        ],
+        "sha256": "ed74f89e9dad849bb454df89dfe1e8d8335614b687fec70fc259a80eb0e73bca"
+      },
+      {
+        "id": "validation-0040",
+        "seed": 20040,
+        "kind": "harmonic",
+        "frame_starts": [
+          7296,
+          7040,
+          128,
+          1536,
+          2176,
+          3328,
+          3200,
+          384
+        ],
+        "sha256": "b6b6052b117fd7faadbee3dbab3e5be1507eb254f5ca2145897ecb052e5328b8"
+      },
+      {
+        "id": "validation-0041",
+        "seed": 20041,
+        "kind": "pluck",
+        "frame_starts": [
+          3200,
+          5760,
+          1280,
+          2048,
+          2816,
+          6912,
+          1024,
+          512
+        ],
+        "sha256": "a776819b38e5f031e3c7f0e2c5290dd30754505de24564c0d7f7b075ece90aa5"
+      },
+      {
+        "id": "validation-0042",
+        "seed": 20042,
+        "kind": "chirp",
+        "frame_starts": [
+          5888,
+          2944,
+          6400,
+          7296,
+          4608,
+          7040,
+          7424,
+          6656
+        ],
+        "sha256": "1dc6f4981d27c33e65b3b25e0f830e7e356f6a79c4517dbb74c2901c3774a6a7"
+      },
+      {
+        "id": "validation-0043",
+        "seed": 20043,
+        "kind": "transient",
+        "frame_starts": [
+          5248,
+          896,
+          4480,
+          7552,
+          3584,
+          3712,
+          5504,
+          4352
+        ],
+        "sha256": "ae10f13100996709d57191463f5ee4fb29d04e806d246e4b3084ffb68c56ef42"
+      },
+      {
+        "id": "validation-0044",
+        "seed": 20044,
+        "kind": "harmonic",
+        "frame_starts": [
+          0,
+          1792,
+          5888,
+          6016,
+          384,
+          3584,
+          5248,
+          4480
+        ],
+        "sha256": "d30922954e460367dc1458d1106699d8854e9a78508612059bf489114e41623b"
+      },
+      {
+        "id": "validation-0045",
+        "seed": 20045,
+        "kind": "pluck",
+        "frame_starts": [
+          5504,
+          2432,
+          128,
+          1408,
+          2304,
+          896,
+          5248,
+          512
+        ],
+        "sha256": "505737fcb34d02228e74bcf762e6b8771e32e929f8f695739bc4bd9cafc417da"
+      },
+      {
+        "id": "validation-0046",
+        "seed": 20046,
+        "kind": "chirp",
+        "frame_starts": [
+          6528,
+          6016,
+          5760,
+          5632,
+          1024,
+          7168,
+          5376,
+          1152
+        ],
+        "sha256": "20b58f8ed89bb1a1b974ea89883a95d459fa647d7e1c69bcd1b693706fbfb55b"
+      },
+      {
+        "id": "validation-0047",
+        "seed": 20047,
+        "kind": "transient",
+        "frame_starts": [
+          2816,
+          128,
+          0,
+          1024,
+          6400,
+          3584,
+          4864,
+          7552
+        ],
+        "sha256": "8a6427697db4f860cda2311c6ffe7fb3bc92392005dc6172aff657d20efa6c78"
+      }
+    ],
+    "test": [
+      {
+        "id": "test-0000",
+        "seed": 30000,
+        "kind": "harmonic",
+        "frame_starts": [
+          3456,
+          1792,
+          6784,
+          3712,
+          128,
+          2304,
+          7168,
+          2560
+        ],
+        "sha256": "994532fdcf72f2fc73c0a61bcbe50815c83ebc5f2e5b562299aff3c235516ce9"
+      },
+      {
+        "id": "test-0001",
+        "seed": 30001,
+        "kind": "pluck",
+        "frame_starts": [
+          5248,
+          6016,
+          5504,
+          1920,
+          4480,
+          896,
+          6144,
+          1792
+        ],
+        "sha256": "8d0cca70e231ff0ba502632bd980043cf1f5997bc3059e1c9bc7b17fbb7a8156"
+      },
+      {
+        "id": "test-0002",
+        "seed": 30002,
+        "kind": "chirp",
+        "frame_starts": [
+          4736,
+          3584,
+          3968,
+          3328,
+          1792,
+          896,
+          4096,
+          7296
+        ],
+        "sha256": "181b99188692607dc5ae4c3a83177d3bd6dd58a09bff320c73a7ce33f669a0af"
+      },
+      {
+        "id": "test-0003",
+        "seed": 30003,
+        "kind": "transient",
+        "frame_starts": [
+          6656,
+          512,
+          5888,
+          5760,
+          3840,
+          1536,
+          7424,
+          384
+        ],
+        "sha256": "49b1dd40869c618698fc147b401bff6e40bbcc4686e37718f5bc25f8e91801fa"
+      },
+      {
+        "id": "test-0004",
+        "seed": 30004,
+        "kind": "harmonic",
+        "frame_starts": [
+          1152,
+          7680,
+          6784,
+          4864,
+          6016,
+          4992,
+          7040,
+          2560
+        ],
+        "sha256": "1d723f1e7b9aa25ad1b6a419a0f6a4bd82a6512e4158cdcfcda14e5b13631414"
+      },
+      {
+        "id": "test-0005",
+        "seed": 30005,
+        "kind": "pluck",
+        "frame_starts": [
+          3712,
+          128,
+          3840,
+          384,
+          5888,
+          6400,
+          7168,
+          1408
+        ],
+        "sha256": "3769e113e9184c59ad343c558ad668f3b160fd0aaa99227aa1f2db2fb709def2"
+      },
+      {
+        "id": "test-0006",
+        "seed": 30006,
+        "kind": "chirp",
+        "frame_starts": [
+          2048,
+          5120,
+          6528,
+          1408,
+          5504,
+          2176,
+          5888,
+          5760
+        ],
+        "sha256": "aff44a19f79d8190c50c373134fb51f4dba1b4564eb27e3e4191246d5738b38c"
+      },
+      {
+        "id": "test-0007",
+        "seed": 30007,
+        "kind": "transient",
+        "frame_starts": [
+          2048,
+          1664,
+          1536,
+          6144,
+          6528,
+          3712,
+          640,
+          384
+        ],
+        "sha256": "d2e11dd76ec3029fc7b1ab2dd1d18df430b0614b59e0a057323110c54676a9a7"
+      },
+      {
+        "id": "test-0008",
+        "seed": 30008,
+        "kind": "harmonic",
+        "frame_starts": [
+          5888,
+          5120,
+          4736,
+          896,
+          7296,
+          5248,
+          3200,
+          7680
+        ],
+        "sha256": "394fe99a49d0ad041b98be1eb8dc1fb50e0e6a70938996f67b464006706c60a9"
+      },
+      {
+        "id": "test-0009",
+        "seed": 30009,
+        "kind": "pluck",
+        "frame_starts": [
+          3200,
+          4864,
+          7424,
+          4352,
+          0,
+          512,
+          4992,
+          3840
+        ],
+        "sha256": "74356768869693752e07dbe924386dbd42fbc1e31854098aa4f48f638dd9b23d"
+      },
+      {
+        "id": "test-0010",
+        "seed": 30010,
+        "kind": "chirp",
+        "frame_starts": [
+          768,
+          4864,
+          2944,
+          3328,
+          4480,
+          2432,
+          1664,
+          3840
+        ],
+        "sha256": "0f1a0298f1355d5ab93fdb679f2bbcde768e58f9f7b341b65b7100b399d9d8e1"
+      },
+      {
+        "id": "test-0011",
+        "seed": 30011,
+        "kind": "transient",
+        "frame_starts": [
+          6784,
+          2688,
+          1024,
+          384,
+          5376,
+          5248,
+          3712,
+          896
+        ],
+        "sha256": "af251cae45e14eda5a768f7807cf80a3cb357cf262ae70714c95b7096365e381"
+      },
+      {
+        "id": "test-0012",
+        "seed": 30012,
+        "kind": "harmonic",
+        "frame_starts": [
+          3200,
+          2432,
+          7168,
+          6400,
+          4992,
+          2816,
+          3712,
+          128
+        ],
+        "sha256": "b6c910ee4301805b2ff08a29f1216644ce0fa7979daf6a420f0a448d5c7e7a12"
+      },
+      {
+        "id": "test-0013",
+        "seed": 30013,
+        "kind": "pluck",
+        "frame_starts": [
+          6528,
+          4480,
+          1792,
+          896,
+          3712,
+          4736,
+          6784,
+          3456
+        ],
+        "sha256": "747ba639eab5a8fbdc46bf6f837f7328ea97abcffa751d4a5394110cc92755d5"
+      },
+      {
+        "id": "test-0014",
+        "seed": 30014,
+        "kind": "chirp",
+        "frame_starts": [
+          4608,
+          6656,
+          2304,
+          1152,
+          3584,
+          6912,
+          1664,
+          5632
+        ],
+        "sha256": "6fd38b1b5f1c8eb57418fdaac49d7d66da0e5e2c6140232734fe460109573761"
+      },
+      {
+        "id": "test-0015",
+        "seed": 30015,
+        "kind": "transient",
+        "frame_starts": [
+          896,
+          3200,
+          4224,
+          1152,
+          3712,
+          4608,
+          640,
+          128
+        ],
+        "sha256": "b1896977b9f510327e4f620f74177f4c1cb0f346b49c4b77b2c2ac5a506eac84"
+      },
+      {
+        "id": "test-0016",
+        "seed": 30016,
+        "kind": "harmonic",
+        "frame_starts": [
+          5888,
+          1024,
+          7296,
+          1792,
+          4096,
+          6016,
+          5504,
+          2816
+        ],
+        "sha256": "d849d36a717afd0bf131f9dbe2b6f641e3fec456967537f52d542197378d6189"
+      },
+      {
+        "id": "test-0017",
+        "seed": 30017,
+        "kind": "pluck",
+        "frame_starts": [
+          7424,
+          1280,
+          5632,
+          4352,
+          6528,
+          6400,
+          1920,
+          7168
+        ],
+        "sha256": "6c3d382dfd7b1f5add742f2eb4446b856695ce103680fcae08ff87f743e76651"
+      },
+      {
+        "id": "test-0018",
+        "seed": 30018,
+        "kind": "chirp",
+        "frame_starts": [
+          2048,
+          6656,
+          4736,
+          2432,
+          1664,
+          4352,
+          768,
+          896
+        ],
+        "sha256": "bbea986c2045771d82a137709ad7cbc9d759d87db09865e5babda37808c5bd08"
+      },
+      {
+        "id": "test-0019",
+        "seed": 30019,
+        "kind": "transient",
+        "frame_starts": [
+          3072,
+          3712,
+          6528,
+          7552,
+          4992,
+          6784,
+          7040,
+          7168
+        ],
+        "sha256": "ab09a98b60ecf1bf0b021a1bcd251bc715d55b25495ff88970d06dc0af643c9a"
+      },
+      {
+        "id": "test-0020",
+        "seed": 30020,
+        "kind": "harmonic",
+        "frame_starts": [
+          3840,
+          6016,
+          6272,
+          7040,
+          6912,
+          5248,
+          4736,
+          3072
+        ],
+        "sha256": "798d4c32365e2a1a3bd6b83fd31d99e272ba2667eceaecbbbad80d34019125ab"
+      },
+      {
+        "id": "test-0021",
+        "seed": 30021,
+        "kind": "pluck",
+        "frame_starts": [
+          1792,
+          256,
+          384,
+          1920,
+          6272,
+          6656,
+          1664,
+          5248
+        ],
+        "sha256": "405da2da6123f1794205f968cd237f77581bee7aff9a9e9fa3e0916056bd273c"
+      },
+      {
+        "id": "test-0022",
+        "seed": 30022,
+        "kind": "chirp",
+        "frame_starts": [
+          384,
+          5248,
+          2688,
+          1792,
+          1664,
+          3072,
+          1280,
+          6272
+        ],
+        "sha256": "690954e952d2e2feb6c09bfa7fbd4fcb81740758b75406780db0def50d7f8ae8"
+      },
+      {
+        "id": "test-0023",
+        "seed": 30023,
+        "kind": "transient",
+        "frame_starts": [
+          1024,
+          4480,
+          6528,
+          3712,
+          4096,
+          2048,
+          2304,
+          6912
+        ],
+        "sha256": "72c0b52f747b795ac46e2dab4431388f477e80272521926d1a9c85142b12a716"
+      },
+      {
+        "id": "test-0024",
+        "seed": 30024,
+        "kind": "harmonic",
+        "frame_starts": [
+          6528,
+          5504,
+          2688,
+          4224,
+          6400,
+          4608,
+          2048,
+          3840
+        ],
+        "sha256": "3553d59626808c6719fb9836c94d290b4ab476cbce423640f9988bbc38ffd217"
+      },
+      {
+        "id": "test-0025",
+        "seed": 30025,
+        "kind": "pluck",
+        "frame_starts": [
+          2176,
+          6528,
+          640,
+          4736,
+          2560,
+          0,
+          5504,
+          4992
+        ],
+        "sha256": "0c0680dfbca44ffeeb7e9837c8c8abc84e92cbc6ca14a2e06fd90c7c3c634231"
+      },
+      {
+        "id": "test-0026",
+        "seed": 30026,
+        "kind": "chirp",
+        "frame_starts": [
+          4608,
+          6656,
+          4096,
+          7552,
+          3200,
+          6016,
+          1152,
+          2944
+        ],
+        "sha256": "94ab9af42daac973403b696b54c55e8ddfe682aa341f447be1a37585dc4f50c7"
+      },
+      {
+        "id": "test-0027",
+        "seed": 30027,
+        "kind": "transient",
+        "frame_starts": [
+          2944,
+          7296,
+          5888,
+          1152,
+          768,
+          3584,
+          256,
+          512
+        ],
+        "sha256": "0b26ec5bfb62264df3bbe9ced8edcbdbc9c72960ebfdb8190510fc8558e66641"
+      },
+      {
+        "id": "test-0028",
+        "seed": 30028,
+        "kind": "harmonic",
+        "frame_starts": [
+          6912,
+          3840,
+          512,
+          640,
+          2304,
+          7680,
+          2432,
+          3456
+        ],
+        "sha256": "047a81a24af8bbcd74a3d74449af2e16e742f7147550537183fe5436a67ae609"
+      },
+      {
+        "id": "test-0029",
+        "seed": 30029,
+        "kind": "pluck",
+        "frame_starts": [
+          1792,
+          896,
+          768,
+          5632,
+          7424,
+          2304,
+          3712,
+          5248
+        ],
+        "sha256": "92d1f2279ed4c10cd8e16b4f37b6c3097a41cdfe6c1cd41d41cc568e444cc401"
+      },
+      {
+        "id": "test-0030",
+        "seed": 30030,
+        "kind": "chirp",
+        "frame_starts": [
+          1536,
+          1024,
+          3712,
+          512,
+          768,
+          3840,
+          4224,
+          1792
+        ],
+        "sha256": "302e130845023fec15b093069815f976441f76a6189be55b0df804d6a9ef7b2d"
+      },
+      {
+        "id": "test-0031",
+        "seed": 30031,
+        "kind": "transient",
+        "frame_starts": [
+          6272,
+          640,
+          4736,
+          1792,
+          1920,
+          2432,
+          6400,
+          2048
+        ],
+        "sha256": "7c431e065961cd731c79944461d2f61049c28d3b96bb8796451ee0bfdcd71c9b"
+      },
+      {
+        "id": "test-0032",
+        "seed": 30032,
+        "kind": "harmonic",
+        "frame_starts": [
+          7552,
+          1024,
+          1536,
+          2304,
+          1280,
+          3840,
+          4096,
+          7040
+        ],
+        "sha256": "5698404ef79a759dad2b0ef1be44b6ca2c5c1c3d20643d301b205434ec99f921"
+      },
+      {
+        "id": "test-0033",
+        "seed": 30033,
+        "kind": "pluck",
+        "frame_starts": [
+          4480,
+          7040,
+          3072,
+          3840,
+          512,
+          2432,
+          1920,
+          5632
+        ],
+        "sha256": "7ee2afe9cf87187b1b576eda280c8f063e8bad09204df35d35325f721952cc41"
+      },
+      {
+        "id": "test-0034",
+        "seed": 30034,
+        "kind": "chirp",
+        "frame_starts": [
+          4224,
+          128,
+          2432,
+          3072,
+          6912,
+          2176,
+          0,
+          5504
+        ],
+        "sha256": "03a534a9f420ac2cc528c290acfc7858fe37e596ba15f9446de7a6636ca03f3b"
+      },
+      {
+        "id": "test-0035",
+        "seed": 30035,
+        "kind": "transient",
+        "frame_starts": [
+          2432,
+          1792,
+          3456,
+          6656,
+          256,
+          128,
+          4352,
+          896
+        ],
+        "sha256": "76d50ef0d65c92e554e7145ae2466c961984820860db2fc60f7c56afdc89da41"
+      },
+      {
+        "id": "test-0036",
+        "seed": 30036,
+        "kind": "harmonic",
+        "frame_starts": [
+          6656,
+          4864,
+          5504,
+          1408,
+          7552,
+          1792,
+          7296,
+          6400
+        ],
+        "sha256": "c84218026a4d0dc5fac15fe15174f25fe6141171dbad4602f2d722eaadca884c"
+      },
+      {
+        "id": "test-0037",
+        "seed": 30037,
+        "kind": "pluck",
+        "frame_starts": [
+          2816,
+          4864,
+          3968,
+          5504,
+          3584,
+          6656,
+          3712,
+          5248
+        ],
+        "sha256": "34925b3d5b62968c11a33a6a3ecc77cd5c94e961a5878c8acb4624eac28a642c"
+      },
+      {
+        "id": "test-0038",
+        "seed": 30038,
+        "kind": "chirp",
+        "frame_starts": [
+          512,
+          7168,
+          2176,
+          3584,
+          3200,
+          640,
+          5504,
+          3968
+        ],
+        "sha256": "3d1dd27fe8c1420f19b708f29ddf2d441883554fc72a5628cd74ca019a479289"
+      },
+      {
+        "id": "test-0039",
+        "seed": 30039,
+        "kind": "transient",
+        "frame_starts": [
+          768,
+          3328,
+          7424,
+          256,
+          6144,
+          6016,
+          3456,
+          4352
+        ],
+        "sha256": "311e02abd97314f47f57a14e6c2d52a029b75ba276df5aef8ee579999d0b45f0"
+      },
+      {
+        "id": "test-0040",
+        "seed": 30040,
+        "kind": "harmonic",
+        "frame_starts": [
+          1024,
+          1664,
+          2944,
+          7296,
+          5248,
+          4608,
+          4992,
+          6528
+        ],
+        "sha256": "6a64d56b27bef81d09b4613654fe18a2fb746b04f8b152a37cee6c1fc59ac2f9"
+      },
+      {
+        "id": "test-0041",
+        "seed": 30041,
+        "kind": "pluck",
+        "frame_starts": [
+          3072,
+          6016,
+          7680,
+          2304,
+          1408,
+          5760,
+          2048,
+          6912
+        ],
+        "sha256": "3cd59796318d82465afd826f946bf61c16f03a57231edebd664be3ed9c398168"
+      },
+      {
+        "id": "test-0042",
+        "seed": 30042,
+        "kind": "chirp",
+        "frame_starts": [
+          768,
+          1792,
+          4864,
+          4352,
+          6912,
+          5632,
+          2176,
+          128
+        ],
+        "sha256": "6e050dc0440d20da0433fc31738e859f87ab2b66ba8e5527418a3e748c6a96c0"
+      },
+      {
+        "id": "test-0043",
+        "seed": 30043,
+        "kind": "transient",
+        "frame_starts": [
+          1792,
+          2304,
+          512,
+          896,
+          7680,
+          4736,
+          256,
+          7040
+        ],
+        "sha256": "4d2f61a50da96ab3757b02ae4a5faa660cda135f47a4a8618b01498afdcb308e"
+      },
+      {
+        "id": "test-0044",
+        "seed": 30044,
+        "kind": "harmonic",
+        "frame_starts": [
+          2048,
+          6912,
+          4352,
+          1536,
+          256,
+          3456,
+          6400,
+          6016
+        ],
+        "sha256": "cb8e48a7dc1fbf62fa5decd680a2c52bea673059e0656035236babf3b92bde88"
+      },
+      {
+        "id": "test-0045",
+        "seed": 30045,
+        "kind": "pluck",
+        "frame_starts": [
+          640,
+          3840,
+          2432,
+          7040,
+          6912,
+          4352,
+          3712,
+          6528
+        ],
+        "sha256": "d150a2fcd543b8945f23eeddfb65e0a4a01a795fe247165b55b52eae48119e1a"
+      },
+      {
+        "id": "test-0046",
+        "seed": 30046,
+        "kind": "chirp",
+        "frame_starts": [
+          5632,
+          1408,
+          128,
+          3584,
+          6784,
+          6016,
+          2304,
+          7424
+        ],
+        "sha256": "0b8a63a6b2f1ae06c22d239bf03d3204214df3fffef4327a29bcc63fa5b3b934"
+      },
+      {
+        "id": "test-0047",
+        "seed": 30047,
+        "kind": "transient",
+        "frame_starts": [
+          4608,
+          640,
+          4352,
+          3456,
+          5632,
+          3584,
+          4736,
+          7168
+        ],
+        "sha256": "d0cb1d7a20002d3966417658f344bf6e6e50de56377867b7a183887a9adf05a4"
+      },
+      {
+        "id": "test-0048",
+        "seed": 30048,
+        "kind": "harmonic",
+        "frame_starts": [
+          7552,
+          1152,
+          384,
+          6784,
+          4352,
+          3968,
+          896,
+          128
+        ],
+        "sha256": "b9939ecb26436ec20551a31015ce917e2ac1e8903ad9deb34c463450ca007c03"
+      },
+      {
+        "id": "test-0049",
+        "seed": 30049,
+        "kind": "pluck",
+        "frame_starts": [
+          6400,
+          6528,
+          7040,
+          7424,
+          4608,
+          1408,
+          384,
+          4992
+        ],
+        "sha256": "36b12cad92590924dedde8dcc81511a15a3595e707d277f4e49ffa0e7bacffce"
+      },
+      {
+        "id": "test-0050",
+        "seed": 30050,
+        "kind": "chirp",
+        "frame_starts": [
+          3328,
+          2816,
+          7552,
+          128,
+          4352,
+          2560,
+          7680,
+          4736
+        ],
+        "sha256": "06ced97fdf9658521d1373ad4c8ba1201f12a2f175c16aa26cac26293971fcb2"
+      },
+      {
+        "id": "test-0051",
+        "seed": 30051,
+        "kind": "transient",
+        "frame_starts": [
+          1920,
+          3840,
+          1664,
+          6784,
+          3200,
+          2688,
+          4480,
+          7424
+        ],
+        "sha256": "822e040b6bec3c293e3f25977b35a5ca355f5baf398a97bc7c374b18f22a36ac"
+      },
+      {
+        "id": "test-0052",
+        "seed": 30052,
+        "kind": "harmonic",
+        "frame_starts": [
+          3840,
+          6656,
+          2688,
+          5888,
+          7040,
+          384,
+          6016,
+          6144
+        ],
+        "sha256": "eadfac7577516f24af6030ff7e698cefc3f2b1fc80c94d9da2eff3dba1e6b1e2"
+      },
+      {
+        "id": "test-0053",
+        "seed": 30053,
+        "kind": "pluck",
+        "frame_starts": [
+          6016,
+          5888,
+          6144,
+          128,
+          256,
+          4352,
+          5632,
+          2944
+        ],
+        "sha256": "9c1d7ac14fa200c7a1c2f1e76d786f36b9b8e80d83fc9c66f0a9aba8c8bcdeb0"
+      },
+      {
+        "id": "test-0054",
+        "seed": 30054,
+        "kind": "chirp",
+        "frame_starts": [
+          7680,
+          2304,
+          7552,
+          4992,
+          5504,
+          3584,
+          3968,
+          3328
+        ],
+        "sha256": "11dbb6a2eebbb3fcf48677d351d4c58b08c9b8e301e864aedcfc5b3c4c16f3e5"
+      },
+      {
+        "id": "test-0055",
+        "seed": 30055,
+        "kind": "transient",
+        "frame_starts": [
+          6784,
+          4864,
+          4224,
+          3072,
+          4352,
+          5760,
+          512,
+          2048
+        ],
+        "sha256": "448182f3e706a5b3e1ac774706f1539cbb30d0ceda5c332e92259856fdac5ecc"
+      },
+      {
+        "id": "test-0056",
+        "seed": 30056,
+        "kind": "harmonic",
+        "frame_starts": [
+          6272,
+          3968,
+          2432,
+          1664,
+          4224,
+          4480,
+          128,
+          384
+        ],
+        "sha256": "5df935b5da6ae36365c53f957d35c500c8a7d1d16a57eba1e4abf79d8a312bd3"
+      },
+      {
+        "id": "test-0057",
+        "seed": 30057,
+        "kind": "pluck",
+        "frame_starts": [
+          3584,
+          2688,
+          6144,
+          4352,
+          2432,
+          3328,
+          4608,
+          384
+        ],
+        "sha256": "f758205468f22d1e745cc5c576af98fefbcbeba3ecc3ca1a938fb214c8a0f630"
+      },
+      {
+        "id": "test-0058",
+        "seed": 30058,
+        "kind": "chirp",
+        "frame_starts": [
+          6400,
+          896,
+          5632,
+          5760,
+          2048,
+          512,
+          4480,
+          3968
+        ],
+        "sha256": "012e7b4bcb29f99f582577ab22c53350c779d3ff193b4d8e8838e6764aa202d0"
+      },
+      {
+        "id": "test-0059",
+        "seed": 30059,
+        "kind": "transient",
+        "frame_starts": [
+          1408,
+          128,
+          4608,
+          1920,
+          4096,
+          5248,
+          2304,
+          2048
+        ],
+        "sha256": "3ab076a94fda73c29c8e38e55d9fb09c9357a9f3607105b1094fca64588416c2"
+      },
+      {
+        "id": "test-0060",
+        "seed": 30060,
+        "kind": "harmonic",
+        "frame_starts": [
+          1280,
+          6400,
+          2688,
+          3072,
+          7552,
+          896,
+          128,
+          5376
+        ],
+        "sha256": "c91d6d782188465252870018a28a34d6913b2ad65a09f98cd9cd4f54e93d2a1b"
+      },
+      {
+        "id": "test-0061",
+        "seed": 30061,
+        "kind": "pluck",
+        "frame_starts": [
+          3328,
+          6016,
+          6400,
+          6656,
+          3712,
+          4224,
+          2688,
+          5248
+        ],
+        "sha256": "2cd8d9ad7fa670ea156d7cae8d2908eccc86906829ba6429c849ada422680c6a"
+      },
+      {
+        "id": "test-0062",
+        "seed": 30062,
+        "kind": "chirp",
+        "frame_starts": [
+          1280,
+          6656,
+          640,
+          1664,
+          4352,
+          5632,
+          6528,
+          1024
+        ],
+        "sha256": "3c87214ad94a18e93036ca7ee21321ba2fde591a3bfe7d05497c38a5d204ad57"
+      },
+      {
+        "id": "test-0063",
+        "seed": 30063,
+        "kind": "transient",
+        "frame_starts": [
+          5376,
+          4224,
+          2944,
+          5504,
+          2304,
+          5632,
+          0,
+          6016
+        ],
+        "sha256": "58d0927ac01e5ea056361e864af6b37bdb74006b90dd317801ccc775f45a096c"
+      }
+    ]
+  },
+  "note": "Splits are disjoint by source clip and seed, before frame extraction. Test is used only after checkpoint selection."
+}

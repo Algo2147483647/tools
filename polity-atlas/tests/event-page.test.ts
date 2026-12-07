@@ -6,6 +6,28 @@ import {mergeCatalog,selectPolity,parseTime,type Catalog} from '../src/event-pag
 import {layout} from '../src/event-page/layout';
 const read=(p:string)=>JSON.parse(readFileSync(new URL(`../public/events/${p}`,import.meta.url),'utf8'));
 describe('independent historical event page',()=>{
+  it('keeps researched political events connected, sourced, and anchored within their parent periods',()=>{
+    const all=mergeCatalog([read('ccp.events.json')],[read('ccp.edges.json')]);
+    const audit=JSON.parse(readFileSync(new URL('../docs/ccp-political-events.sources.json',import.meta.url),'utf8'));
+    const byId=new Map(all.events.map(e=>[e.id,e]));
+    const manifest=JSON.parse(readFileSync(new URL('../public/data/index.json',import.meta.url),'utf8'));
+    const polityIds=new Set(manifest.files.flatMap((f:string)=>JSON.parse(readFileSync(new URL(`../public/data/${f}`,import.meta.url),'utf8')).polities.map((p:{id:string})=>p.id)));
+    for(const [id,source] of Object.entries(audit.events)){
+      const event=byId.get(id)!;expect(event,id).toBeDefined();
+      expect(event.notes).toEqual([]);expect(event.polity_ids.every(p=>polityIds.has(p)),id).toBe(true);
+      expect((source as {sources:string[]}).sources.length,id).toBeGreaterThan(0);
+      expect(all.edges.some(e=>e.source===id||e.target===id),id).toBe(true);
+    }
+    for(const e of all.edges.filter(e=>e.kind==='part-of'&&e.metadata?.timeline?.targetTime)){
+      const parent=byId.get(e.target)!;expect(parent.time.type,e.id).toBe('Period');
+      if(parent.time.type==='Period'){
+        const t=parseTime(e.metadata!.timeline!.targetTime!);
+        expect(t,e.id).toBeGreaterThanOrEqual(parseTime(parent.time.start));
+        if(parent.time.end!==null)expect(t,e.id).toBeLessThanOrEqual(parseTime(parent.time.end));
+      }
+    }
+    expect(byId.has('prc-period')).toBe(false);
+  });
   it('recalls early party activity without existence clipping; preserves multi-party events and internal edges',()=>{
     const all=mergeCatalog([read('ccp.events.json')],[read('ccp.edges.json')]);
     const c=selectPolity(all,'communist-party-of-china');

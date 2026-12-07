@@ -1,0 +1,71 @@
+[
+  {
+    "id": "chords",
+    "name": "玻璃和弦",
+    "config": {
+      "n": 256,
+      "ratio": 0.35,
+      "k": 24,
+      "algorithm": "omp",
+      "matrix": "gaussian",
+      "iterations": 100,
+      "lambda": 0.008,
+      "seed": 42,
+      "noise": false,
+      "snr": 30
+    },
+    "snr": 61.347861509460614,
+    "relativeError": 0.0008562625000144629,
+    "frameCount": 189,
+    "measurementCount": 17010,
+    "measurementRatio": 0.70875,
+    "elapsedMs": 1014.7963999956846,
+    "playbackGain": 1
+  },
+  {
+    "id": "pluck",
+    "name": "拨弦小调",
+    "config": {
+      "n": 256,
+      "ratio": 0.35,
+      "k": 24,
+      "algorithm": "omp",
+      "matrix": "gaussian",
+      "iterations": 100,
+      "lambda": 0.008,
+      "seed": 42,
+      "noise": false,
+      "snr": 30
+    },
+    "snr": 16.828788246945265,
+    "relativeError": 0.1440656979727135,
+    "frameCount": 189,
+    "measurementCount": 17010,
+    "measurementRatio": 0.70875,
+    "elapsedMs": 861.2435999959707,
+    "playbackGain": 1
+  },
+  {
+    "id": "transients",
+    "name": "频率穿越",
+    "config": {
+      "n": 256,
+      "ratio": 0.35,
+      "k": 24,
+      "algorithm": "omp",
+      "matrix": "gaussian",
+      "iterations": 100,
+      "lambda": 0.008,
+      "seed": 42,
+      "noise": false,
+      "snr": 30
+    },
+    "snr": 16.790291194147503,
+    "relativeError": 0.14470563397683522,
+    "frameCount": 189,
+    "measurementCount": 17010,
+    "measurementRatio": 0.70875,
+    "elapsedMs": 818.9587000012398,
+    "playbackGain": 1
+  }
+]

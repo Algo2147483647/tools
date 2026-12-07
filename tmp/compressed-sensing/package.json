@@ -1,0 +1,8 @@
+{
+  "name": "compressed-sensing-lab",
+  "version": "2.0.0",
+  "private": true,
+  "description": "离线压缩感知实验平台",
+  "scripts": { "start": "node server.cjs", "test": "node tests/core.test.cjs && node tests/audio.test.cjs && node tests/learned.test.cjs", "samples": "node scripts/generate-audio.cjs", "train": "python scripts/train_phi.py" },
+  "engines": { "node": ">=16" }
+}

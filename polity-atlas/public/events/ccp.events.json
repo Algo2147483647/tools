@@ -1,18 +1,6 @@
 {
   "schemaVersion": 1,
   "events": {
-    "prc-period": {
-      "name": "中华人民共和国（中共执政）",
-      "time": {
-        "type": "Period",
-        "start": "1949-10-01",
-        "end": null
-      },
-      "polity_ids": [
-        "communist-party-of-china"
-      ],
-      "notes": []
-    },
     "ccp": {
       "name": "中国共产党成立",
       "time": {
@@ -583,8 +571,8 @@
       "name": "文化大革命",
       "time": {
         "type": "Period",
-        "start": "1966",
-        "end": "1976"
+        "start": "1966-05-16",
+        "end": "1976-10-06"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -1288,6 +1276,556 @@
       "time": {
         "type": "Point",
         "at": "2026-03-12"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress2": {
+      "name": "中共二大",
+      "time": {
+        "type": "Period",
+        "start": "1922-07-16",
+        "end": "1922-07-23"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress3": {
+      "name": "中共三大与国共合作决策",
+      "time": {
+        "type": "Period",
+        "start": "1923-06-12",
+        "end": "1923-06-20"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "august7-conference": {
+      "name": "八七会议",
+      "time": {
+        "type": "Point",
+        "at": "1927-08-07"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sanwan-reorganization": {
+      "name": "三湾改编开始",
+      "time": {
+        "type": "Point",
+        "at": "1927-09-29"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "gutian-conference": {
+      "name": "古田会议",
+      "time": {
+        "type": "Period",
+        "start": "1929-12-28",
+        "end": "1929-12-29"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "wayaobao-conference": {
+      "name": "瓦窑堡会议",
+      "time": {
+        "type": "Period",
+        "start": "1935-12-17",
+        "end": "1935-12-25"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "historical-resolution1945": {
+      "name": "第一个历史决议通过",
+      "time": {
+        "type": "Point",
+        "at": "1945-04-20"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress7": {
+      "name": "中共七大",
+      "time": {
+        "type": "Period",
+        "start": "1945-04-23",
+        "end": "1945-06-11"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "second-plenum1949": {
+      "name": "七届二中全会",
+      "time": {
+        "type": "Period",
+        "start": "1949-03-05",
+        "end": "1949-03-13"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "three-anti-campaign": {
+      "name": "三反运动（全国展开阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1951-12-01",
+        "end": "1952-10"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "five-anti-campaign": {
+      "name": "五反运动",
+      "time": {
+        "type": "Period",
+        "start": "1952-01-26",
+        "end": "1952-10"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hu-feng-case": {
+      "name": "胡风案第一批材料公开发表",
+      "time": {
+        "type": "Point",
+        "at": "1955-05-13"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "internal-purge1955": {
+      "name": "肃反运动（主要阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1955-07-01",
+        "end": "1957-12"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress8": {
+      "name": "中共八大",
+      "time": {
+        "type": "Period",
+        "start": "1956-09-15",
+        "end": "1956-09-27"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "socialist-education-decision": {
+      "name": "中央工作会议部署社会主义教育运动（四清）",
+      "time": {
+        "type": "Period",
+        "start": "1963-02-11",
+        "end": "1963-02-28"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "may16-notification": {
+      "name": "五一六通知通过",
+      "time": {
+        "type": "Point",
+        "at": "1966-05-16"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sixteen-points": {
+      "name": "文革“十六条”通过",
+      "time": {
+        "type": "Point",
+        "at": "1966-08-08"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "january-power-seizure": {
+      "name": "上海一月夺权",
+      "time": {
+        "type": "Point",
+        "at": "1967-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "revolutionary-committees1968": {
+      "name": "省级革命委员会在大陆各省区市普遍建立",
+      "time": {
+        "type": "Point",
+        "at": "1968-09-05"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "liu-shaoqi-expelled": {
+      "name": "刘少奇被开除党籍并撤销党内外职务",
+      "time": {
+        "type": "Point",
+        "at": "1968-10-31"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "april5-incident": {
+      "name": "四五天安门事件",
+      "time": {
+        "type": "Point",
+        "at": "1976-04-05"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "truth-criterion-article": {
+      "name": "《实践是检验真理的唯一标准》公开发表",
+      "time": {
+        "type": "Point",
+        "at": "1978-05-11"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "four-cardinal-principles": {
+      "name": "邓小平提出四项基本原则",
+      "time": {
+        "type": "Point",
+        "at": "1979-03-30"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "leadership-reform-speech": {
+      "name": "《党和国家领导制度的改革》讲话",
+      "time": {
+        "type": "Point",
+        "at": "1980-08-18"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hu-yaobang-chairman": {
+      "name": "胡耀邦当选中共中央主席",
+      "time": {
+        "type": "Point",
+        "at": "1981-06-29"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress12": {
+      "name": "中共十二大与领导制度调整",
+      "time": {
+        "type": "Period",
+        "start": "1982-09-01",
+        "end": "1982-09-11"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hu-yaobang-general-secretary": {
+      "name": "十二届一中全会选举胡耀邦为总书记",
+      "time": {
+        "type": "Period",
+        "start": "1982-09-12",
+        "end": "1982-09-13"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hu-resignation-zhao-acting": {
+      "name": "胡耀邦辞职、赵紫阳代理总书记",
+      "time": {
+        "type": "Point",
+        "at": "1987-01-16"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress13": {
+      "name": "中共十三大",
+      "time": {
+        "type": "Period",
+        "start": "1987-10-25",
+        "end": "1987-11-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "zhao-general-secretary": {
+      "name": "赵紫阳当选中共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "1987-11-02"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "fourth-plenum1989": {
+      "name": "十三届四中全会与领导层变动",
+      "time": {
+        "type": "Period",
+        "start": "1989-06-23",
+        "end": "1989-06-24"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "jiang-general-secretary": {
+      "name": "江泽民当选中共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "1989-06-24"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress14": {
+      "name": "中共十四大与社会主义市场经济目标",
+      "time": {
+        "type": "Period",
+        "start": "1992-10-12",
+        "end": "1992-10-18"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress15": {
+      "name": "中共十五大与邓小平理论写入党章",
+      "time": {
+        "type": "Period",
+        "start": "1997-09-12",
+        "end": "1997-09-18"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "congress16": {
+      "name": "中共十六大",
+      "time": {
+        "type": "Period",
+        "start": "2002-11-08",
+        "end": "2002-11-14"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hu-jintao-general-secretary": {
+      "name": "胡锦涛当选中共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "2002-11-15"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hu-jintao-cmc-chairman": {
+      "name": "江泽民辞去中共中央军委主席、胡锦涛接任",
+      "time": {
+        "type": "Point",
+        "at": "2004-09-19"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "eight-point-rules": {
+      "name": "中央八项规定通过",
+      "time": {
+        "type": "Point",
+        "at": "2012-12-04"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "ccdi-plenum2013": {
+      "name": "十八届中央纪委二次全会与反腐部署",
+      "time": {
+        "type": "Period",
+        "start": "2013-01-21",
+        "end": "2013-01-22"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "third-plenum2013": {
+      "name": "十八届三中全会",
+      "time": {
+        "type": "Period",
+        "start": "2013-11-09",
+        "end": "2013-11-12"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "xu-caihou-expelled": {
+      "name": "徐才厚被开除党籍并移送司法",
+      "time": {
+        "type": "Point",
+        "at": "2014-06-30"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "zhou-yongkang-investigation": {
+      "name": "周永康被立案审查消息公布",
+      "time": {
+        "type": "Point",
+        "at": "2014-07-29"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "military-reform-conference": {
+      "name": "中央军委改革工作会议",
+      "time": {
+        "type": "Period",
+        "start": "2015-11-24",
+        "end": "2015-11-26"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "five-theater-commands": {
+      "name": "解放军五大战区成立",
+      "time": {
+        "type": "Point",
+        "at": "2016-02-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "supervision-law2018": {
+      "name": "监察法通过并施行",
+      "time": {
+        "type": "Point",
+        "at": "2018-03-20"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "national-supervision-commission": {
+      "name": "国家监察委员会挂牌",
+      "time": {
+        "type": "Point",
+        "at": "2018-03-23"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "historical-resolution2021": {
+      "name": "第三个历史决议通过",
+      "time": {
+        "type": "Point",
+        "at": "2021-11-11"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "third-plenum2024": {
+      "name": "二十届三中全会",
+      "time": {
+        "type": "Period",
+        "start": "2024-07-15",
+        "end": "2024-07-18"
       },
       "polity_ids": [
         "communist-party-of-china"
