@@ -1,0 +1,1075 @@
+{
+  "sourcePins": {
+    "cliopatria.zip": "20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003",
+    "ne-countries.geojson": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+    "ne-admin1.geojson": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5",
+    "ne-map-units.geojson": "57da82be755f4afccd8f3b14251bb2752f5df1395f47d2d86f817470c4a48862"
+  },
+  "records": [
+    {
+      "id": "continental-1776-1777",
+      "basis": "Cliopatria US 1776–1777; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "cc93057f5aaa9c51456753478912b4cc61773d40d700be6c65afc9f6e7de0390"
+    },
+    {
+      "id": "continental-1778-1779",
+      "basis": "Cliopatria US 1778–1779; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "81c3563cb32ba8b7d9a1112279cc4a7e1789c2fbb32dca9735f456b3b5c2df6c"
+    },
+    {
+      "id": "continental-1780-1780",
+      "basis": "Cliopatria US 1780–1780; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "138c2c8c23498734e51b115981d68524e33c00368e0a239b1ddbd55182eb192a"
+    },
+    {
+      "id": "continental-1781-1782",
+      "basis": "Cliopatria US 1781–1782; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "418cac192adf71b7bd105aeb3c567f340e7d20170c93afe017b7617dd219e9ac"
+    },
+    {
+      "id": "continental-1783-1787",
+      "basis": "Cliopatria US 1783–1787; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "813d30b0001f916d0282ccad26035775a781a1ace29bc36e476b78b45e274728"
+    },
+    {
+      "id": "continental-1788-1790",
+      "basis": "Cliopatria US 1788–1790; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "d377d05c9312dfe3ab503e38312150ccd4714cfe061a88325828aec3254f4217"
+    },
+    {
+      "id": "continental-1791-1791",
+      "basis": "Cliopatria US 1791–1791; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "e1b002db26e2e877b91788cb8c369b22fb02359c4faac5e76b37acd2682506bd"
+    },
+    {
+      "id": "continental-1792-1793",
+      "basis": "Cliopatria US 1792–1793; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "96940bc3c0040f0b7d845793afbdf9f661bb8991ebf1163c8c8fa6582e406ec7"
+    },
+    {
+      "id": "continental-1794-1795",
+      "basis": "Cliopatria US 1794–1795; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "163fdd6f5be7d45ec03ff1509c3aeef54a93c93d51b4cf64107554d0112312ea"
+    },
+    {
+      "id": "continental-1796-1796",
+      "basis": "Cliopatria US 1796–1796; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "5773f011c82d56755b86aacb64b18d84e3ca7c064705b88465fb8664e2d6fd7b"
+    },
+    {
+      "id": "continental-1797-1798",
+      "basis": "Cliopatria US 1797–1798; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "7d489e12b5eae7c7f82fd690e6cd52993ec7a8f0eb20239e939354045469bb00"
+    },
+    {
+      "id": "continental-1799-1799",
+      "basis": "Cliopatria US 1799–1799; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "c3563f322a2efebbf5afccc82b28161bef96c8e89e196bfdc3b6185fff79035a"
+    },
+    {
+      "id": "continental-1800-1802",
+      "basis": "Cliopatria US 1800–1802; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "9645a1bdb0019ce29e5852a02cb8aa7a03424f2d50821018591b298d4aa112c4"
+    },
+    {
+      "id": "continental-1803-1804",
+      "basis": "Cliopatria US 1803–1804; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "fee006a704e70b06904bf15646b18b41704064d8efd2cdd9e9ea741bfee09218"
+    },
+    {
+      "id": "continental-1805-1805",
+      "basis": "Cliopatria US 1805–1805; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "62eb1c9fdb46f39b6255497ae6a3c818bd2c3c5d6413d3a9758bb053129be60b"
+    },
+    {
+      "id": "continental-1806-1806",
+      "basis": "Cliopatria US 1806–1806; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "1c07c3fe4ed61113411908c3da198f773933b5f1dfddcb7b8a1b6089769d278d"
+    },
+    {
+      "id": "continental-1807-1808",
+      "basis": "Cliopatria US 1807–1808; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "2ca6802744edae19457088247661570f4ae8236c9501fa92a4374f3bb3aae9e5"
+    },
+    {
+      "id": "continental-1809-1810",
+      "basis": "Cliopatria US 1809–1810; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "3835a0441fb17a663e093f1eaf45b4e9fd9a20a501c48d2924f86e96b5337c61"
+    },
+    {
+      "id": "continental-1811-1811",
+      "basis": "Cliopatria US 1811–1811; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "7ba9c26b07d06b4be94b3add10666032828dc4c0547305f890794150d17adc58"
+    },
+    {
+      "id": "continental-1812-1813",
+      "basis": "Cliopatria US 1812–1813; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "3fbf021abddfc2032ae7f47206486c0d34d680236be4d80ba4d01119ac944621"
+    },
+    {
+      "id": "continental-1814-1814",
+      "basis": "Cliopatria US 1814–1814; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "c351029083b8eea689d4031f7eda57838dc2af9db9eae63ec6c113e1e5294985"
+    },
+    {
+      "id": "continental-1815-1819",
+      "basis": "Cliopatria US 1815–1819; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "cd731257b653687746516669d01d7da33b22e67cff553a9753044dc9010e11b4"
+    },
+    {
+      "id": "continental-1820-1821",
+      "basis": "Cliopatria US 1820–1821; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "a3d2131c36ffd072603ef2150a2e087c7475db22863811fbe86d83fc9041e2b8"
+    },
+    {
+      "id": "continental-1822-1823",
+      "basis": "Cliopatria US 1822–1823; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "ae027bbe9f9e840667b0b1c6544d6125cd2ef9f23dd7a6b0da762508e0356231"
+    },
+    {
+      "id": "continental-1824-1824",
+      "basis": "Cliopatria US 1824–1824; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "2b4e10ea1279d4e079b3fda2be66588be79eb0474f5044dc516df46209584c7e"
+    },
+    {
+      "id": "continental-1825-1827",
+      "basis": "Cliopatria US 1825–1827; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "5c5557525dee96ac23b68f33a44b693d68568c30f0e140cc31e3fa0f7bb0ca5d"
+    },
+    {
+      "id": "continental-1828-1829",
+      "basis": "Cliopatria US 1828–1829; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "68e022fe8116fe21ccef5f81efbad20529796201d4f800af7c04400f6b6e270f"
+    },
+    {
+      "id": "continental-1830-1833",
+      "basis": "Cliopatria US 1830–1833; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "3f3b94fc6f06635c69f6eb1412b0760b2c4e21ac5478602ac9d8a27878d9038d"
+    },
+    {
+      "id": "continental-1834-1835",
+      "basis": "Cliopatria US 1834–1835; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "a1bb02e2cb6d6d16928ed716e6d47acac5a816035ff676351f5a34cb5c051495"
+    },
+    {
+      "id": "continental-1836-1839",
+      "basis": "Cliopatria US 1836–1839; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "3ec751af862f9aa1dbba6b24c61875c4fb3487e895ee6ae04c95cd5b9e9d4dba"
+    },
+    {
+      "id": "continental-1840-1841",
+      "basis": "Cliopatria US 1840–1841; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "9f3242d3d8a0ed1ef34918f575b140f6919a4af51dcdd5e0503360ffd89de422"
+    },
+    {
+      "id": "continental-1842-1845",
+      "basis": "Cliopatria US 1842–1845; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "521948b8e5d37dc1ea441c00e1264bea9efd2bc1aa987c22280cfa71ef57426d"
+    },
+    {
+      "id": "continental-1846-1847",
+      "basis": "Cliopatria US 1846–1847; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "7c8599c8e3f2f894eee5ac8dff1c7c402b0dafb0de2888617f9e6aa74903c82a"
+    },
+    {
+      "id": "continental-1848-before-cession",
+      "basis": "Cliopatria 1848 source excluding separately represented northern California military occupation.",
+      "precision": "annual source, split at treaty ratification exchange",
+      "sourceGeometrySHA256": "6c1fc0d6abc64bb303b827132dbe3de3d1950e14b4701d7f23f768c1749ec9f8"
+    },
+    {
+      "id": "continental-1848-after-cession",
+      "basis": "Cliopatria 1848 source following ratification exchange. Native-controlled interior is not filled using the treaty claim.",
+      "precision": "annual source geometry with dated legal/control classification",
+      "sourceGeometrySHA256": "d3f96fccb6967e16379028c648245e3f767015378ee6a80c7faee13971dce27c"
+    },
+    {
+      "id": "continental-1849-1852",
+      "basis": "Cliopatria US 1849–1852; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "94d1030622b5d957e363ad49e9f3170fadfcf204a4ed159a76c0324bcb04c3a9"
+    },
+    {
+      "id": "continental-1853-1855",
+      "basis": "Cliopatria US 1853–1855; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "1a6c0d6ceb15518ba42f74a3fbe3dac0199eb55e68d08c081982bff71f0f1e57"
+    },
+    {
+      "id": "continental-1856-1858",
+      "basis": "Cliopatria US 1856–1858; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "e950c84a8d8b32441b8dbf9f6a5eb6c53a88378186393e0279a3f4cd18827e5b"
+    },
+    {
+      "id": "continental-1859-1860",
+      "basis": "Cliopatria US 1859–1860; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "f7d2e17a646d3c60b14f61a067305d35e5a534738c408056bbb30579b547e364"
+    },
+    {
+      "id": "continental-1861-1861",
+      "basis": "Cliopatria US 1861–1861; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "72c57aa4d4bbd3008c2e4c23ae5725f1fa9e73564e7f914482a38810668a2d67"
+    },
+    {
+      "id": "continental-1862-1862",
+      "basis": "Cliopatria US 1862–1862; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "767c046951819693a3f2fcb902d981aa3f86cc7db88e086064a9983f202c74e7"
+    },
+    {
+      "id": "continental-1863-1863",
+      "basis": "Cliopatria US 1863–1863; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "e1973b647486a3136e2dd8c3fe36904efa34fe7e4e9f759e85369e7792694d1a"
+    },
+    {
+      "id": "continental-1864-1864",
+      "basis": "Cliopatria US 1864–1864; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "39449fc83b4d141d7607ae5ed73469446700f024be5088aff34d51d164ed37cc"
+    },
+    {
+      "id": "continental-1865-1865",
+      "basis": "Cliopatria US 1865–1865; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "c13a38e1a5bcc3940314e8d6233d4ee89e041fbf52caf0b283fc8ab937cb5e27"
+    },
+    {
+      "id": "continental-1866-1867",
+      "basis": "Cliopatria US 1866–1867; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "90ab263101d0d6043b1068be281b10279125ce2140cb47585018c833f55889a4"
+    },
+    {
+      "id": "continental-1868-1869",
+      "basis": "Cliopatria US 1868–1869; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "6e8f5c183bdf0daa7752f9fef7ae71e4dbdf788ec050052f3ee722fcc1768f4b"
+    },
+    {
+      "id": "continental-1870-1870",
+      "basis": "Cliopatria US 1870–1870; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "72954c6605a32eec9f033299b9a082e107b06f32c6c3fd322a1e99f1bca74577"
+    },
+    {
+      "id": "continental-1871-1872",
+      "basis": "Cliopatria US 1871–1872; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "ff5dda87022ad2af355580058aaa81d81ba6a62291eafddd1074c2e5c80ba8aa"
+    },
+    {
+      "id": "continental-1873-1876",
+      "basis": "Cliopatria US 1873–1876; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "7b3d82d1e6dca827c7ffabda61fb568b023cbe7e3f3d3599e5f7895a1dd34d08"
+    },
+    {
+      "id": "continental-1877-1879",
+      "basis": "Cliopatria US 1877–1879; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "d0742311b7429078c93dbb866fb0c81acf7743f103358e70bca6f970fe7d9d1b"
+    },
+    {
+      "id": "continental-1880-1889",
+      "basis": "Cliopatria US 1880–1889; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "b0d0b6a14247007b0b9ef70783e512318230cc3944feb5c07851b3331adf461c"
+    },
+    {
+      "id": "continental-1890-1897",
+      "basis": "Cliopatria US 1890–1897; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1898-1899",
+      "basis": "Cliopatria US 1898–1899; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1900-1904",
+      "basis": "Cliopatria US 1900–1904; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1905-1907",
+      "basis": "Cliopatria US 1905–1907; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1908-1910",
+      "basis": "Cliopatria US 1908–1910; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1911-1912",
+      "basis": "Cliopatria US 1911–1912; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1913-1913",
+      "basis": "Cliopatria US 1913–1913; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "4c6136050a7ea7d1a6d979caf52a442d45f541cc3693bd8efc574d1bc7852e45"
+    },
+    {
+      "id": "continental-1914-1914",
+      "basis": "Cliopatria US 1914–1914; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "4c6136050a7ea7d1a6d979caf52a442d45f541cc3693bd8efc574d1bc7852e45"
+    },
+    {
+      "id": "continental-1915-1915",
+      "basis": "Cliopatria US 1915–1915; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "4c6136050a7ea7d1a6d979caf52a442d45f541cc3693bd8efc574d1bc7852e45"
+    },
+    {
+      "id": "continental-1916-1917",
+      "basis": "Cliopatria US 1916–1917; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "4c6136050a7ea7d1a6d979caf52a442d45f541cc3693bd8efc574d1bc7852e45"
+    },
+    {
+      "id": "continental-1918-1918",
+      "basis": "Cliopatria US 1918–1918; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "4c6136050a7ea7d1a6d979caf52a442d45f541cc3693bd8efc574d1bc7852e45"
+    },
+    {
+      "id": "continental-1919-1919",
+      "basis": "Cliopatria US 1919–1919; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "4c6136050a7ea7d1a6d979caf52a442d45f541cc3693bd8efc574d1bc7852e45"
+    },
+    {
+      "id": "continental-1920-1923",
+      "basis": "Cliopatria US 1920–1923; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1924-1925",
+      "basis": "Cliopatria US 1924–1925; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1926-1935",
+      "basis": "Cliopatria US 1926–1935; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1936-1940",
+      "basis": "Cliopatria US 1936–1940; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1941-1941",
+      "basis": "Cliopatria US 1941–1941; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1942-1942",
+      "basis": "Cliopatria US 1942–1942; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1943-1943",
+      "basis": "Cliopatria US 1943–1943; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1944-1944",
+      "basis": "Cliopatria US 1944–1944; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1945-1945",
+      "basis": "Cliopatria US 1945–1945; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1946-1946",
+      "basis": "Cliopatria US 1946–1946; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1947-1947",
+      "basis": "Cliopatria US 1947–1947; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1948-1949",
+      "basis": "Cliopatria US 1948–1949; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1950-1952",
+      "basis": "Cliopatria US 1950–1952; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1953-1966",
+      "basis": "Cliopatria US 1953–1966; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1967-1972",
+      "basis": "Cliopatria US 1967–1972; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1973-1986",
+      "basis": "Cliopatria US 1973–1986; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1987-1990",
+      "basis": "Cliopatria US 1987–1990; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1991-1995",
+      "basis": "Cliopatria US 1991–1995; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-1996-1999",
+      "basis": "Cliopatria US 1996–1999; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-2000-2005",
+      "basis": "Cliopatria US 2000–2005; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-2006-2013",
+      "basis": "Cliopatria US 2006–2013; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-2014-2024",
+      "basis": "Cliopatria US 2014–2024; continental partition; Confederate source mask excluded during 1861–1865.",
+      "precision": "annual generalized observation; January 1 is a bucket boundary, not a dated conquest",
+      "sourceGeometrySHA256": "af9e6e0eb88a2ceb4f42a895573f1e24cc0e6b15f0002a6a898e53ad11c8688c"
+    },
+    {
+      "id": "continental-postwar-restoration",
+      "basis": "1865 source plus prewar US land in former seceded states; conservative postwar snapshot after federal arrival in Galveston.",
+      "precision": "postwar snapshot; April–June 1865 recovery is not reconstructed",
+      "sourceGeometrySHA256": "8f5d4f9a0a1606e9e81518638603f68b1c23b106c92da2c5a752bdacaba8cedc"
+    },
+    {
+      "id": "northern-california-military",
+      "basis": "Cliopatria northern California footprint reassigned after the Bear Flag government ended July 9, 1846; NOT the entire modern California state.",
+      "precision": "generalized northern settled coastal footprint; southern California campaigns remain gaps",
+      "sourceGeometrySHA256": "4e3e51b735dfb1f26a66fe184dcbd3da0d7195fbb3034cca1c00a8b6098434bc"
+    },
+    {
+      "id": "california-cession-remainder",
+      "basis": "Remainder of preceding military footprint after cession, excluding overlap with continental record.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "6d5f783c6fbb79298c1c5346882183eed0f5eabc6ec99b45ef718595729ec95f"
+    },
+    {
+      "id": "texas-accession",
+      "basis": "Cliopatria next observation within Texas only; accession date corrected from the 1846 annual boundary. Claimed New Mexico excluded.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "64eaffc58f3cd3001b0fc4644971b673cc5c38806f58d736e8b59246352475c5",
+      "resolvedExclusion": "continental-1842-1845"
+    },
+    {
+      "id": "alaska-1868-1869",
+      "basis": "Cliopatria US 1868–1869; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1870-1870",
+      "basis": "Cliopatria US 1870–1870; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1871-1872",
+      "basis": "Cliopatria US 1871–1872; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1873-1876",
+      "basis": "Cliopatria US 1873–1876; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1877-1879",
+      "basis": "Cliopatria US 1877–1879; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1880-1889",
+      "basis": "Cliopatria US 1880–1889; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1890-1897",
+      "basis": "Cliopatria US 1890–1897; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1898-1899",
+      "basis": "Cliopatria US 1898–1899; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "bcacd55212e9c96b7d0c6a7d5f2b0cfe90bb9ada860c7d22242bccb43e26d004"
+    },
+    {
+      "id": "alaska-1900-1904",
+      "basis": "Cliopatria US 1900–1904; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1905-1907",
+      "basis": "Cliopatria US 1905–1907; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1908-1910",
+      "basis": "Cliopatria US 1908–1910; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1911-1912",
+      "basis": "Cliopatria US 1911–1912; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1913-1913",
+      "basis": "Cliopatria US 1913–1913; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1914-1914",
+      "basis": "Cliopatria US 1914–1914; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1915-1915",
+      "basis": "Cliopatria US 1915–1915; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1916-1917",
+      "basis": "Cliopatria US 1916–1917; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1918-1918",
+      "basis": "Cliopatria US 1918–1918; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1919-1919",
+      "basis": "Cliopatria US 1919–1919; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1920-1923",
+      "basis": "Cliopatria US 1920–1923; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1924-1925",
+      "basis": "Cliopatria US 1924–1925; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1926-1935",
+      "basis": "Cliopatria US 1926–1935; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1936-1940",
+      "basis": "Cliopatria US 1936–1940; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1941-1941",
+      "basis": "Cliopatria US 1941–1941; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1942-1942",
+      "basis": "Cliopatria US 1942–1942; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1943-1943",
+      "basis": "Cliopatria US 1943–1943; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1944-1944",
+      "basis": "Cliopatria US 1944–1944; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1945-1945",
+      "basis": "Cliopatria US 1945–1945; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1946-1946",
+      "basis": "Cliopatria US 1946–1946; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1947-1947",
+      "basis": "Cliopatria US 1947–1947; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1948-1949",
+      "basis": "Cliopatria US 1948–1949; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1950-1952",
+      "basis": "Cliopatria US 1950–1952; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1953-1966",
+      "basis": "Cliopatria US 1953–1966; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1967-1972",
+      "basis": "Cliopatria US 1967–1972; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1973-1986",
+      "basis": "Cliopatria US 1973–1986; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1987-1990",
+      "basis": "Cliopatria US 1987–1990; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1991-1995",
+      "basis": "Cliopatria US 1991–1995; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-1996-1999",
+      "basis": "Cliopatria US 1996–1999; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-2000-2005",
+      "basis": "Cliopatria US 2000–2005; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-2006-2013",
+      "basis": "Cliopatria US 2006–2013; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "alaska-2014-2024",
+      "basis": "Cliopatria US 2014–2024; first outline back-projected to transfer; early interior control unresolved.",
+      "precision": "annual generalized outline; early Russian/US administrative transfer is not proof of interior control",
+      "sourceGeometrySHA256": "a5e53f9b0d35eb4b5ec8672880e4907c3c16986810575b0b7d2d05622cee9a1a"
+    },
+    {
+      "id": "hawaii",
+      "basis": "Natural Earth Hawaii; actual flag-transfer date, not July annexation resolution.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "965694cac3398ffc147427c8694b6e96223a250fdd576747ea1332cdf3344094"
+    },
+    {
+      "id": "puerto-rico-military",
+      "basis": "Natural Earth land; complete military handover to civil Foraker administration.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "596b3fcc82d0abdaaf0b7c7757ce290796a6a4c6b9b6537a093d33f1853b1b04"
+    },
+    {
+      "id": "puerto-rico-civil",
+      "basis": "Natural Earth land; US civil territorial administration.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "596b3fcc82d0abdaaf0b7c7757ce290796a6a4c6b9b6537a093d33f1853b1b04"
+    },
+    {
+      "id": "virgin-islands",
+      "basis": "Natural Earth land; Danish West Indies transfer.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "0ca3aa3afce16422b5096ce894a349df3d95e70042d2f0b25c1c9f7085d1ef0e"
+    },
+    {
+      "id": "tutuila-au-nuu",
+      "basis": "Natural Earth islands; Tutuila deed of cession.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "317fe102432e5729bc80f33017d2fd7a0b7dbf0c748840bdc38bc318d84782e3"
+    },
+    {
+      "id": "manua",
+      "basis": "Natural Earth islands; Manua deed of cession.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "6c5749685a36d5a0ba7cc4c776fbff69e9a570655cc3eaf4b0016d315f3a0542"
+    },
+    {
+      "id": "swains",
+      "basis": "Natural Earth island; Swains annexation.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "e8c844d7f0e43fc1ace9917470cc3ce4856a9d91b05a7933a600275a5d65acf3"
+    },
+    {
+      "id": "guam-before-pacific-war",
+      "basis": "Natural Earth Guam; US capture to Japanese capture.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "251a734229a6afa8f02f98648dfd95715e5580c669e36bdacd3d241d10f9fcf0"
+    },
+    {
+      "id": "guam-recaptured",
+      "basis": "Natural Earth Guam; declared secured. July 21–August 9 landing front remains unmapped.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "251a734229a6afa8f02f98648dfd95715e5580c669e36bdacd3d241d10f9fcf0"
+    },
+    {
+      "id": "philippines-manila",
+      "basis": "Cliopatria 1898 Manila footprint; capture of Manila. 1899 expansion unresolved.",
+      "precision": "annual source footprint, not a daily front",
+      "sourceGeometrySHA256": "4fc05bd1db6176b03bf0f71aaa024bcd47554b7e7cd5d89dae904c672ccfcc38"
+    },
+    {
+      "id": "philippines-war-envelope",
+      "basis": "Cliopatria 1900 envelope mixes conquest and claim; control unresolved during Philippine-American War.",
+      "precision": "unresolved control, not asserted pacification",
+      "sourceGeometrySHA256": "88cf593b45e998ec40a09bc09aa017359dbfd939a64aa70b44bbbbcdec062daf"
+    },
+    {
+      "id": "philippines-insular",
+      "basis": "Cliopatria territorial envelope; civil insular government. Moro/local resistance not spatially resolved.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "88cf593b45e998ec40a09bc09aa017359dbfd939a64aa70b44bbbbcdec062daf"
+    },
+    {
+      "id": "philippines-commonwealth",
+      "basis": "Cliopatria envelope; autonomous Commonwealth under US sovereignty, ends at start of invasion.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "88cf593b45e998ec40a09bc09aa017359dbfd939a64aa70b44bbbbcdec062daf"
+    },
+    {
+      "id": "philippines-postwar",
+      "basis": "Cliopatria 1946 footprint; restored Commonwealth after Japanese surrender to independence. Invasion/reconquest fronts remain gaps.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "88cf593b45e998ec40a09bc09aa017359dbfd939a64aa70b44bbbbcdec062daf"
+    },
+    {
+      "id": "cuba-first",
+      "basis": "NARA RG140; US military government, following Spanish evacuation",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "b291f57b4a4720a71efd974501dc715cf94101db85cdc7eedf608cace2ec77e2"
+    },
+    {
+      "id": "cuba-second",
+      "basis": "NARA RG199: provisional US government establishment and abolition",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "39c7e00a6094bd7a296464793e6cd9c5205c10eada07844d20b11b0640ccff59"
+    },
+    {
+      "id": "haiti-occupation",
+      "basis": "1915 treaty and US-supervised government; formal authority transfer August 1, 1934; July landings/last withdrawal not whole-country control",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "e789ce3532e103cfd60ef3ad00b0c83ac47b3a22b40f3b3537e3caabd3749742"
+    },
+    {
+      "id": "dominican-military",
+      "basis": "US military government proclamation to provisional Dominican government",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "73b7aacf06f1567b035a5be21b651058dfa809123710f7578b8a5162a8911061",
+      "resolvedExclusion": "haiti-occupation"
+    },
+    {
+      "id": "dominican-transition",
+      "basis": "US-supervised provisional government to constitutional inauguration; later garrison withdrawal not whole-country rule",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "73b7aacf06f1567b035a5be21b651058dfa809123710f7578b8a5162a8911061",
+      "resolvedExclusion": "haiti-occupation"
+    },
+    {
+      "id": "guantanamo-lease-before-second-occupation",
+      "basis": "Natural Earth USG lease boundary; naval reservation transfer December 10, 1903. The base is included in the same-control whole-island occupation record during 1906–1909, avoiding duplicate surfaces.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "e4853207ce4d6388c4dbe0f090613f57013a214fb9db5914e95e5b3d95ce894e"
+    },
+    {
+      "id": "guantanamo-lease-after-second-occupation",
+      "basis": "Natural Earth USG lease boundary; base retained after withdrawal of the island-wide military government. Cuban sovereignty is not represented as annexation.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "e4853207ce4d6388c4dbe0f090613f57013a214fb9db5914e95e5b3d95ce894e"
+    },
+    {
+      "id": "panama-canal-zone",
+      "basis": "Cliopatria 1905 Canal Zone outline, geographically displaced at atlas scale; possession to abolition. Do not interpret as accurate local boundary.",
+      "precision": "coarse, inaccurate source outline; detailed historical boundary requires replacement",
+      "sourceGeometrySHA256": "d6a795733af8d61c46b181bdd4476c6e849a1a03cf138fec3a5d2b393d5d4219"
+    },
+    {
+      "id": "germany-american-zone",
+      "basis": "Cliopatria 1946 US-zone outline; occupation-zone redeployment to sovereignty restoration. Excludes 1947 Bizone enlargement.",
+      "precision": "generalized occupation zone; Berlin sectors and 1944–July 1945 advances unresolved",
+      "sourceGeometrySHA256": "a81f8c419fbc4b7a4febc18e532799b83c5b420d37759eca58f95cf8368f06f5"
+    },
+    {
+      "id": "austria-american-zone",
+      "basis": "Cliopatria 1945 US zone; Allied Council occupation zones to State Treaty entry into force. July–October 1955 withdrawal footprints and Vienna sectors unresolved.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "c97ff56048bca34ce1f5ad15954173cba947de3830283588e85de932e2efe705"
+    },
+    {
+      "id": "japan-scap",
+      "basis": "Natural Earth Japanese land; US-led SCAP occupation administration, including Allied subordinate sectors; not exclusively US troops.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "0b67635eeb8c30315e9a8c5ecc62d1e0d5facda16e8052f228ef8232383cd298"
+    },
+    {
+      "id": "okinawa",
+      "basis": "Natural Earth Okinawa; campaign end to reversion. Earlier invasion fronts unresolved.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "b2605246cf3e4ac07d36a01ebaf75b7bc7f4a60eadcaef8aebf2a45f3c598f2b"
+    },
+    {
+      "id": "amami",
+      "basis": "Natural Earth Amami islands; surrender to reversion.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "434e04a44f70e31e12de0e1d4fa250f2dfe87a44ea065c654e180154ab13d8b3"
+    },
+    {
+      "id": "bonin",
+      "basis": "Natural Earth Bonin/Volcano islands; surrender to reversion. Iwo Jima early capture not represented.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "433f9ce8075aa0b78b599e70243b383538e3223296725d0792865acb8731a042"
+    },
+    {
+      "id": "korea-usamgik",
+      "basis": "Natural Earth Korean land south of 38th parallel; USAMGIK, not the later DMZ or the entirety of allied South Korea.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "d1783d6268df6938af94752666dcc69b9439f9234d4cefe7731f4aaef91d1a66"
+    },
+    {
+      "id": "northern-marianas-trust",
+      "basis": "Natural Earth islands; US-administered UN Trust Territory to respective compact/commonwealth effective date; no independent state carried forward.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "e6b475b650acee21916e93ff78b036d4c422c3fa441d0f63393f84cce22983b7"
+    },
+    {
+      "id": "micronesia-trust",
+      "basis": "Natural Earth islands; US-administered UN Trust Territory to respective compact/commonwealth effective date; no independent state carried forward.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "43b60a4ab08ebb5ff980ce77eeac593bbd15d16fdc398150d8c2f62be1d026b2"
+    },
+    {
+      "id": "marshall-trust",
+      "basis": "Natural Earth islands; US-administered UN Trust Territory to respective compact/commonwealth effective date; no independent state carried forward.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "143f476aab399316e6888526d613f07d015721e8ff0ed91bb6b750c7ef0b9d96"
+    },
+    {
+      "id": "palau-trust",
+      "basis": "Natural Earth islands; US-administered UN Trust Territory to respective compact/commonwealth effective date; no independent state carried forward.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "0e48be2b6f4bcb6cacece2f5f6c39a63a07db710fc2f90e33251abac1601d462"
+    },
+    {
+      "id": "northern-marianas-commonwealth",
+      "basis": "Natural Earth islands; Commonwealth political union with the US.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "e6b475b650acee21916e93ff78b036d4c422c3fa441d0f63393f84cce22983b7"
+    },
+    {
+      "id": "rhineland-american-zone",
+      "basis": "Cliopatria 1919 Coblenz occupation sector; occupation completed late December 1918; final US withdrawal January 24, 1923.",
+      "precision": "generalized 1919 sector; reductions within 1919–1922 unresolved",
+      "sourceGeometrySHA256": "89ef79cc906baaee3ee870778492579dee184ad2281d027a2d2853f3f8b49485"
+    },
+    {
+      "id": "veracruz",
+      "basis": "Cliopatria 1914 minus 1913 within Veracruz region; resistance suppressed by April 24; evacuation November 23.",
+      "precision": "generalized occupation perimeter; April 21–23 landing stages unresolved",
+      "sourceGeometrySHA256": "4f0b8db3b7c4a732f0aaf5cae75d26255a98104671b5bb5e8d60c386fdd3ae75"
+    },
+    {
+      "id": "midway",
+      "basis": "Natural Earth Midway islands; US taking possession, not ocean jurisdiction.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "f10892d3cb23024e3748f6496fd99677473a7cedce3a18c989e85d191437ef31"
+    },
+    {
+      "id": "wake-prewar",
+      "basis": "Natural Earth Wake; possession to Japanese capture.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "3b35feeda4c2cb850e934210a182a4fc3c724f18fa6ea7feddf6cf310de303be"
+    },
+    {
+      "id": "wake-recovered",
+      "basis": "Natural Earth Wake; Japanese surrender accepted September 4, 1945.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "3b35feeda4c2cb850e934210a182a4fc3c724f18fa6ea7feddf6cf310de303be"
+    },
+    {
+      "id": "saipan-secured",
+      "basis": "Natural Earth Saipan island only; US declared secured. Initial assault fronts and residual pockets unresolved.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "a5c536f71cf5505806d257d1eee417076ed71d7aaef637aab5345061b92da577"
+    },
+    {
+      "id": "tinian-secured",
+      "basis": "Natural Earth Tinian island only; declared secured. Initial assault fronts unresolved.",
+      "precision": "dated administration; generalized boundary",
+      "sourceGeometrySHA256": "ce7b9424c9f4377144fab0320167a8286978eddea7cd8d93daad3066b81d0744"
+    },
+    {
+      "id": "marianas-postwar-naval",
+      "basis": "Natural Earth islands; conservative post-surrender snapshot of US naval military administration before trusteeship.",
+      "precision": "October 1945 snapshot, not date of individual island capture",
+      "sourceGeometrySHA256": "e6b475b650acee21916e93ff78b036d4c422c3fa441d0f63393f84cce22983b7"
+    },
+    {
+      "id": "micronesia-postwar-naval",
+      "basis": "Natural Earth islands; conservative post-surrender snapshot of US naval military administration before trusteeship.",
+      "precision": "October 1945 snapshot, not date of individual island capture",
+      "sourceGeometrySHA256": "43b60a4ab08ebb5ff980ce77eeac593bbd15d16fdc398150d8c2f62be1d026b2"
+    },
+    {
+      "id": "marshall-postwar-naval",
+      "basis": "Natural Earth islands; conservative post-surrender snapshot of US naval military administration before trusteeship.",
+      "precision": "October 1945 snapshot, not date of individual island capture",
+      "sourceGeometrySHA256": "143f476aab399316e6888526d613f07d015721e8ff0ed91bb6b750c7ef0b9d96"
+    },
+    {
+      "id": "palau-postwar-naval",
+      "basis": "Natural Earth islands; conservative post-surrender snapshot of US naval military administration before trusteeship.",
+      "precision": "October 1945 snapshot, not date of individual island capture",
+      "sourceGeometrySHA256": "0e48be2b6f4bcb6cacece2f5f6c39a63a07db710fc2f90e33251abac1601d462"
+    },
+    {
+      "id": "korea-un-command-1950-11-06",
+      "basis": "USMA Korea14 dated front; independently traced and georeferenced; north of the prewar 38th parallel only. US-led UN Command occupation, not annexation or exclusive US troop presence.",
+      "precision": "Single-day generalized observation; no interpolation. Positional uncertainty several km. November 24 northeastern footprint clipped to the source map frame; guerrilla pockets unresolved.",
+      "sourceGeometrySHA256": "1c02a6b6406fc384c6970dbffb70f1e9de24aed640fffdcc2bf74bb5f44ad7a6",
+      "independentSource": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/04/Korea14-01.jpg",
+      "independentSourceSHA256": "540d349cf241bdc32e21f89ccd0bbdf4171f0aeaf03c5440eb4c12d8f8488f5d",
+      "controlAuthoritySource": "https://history.state.gov/historicaldocuments/frus1950v07/d715"
+    },
+    {
+      "id": "korea-un-command-1950-11-24",
+      "basis": "USMA Korea14 dated front; independently traced and georeferenced; north of the prewar 38th parallel only. US-led UN Command occupation, not annexation or exclusive US troop presence.",
+      "precision": "Single-day generalized observation; no interpolation. Positional uncertainty several km. November 24 northeastern footprint clipped to the source map frame; guerrilla pockets unresolved.",
+      "sourceGeometrySHA256": "2318cca687912dc27af41e17ef435cf901bc78bdfd7ae8929f910450bf0796ea",
+      "independentSource": "https://dhc.westpoint.edu/wp-content/uploads/sites/6/2025/04/Korea14-01.jpg",
+      "independentSourceSHA256": "540d349cf241bdc32e21f89ccd0bbdf4171f0aeaf03c5440eb4c12d8f8488f5d",
+      "controlAuthoritySource": "https://history.state.gov/historicaldocuments/frus1950v07/d715"
+    }
+  ]
+}

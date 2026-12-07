@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "qing-dynasty",
+      "name": "Qing dynasty",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1636
+        },
+        "end": {
+          "year": 1912
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "german-empire",
+      "name": "German Empire",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1871
+        },
+        "end": {
+          "year": 1918
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "austria-hungary",
+      "name": "Austria-Hungary",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1867
+        },
+        "end": {
+          "year": 1918
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "manchukuo",
+      "name": "Manchukuo (Japanese client state)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1932
+        },
+        "end": {
+          "year": 1945
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "wang-jingwei-government",
+      "name": "Wang Jingwei government",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1940
+        },
+        "end": {
+          "year": 1945
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-italy",
+      "name": "Kingdom of Italy",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1861
+        },
+        "end": {
+          "year": 1946
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-belgium",
+      "name": "Kingdom of Belgium",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1830
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-netherlands",
+      "name": "Kingdom of the Netherlands",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1815
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "portuguese-first-republic",
+      "name": "Portuguese First Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1910
+        },
+        "end": {
+          "year": 1926
+        },
+        "status": "ended"
+      },
+      "territories": []
+    }
+  ]
+}

@@ -8,7 +8,9 @@
     "confederate-states.json",
     "israel.json",
     "iran.json",
-    "soviet-polity.json"
+    "soviet-polity.json",
+    "iran-event-participants.json",
+    "roc-event-participants.json"
   ],
   "title": "Polity Atlas",
   "notice": "Historical coverage varies by polity. Unverified control boundaries remain gaps. See the dataset documentation.",

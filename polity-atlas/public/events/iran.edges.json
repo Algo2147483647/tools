@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "reference:iran-revolution:iran-shah-departure": {
+      "source": "iran-revolution",
+      "target": "iran-shah-departure",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-shah-departure:iran-khomeini-return": {
+      "source": "iran-shah-departure",
+      "target": "iran-khomeini-return",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khomeini-return:iran-monarchy-collapse": {
+      "source": "iran-khomeini-return",
+      "target": "iran-monarchy-collapse",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-monarchy-collapse:iran-republic-referendum": {
+      "source": "iran-monarchy-collapse",
+      "target": "iran-republic-referendum",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-republic-referendum:iran-republic-proclaimed": {
+      "source": "iran-republic-referendum",
+      "target": "iran-republic-proclaimed",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-republic-proclaimed:iran-constitution-referendum": {
+      "source": "iran-republic-proclaimed",
+      "target": "iran-constitution-referendum",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-constitution-referendum:iran-bani-sadr-election": {
+      "source": "iran-constitution-referendum",
+      "target": "iran-bani-sadr-election",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-bani-sadr-election:iran-bani-sadr-dismissal": {
+      "source": "iran-bani-sadr-election",
+      "target": "iran-bani-sadr-dismissal",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-bani-sadr-dismissal:iran-party-bombing": {
+      "source": "iran-bani-sadr-dismissal",
+      "target": "iran-party-bombing",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-party-bombing:iran-presidency-bombing": {
+      "source": "iran-party-bombing",
+      "target": "iran-presidency-bombing",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-presidency-bombing:iran-khamenei-president": {
+      "source": "iran-presidency-bombing",
+      "target": "iran-khamenei-president",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khamenei-president:iran-rafsanjani-election": {
+      "source": "iran-khamenei-president",
+      "target": "iran-rafsanjani-election",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-rafsanjani-election:iran-khatami-election": {
+      "source": "iran-rafsanjani-election",
+      "target": "iran-khatami-election",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khatami-election:iran-election2009": {
+      "source": "iran-khatami-election",
+      "target": "iran-election2009",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-election2009:iran-rouhani-election": {
+      "source": "iran-election2009",
+      "target": "iran-rouhani-election",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-rouhani-election:iran-raisi-election": {
+      "source": "iran-rouhani-election",
+      "target": "iran-raisi-election",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-raisi-election:iran-raisi-death": {
+      "source": "iran-raisi-election",
+      "target": "iran-raisi-death",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-raisi-death:iran-pezeshkian-election": {
+      "source": "iran-raisi-death",
+      "target": "iran-pezeshkian-election",
+      "kind": "reference",
+      "value": "政治进程中的前后节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-republic-proclaimed:iran-hostage-crisis": {
+      "source": "iran-republic-proclaimed",
+      "target": "iran-hostage-crisis",
+      "kind": "reference",
+      "value": "伊美人质危机及其结束",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-hostage-crisis:iran-hostages-released": {
+      "source": "iran-hostage-crisis",
+      "target": "iran-hostages-released",
+      "kind": "reference",
+      "value": "伊美人质危机及其结束",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:iran-hostage-crisis:iran-hostages-released": {
+      "source": "iran-hostage-crisis",
+      "target": "iran-hostages-released",
+      "kind": "sequence",
+      "value": "人质获释，危机结束",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "end",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-republic-proclaimed:iran-iraq-war": {
+      "source": "iran-republic-proclaimed",
+      "target": "iran-iraq-war",
+      "kind": "reference",
+      "value": "战争与停火",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-iraq-war:iran-iraq-ceasefire": {
+      "source": "iran-iraq-war",
+      "target": "iran-iraq-ceasefire",
+      "kind": "reference",
+      "value": "战争与停火",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:iran-iraq-war:iran-iraq-ceasefire": {
+      "source": "iran-iraq-war",
+      "target": "iran-iraq-ceasefire",
+      "kind": "sequence",
+      "value": "停火生效",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "end",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-iraq-war:iran-prison-executions": {
+      "source": "iran-iraq-war",
+      "target": "iran-prison-executions",
+      "kind": "reference",
+      "value": "战争末期与国内政治变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-prison-executions:iran-khomeini-death": {
+      "source": "iran-prison-executions",
+      "target": "iran-khomeini-death",
+      "kind": "reference",
+      "value": "战争末期与国内政治变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-republic-proclaimed:iran-rushdie-fatwa": {
+      "source": "iran-republic-proclaimed",
+      "target": "iran-rushdie-fatwa",
+      "kind": "reference",
+      "value": "最高领袖权力与继承进程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-rushdie-fatwa:iran-montazeri-dismissal": {
+      "source": "iran-rushdie-fatwa",
+      "target": "iran-montazeri-dismissal",
+      "kind": "reference",
+      "value": "最高领袖权力与继承进程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-montazeri-dismissal:iran-khomeini-death": {
+      "source": "iran-montazeri-dismissal",
+      "target": "iran-khomeini-death",
+      "kind": "reference",
+      "value": "最高领袖权力与继承进程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khomeini-death:iran-khamenei-leader": {
+      "source": "iran-khomeini-death",
+      "target": "iran-khamenei-leader",
+      "kind": "reference",
+      "value": "最高领袖权力与继承进程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khamenei-leader:iran-khamenei-death": {
+      "source": "iran-khamenei-leader",
+      "target": "iran-khamenei-death",
+      "kind": "reference",
+      "value": "最高领袖权力与继承进程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khamenei-death:iran-mojtaba-leader": {
+      "source": "iran-khamenei-death",
+      "target": "iran-mojtaba-leader",
+      "kind": "reference",
+      "value": "最高领袖权力与继承进程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khamenei-leader:iran-rafsanjani-election": {
+      "source": "iran-khamenei-leader",
+      "target": "iran-rafsanjani-election",
+      "kind": "reference",
+      "value": "最高领袖与总统权力交接",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khatami-election:iran-chain-murders": {
+      "source": "iran-khatami-election",
+      "target": "iran-chain-murders",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-chain-murders:iran-student-protests": {
+      "source": "iran-chain-murders",
+      "target": "iran-student-protests",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-student-protests:iran-green-movement": {
+      "source": "iran-student-protests",
+      "target": "iran-green-movement",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-green-movement:iran-protests2017": {
+      "source": "iran-green-movement",
+      "target": "iran-protests2017",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-protests2017:iran-fuel-protests": {
+      "source": "iran-protests2017",
+      "target": "iran-fuel-protests",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-fuel-protests:iran-amini-death": {
+      "source": "iran-fuel-protests",
+      "target": "iran-amini-death",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-amini-death:iran-woman-life-freedom": {
+      "source": "iran-amini-death",
+      "target": "iran-woman-life-freedom",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-woman-life-freedom:iran-protests2025": {
+      "source": "iran-woman-life-freedom",
+      "target": "iran-protests2025",
+      "kind": "reference",
+      "value": "国内政治危机与抗议的历史参照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-election2009:iran-green-movement": {
+      "source": "iran-election2009",
+      "target": "iran-green-movement",
+      "kind": "reference",
+      "value": "选举争议引发抗议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-rouhani-election:iran-jcpoa": {
+      "source": "iran-rouhani-election",
+      "target": "iran-jcpoa",
+      "kind": "reference",
+      "value": "伊朗对外关系与安全局势的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-jcpoa:iran-jcpoa-implementation": {
+      "source": "iran-jcpoa",
+      "target": "iran-jcpoa-implementation",
+      "kind": "reference",
+      "value": "伊朗对外关系与安全局势的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-jcpoa-implementation:iran-us-jcpoa-exit": {
+      "source": "iran-jcpoa-implementation",
+      "target": "iran-us-jcpoa-exit",
+      "kind": "reference",
+      "value": "伊朗对外关系与安全局势的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-us-jcpoa-exit:iran-soleimani-killed": {
+      "source": "iran-us-jcpoa-exit",
+      "target": "iran-soleimani-killed",
+      "kind": "reference",
+      "value": "伊朗对外关系与安全局势的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-soleimani-killed:iran-war2025": {
+      "source": "iran-soleimani-killed",
+      "target": "iran-war2025",
+      "kind": "reference",
+      "value": "伊朗对外关系与安全局势的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-war2025:iran-attacks2026": {
+      "source": "iran-war2025",
+      "target": "iran-attacks2026",
+      "kind": "reference",
+      "value": "伊朗对外关系与安全局势的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-attacks2026:iran-khamenei-death": {
+      "source": "iran-attacks2026",
+      "target": "iran-khamenei-death",
+      "kind": "reference",
+      "value": "伊朗对外关系与安全局势的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-raisi-election:iran-saudi-agreement": {
+      "source": "iran-raisi-election",
+      "target": "iran-saudi-agreement",
+      "kind": "reference",
+      "value": "莱希任内与沙特和解",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-saudi-agreement:iran-pezeshkian-election": {
+      "source": "iran-saudi-agreement",
+      "target": "iran-pezeshkian-election",
+      "kind": "reference",
+      "value": "外交和解后的总统更替",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-war2025:iran-us-strike2025": {
+      "source": "iran-war2025",
+      "target": "iran-us-strike2025",
+      "kind": "reference",
+      "value": "美国直接介入战争",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-us-strike2025:iran-ceasefire2025": {
+      "source": "iran-us-strike2025",
+      "target": "iran-ceasefire2025",
+      "kind": "reference",
+      "value": "空袭后的停火",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:iran-war2025:iran-ceasefire2025": {
+      "source": "iran-war2025",
+      "target": "iran-ceasefire2025",
+      "kind": "sequence",
+      "value": "十二日战争停火",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "end",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-republic-proclaimed:iran-irgc-decree": {
+      "source": "iran-republic-proclaimed",
+      "target": "iran-irgc-decree",
+      "kind": "reference",
+      "value": "新政权建立革命卫队",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-irgc-decree:iran-constitution-referendum": {
+      "source": "iran-irgc-decree",
+      "target": "iran-constitution-referendum",
+      "kind": "reference",
+      "value": "革命机构纳入宪法体制",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-constitution-referendum:iran-constitutional-revision": {
+      "source": "iran-constitution-referendum",
+      "target": "iran-constitutional-revision",
+      "kind": "reference",
+      "value": "宪法制度修订",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khamenei-leader:iran-constitutional-revision": {
+      "source": "iran-khamenei-leader",
+      "target": "iran-constitutional-revision",
+      "kind": "reference",
+      "value": "领导交接期间修宪",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-constitutional-revision:iran-rafsanjani-election": {
+      "source": "iran-constitutional-revision",
+      "target": "iran-rafsanjani-election",
+      "kind": "reference",
+      "value": "修宪公投与总统选举同日举行",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-khatami-election:iran-ahmadinejad-election": {
+      "source": "iran-khatami-election",
+      "target": "iran-ahmadinejad-election",
+      "kind": "reference",
+      "value": "改革派执政后总统更替",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:iran-ahmadinejad-election:iran-election2009": {
+      "source": "iran-ahmadinejad-election",
+      "target": "iran-election2009",
+      "kind": "reference",
+      "value": "首任任期后的连任选举",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

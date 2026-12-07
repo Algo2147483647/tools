@@ -1,1 +1,13 @@
-{"schemaVersion":1,"eventFiles":["ccp.events.json"],"edgeFiles":["ccp.edges.json"]}
+{
+  "schemaVersion": 1,
+  "eventFiles": [
+    "ccp.events.json",
+    "iran.events.json",
+    "roc.events.json"
+  ],
+  "edgeFiles": [
+    "ccp.edges.json",
+    "iran.edges.json",
+    "roc.edges.json"
+  ]
+}

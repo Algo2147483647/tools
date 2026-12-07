@@ -15,17 +15,17 @@ describe('American historical datasets', () => {
     const all = mergeDatasets(manifest.files.map((f:string)=>JSON.parse(readFileSync('public/data/'+f,'utf8'))));
     expect(all.filter(p => p.id === 'united-states')).toHaveLength(1);
     expect(all.filter(p => p.id === 'confederate-states')).toHaveLength(1);
-    expect(us.territories).toHaveLength(84);
+    expect(us.territories).toHaveLength(176);
     expect(csa.territories).toHaveLength(5);
   });
   it('has continuous annual coverage, without overlapping adjacent intervals', () => {
     for (let year = 1776; year <= 2026; year++) {
-      expect(us.territories.filter(t => activeAt(t.period, { year, month: 7, day: 4 }))).toHaveLength(1);
+      expect(us.territories.filter(t => t.id.startsWith('continental-') && activeAt(t.period, { year, month: 7, day: 4 }))).toHaveLength(1);
     }
     for (let year = 1861; year <= 1865; year++) {
       expect(csa.territories.filter(t => activeAt(t.period, { year, month: 3, day: 1 }))).toHaveLength(1);
     }
-    expect(us.territories.at(-1)?.period).toEqual({ start: { year: 2014 }, end: null });
+    expect(us.territories.find(t => t.id === 'continental-2014-2024')?.period).toEqual({ start: { year: 2014 }, end: null });
     expect(us.existence.end).toBeNull();
   });
   it('clips annual geometry at independence and Confederate government dissolution', () => {

@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "reference:republic:provisional-constitution": {
+      "source": "republic",
+      "target": "provisional-constitution",
+      "kind": "reference",
+      "value": "共和建立后的临时宪制",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "part-of:republic:roc-period": {
+      "source": "republic",
+      "target": "roc-period",
+      "kind": "part-of",
+      "value": "政权存续起点：中华民国成立",
+      "metadata": {
+        "timeline": {
+          "targetTime": "1912-01-01",
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "part-of:roc-relocation:roc-period": {
+      "source": "roc-relocation",
+      "target": "roc-period",
+      "kind": "part-of",
+      "value": "中央政府迁台，政权存续未在1949年终止",
+      "metadata": {
+        "timeline": {
+          "targetTime": "1949-12-07",
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "part-of:first-party-transfer:roc-period": {
+      "source": "first-party-transfer",
+      "target": "roc-period",
+      "kind": "part-of",
+      "value": "国民党执政阶段结束，政权存续与政党轮替分别记录",
+      "metadata": {
+        "timeline": {
+          "targetTime": "2000-05-20",
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:wuchang:republic": {
+      "source": "wuchang",
+      "target": "republic",
+      "kind": "sequence",
+      "value": "辛亥革命与共和国建立",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:wuchang:abdication": {
+      "source": "wuchang",
+      "target": "abdication",
+      "kind": "reference",
+      "value": "革命进程中的帝制终结",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:republic:may-fourth": {
+      "source": "republic",
+      "target": "may-fourth",
+      "kind": "sequence",
+      "value": "之后的所选社会运动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:may-fourth:ccp": {
+      "source": "may-fourth",
+      "target": "ccp",
+      "kind": "reference",
+      "value": "新思想传播的历史背景",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:republic:resistance": {
+      "source": "republic",
+      "target": "resistance",
+      "kind": "reference",
+      "value": "民国时期的全面抗战",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:tongmenghui:wuchang": {
+      "source": "tongmenghui",
+      "target": "wuchang",
+      "kind": "reference",
+      "value": "革命组织活动与辛亥革命背景",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:new-youth:may-fourth": {
+      "source": "new-youth",
+      "target": "may-fourth",
+      "kind": "reference",
+      "value": "新文化运动与青年思想传播",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:northern-expedition:nanjing-government": {
+      "source": "northern-expedition",
+      "target": "nanjing-government",
+      "kind": "reference",
+      "value": "北伐过程中的政府重组",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1927"
+        }
+      }
+    },
+    "reference:mukden:xian-incident": {
+      "source": "mukden",
+      "target": "xian-incident",
+      "kind": "reference",
+      "value": "民族危机与抗日合作诉求",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:marco-polo:resistance": {
+      "source": "marco-polo",
+      "target": "resistance",
+      "kind": "reference",
+      "value": "全面抗战开始",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:republic:yuan-provisional-president": {
+      "source": "republic",
+      "target": "yuan-provisional-president",
+      "kind": "sequence",
+      "value": "共和国临时总统的权力交接",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:republic:song-assassination": {
+      "source": "republic",
+      "target": "song-assassination",
+      "kind": "reference",
+      "value": "民初议会政治遭遇暴力",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:republic:demands-twenty-one": {
+      "source": "republic",
+      "target": "demands-twenty-one",
+      "kind": "reference",
+      "value": "民初对外主权危机",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:new-youth:cai-pku": {
+      "source": "new-youth",
+      "target": "cai-pku",
+      "kind": "reference",
+      "value": "新文化阵地与大学改革",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:cai-pku:diary-madman": {
+      "source": "cai-pku",
+      "target": "diary-madman",
+      "kind": "reference",
+      "value": "新文化时期的教育与文学交汇",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:demands-twenty-one:may-fourth": {
+      "source": "demands-twenty-one",
+      "target": "may-fourth",
+      "kind": "reference",
+      "value": "日本在华权益争议的前史",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:may-fourth:paris-refusal": {
+      "source": "may-fourth",
+      "target": "paris-refusal",
+      "kind": "reference",
+      "value": "国内动员与巴黎交涉",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:yuan-monarchy:national-protection": {
+      "source": "yuan-monarchy",
+      "target": "national-protection",
+      "kind": "reference",
+      "value": "帝制计划激起护国反对",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:mukden:manchukuo-established": {
+      "source": "mukden",
+      "target": "manchukuo-established",
+      "kind": "reference",
+      "value": "日本占领与扶植政权",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:marco-polo:shanghai1937": {
+      "source": "marco-polo",
+      "target": "shanghai1937",
+      "kind": "reference",
+      "value": "全面战争扩展至上海",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:shanghai1937:nanjing-massacre": {
+      "source": "shanghai1937",
+      "target": "nanjing-massacre",
+      "kind": "reference",
+      "value": "上海撤退后南京陷落",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:resistance:southwest-university": {
+      "source": "resistance",
+      "target": "southwest-university",
+      "kind": "reference",
+      "value": "抗战期间学校内迁",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1938-05-04"
+        }
+      }
+    },
+    "reference:resistance:yellow-river-breach": {
+      "source": "resistance",
+      "target": "yellow-river-breach",
+      "kind": "reference",
+      "value": "抗战决策造成的平民灾难",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1938"
+        }
+      }
+    },
+    "reference:resistance:wang-collaboration": {
+      "source": "resistance",
+      "target": "wang-collaboration",
+      "kind": "reference",
+      "value": "日占区合作政权的形成",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1940-03-30"
+        }
+      }
+    },
+    "reference:yellow-river-breach:henan-famine1942": {
+      "source": "yellow-river-breach",
+      "target": "henan-famine1942",
+      "kind": "reference",
+      "value": "黄泛破坏构成后来饥荒的背景之一",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:chongqing-talks:political-consultative1946": {
+      "source": "chongqing-talks",
+      "target": "political-consultative1946",
+      "kind": "reference",
+      "value": "国共谈判后的多党协商",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:taiwan-martial-law:formosa1979": {
+      "source": "taiwan-martial-law",
+      "target": "formosa1979",
+      "kind": "reference",
+      "value": "戒严体制下的反对运动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:formosa1979:martial-law-lifted": {
+      "source": "formosa1979",
+      "target": "martial-law-lifted",
+      "kind": "reference",
+      "value": "民主化运动的重要前史",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:temporary-provisions:temporary-provisions-end": {
+      "source": "temporary-provisions",
+      "target": "temporary-provisions-end",
+      "kind": "reference",
+      "value": "非常条款的建立与废止",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:yuan-provisional-president:first-parliament": {
+      "source": "yuan-provisional-president",
+      "target": "first-parliament",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:first-parliament:yuan-monarchy": {
+      "source": "first-parliament",
+      "target": "yuan-monarchy",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:yuan-monarchy:yuan-death": {
+      "source": "yuan-monarchy",
+      "target": "yuan-death",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:yuan-death:zhang-xun-restoration": {
+      "source": "yuan-death",
+      "target": "zhang-xun-restoration",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:zhang-xun-restoration:constitutional-protection": {
+      "source": "zhang-xun-restoration",
+      "target": "constitutional-protection",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:constitutional-protection:beijing-coup1924": {
+      "source": "constitutional-protection",
+      "target": "beijing-coup1924",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:beijing-coup1924:wuhan-split": {
+      "source": "beijing-coup1924",
+      "target": "wuhan-split",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:wuhan-split:northeast-flag": {
+      "source": "wuhan-split",
+      "target": "northeast-flag",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:northeast-flag:chinese-soviet": {
+      "source": "northeast-flag",
+      "target": "chinese-soviet",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:chinese-soviet:manchukuo-established": {
+      "source": "chinese-soviet",
+      "target": "manchukuo-established",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:manchukuo-established:zunyi": {
+      "source": "manchukuo-established",
+      "target": "zunyi",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:zunyi:wang-collaboration": {
+      "source": "zunyi",
+      "target": "wang-collaboration",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:wang-collaboration:taiwan-reception1945": {
+      "source": "wang-collaboration",
+      "target": "taiwan-reception1945",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:taiwan-reception1945:political-consultative1946": {
+      "source": "taiwan-reception1945",
+      "target": "political-consultative1946",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:political-consultative1946:roc-constitution-adopted": {
+      "source": "political-consultative1946",
+      "target": "roc-constitution-adopted",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:roc-constitution-adopted:temporary-provisions": {
+      "source": "roc-constitution-adopted",
+      "target": "temporary-provisions",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:temporary-provisions:taiwan-martial-law": {
+      "source": "temporary-provisions",
+      "target": "taiwan-martial-law",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:taiwan-martial-law:roc-relocation": {
+      "source": "taiwan-martial-law",
+      "target": "roc-relocation",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:roc-relocation:martial-law-lifted": {
+      "source": "roc-relocation",
+      "target": "martial-law-lifted",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:martial-law-lifted:temporary-provisions-end": {
+      "source": "martial-law-lifted",
+      "target": "temporary-provisions-end",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:temporary-provisions-end:direct-president-election": {
+      "source": "temporary-provisions-end",
+      "target": "direct-president-election",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:direct-president-election:first-party-transfer": {
+      "source": "direct-president-election",
+      "target": "first-party-transfer",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:diary-madman:may-thirtieth": {
+      "source": "diary-madman",
+      "target": "may-thirtieth",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:may-thirtieth:december-ninth": {
+      "source": "may-thirtieth",
+      "target": "december-ninth",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:december-ninth:southwest-university": {
+      "source": "december-ninth",
+      "target": "southwest-university",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:southwest-university:yanan-rectification": {
+      "source": "southwest-university",
+      "target": "yanan-rectification",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:yanan-rectification:formosa1979": {
+      "source": "yanan-rectification",
+      "target": "formosa1979",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:whampoa:academia-sinica": {
+      "source": "whampoa",
+      "target": "academia-sinica",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:currency-silver:fabi-reform": {
+      "source": "currency-silver",
+      "target": "fabi-reform",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:fabi-reform:gold-yuan-reform": {
+      "source": "fabi-reform",
+      "target": "gold-yuan-reform",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:gold-yuan-reform:taiwan-land-reform": {
+      "source": "gold-yuan-reform",
+      "target": "taiwan-land-reform",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:demands-twenty-one:china-enters-ww1": {
+      "source": "demands-twenty-one",
+      "target": "china-enters-ww1",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:china-enters-ww1:paris-refusal": {
+      "source": "china-enters-ww1",
+      "target": "paris-refusal",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:paris-refusal:washington-conference": {
+      "source": "paris-refusal",
+      "target": "washington-conference",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:washington-conference:cairo-conference": {
+      "source": "washington-conference",
+      "target": "cairo-conference",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:cairo-conference:extraterritoriality-end": {
+      "source": "cairo-conference",
+      "target": "extraterritoriality-end",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:second-revolution:song-assassination": {
+      "source": "second-revolution",
+      "target": "song-assassination",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:song-assassination:zhili-anhui-war": {
+      "source": "song-assassination",
+      "target": "zhili-anhui-war",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:zhili-anhui-war:march-eighteenth": {
+      "source": "zhili-anhui-war",
+      "target": "march-eighteenth",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:march-eighteenth:autumn-harvest": {
+      "source": "march-eighteenth",
+      "target": "autumn-harvest",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:shanghai-purge:central-plains-war": {
+      "source": "shanghai-purge",
+      "target": "central-plains-war",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:central-plains-war:shanghai1932": {
+      "source": "central-plains-war",
+      "target": "shanghai1932",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:shanghai1932:shanghai1937": {
+      "source": "shanghai1932",
+      "target": "shanghai1937",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:nanjing-massacre:taierzhuang": {
+      "source": "nanjing-massacre",
+      "target": "taierzhuang",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:taierzhuang:yellow-river-breach": {
+      "source": "taierzhuang",
+      "target": "yellow-river-breach",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:yellow-river-breach:wuhan-battle": {
+      "source": "yellow-river-breach",
+      "target": "wuhan-battle",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:wuhan-battle:hundred-regiments": {
+      "source": "wuhan-battle",
+      "target": "hundred-regiments",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:new-fourth-army-incident:henan-famine1942": {
+      "source": "new-fourth-army-incident",
+      "target": "henan-famine1942",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:henan-famine1942:ichigo": {
+      "source": "henan-famine1942",
+      "target": "ichigo",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:ichigo:february28": {
+      "source": "ichigo",
+      "target": "february28",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:february28:three-campaigns": {
+      "source": "february28",
+      "target": "three-campaigns",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:yq-railway1911:wuchang": {
+      "source": "yq-railway1911",
+      "target": "wuchang",
+      "kind": "reference",
+      "value": "晚清继承、革命与帝制终结",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:tongmenghui:yq-huanghuagang1911": {
+      "source": "tongmenghui",
+      "target": "yq-huanghuagang1911",
+      "kind": "reference",
+      "value": "同盟会革命活动与黄花岗起义",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:yq-huanghuagang1911:wuchang": {
+      "source": "yq-huanghuagang1911",
+      "target": "wuchang",
+      "kind": "reference",
+      "value": "辛亥革命中的先后起义",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:wuchang:republic": {
+      "source": "wuchang",
+      "target": "republic",
+      "kind": "reference",
+      "value": "辛亥革命推动共和建立",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:republic:abdication": {
+      "source": "republic",
+      "target": "abdication",
+      "kind": "reference",
+      "value": "共和建立后清帝退位",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

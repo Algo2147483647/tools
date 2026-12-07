@@ -1,0 +1,878 @@
+{
+  "source": "graph-studio/public/examples/china-history/china-history.json",
+  "scope": "原图全部中华民国节点及直接相关的革命建国、日伪政权和联合国代表权背景；不迁入 track 或原图样式。",
+  "datePolicy": "迁移保留源日期精度，复用目标已有记录时保留其已核实时间；未重新核实每个源事件。",
+  "participantsPolicy": "新增参与政权只登记基本身份与年精度存续范围，不增加疆域。",
+  "additionalSources": [
+    "https://history.state.gov/milestones/1921-1936/naval-conference",
+    "https://history.state.gov/historicaldocuments/frus1940v04/d349"
+  ],
+  "events": {
+    "tongmenghui": {
+      "sourceNode": "tongmenghui",
+      "sources": [
+        "https://afe.easia.columbia.edu/special/china_1750_reform.htm",
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "yq-huanghuagang1911": {
+      "sourceNode": "yq-huanghuagang1911",
+      "sources": [
+        "https://zh.wikisource.org/wiki/清史稿/卷25"
+      ],
+      "dateBasis": "年；未补造月日。同年事件共用年刻度，年内先后以文字说明为准。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "yq-railway1911": {
+      "sourceNode": "yq-railway1911",
+      "sources": [
+        "https://zh.wikisource.org/wiki/清史稿/卷25"
+      ],
+      "dateBasis": "年；未补造月日。同年事件共用年刻度，年内先后以文字说明为准。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "wuchang": {
+      "sourceNode": "wuchang",
+      "sources": [
+        "https://1911museum.cn/view_59.html"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "provisional-constitution": {
+      "sourceNode": "provisional-constitution",
+      "sources": [
+        "https://1911museum.cn/view_59.html"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "republic": {
+      "sourceNode": "republic",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm",
+        "https://afe.easia.columbia.edu/timelines/china_timeline.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "roc-period": {
+      "sourceNode": "roc-period",
+      "sources": [
+        "https://www.president.gov.tw/Page/49",
+        "https://ahonline.drnh.gov.tw/docs/zong/001.pdf",
+        "https://www.president.gov.tw/qrcode/16c",
+        "https://www.president.gov.tw/Page/88",
+        "https://www.president.gov.tw/Page/5"
+      ],
+      "dateBasis": "起点精确到公历日；开放终点表示持续至今，不把1949年或政党轮替作为政权终止。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "abdication": {
+      "sourceNode": "abdication",
+      "sources": [
+        "https://zh.wikisource.org/wiki/清史稿/卷25"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "yuan-provisional-president": {
+      "sourceNode": "yuan-provisional-president",
+      "sources": [
+        "https://1911museum.cn/list_30.html"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "second-revolution": {
+      "sourceNode": "second-revolution",
+      "sources": [
+        "https://1911museum.cn/list_30.html"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "song-assassination": {
+      "sourceNode": "song-assassination",
+      "sources": [
+        "https://www.1911museum.cn/view_397.html"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "first-parliament": {
+      "sourceNode": "first-parliament",
+      "sources": [
+        "https://1911museum.cn/list_30.html",
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "national-protection": {
+      "sourceNode": "national-protection",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "new-youth": {
+      "sourceNode": "new-youth",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm",
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "yuan-monarchy": {
+      "sourceNode": "yuan-monarchy",
+      "sources": [
+        "https://1911museum.cn/list_30.html",
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "demands-twenty-one": {
+      "sourceNode": "demands-twenty-one",
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1915/d154"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "yuan-death": {
+      "sourceNode": "yuan-death",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "cai-pku": {
+      "sourceNode": "cai-pku",
+      "sources": [
+        "https://news.pku.edu.cn/info/3021/860211.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "constitutional-protection": {
+      "sourceNode": "constitutional-protection",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "zhang-xun-restoration": {
+      "sourceNode": "zhang-xun-restoration",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "china-enters-ww1": {
+      "sourceNode": "china-enters-ww1",
+      "sources": [
+        "https://www.nationalarchives.gov.uk/education/resources/may-fourth-movement-1919/"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "diary-madman": {
+      "sourceNode": "diary-madman",
+      "sources": [
+        "https://news.pku.edu.cn/wsbnztwz/tsws/9.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "may-fourth": {
+      "sourceNode": "may-fourth",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "paris-refusal": {
+      "sourceNode": "paris-refusal",
+      "sources": [
+        "https://www.nationalarchives.gov.uk/education/resources/may-fourth-movement-1919/"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "zhili-anhui-war": {
+      "sourceNode": "zhili-anhui-war",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "ccp": {
+      "sourceNode": "ccp",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "washington-conference": {
+      "sourceNode": "washington-conference",
+      "sources": [
+        "https://history.state.gov/milestones/1921-1936/mukden-incident",
+        "https://www.nationalarchives.gov.uk/education/resources/may-fourth-movement-1919/"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "beijing-coup1924": {
+      "sourceNode": "beijing-coup1924",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "kmt-reorganization": {
+      "sourceNode": "kmt-reorganization",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "whampoa": {
+      "sourceNode": "whampoa",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "may-thirtieth": {
+      "sourceNode": "may-thirtieth",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "northern-expedition": {
+      "sourceNode": "northern-expedition",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "march-eighteenth": {
+      "sourceNode": "march-eighteenth",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "autumn-harvest": {
+      "sourceNode": "autumn-harvest",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "nanjing-government": {
+      "sourceNode": "nanjing-government",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "shanghai-purge": {
+      "sourceNode": "shanghai-purge",
+      "sources": [
+        "https://cpc.people.com.cn/BIG5/64162/64165/78561/79759/5555211.html",
+        "https://history.state.gov/historicaldocuments/frus1927v02/papers"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "wuhan-split": {
+      "sourceNode": "wuhan-split",
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1927v02/papers"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "nanchang": {
+      "sourceNode": "nanchang",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "academia-sinica": {
+      "sourceNode": "academia-sinica",
+      "sources": [
+        "https://anniversary.sinica.edu.tw/history/"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "northeast-flag": {
+      "sourceNode": "northeast-flag",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "central-plains-war": {
+      "sourceNode": "central-plains-war",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "mukden": {
+      "sourceNode": "mukden",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm",
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "manchukuo-established": {
+      "sourceNode": "manchukuo-established",
+      "sources": [
+        "https://history.state.gov/milestones/1921-1936/mukden-incident"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "shanghai1932": {
+      "sourceNode": "shanghai1932",
+      "sources": [
+        "https://history.state.gov/milestones/1921-1936/mukden-incident"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "currency-silver": {
+      "sourceNode": "currency-silver",
+      "sources": [
+        "https://www.boc.cn/aboutboc/ab7/200809/t20080926_6917.html"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "long-march": {
+      "sourceNode": "long-march",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "fabi-reform": {
+      "sourceNode": "fabi-reform",
+      "sources": [
+        "https://www.boc.cn/aboutboc/ab7/200809/t20080926_6917.html"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "december-ninth": {
+      "sourceNode": "december-ninth",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "xian-incident": {
+      "sourceNode": "xian-incident",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "marco-polo": {
+      "sourceNode": "marco-polo",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "resistance": {
+      "sourceNode": "resistance",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "second-united-front": {
+      "sourceNode": "second-united-front",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "shanghai1937": {
+      "sourceNode": "shanghai1937",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm",
+        "https://physics.nankai.edu.cn/lsyg/list.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "nanjing-massacre": {
+      "sourceNode": "nanjing-massacre",
+      "sources": [
+        "https://web.library.yale.edu/divinity/digital-collections/nanking-massacre"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "taierzhuang": {
+      "sourceNode": "taierzhuang",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "wuhan-battle": {
+      "sourceNode": "wuhan-battle",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "yellow-river-breach": {
+      "sourceNode": "yellow-river-breach",
+      "sources": [
+        "https://www.cambridge.org/core/books/ecology-of-war-in-china/3FDA387C0D9694EFA8DCF0F6A4CDCAB9"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "southwest-university": {
+      "sourceNode": "southwest-university",
+      "sources": [
+        "https://physics.nankai.edu.cn/lsyg/list.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "wang-collaboration": {
+      "sourceNode": "wang-collaboration",
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1940v04/d349"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "new-fourth-army-incident": {
+      "sourceNode": "new-fourth-army-incident",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "henan-famine1942": {
+      "sourceNode": "henan-famine1942",
+      "sources": [
+        "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/quantitative-description-of-the-henan-famine-of-1942/36663986B38CE1D33C0A0638BA2653CA",
+        "https://www.cambridge.org/core/books/ecology-of-war-in-china/3FDA387C0D9694EFA8DCF0F6A4CDCAB9"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "cairo-conference": {
+      "sourceNode": "cairo-conference",
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1943CairoTehran/d259"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "extraterritoriality-end": {
+      "sourceNode": "extraterritoriality-end",
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1943China"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "ichigo": {
+      "sourceNode": "ichigo",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "chongqing-talks": {
+      "sourceNode": "chongqing-talks",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "victory": {
+      "sourceNode": "victory",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "taiwan-reception1945": {
+      "sourceNode": "taiwan-reception1945",
+      "sources": [
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/167?MenuNode=11"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "civil-war": {
+      "sourceNode": "civil-war",
+      "sources": [
+        "https://afe.easia.columbia.edu/main_pop/kpct/kp_1900-1950.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "political-consultative1946": {
+      "sourceNode": "political-consultative1946",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "roc-constitution-adopted": {
+      "sourceNode": "roc-constitution-adopted",
+      "sources": [
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/167?MenuNode=11",
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "february28": {
+      "sourceNode": "february28",
+      "sources": [
+        "https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/65"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "temporary-provisions": {
+      "sourceNode": "temporary-provisions",
+      "sources": [
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/167?MenuNode=11"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "three-campaigns": {
+      "sourceNode": "three-campaigns",
+      "sources": [
+        "https://afe.easia.columbia.edu/tps/1900_cn.htm"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "gold-yuan-reform": {
+      "sourceNode": "gold-yuan-reform",
+      "sources": [
+        "https://www.archives.gov.tw/tw/arctw/69-2018.html"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "yangtze": {
+      "sourceNode": "yangtze",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/中国历史年表"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "taiwan-martial-law": {
+      "sourceNode": "taiwan-martial-law",
+      "sources": [
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/167?MenuNode=11",
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/83?MenuNode=14"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "roc-relocation": {
+      "sourceNode": "roc-relocation",
+      "sources": [
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/167?MenuNode=11",
+        "https://www.president.gov.tw/qrcode/16c"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "taiwan-land-reform": {
+      "sourceNode": "taiwan-land-reform",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=702725&indexCode=Culture_Media"
+      ],
+      "dateBasis": "年；未补造具体月日。时期边界采用说明中标明的分期。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "un-representation": {
+      "sourceNode": "un-representation",
+      "sources": [
+        "https://digitallibrary.un.org/record/192054"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "reused"
+    },
+    "formosa1979": {
+      "sourceNode": "formosa1979",
+      "sources": [
+        "https://memory.nhrm.gov.tw/TopicExploration/LocationSpace/Detail/137?viewType=index"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "martial-law-lifted": {
+      "sourceNode": "martial-law-lifted",
+      "sources": [
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/167?MenuNode=11",
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/83?MenuNode=14"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "temporary-provisions-end": {
+      "sourceNode": "temporary-provisions-end",
+      "sources": [
+        "https://memory.nhrm.gov.tw/NormalNode/Detail/167?MenuNode=11",
+        "https://www.president.gov.tw/qrcode/16c"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "direct-president-election": {
+      "sourceNode": "direct-president-election",
+      "sources": [
+        "https://www.president.gov.tw/News/40029"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    },
+    "first-party-transfer": {
+      "sourceNode": "first-party-transfer",
+      "sources": [
+        "https://www.president.gov.tw/qrcode/16c"
+      ],
+      "dateBasis": "公历日；不表示事件发生于午夜。",
+      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
+      "disposition": "migrated"
+    }
+  },
+  "edges": {
+    "reference:republic:provisional-constitution": "migration-background-link",
+    "part-of:republic:roc-period": "part-of:roc-period:republic",
+    "part-of:roc-relocation:roc-period": "part-of:roc-period:roc-relocation",
+    "part-of:first-party-transfer:roc-period": "part-of:roc-period:first-party-transfer",
+    "sequence:wuchang:republic": "sequence:wuchang:republic",
+    "reference:wuchang:abdication": "reference:wuchang:abdication",
+    "sequence:republic:may-fourth": "sequence:republic:may-fourth",
+    "reference:may-fourth:ccp": "reference:may-fourth:ccp",
+    "reference:republic:resistance": "reference:republic:resistance",
+    "reference:tongmenghui:wuchang": "reference:tongmenghui:wuchang",
+    "reference:new-youth:may-fourth": "reference:new-youth:may-fourth",
+    "reference:northern-expedition:nanjing-government": "reference:northern-expedition:nanjing-government",
+    "reference:mukden:xian-incident": "reference:mukden:xian-incident",
+    "reference:marco-polo:resistance": "reference:marco-polo:resistance",
+    "sequence:republic:yuan-provisional-president": "sequence:republic:yuan-provisional-president",
+    "reference:republic:song-assassination": "reference:republic:song-assassination",
+    "reference:republic:demands-twenty-one": "reference:republic:demands-twenty-one",
+    "reference:new-youth:cai-pku": "reference:new-youth:cai-pku",
+    "reference:cai-pku:diary-madman": "reference:cai-pku:diary-madman",
+    "reference:demands-twenty-one:may-fourth": "reference:demands-twenty-one:may-fourth",
+    "reference:may-fourth:paris-refusal": "reference:may-fourth:paris-refusal",
+    "reference:yuan-monarchy:national-protection": "reference:yuan-monarchy:national-protection",
+    "reference:mukden:manchukuo-established": "reference:mukden:manchukuo-established",
+    "reference:marco-polo:shanghai1937": "reference:marco-polo:shanghai1937",
+    "reference:shanghai1937:nanjing-massacre": "reference:shanghai1937:nanjing-massacre",
+    "reference:resistance:southwest-university": "reference:resistance:southwest-university",
+    "reference:resistance:yellow-river-breach": "reference:resistance:yellow-river-breach",
+    "reference:resistance:wang-collaboration": "reference:resistance:wang-collaboration",
+    "reference:yellow-river-breach:henan-famine1942": "reference:yellow-river-breach:henan-famine1942",
+    "reference:chongqing-talks:political-consultative1946": "reference:chongqing-talks:political-consultative1946",
+    "reference:taiwan-martial-law:formosa1979": "reference:taiwan-martial-law:formosa1979",
+    "reference:formosa1979:martial-law-lifted": "reference:formosa1979:martial-law-lifted",
+    "reference:temporary-provisions:temporary-provisions-end": "reference:temporary-provisions:temporary-provisions-end",
+    "sequence:yuan-provisional-president:first-parliament": "sequence:yuan-provisional-president:first-parliament",
+    "sequence:first-parliament:yuan-monarchy": "sequence:first-parliament:yuan-monarchy",
+    "sequence:yuan-monarchy:yuan-death": "sequence:yuan-monarchy:yuan-death",
+    "sequence:yuan-death:zhang-xun-restoration": "sequence:yuan-death:zhang-xun-restoration",
+    "sequence:zhang-xun-restoration:constitutional-protection": "sequence:zhang-xun-restoration:constitutional-protection",
+    "sequence:constitutional-protection:beijing-coup1924": "sequence:constitutional-protection:beijing-coup1924",
+    "sequence:beijing-coup1924:wuhan-split": "sequence:beijing-coup1924:wuhan-split",
+    "sequence:wuhan-split:northeast-flag": "sequence:wuhan-split:northeast-flag",
+    "sequence:northeast-flag:chinese-soviet": "sequence:northeast-flag:chinese-soviet",
+    "sequence:chinese-soviet:manchukuo-established": "sequence:chinese-soviet:manchukuo-established",
+    "sequence:manchukuo-established:zunyi": "sequence:manchukuo-established:zunyi",
+    "sequence:zunyi:wang-collaboration": "sequence:zunyi:wang-collaboration",
+    "sequence:wang-collaboration:taiwan-reception1945": "sequence:wang-collaboration:taiwan-reception1945",
+    "sequence:taiwan-reception1945:political-consultative1946": "sequence:taiwan-reception1945:political-consultative1946",
+    "sequence:political-consultative1946:roc-constitution-adopted": "sequence:political-consultative1946:roc-constitution-adopted",
+    "sequence:roc-constitution-adopted:temporary-provisions": "sequence:roc-constitution-adopted:temporary-provisions",
+    "sequence:temporary-provisions:taiwan-martial-law": "sequence:temporary-provisions:taiwan-martial-law",
+    "sequence:taiwan-martial-law:roc-relocation": "sequence:taiwan-martial-law:roc-relocation",
+    "sequence:roc-relocation:martial-law-lifted": "sequence:roc-relocation:martial-law-lifted",
+    "sequence:martial-law-lifted:temporary-provisions-end": "sequence:martial-law-lifted:temporary-provisions-end",
+    "sequence:temporary-provisions-end:direct-president-election": "sequence:temporary-provisions-end:direct-president-election",
+    "sequence:direct-president-election:first-party-transfer": "sequence:direct-president-election:first-party-transfer",
+    "sequence:diary-madman:may-thirtieth": "sequence:diary-madman:may-thirtieth",
+    "sequence:may-thirtieth:december-ninth": "sequence:may-thirtieth:december-ninth",
+    "sequence:december-ninth:southwest-university": "sequence:december-ninth:southwest-university",
+    "sequence:southwest-university:yanan-rectification": "sequence:southwest-university:yanan-rectification",
+    "sequence:yanan-rectification:formosa1979": "sequence:yanan-rectification:formosa1979",
+    "sequence:whampoa:academia-sinica": "sequence:whampoa:academia-sinica",
+    "sequence:currency-silver:fabi-reform": "sequence:currency-silver:fabi-reform",
+    "sequence:fabi-reform:gold-yuan-reform": "sequence:fabi-reform:gold-yuan-reform",
+    "sequence:gold-yuan-reform:taiwan-land-reform": "sequence:gold-yuan-reform:taiwan-land-reform",
+    "sequence:demands-twenty-one:china-enters-ww1": "sequence:demands-twenty-one:china-enters-ww1",
+    "sequence:china-enters-ww1:paris-refusal": "sequence:china-enters-ww1:paris-refusal",
+    "sequence:paris-refusal:washington-conference": "sequence:paris-refusal:washington-conference",
+    "sequence:washington-conference:cairo-conference": "sequence:washington-conference:cairo-conference",
+    "sequence:cairo-conference:extraterritoriality-end": "sequence:cairo-conference:extraterritoriality-end",
+    "sequence:second-revolution:song-assassination": "sequence:second-revolution:song-assassination",
+    "sequence:song-assassination:zhili-anhui-war": "sequence:song-assassination:zhili-anhui-war",
+    "sequence:zhili-anhui-war:march-eighteenth": "sequence:zhili-anhui-war:march-eighteenth",
+    "sequence:march-eighteenth:autumn-harvest": "sequence:march-eighteenth:autumn-harvest",
+    "sequence:shanghai-purge:central-plains-war": "sequence:shanghai-purge:central-plains-war",
+    "sequence:central-plains-war:shanghai1932": "sequence:central-plains-war:shanghai1932",
+    "sequence:shanghai1932:shanghai1937": "sequence:shanghai1932:shanghai1937",
+    "sequence:nanjing-massacre:taierzhuang": "sequence:nanjing-massacre:taierzhuang",
+    "sequence:taierzhuang:yellow-river-breach": "sequence:taierzhuang:yellow-river-breach",
+    "sequence:yellow-river-breach:wuhan-battle": "sequence:yellow-river-breach:wuhan-battle",
+    "sequence:wuhan-battle:hundred-regiments": "sequence:wuhan-battle:hundred-regiments",
+    "sequence:new-fourth-army-incident:henan-famine1942": "sequence:new-fourth-army-incident:henan-famine1942",
+    "sequence:henan-famine1942:ichigo": "sequence:henan-famine1942:ichigo",
+    "sequence:ichigo:february28": "sequence:ichigo:february28",
+    "sequence:february28:three-campaigns": "sequence:february28:three-campaigns",
+    "reference:yq-railway1911:wuchang": "yuan-qing:reference:yq-railway1911:wuchang",
+    "reference:tongmenghui:yq-huanghuagang1911": "migration-background-link",
+    "reference:yq-huanghuagang1911:wuchang": "migration-background-link",
+    "reference:wuchang:republic": "migration-background-link",
+    "reference:republic:abdication": "migration-background-link"
+  }
+}

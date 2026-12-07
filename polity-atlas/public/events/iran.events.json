@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "iran-revolution": {
+      "name": "伊朗革命",
+      "time": {
+        "type": "Period",
+        "start": "1978-01",
+        "end": "1979-02-11"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "imperial-iran"
+      ],
+      "notes": []
+    },
+    "iran-shah-departure": {
+      "name": "巴列维国王离开伊朗",
+      "time": {
+        "type": "Point",
+        "at": "1979-01-16"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "imperial-iran"
+      ],
+      "notes": []
+    },
+    "iran-khomeini-return": {
+      "name": "霍梅尼返回伊朗",
+      "time": {
+        "type": "Point",
+        "at": "1979-02-01"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "imperial-iran"
+      ],
+      "notes": []
+    },
+    "iran-monarchy-collapse": {
+      "name": "巴列维君主制垮台",
+      "time": {
+        "type": "Point",
+        "at": "1979-02-11"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "imperial-iran"
+      ],
+      "notes": []
+    },
+    "iran-republic-referendum": {
+      "name": "伊斯兰共和国体制公投",
+      "time": {
+        "type": "Period",
+        "start": "1979-03-30",
+        "end": "1979-03-31"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-republic-proclaimed": {
+      "name": "伊朗伊斯兰共和国宣布成立",
+      "time": {
+        "type": "Point",
+        "at": "1979-04-01"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-hostage-crisis": {
+      "name": "美国驻伊朗使馆人质危机",
+      "time": {
+        "type": "Period",
+        "start": "1979-11-04",
+        "end": "1981-01-20"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "iran-constitution-referendum": {
+      "name": "伊斯兰共和国宪法公投",
+      "time": {
+        "type": "Period",
+        "start": "1979-12-02",
+        "end": "1979-12-03"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-bani-sadr-election": {
+      "name": "巴尼萨德尔当选首任总统",
+      "time": {
+        "type": "Point",
+        "at": "1980-01-25"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-iraq-war": {
+      "name": "两伊战争",
+      "time": {
+        "type": "Period",
+        "start": "1980-09-22",
+        "end": "1988-08-20"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "iraq-baathist-government"
+      ],
+      "notes": []
+    },
+    "iran-hostages-released": {
+      "name": "美国使馆人质获释",
+      "time": {
+        "type": "Point",
+        "at": "1981-01-20"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "iran-bani-sadr-dismissal": {
+      "name": "霍梅尼罢免总统巴尼萨德尔",
+      "time": {
+        "type": "Point",
+        "at": "1981-06-22"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-party-bombing": {
+      "name": "伊斯兰共和党总部爆炸案",
+      "time": {
+        "type": "Point",
+        "at": "1981-06-28"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-presidency-bombing": {
+      "name": "总统拉贾伊与总理巴霍纳尔遇袭身亡",
+      "time": {
+        "type": "Point",
+        "at": "1981-08-30"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-khamenei-president": {
+      "name": "阿里·哈梅内伊当选总统",
+      "time": {
+        "type": "Point",
+        "at": "1981-10"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-prison-executions": {
+      "name": "伊朗政治犯大规模处决",
+      "time": {
+        "type": "Period",
+        "start": "1988-07",
+        "end": "1988-09"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-iraq-ceasefire": {
+      "name": "两伊战争停火生效",
+      "time": {
+        "type": "Point",
+        "at": "1988-08-20"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "iraq-baathist-government"
+      ],
+      "notes": []
+    },
+    "iran-rushdie-fatwa": {
+      "name": "霍梅尼发布针对拉什迪的追杀令",
+      "time": {
+        "type": "Point",
+        "at": "1989-02-14"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "iran-montazeri-dismissal": {
+      "name": "霍梅尼致信解除蒙塔泽里继承人地位",
+      "time": {
+        "type": "Point",
+        "at": "1989-03-26"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-khomeini-death": {
+      "name": "霍梅尼逝世",
+      "time": {
+        "type": "Point",
+        "at": "1989-06-03"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-khamenei-leader": {
+      "name": "阿里·哈梅内伊获选最高领袖",
+      "time": {
+        "type": "Point",
+        "at": "1989-06-04"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-rafsanjani-election": {
+      "name": "拉夫桑贾尼当选总统",
+      "time": {
+        "type": "Point",
+        "at": "1989-07-28"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-khatami-election": {
+      "name": "哈塔米当选总统",
+      "time": {
+        "type": "Point",
+        "at": "1997-05-23"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-chain-murders": {
+      "name": "伊朗知识分子连环谋杀案集中发生",
+      "time": {
+        "type": "Period",
+        "start": "1998-11",
+        "end": "1998-12"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-student-protests": {
+      "name": "伊朗学生抗议爆发",
+      "time": {
+        "type": "Point",
+        "at": "1999-07-08"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-election2009": {
+      "name": "艾哈迈迪内贾德争议性连任选举",
+      "time": {
+        "type": "Point",
+        "at": "2009-06-12"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-green-movement": {
+      "name": "伊朗绿色运动爆发",
+      "time": {
+        "type": "Point",
+        "at": "2009-06"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-rouhani-election": {
+      "name": "鲁哈尼赢得总统选举",
+      "time": {
+        "type": "Point",
+        "at": "2013-06-14"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-jcpoa": {
+      "name": "伊朗核问题全面协议达成",
+      "time": {
+        "type": "Point",
+        "at": "2015-07-14"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states",
+        "united-kingdom",
+        "french-fifth-republic",
+        "federal-republic-of-germany",
+        "russian-federation",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "iran-jcpoa-implementation": {
+      "name": "伊朗核协议进入执行日",
+      "time": {
+        "type": "Point",
+        "at": "2016-01-16"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states",
+        "united-kingdom",
+        "french-fifth-republic",
+        "federal-republic-of-germany",
+        "russian-federation",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "iran-protests2017": {
+      "name": "伊朗经济与反政府抗议爆发",
+      "time": {
+        "type": "Point",
+        "at": "2017-12-28"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-us-jcpoa-exit": {
+      "name": "美国宣布退出伊朗核协议",
+      "time": {
+        "type": "Point",
+        "at": "2018-05-08"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "iran-fuel-protests": {
+      "name": "燃油涨价引发伊朗全国抗议",
+      "time": {
+        "type": "Point",
+        "at": "2019-11-15"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-soleimani-killed": {
+      "name": "苏莱曼尼遭美国空袭身亡",
+      "time": {
+        "type": "Point",
+        "at": "2020-01-03"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "iran-raisi-election": {
+      "name": "莱希赢得总统选举",
+      "time": {
+        "type": "Point",
+        "at": "2021-06-18"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-amini-death": {
+      "name": "玛莎·阿米尼遭拘押后死亡",
+      "time": {
+        "type": "Point",
+        "at": "2022-09-16"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-woman-life-freedom": {
+      "name": "女性、生命、自由抗议爆发",
+      "time": {
+        "type": "Point",
+        "at": "2022-09"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-saudi-agreement": {
+      "name": "伊朗与沙特达成恢复外交关系协议",
+      "time": {
+        "type": "Point",
+        "at": "2023-03-10"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "saudi-arabia",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "iran-raisi-death": {
+      "name": "总统莱希在直升机坠毁中身亡",
+      "time": {
+        "type": "Point",
+        "at": "2024-05-19"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-pezeshkian-election": {
+      "name": "佩泽希齐扬当选总统的结果公布",
+      "time": {
+        "type": "Point",
+        "at": "2024-07-06"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-war2025": {
+      "name": "以色列与伊朗十二日战争",
+      "time": {
+        "type": "Period",
+        "start": "2025-06-13",
+        "end": "2025-06-24"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "israel",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "iran-us-strike2025": {
+      "name": "美国空袭伊朗核设施",
+      "time": {
+        "type": "Point",
+        "at": "2025-06-22"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "iran-ceasefire2025": {
+      "name": "以色列与伊朗达成停火",
+      "time": {
+        "type": "Point",
+        "at": "2025-06-24"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "israel",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "iran-protests2025": {
+      "name": "伊朗新一轮全国抗议爆发",
+      "time": {
+        "type": "Point",
+        "at": "2025-12-28"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-attacks2026": {
+      "name": "美国与以色列对伊朗发动军事打击",
+      "time": {
+        "type": "Point",
+        "at": "2026-02-28"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states",
+        "israel"
+      ],
+      "notes": []
+    },
+    "iran-khamenei-death": {
+      "name": "阿里·哈梅内伊在美以袭击中身亡",
+      "time": {
+        "type": "Point",
+        "at": "2026-02-28"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran",
+        "united-states",
+        "israel"
+      ],
+      "notes": []
+    },
+    "iran-mojtaba-leader": {
+      "name": "穆杰塔巴·哈梅内伊获选最高领袖",
+      "time": {
+        "type": "Point",
+        "at": "2026-03-08"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-irgc-decree": {
+      "name": "霍梅尼下令建立伊斯兰革命卫队",
+      "time": {
+        "type": "Point",
+        "at": "1979-04-22"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-constitutional-revision": {
+      "name": "伊朗修宪公投通过并废除总理职位",
+      "time": {
+        "type": "Point",
+        "at": "1989-07-28"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "iran-ahmadinejad-election": {
+      "name": "艾哈迈迪内贾德赢得总统选举",
+      "time": {
+        "type": "Point",
+        "at": "2005-06-24"
+      },
+      "polity_ids": [
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    }
+  }
+}

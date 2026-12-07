@@ -1,0 +1,361 @@
+{
+  "scope": "伊朗伊斯兰共和国的重要政治事件及形成背景；截至2026-12-07已核实的节点，不表示此后没有事件。",
+  "datePolicy": "月精度不补造日期；发生日、投票日、公布日按名称区分。reference 仅表达主题联系，不自动断言因果。",
+  "events": {
+    "iran-revolution": {
+      "sources": [
+        "https://www.archives.gov/research/foreign-policy/iran-hostage-crisis"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-shah-departure": {
+      "sources": [
+        "https://www.archives.gov/research/foreign-policy/iran-hostage-crisis"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-khomeini-return": {
+      "sources": [
+        "https://www.archives.gov/research/foreign-policy/iran-hostage-crisis"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-monarchy-collapse": {
+      "sources": [
+        "https://www.archives.gov/research/foreign-policy/iran-hostage-crisis"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-republic-referendum": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/khomeini-i-life/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-republic-proclaimed": {
+      "sources": [
+        "https://www.archives.gov/research/foreign-policy/iran-hostage-crisis"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-hostage-crisis": {
+      "sources": [
+        "https://www.archives.gov/research/foreign-policy/iran-hostage-crisis"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-constitution-referendum": {
+      "sources": [
+        "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0.pdf"
+      ],
+      "dateBasis": "国会图书馆国别研究记载公投为12月2日至3日；不采用个别年表的11月24日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-bani-sadr-election": {
+      "sources": [
+        "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/11/iran-primer-timeline-of-irans-political-events.html",
+        "https://www.iranicaonline.org/articles/elections/elections-ii-under-the-islamic-republic-1979-92/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-iraq-war": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/iraq-vii-iran-iraq-war/",
+        "https://peacekeeping.un.org/sites/default/files/past/uniimogbackgr.html"
+      ],
+      "dateBasis": "起点为伊拉克全面进攻；终点为联合国确认的停火生效日，而非接受决议日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-hostages-released": {
+      "sources": [
+        "https://www.archives.gov/research/foreign-policy/iran-hostage-crisis"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-bani-sadr-dismissal": {
+      "sources": [
+        "https://www.upi.com/Archives/1981/08/31/Following-is-a-chronology-of-events-in-Iran-since/4082368078400/"
+      ],
+      "dateBasis": "议会6月21日通过不信任案，霍梅尼6月22日正式罢免。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-party-bombing": {
+      "sources": [
+        "https://www.upi.com/Archives/1981/08/31/Following-is-a-chronology-of-events-in-Iran-since/4082368078400/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-presidency-bombing": {
+      "sources": [
+        "https://www.upi.com/Archives/1981/08/31/Following-is-a-chronology-of-events-in-Iran-since/4082368078400/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-khamenei-president": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/elections/elections-ii-under-the-islamic-republic-1979-92/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-prison-executions": {
+      "sources": [
+        "https://www.hrw.org/news/2022/06/08/iran-1988-mass-executions-evident-crimes-against-humanity"
+      ],
+      "dateBasis": "记录集中处决的1988年7月至9月阶段，月精度不代表月首的精确边界。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-iraq-ceasefire": {
+      "sources": [
+        "https://peacekeeping.un.org/sites/default/files/past/uniimogbackgr.html"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-rushdie-fatwa": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/khomeini-i-life/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-montazeri-dismissal": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/khomeini-i-life/"
+      ],
+      "dateBasis": "采用3月26日解除继承人资格的信件日期，而非其后往返信件日期。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-khomeini-death": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/khomeini-i-life/"
+      ],
+      "dateBasis": "6月3日深夜逝世，6月4日公布死讯。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-khamenei-leader": {
+      "sources": [
+        "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/11/iran-primer-timeline-of-irans-political-events.html"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-rafsanjani-election": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/elections/elections-ii-under-the-islamic-republic-1979-92/",
+        "https://www.iranicaonline.org/articles/constitution-of-the-islamic-republic/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-khatami-election": {
+      "sources": [
+        "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/11/iran-primer-timeline-of-irans-political-events.html"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-chain-murders": {
+      "sources": [
+        "https://digitallibrary.un.org/record/299552/files/A_54_365-EN.pdf"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-student-protests": {
+      "sources": [
+        "https://digitallibrary.un.org/record/299552/files/A_54_365-EN.pdf"
+      ],
+      "dateBasis": "7月8日学生开始示威；宿舍遭袭为7月9日凌晨。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-election2009": {
+      "sources": [
+        "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/11/iran-primer-timeline-of-irans-political-events.html"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-green-movement": {
+      "sources": [
+        "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/11/iran-primer-timeline-of-irans-political-events.html"
+      ],
+      "dateBasis": "选举后的抗议运动；仅标记爆发月份，不虚设结束日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-rouhani-election": {
+      "sources": [
+        "https://carnegieendowment.org/posts/2013/06/irans-presidential-election-june-14-2013"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-jcpoa": {
+      "sources": [
+        "https://www.consilium.europa.eu/en/policies/jcpoa-iran-restrictive-measures/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-jcpoa-implementation": {
+      "sources": [
+        "https://www.eeas.europa.eu/node/3702_en"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-protests2017": {
+      "sources": [
+        "https://dppa.un.org/en/node/78617"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-us-jcpoa-exit": {
+      "sources": [
+        "https://trumpwhitehouse.archives.gov/presidential-actions/ceasing-u-s-participation-jcpoa-taking-additional-action-counter-irans-malign-influence-deny-iran-paths-nuclear-weapon/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-fuel-protests": {
+      "sources": [
+        "https://digitallibrary.un.org/record/3862825/files/A_HRC_43_61-EN.pdf"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-soleimani-killed": {
+      "sources": [
+        "https://digitallibrary.un.org/record/3841925/files/S_2020_13-EN.pdf"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-raisi-election": {
+      "sources": [
+        "https://commonslibrary.parliament.uk/research-briefings/CBP-9269/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-amini-death": {
+      "sources": [
+        "https://digitallibrary.un.org/record/4039189/files/A_HRC_55_62-EN.pdf"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-woman-life-freedom": {
+      "sources": [
+        "https://digitallibrary.un.org/record/4039189/files/A_HRC_55_62-EN.pdf"
+      ],
+      "dateBasis": "采用抗议爆发月份，避免将死亡日当作所有地区示威的开始日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-saudi-agreement": {
+      "sources": [
+        "https://www.mfa.gov.cn/ziliao_674904/1179_674909/202303/t20230310_11039137.shtml"
+      ],
+      "dateBasis": "北京三方声明公布日；不是使馆正式重开日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-raisi-death": {
+      "sources": [
+        "https://apnews.com/article/426c6f4ae2dd1f0801c73875bb696f48"
+      ],
+      "dateBasis": "坠机发生5月19日，死亡确认消息于20日公布。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-pezeshkian-election": {
+      "sources": [
+        "https://www.bamf.de/SharedDocs/Anlagen/DE/Behoerde/Informationszentrum/BriefingNotes/2024/briefingnotes-kw28-2024.pdf?__blob=publicationFile&v=3"
+      ],
+      "dateBasis": "第二轮投票7月5日，结果7月6日公布。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-war2025": {
+      "sources": [
+        "https://documents.un.org/api/symbol/access?l=en&s=S%2F2025%2F429&t=pdf",
+        "https://www.un.org/sg/en/content/highlight/2025-06-24.html"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-us-strike2025": {
+      "sources": [
+        "https://digitallibrary.un.org/record/4085074/files/S_PV.9941-EN.pdf"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-ceasefire2025": {
+      "sources": [
+        "https://www.un.org/sg/en/content/highlight/2025-06-24.html"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-protests2025": {
+      "sources": [
+        "https://dppa.un.org/en/speeches-and-statements/asg-martha-pobee-briefs-security-council-on-nationwide-upheaval-and"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-attacks2026": {
+      "sources": [
+        "https://researchbriefings.files.parliament.uk/documents/CBP-10588/CBP-10588.pdf"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-khamenei-death": {
+      "sources": [
+        "https://researchbriefings.files.parliament.uk/documents/CBP-10588/CBP-10588.pdf"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-mojtaba-leader": {
+      "sources": [
+        "https://researchbriefings.files.parliament.uk/documents/CBP-10588/CBP-10588.pdf",
+        "https://apnews.com/article/f0b20dbffaea9351ae1e54183ffe53ff"
+      ],
+      "dateBasis": "采用3月8日获选日期；德黑兰时间3月9日凌晨公开宣布。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-irgc-decree": {
+      "sources": [
+        "https://assets.cambridge.org/97811087/45789/frontmatter/9781108745789_frontmatter.pdf"
+      ],
+      "dateBasis": "采用成立命令日期；不与5月5日公布成立等记载混为一日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-constitutional-revision": {
+      "sources": [
+        "https://www.iranicaonline.org/articles/constitution-of-the-islamic-republic/"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    },
+    "iran-ahmadinejad-election": {
+      "sources": [
+        "https://www.everycrsreport.com/files/20070425_RS22569_6ac80e7863a2ade3b300de14dd7f1849dc9e737c.html"
+      ],
+      "dateBasis": "采用来源记载的事件发生日；年月精度不补造具体日。",
+      "polityBasis": "伊朗伊斯兰共和国及事件直接涉及的政权；革命前事件作为该政权的形成背景。国际组织不冒充政权 ID。"
+    }
+  }
+}

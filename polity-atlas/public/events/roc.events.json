@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "tongmenghui": {
+      "name": "中国同盟会成立",
+      "time": {
+        "type": "Point",
+        "at": "1905"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "qing-dynasty"
+      ],
+      "notes": []
+    },
+    "yq-huanghuagang1911": {
+      "name": "黄花岗起义",
+      "time": {
+        "type": "Point",
+        "at": "1911"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "qing-dynasty"
+      ],
+      "notes": []
+    },
+    "yq-railway1911": {
+      "name": "铁路国有化与保路运动",
+      "time": {
+        "type": "Point",
+        "at": "1911"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "qing-dynasty"
+      ],
+      "notes": []
+    },
+    "wuchang": {
+      "name": "武昌起义",
+      "time": {
+        "type": "Point",
+        "at": "1911-10-10"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "qing-dynasty"
+      ],
+      "notes": []
+    },
+    "provisional-constitution": {
+      "name": "《中华民国临时约法》公布",
+      "time": {
+        "type": "Point",
+        "at": "1912"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "republic": {
+      "name": "中华民国成立",
+      "time": {
+        "type": "Point",
+        "at": "1912-01-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-period": {
+      "name": "中华民国（政权存续）",
+      "time": {
+        "type": "Period",
+        "start": "1912-01-01",
+        "end": null
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "abdication": {
+      "name": "清帝退位",
+      "time": {
+        "type": "Point",
+        "at": "1912-02-12"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "qing-dynasty"
+      ],
+      "notes": []
+    },
+    "yuan-provisional-president": {
+      "name": "袁世凯就任临时大总统",
+      "time": {
+        "type": "Point",
+        "at": "1912-03-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "second-revolution": {
+      "name": "二次革命",
+      "time": {
+        "type": "Point",
+        "at": "1913"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "song-assassination": {
+      "name": "宋教仁遇刺",
+      "time": {
+        "type": "Point",
+        "at": "1913-03-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "first-parliament": {
+      "name": "民国首届国会开幕",
+      "time": {
+        "type": "Point",
+        "at": "1913-04-08"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "national-protection": {
+      "name": "护国战争",
+      "time": {
+        "type": "Period",
+        "start": "1915",
+        "end": "1916"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "new-youth": {
+      "name": "《青年杂志》创刊",
+      "time": {
+        "type": "Point",
+        "at": "1915"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "yuan-monarchy": {
+      "name": "袁世凯接受帝位",
+      "time": {
+        "type": "Point",
+        "at": "1915"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "demands-twenty-one": {
+      "name": "日本提出二十一条要求",
+      "time": {
+        "type": "Point",
+        "at": "1915-01-18"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "yuan-death": {
+      "name": "袁世凯去世与北洋分裂",
+      "time": {
+        "type": "Point",
+        "at": "1916-06-06"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "cai-pku": {
+      "name": "蔡元培出任北京大学校长",
+      "time": {
+        "type": "Point",
+        "at": "1917"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "constitutional-protection": {
+      "name": "广州护法军政府成立",
+      "time": {
+        "type": "Point",
+        "at": "1917"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "zhang-xun-restoration": {
+      "name": "张勋复辟",
+      "time": {
+        "type": "Point",
+        "at": "1917"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "qing-dynasty"
+      ],
+      "notes": []
+    },
+    "china-enters-ww1": {
+      "name": "中国对德奥宣战",
+      "time": {
+        "type": "Point",
+        "at": "1917-08-14"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "german-empire",
+        "austria-hungary"
+      ],
+      "notes": []
+    },
+    "diary-madman": {
+      "name": "《狂人日记》发表",
+      "time": {
+        "type": "Point",
+        "at": "1918"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "may-fourth": {
+      "name": "五四运动",
+      "time": {
+        "type": "Point",
+        "at": "1919-05-04"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "paris-refusal": {
+      "name": "中国代表拒签凡尔赛和约",
+      "time": {
+        "type": "Point",
+        "at": "1919-06-28"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "zhili-anhui-war": {
+      "name": "直皖战争",
+      "time": {
+        "type": "Point",
+        "at": "1920"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "washington-conference": {
+      "name": "华盛顿会议与山东交涉",
+      "time": {
+        "type": "Point",
+        "at": "1922"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "united-states",
+        "united-kingdom",
+        "japanese-empire",
+        "french-third-republic",
+        "kingdom-of-italy",
+        "kingdom-of-belgium",
+        "kingdom-of-netherlands",
+        "portuguese-first-republic"
+      ],
+      "notes": []
+    },
+    "beijing-coup1924": {
+      "name": "北京政变",
+      "time": {
+        "type": "Point",
+        "at": "1924"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "may-thirtieth": {
+      "name": "五卅运动",
+      "time": {
+        "type": "Point",
+        "at": "1925-05-30"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china",
+        "united-kingdom",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "march-eighteenth": {
+      "name": "三一八惨案",
+      "time": {
+        "type": "Point",
+        "at": "1926-03-18"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "nanjing-government": {
+      "name": "南京国民政府成立",
+      "time": {
+        "type": "Point",
+        "at": "1927"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "academia-sinica": {
+      "name": "中央研究院成立",
+      "time": {
+        "type": "Point",
+        "at": "1928-06-09"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "northeast-flag": {
+      "name": "东北易帜",
+      "time": {
+        "type": "Point",
+        "at": "1928-12-29"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "central-plains-war": {
+      "name": "中原大战",
+      "time": {
+        "type": "Point",
+        "at": "1930"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "mukden": {
+      "name": "九一八事变",
+      "time": {
+        "type": "Point",
+        "at": "1931"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "manchukuo-established": {
+      "name": "日本扶植满洲国成立",
+      "time": {
+        "type": "Point",
+        "at": "1932"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire",
+        "manchukuo"
+      ],
+      "notes": []
+    },
+    "shanghai1932": {
+      "name": "一二八淞沪抗战",
+      "time": {
+        "type": "Point",
+        "at": "1932-01-28"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "currency-silver": {
+      "name": "废两改元",
+      "time": {
+        "type": "Point",
+        "at": "1933-04-06"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "fabi-reform": {
+      "name": "法币改革实施",
+      "time": {
+        "type": "Point",
+        "at": "1935-11-04"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "december-ninth": {
+      "name": "一二九学生运动",
+      "time": {
+        "type": "Point",
+        "at": "1935-12-09"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "marco-polo": {
+      "name": "七七事变",
+      "time": {
+        "type": "Point",
+        "at": "1937"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "shanghai1937": {
+      "name": "淞沪会战开始",
+      "time": {
+        "type": "Point",
+        "at": "1937-08-13"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "nanjing-massacre": {
+      "name": "南京陷落与日军大屠杀",
+      "time": {
+        "type": "Point",
+        "at": "1937-12-13"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "taierzhuang": {
+      "name": "台儿庄战役",
+      "time": {
+        "type": "Point",
+        "at": "1938"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "wuhan-battle": {
+      "name": "武汉会战与战时格局转变",
+      "time": {
+        "type": "Point",
+        "at": "1938"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "yellow-river-breach": {
+      "name": "国民政府决黄河堤与黄泛灾难",
+      "time": {
+        "type": "Point",
+        "at": "1938"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "southwest-university": {
+      "name": "西南联大在昆明开课",
+      "time": {
+        "type": "Point",
+        "at": "1938-05-04"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "wang-collaboration": {
+      "name": "汪精卫南京政权成立",
+      "time": {
+        "type": "Point",
+        "at": "1940-03-30"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire",
+        "wang-jingwei-government"
+      ],
+      "notes": []
+    },
+    "henan-famine1942": {
+      "name": "河南大饥荒",
+      "time": {
+        "type": "Period",
+        "start": "1942",
+        "end": "1943"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "cairo-conference": {
+      "name": "开罗会议",
+      "time": {
+        "type": "Point",
+        "at": "1943"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "extraterritoriality-end": {
+      "name": "中美、中英废除治外法权新约",
+      "time": {
+        "type": "Point",
+        "at": "1943-01-11"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "ichigo": {
+      "name": "日军一号作战与豫湘桂战役",
+      "time": {
+        "type": "Point",
+        "at": "1944"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "taiwan-reception1945": {
+      "name": "国民政府在台湾受降并接收行政",
+      "time": {
+        "type": "Point",
+        "at": "1945-10-25"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "political-consultative1946": {
+      "name": "1946年政治协商会议",
+      "time": {
+        "type": "Point",
+        "at": "1946"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "february28": {
+      "name": "台湾二二八事件与军事镇压",
+      "time": {
+        "type": "Point",
+        "at": "1947-02-28"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "temporary-provisions": {
+      "name": "动员戡乱时期临时条款制定",
+      "time": {
+        "type": "Point",
+        "at": "1948"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "gold-yuan-reform": {
+      "name": "金圆券改革与信用崩溃",
+      "time": {
+        "type": "Point",
+        "at": "1948-08-19"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "taiwan-martial-law": {
+      "name": "台湾戒严令生效",
+      "time": {
+        "type": "Point",
+        "at": "1949-05-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "taiwan-land-reform": {
+      "name": "台湾实施耕者有其田",
+      "time": {
+        "type": "Point",
+        "at": "1953"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "formosa1979": {
+      "name": "美丽岛事件",
+      "time": {
+        "type": "Point",
+        "at": "1979-12-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "martial-law-lifted": {
+      "name": "台湾解除戒严",
+      "time": {
+        "type": "Point",
+        "at": "1987-07-15"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "temporary-provisions-end": {
+      "name": "终止动员戡乱时期",
+      "time": {
+        "type": "Point",
+        "at": "1991-05-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "direct-president-election": {
+      "name": "台湾首次总统、副总统直接选举",
+      "time": {
+        "type": "Point",
+        "at": "1996-03-23"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "first-party-transfer": {
+      "name": "台湾首次总统政党轮替",
+      "time": {
+        "type": "Point",
+        "at": "2000-05-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    }
+  }
+}

@@ -34,12 +34,7 @@ Changes include metadata, interval conversion, carrying the final shape forward,
 and extraction/removal of the Sinai component to correct chronology. Unresolved
 withdrawal stages remain gaps. See [Israel data notes](docs/israel.md).
 
-`public/data/united-states.json` and `public/data/confederate-states.json` use
-Cliopatria-derived geometry (CC BY 4.0), selected for 1776–2024 and 1861–1865
-respectively. Changes are limited to record selection, half-open interval
-conversion, existence-date clipping and application identity/color metadata.
-The final US geometry is carried forward with an open end for present-day display.
-See [American polity data](docs/american-polities.md).
+`public/data/united-states.json` adapts Cliopatria (CC BY 4.0) and Natural Earth country, administrative, map-unit and populated-place data (public domain). Changes include regional partitioning, control classification, dated transfers, exclusion of Confederate-held areas, coast normalization and deduplication. Two single-day Korean occupation observations are independently traced from US Military Academy Korea map 14, with source checksums, georeferencing and US-led UN Command attribution recorded separately. The separate Confederate dataset and registration remain unchanged (Cliopatria, CC BY 4.0). Historical coverage remains incomplete. See [American polity data](docs/american-polities.md).
 
 The historical geometry in `public/data/chinese-communist-polity.json` is adapted from **Cliopatria — A geospatial database of world-wide political entities from 3400 BCE to 2024 CE**, Seshat Global History Databank. Dataset editors include Ed Chalstrey, James Bennett and Erin Mutch.
 

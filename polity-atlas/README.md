@@ -165,7 +165,7 @@ Cliopatria source geometries with conservative Sinai chronology corrections.
 Unresolved withdrawal stages remain geographic gaps. The correction and its
 historical cross-check are documented in [Israel data notes](docs/israel.md).
 
-United States of America and Confederate States of America are separate datasets. The United States has 84 intervals covering 1776–2024, with the final footprint carried forward to the present; the Confederacy has five annual geometries for 1861–1865, clipped to its government existence. Coastal display geometry is normalized to the independent basemap. See [data notes](docs/american-polities.md).
+美国数据已从外部临时版本整体替换为 176 条时段记录、93 份去重几何，分别记录本土、属地、军事占领及间接控制；本次只替换美国，其他政权数据及入口保持不变。部分战争仍缺连续实控边界，本版本不宣称历史全覆盖。详见[美国数据与缺口说明](docs/american-polities.md)。
 
 ## 苏维埃政权资料
 

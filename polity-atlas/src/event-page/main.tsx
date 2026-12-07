@@ -23,7 +23,7 @@ function App(){
   useEffect(()=>{if(!visible)return;let disposed=false;const worker=new Worker(new URL('./layout.worker.ts',import.meta.url),{type:'module'});setBusy(true);
     worker.onmessage=e=>{setBusy(false);if(e.data.error)setError(e.data.error);else{setDrawing(e.data.drawing);setError('');}};worker.onerror=()=>{setBusy(false);setError('Timeline layout failed.');};
     document.fonts.ready.then(()=>{if(disposed)return;const ctx=document.createElement('canvas').getContext('2d')!;const metrics:Record<string,TextMetric>={};
-      for(const e of visible.events){ctx.font=`${settings.fontSize}px ${settings.font}`;let title=e.name;while(ctx.measureText(title).width>360&&title.length>1)title=Array.from(title).slice(0,-2).join('')+'…';const titleWidth=ctx.measureText(title).width;ctx.font=`${settings.dateSize}px monospace`;const time=e.time.type==='Point'?e.time.at:`${e.time.start} — ${e.time.end??'ongoing'}`;metrics[e.id]={title,width:Math.max(110,titleWidth+16,ctx.measureText(time).width+12)};}
+      for(const e of visible.events){ctx.font=`${settings.fontSize}px ${settings.font}`;let title=e.name;while(ctx.measureText(title).width>360&&title.length>1)title=Array.from(title).slice(0,-2).join('')+'…';const titleWidth=ctx.measureText(title).width;ctx.font=`${settings.dateSize}px "Times New Roman", Times, serif`;const time=e.time.type==='Point'?e.time.at:`${e.time.start} — ${e.time.end??'ongoing'}`;metrics[e.id]={title,width:Math.max(110,titleWidth+16,ctx.measureText(time).width+12)};}
       worker.postMessage({catalog:visible,settings,metrics,pins});
     });return()=>{disposed=true;worker.terminate();};
   },[visible,geometry,pins]);
