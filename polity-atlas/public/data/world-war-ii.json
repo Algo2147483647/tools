@@ -168,7 +168,7 @@
       "polityIds": [
         "united-states",
         "united-kingdom",
-        "soviet-union"
+        "union-of-soviet-socialist-republics"
       ],
       "groupIds": [
         "world-war-ii"
@@ -215,7 +215,7 @@
       "polityIds": [
         "united-states",
         "united-kingdom",
-        "soviet-union"
+        "union-of-soviet-socialist-republics"
       ],
       "groupIds": [
         "world-war-ii"
@@ -240,7 +240,7 @@
         "germany-nazi-government",
         "united-states",
         "united-kingdom",
-        "soviet-union",
+        "union-of-soviet-socialist-republics",
         "french-provisional-government"
       ],
       "groupIds": [
@@ -315,7 +315,7 @@
         "united-states",
         "republic-of-china",
         "united-kingdom",
-        "soviet-union",
+        "union-of-soviet-socialist-republics",
         "french-provisional-government"
       ],
       "groupIds": [

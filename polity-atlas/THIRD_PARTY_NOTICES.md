@@ -80,6 +80,21 @@ Retained 1945 features (`denmark-occupied`, `bornholm-occupied`, `front-1945-*`)
 
 See docs/deutsches-reich.md and scripts/germany-cliopatria.json for selection and limitations.
 
+## Soviet polity control atlas
+
+`public/data/soviet-polity.json` and its referenced geometry documents combine
+Cliopatria / Seshat (CC BY 4.0), CShapes 2.0 / ETH Zurich (CC BY-NC-SA 4.0),
+and Natural Earth (public domain). The CShapes-derived adaptations are distributed
+under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Original source attribution and rights are retained; this dataset must not be
+described as unrestricted commercial-use CC BY data.
+
+Changes include historical feature selection, country-mask partitioning,
+exclusion of unverified foreign components, control classification, conservative
+date caps, limited documented post-campaign carryovers and coastline normalization.
+No source scan is redistributed. Chronological references, known gaps and pinned
+source checksums are in `docs/soviet-polity.md` and `scripts/soviet-provenance.json`.
+
 ## Runtime geometry engine
 
 GEOS-WASM 3.1.1 (GEOS 3.13.0), LGPL-3.0-or-later. The unmodified package is bundled into the territory Worker. Source and build instructions: https://github.com/chrispahm/geos-wasm ; upstream GEOS: https://github.com/libgeos/geos . Exact package versions are recorded in package-lock.json. Geometry data retains its original license independently of runtime display simplification.

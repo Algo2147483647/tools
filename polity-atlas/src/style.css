@@ -14,3 +14,5 @@
 .globe-home,.inspector-toggle .icon-button{color:#77776d}.globe-home:hover,.inspector-toggle .icon-button:hover{background:transparent;color:#34342e}
 .step-buttons{align-items:center}.playback-speed-wrap{position:relative;display:inline-flex;align-items:center;width:40px;margin-right:7px;flex-shrink:0}.step-buttons .playback-speed{appearance:none;width:40px;height:32px;font-size:20px;border:0;background:transparent;padding:0;cursor:pointer;text-align:center}
 .step-buttons .playback-speed:hover{background:#eeece8;border-radius:2px}
+
+.inspector-toggle .event-page-link{position:absolute;right:76px;top:0;color:#77776d;display:flex;align-items:center;justify-content:center;text-decoration:none}

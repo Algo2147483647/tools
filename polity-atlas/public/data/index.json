@@ -7,7 +7,8 @@
     "united-states.json",
     "confederate-states.json",
     "israel.json",
-    "iran.json"
+    "iran.json",
+    "soviet-polity.json"
   ],
   "title": "Polity Atlas",
   "notice": "Historical coverage varies by polity. Unverified control boundaries remain gaps. See the dataset documentation.",

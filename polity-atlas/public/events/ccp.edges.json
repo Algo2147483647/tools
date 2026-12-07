@@ -1,0 +1,1607 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "part-of:prc-period:prc": {
+      "source": "prc",
+      "target": "prc-period",
+      "kind": "part-of",
+      "value": "政权存续起点：中华人民共和国成立",
+      "metadata": {
+        "timeline": {
+          "targetTime": "1949-10-01"
+        }
+      }
+    },
+    "part-of:prc-period:fifteenth-plan": {
+      "source": "fifteenth-plan",
+      "target": "prc-period",
+      "kind": "part-of",
+      "value": "政权存续期内的规划批准事件，不代表存续终点",
+      "metadata": {
+        "timeline": {
+          "targetTime": "2026-03-12"
+        }
+      }
+    },
+    "reference:ccp:resistance": {
+      "source": "ccp",
+      "target": "resistance",
+      "kind": "reference",
+      "value": "参与抗日战争的政治力量之一",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:resistance:victory": {
+      "source": "resistance",
+      "target": "victory",
+      "kind": "sequence",
+      "value": "全面抗战结束",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "end",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:ccp:prc": {
+      "source": "ccp",
+      "target": "prc",
+      "kind": "reference",
+      "value": "领导建立中华人民共和国",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:ccp:kmt-reorganization": {
+      "source": "ccp",
+      "target": "kmt-reorganization",
+      "kind": "reference",
+      "value": "中共参与第一次国共合作",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:kmt-reorganization:northern-expedition": {
+      "source": "kmt-reorganization",
+      "target": "northern-expedition",
+      "kind": "reference",
+      "value": "合作背景下的北伐",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:nanchang:long-march": {
+      "source": "nanchang",
+      "target": "long-march",
+      "kind": "reference",
+      "value": "中共武装发展的后续阶段",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:xian-incident:second-united-front": {
+      "source": "xian-incident",
+      "target": "second-united-front",
+      "kind": "reference",
+      "value": "推动国共停止内战、共同抗日",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:second-united-front:resistance": {
+      "source": "second-united-front",
+      "target": "resistance",
+      "kind": "reference",
+      "value": "抗战中的政治军事合作",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:victory:chongqing-talks": {
+      "source": "victory",
+      "target": "chongqing-talks",
+      "kind": "reference",
+      "value": "战后政治谈判",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:chongqing-talks:civil-war": {
+      "source": "chongqing-talks",
+      "target": "civil-war",
+      "kind": "reference",
+      "value": "和谈后冲突再度扩大",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:civil-war:yangtze": {
+      "source": "civil-war",
+      "target": "yangtze",
+      "kind": "reference",
+      "value": "全面内战后期的战役",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1949"
+        }
+      }
+    },
+    "reference:yangtze:cppcc": {
+      "source": "yangtze",
+      "target": "cppcc",
+      "kind": "reference",
+      "value": "1949年政治格局变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:cppcc:prc": {
+      "source": "cppcc",
+      "target": "prc",
+      "kind": "reference",
+      "value": "建国的制度与组织准备",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:sino-soviet-treaty": {
+      "source": "prc",
+      "target": "sino-soviet-treaty",
+      "kind": "reference",
+      "value": "建国初期的同盟外交",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:marriage-law": {
+      "source": "prc",
+      "target": "marriage-law",
+      "kind": "reference",
+      "value": "新政权的婚姻立法",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:suppress-counterrevolutionaries": {
+      "source": "prc",
+      "target": "suppress-counterrevolutionaries",
+      "kind": "reference",
+      "value": "巩固政权的政治运动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:hundred-flowers": {
+      "source": "prc",
+      "target": "hundred-flowers",
+      "kind": "reference",
+      "value": "文化政策与政治表达",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:constitution1954": {
+      "source": "prc",
+      "target": "constitution1954",
+      "kind": "reference",
+      "value": "国家机构的宪制安排",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:first-nuclear-test": {
+      "source": "prc",
+      "target": "first-nuclear-test",
+      "kind": "reference",
+      "value": "国防科技建设的后续节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:great-leap:great-famine": {
+      "source": "great-leap",
+      "target": "great-famine",
+      "kind": "reference",
+      "value": "政策激进化与饥荒背景；非单一因素解释",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:anti-rightist:great-leap": {
+      "source": "anti-rightist",
+      "target": "great-leap",
+      "kind": "reference",
+      "value": "批评空间收缩构成政策环境",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:great-famine:lushan": {
+      "source": "great-famine",
+      "target": "lushan",
+      "kind": "reference",
+      "value": "饥荒期间的政策批评与政治追究",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1959"
+        }
+      }
+    },
+    "reference:cultural-revolution:gang-four-arrest": {
+      "source": "cultural-revolution",
+      "target": "gang-four-arrest",
+      "kind": "reference",
+      "value": "文革结束的关键政治节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:cultural-revolution:historical-resolution1981": {
+      "source": "cultural-revolution",
+      "target": "historical-resolution1981",
+      "kind": "reference",
+      "value": "官方重新评价文革",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:protests1989:martial-law1989": {
+      "source": "protests1989",
+      "target": "martial-law1989",
+      "kind": "reference",
+      "value": "抗议期间的戒严决定",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1989-05-20"
+        }
+      }
+    },
+    "reference:martial-law1989:june-fourth": {
+      "source": "martial-law1989",
+      "target": "june-fourth",
+      "kind": "reference",
+      "value": "从戒严走向军队镇压",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:protests1989:june-fourth": {
+      "source": "protests1989",
+      "target": "june-fourth",
+      "kind": "reference",
+      "value": "军事镇压终结北京公开抗议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1989-06-04"
+        }
+      }
+    },
+    "reference:june-fourth:charter08": {
+      "source": "june-fourth",
+      "target": "charter08",
+      "kind": "reference",
+      "value": "刘晓波参与的不同阶段公民运动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:sino-british-declaration:hong-kong-handover": {
+      "source": "sino-british-declaration",
+      "target": "hong-kong-handover",
+      "kind": "reference",
+      "value": "声明约定的主权移交",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hong-kong-handover:hong-kong-umbrella": {
+      "source": "hong-kong-handover",
+      "target": "hong-kong-umbrella",
+      "kind": "reference",
+      "value": "特别行政区制度下的选举争议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hong-kong-protests2019:hong-kong-nsl": {
+      "source": "hong-kong-protests2019",
+      "target": "hong-kong-nsl",
+      "kind": "reference",
+      "value": "抗议之后的国家安全立法",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:hong-kong-nsl:hong-kong-article23": {
+      "source": "hong-kong-nsl",
+      "target": "hong-kong-article23",
+      "kind": "reference",
+      "value": "全国法律之后的本地立法",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:xinjiang-detention:xinjiang-report2022": {
+      "source": "xinjiang-detention",
+      "target": "xinjiang-report2022",
+      "kind": "reference",
+      "value": "联合国对相关政策的人权评估",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:constitution1982:term-limits-removed": {
+      "source": "constitution1982",
+      "target": "term-limits-removed",
+      "kind": "reference",
+      "value": "宪制框架的后续修订",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:term-limits-removed:xi-third-president-term": {
+      "source": "term-limits-removed",
+      "target": "xi-third-president-term",
+      "kind": "reference",
+      "value": "取消任期上限之后的第三届任期",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:covid-reported:wuhan-lockdown": {
+      "source": "covid-reported",
+      "target": "wuhan-lockdown",
+      "kind": "reference",
+      "value": "疫情披露之后的交通与社会管制",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:wuhan-lockdown:white-paper-protests": {
+      "source": "wuhan-lockdown",
+      "target": "white-paper-protests",
+      "kind": "reference",
+      "value": "长期防疫限制成为抗议背景",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:white-paper-protests:zero-covid-exit": {
+      "source": "white-paper-protests",
+      "target": "zero-covid-exit",
+      "kind": "reference",
+      "value": "同年政策转向；不推定唯一因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:constitution1954:lushan": {
+      "source": "constitution1954",
+      "target": "lushan",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:lushan:seven-thousand": {
+      "source": "lushan",
+      "target": "seven-thousand",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:seven-thousand:lin-biao": {
+      "source": "seven-thousand",
+      "target": "lin-biao",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:lin-biao:mao-death": {
+      "source": "lin-biao",
+      "target": "mao-death",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:mao-death:gang-four-arrest": {
+      "source": "mao-death",
+      "target": "gang-four-arrest",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:gang-four-arrest:historical-resolution1981": {
+      "source": "gang-four-arrest",
+      "target": "historical-resolution1981",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:historical-resolution1981:constitution1982": {
+      "source": "historical-resolution1981",
+      "target": "constitution1982",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:constitution1982:martial-law1989": {
+      "source": "constitution1982",
+      "target": "martial-law1989",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:martial-law1989:xi-general-secretary": {
+      "source": "martial-law1989",
+      "target": "xi-general-secretary",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:xi-general-secretary:reeducation-abolished": {
+      "source": "xi-general-secretary",
+      "target": "reeducation-abolished",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:reeducation-abolished:term-limits-removed": {
+      "source": "reeducation-abolished",
+      "target": "term-limits-removed",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:term-limits-removed:wuhan-lockdown": {
+      "source": "term-limits-removed",
+      "target": "wuhan-lockdown",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:wuhan-lockdown:hong-kong-nsl": {
+      "source": "wuhan-lockdown",
+      "target": "hong-kong-nsl",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:hong-kong-nsl:shanghai-reopening": {
+      "source": "hong-kong-nsl",
+      "target": "shanghai-reopening",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:shanghai-reopening:xi-third-party-term": {
+      "source": "shanghai-reopening",
+      "target": "xi-third-party-term",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:xi-third-party-term:zero-covid-exit": {
+      "source": "xi-third-party-term",
+      "target": "zero-covid-exit",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:zero-covid-exit:xi-third-president-term": {
+      "source": "zero-covid-exit",
+      "target": "xi-third-president-term",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:xi-third-president-term:hong-kong-article23": {
+      "source": "xi-third-president-term",
+      "target": "hong-kong-article23",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:hundred-flowers:sent-down-youth": {
+      "source": "hundred-flowers",
+      "target": "sent-down-youth",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:sent-down-youth:gaokao-restored": {
+      "source": "sent-down-youth",
+      "target": "gaokao-restored",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:gaokao-restored:democracy-wall": {
+      "source": "gaokao-restored",
+      "target": "democracy-wall",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:democracy-wall:protests1989": {
+      "source": "democracy-wall",
+      "target": "protests1989",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:protests1989:charter08": {
+      "source": "protests1989",
+      "target": "charter08",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:charter08:beijing-olympics": {
+      "source": "charter08",
+      "target": "beijing-olympics",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:beijing-olympics:liu-nobel": {
+      "source": "beijing-olympics",
+      "target": "liu-nobel",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:liu-nobel:hong-kong-umbrella": {
+      "source": "liu-nobel",
+      "target": "hong-kong-umbrella",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:hong-kong-umbrella:hong-kong-protests2019": {
+      "source": "hong-kong-umbrella",
+      "target": "hong-kong-protests2019",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:hong-kong-protests2019:li-wenliang-death": {
+      "source": "hong-kong-protests2019",
+      "target": "li-wenliang-death",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:li-wenliang-death:white-paper-protests": {
+      "source": "li-wenliang-death",
+      "target": "white-paper-protests",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:first-nuclear-test:dong-fang-hong": {
+      "source": "first-nuclear-test",
+      "target": "dong-fang-hong",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:dong-fang-hong:shenzhou-five": {
+      "source": "dong-fang-hong",
+      "target": "shenzhou-five",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:shenzhou-five:covid-reported": {
+      "source": "shenzhou-five",
+      "target": "covid-reported",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:covid-reported:change-six-return": {
+      "source": "covid-reported",
+      "target": "change-six-return",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:marriage-law:land-reform-law": {
+      "source": "marriage-law",
+      "target": "land-reform-law",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:land-reform-law:first-five-year-plan": {
+      "source": "land-reform-law",
+      "target": "first-five-year-plan",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:first-five-year-plan:socialist-transformation": {
+      "source": "first-five-year-plan",
+      "target": "socialist-transformation",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:socialist-transformation:great-leap": {
+      "source": "socialist-transformation",
+      "target": "great-leap",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:great-leap:hukou1958": {
+      "source": "great-leap",
+      "target": "hukou1958",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:hukou1958:third-plenum1978": {
+      "source": "hukou1958",
+      "target": "third-plenum1978",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:third-plenum1978:special-economic-zones": {
+      "source": "third-plenum1978",
+      "target": "special-economic-zones",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:special-economic-zones:one-child-policy": {
+      "source": "special-economic-zones",
+      "target": "one-child-policy",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:one-child-policy:southern-tour": {
+      "source": "one-child-policy",
+      "target": "southern-tour",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:southern-tour:tax-sharing": {
+      "source": "southern-tour",
+      "target": "tax-sharing",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:tax-sharing:wto-accession": {
+      "source": "tax-sharing",
+      "target": "wto-accession",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:wto-accession:agricultural-tax-end": {
+      "source": "wto-accession",
+      "target": "agricultural-tax-end",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:agricultural-tax-end:two-child-policy": {
+      "source": "agricultural-tax-end",
+      "target": "two-child-policy",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:two-child-policy:trade-war2018": {
+      "source": "two-child-policy",
+      "target": "trade-war2018",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:trade-war2018:poverty-announcement": {
+      "source": "trade-war2018",
+      "target": "poverty-announcement",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:poverty-announcement:retirement-reform": {
+      "source": "poverty-announcement",
+      "target": "retirement-reform",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:retirement-reform:geneva-trade2025": {
+      "source": "retirement-reform",
+      "target": "geneva-trade2025",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:geneva-trade2025:fifteenth-plan": {
+      "source": "geneva-trade2025",
+      "target": "fifteenth-plan",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:sino-soviet-treaty:tibet-agreement": {
+      "source": "sino-soviet-treaty",
+      "target": "tibet-agreement",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:tibet-agreement:korean-armistice": {
+      "source": "tibet-agreement",
+      "target": "korean-armistice",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:korean-armistice:bandung": {
+      "source": "korean-armistice",
+      "target": "bandung",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:bandung:soviet-experts-withdraw": {
+      "source": "bandung",
+      "target": "soviet-experts-withdraw",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:soviet-experts-withdraw:un-representation": {
+      "source": "soviet-experts-withdraw",
+      "target": "un-representation",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:un-representation:nixon-visit": {
+      "source": "un-representation",
+      "target": "nixon-visit",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:nixon-visit:us-normalization": {
+      "source": "nixon-visit",
+      "target": "us-normalization",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:us-normalization:sino-british-declaration": {
+      "source": "us-normalization",
+      "target": "sino-british-declaration",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:hong-kong-handover:macao-handover": {
+      "source": "hong-kong-handover",
+      "target": "macao-handover",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:macao-handover:belt-road": {
+      "source": "macao-handover",
+      "target": "belt-road",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:belt-road:xinjiang-report2022": {
+      "source": "belt-road",
+      "target": "xinjiang-report2022",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:suppress-counterrevolutionaries:korean-war-entry": {
+      "source": "suppress-counterrevolutionaries",
+      "target": "korean-war-entry",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:korean-war-entry:anti-rightist": {
+      "source": "korean-war-entry",
+      "target": "anti-rightist",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:anti-rightist:great-famine": {
+      "source": "anti-rightist",
+      "target": "great-famine",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:great-famine:tibet-uprising": {
+      "source": "great-famine",
+      "target": "tibet-uprising",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:tibet-uprising:sino-indian-war": {
+      "source": "tibet-uprising",
+      "target": "sino-indian-war",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:sino-indian-war:cultural-revolution": {
+      "source": "sino-indian-war",
+      "target": "cultural-revolution",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:cultural-revolution:sino-soviet-border": {
+      "source": "cultural-revolution",
+      "target": "sino-soviet-border",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:sino-soviet-border:tangshan-earthquake": {
+      "source": "sino-soviet-border",
+      "target": "tangshan-earthquake",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:tangshan-earthquake:sino-vietnamese-war": {
+      "source": "tangshan-earthquake",
+      "target": "sino-vietnamese-war",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:sino-vietnamese-war:june-fourth": {
+      "source": "sino-vietnamese-war",
+      "target": "june-fourth",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:june-fourth:falun-gong-ban": {
+      "source": "june-fourth",
+      "target": "falun-gong-ban",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:falun-gong-ban:sars-outbreak": {
+      "source": "falun-gong-ban",
+      "target": "sars-outbreak",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:sars-outbreak:tibet-protests2008": {
+      "source": "sars-outbreak",
+      "target": "tibet-protests2008",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:tibet-protests2008:sichuan-earthquake": {
+      "source": "tibet-protests2008",
+      "target": "sichuan-earthquake",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:sichuan-earthquake:urumqi2009": {
+      "source": "sichuan-earthquake",
+      "target": "urumqi2009",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:urumqi2009:lawyers709": {
+      "source": "urumqi2009",
+      "target": "lawyers709",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:lawyers709:xinjiang-detention": {
+      "source": "lawyers709",
+      "target": "xinjiang-detention",
+      "kind": "sequence",
+      "value": "同一专题的后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:kmt-reorganization:whampoa": {
+      "source": "kmt-reorganization",
+      "target": "whampoa",
+      "kind": "reference",
+      "value": "合作背景下的军事教育",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:northern-expedition:shanghai-purge": {
+      "source": "northern-expedition",
+      "target": "shanghai-purge",
+      "kind": "reference",
+      "value": "北伐期间合作破裂",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1927-04-12"
+        }
+      }
+    },
+    "reference:shanghai-purge:nanchang": {
+      "source": "shanghai-purge",
+      "target": "nanchang",
+      "kind": "reference",
+      "value": "清党后的武装反抗背景",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:nanchang:chinese-soviet": {
+      "source": "nanchang",
+      "target": "chinese-soviet",
+      "kind": "reference",
+      "value": "武装革命与根据地政权的发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:long-march:zunyi": {
+      "source": "long-march",
+      "target": "zunyi",
+      "kind": "reference",
+      "value": "长征期间的领导调整",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1935"
+        }
+      }
+    },
+    "reference:second-united-front:hundred-regiments": {
+      "source": "second-united-front",
+      "target": "hundred-regiments",
+      "kind": "reference",
+      "value": "合作框架下的敌后战场",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:second-united-front:new-fourth-army-incident": {
+      "source": "second-united-front",
+      "target": "new-fourth-army-incident",
+      "kind": "reference",
+      "value": "合作内部的军事冲突",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:civil-war:three-campaigns": {
+      "source": "civil-war",
+      "target": "three-campaigns",
+      "kind": "reference",
+      "value": "全面内战中的决定性战役",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1948"
+        }
+      }
+    },
+    "reference:three-campaigns:yangtze": {
+      "source": "three-campaigns",
+      "target": "yangtze",
+      "kind": "reference",
+      "value": "战场优势与渡江进军",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start",
+          "sourceTime": "1949"
+        }
+      }
+    },
+    "reference:yangtze:roc-relocation": {
+      "source": "yangtze",
+      "target": "roc-relocation",
+      "kind": "reference",
+      "value": "大陆战局变化与政府迁台",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:prc:roc-relocation": {
+      "source": "prc",
+      "target": "roc-relocation",
+      "kind": "reference",
+      "value": "大陆建国与两岸分治并存",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-relocation:un-representation": {
+      "source": "roc-relocation",
+      "target": "un-representation",
+      "kind": "reference",
+      "value": "此后联合国中国代表权更替",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:autumn-harvest:shanghai-purge": {
+      "source": "autumn-harvest",
+      "target": "shanghai-purge",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:hundred-regiments:new-fourth-army-incident": {
+      "source": "hundred-regiments",
+      "target": "new-fourth-army-incident",
+      "kind": "sequence",
+      "value": "民国专题后续选录；先后不表示因果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

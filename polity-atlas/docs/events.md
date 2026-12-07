@@ -1,5 +1,21 @@
 # 点事件与事件组
 
+## 独立历史事件时间轴（新协议）
+
+政权详情的“历史事件”按钮在新标签页打开 `events.html?polity=<ID>`。该页面使用独立入口 `src/event-page/main.tsx`、独立样式和布局 Worker，不导入主页面、地球、疆域组件或共享应用状态。旧的地图点事件协议仍用于主页面 Events 图层；两套数据加载互不依赖。
+
+新页面读取 `public/events/index.json` 的 `eventFiles`、`edgeFiles`，分别合并 `{schemaVersion:1,events:{ID:事件}}` 与 `{schemaVersion:1,edges:{ID:关系}}`。`ccp.migration.json` 不是输入数据，不登记到清单中。事件按 `polity_ids` 精确匹配，关系只保留两个端点都被召回的边；孤立事件保留，不按政权存续日期裁剪。政权名称、颜色从 `data/index.json` 登记的政权文件读取，不下载几何资产。
+
+支持 Point/Period 时间、开放终点、年/月/日与秒级精度、显式时区。无时区日期使用中性的 UTC 数值坐标绘制，显示保留原文，不宣称其历史发生时区为 UTC。关系类型读取顶层 `kind`，`part-of` 使用子事件指向整体的新方向，时间锚点仍读取 `metadata.timeline`。原有 track 能力不迁入。
+
+`axis.ts`、`channels.ts`、`routing.ts` 从 graph-studio 的时间轴算法迁入；`layout.ts` 适配新协议并移植标签避让逻辑。布局在 Worker 中完成；React/SVG 绘制与选中、缩放、平移不依赖地图页面。`tests/event-page.test.ts` 验证召回、协议校验、时间解析、锚点回退及完整数据集的标签避让。
+
+页面使用透明背景、右上角政权标题与 Settings 入口，没有缩放工具栏。鼠标滚轮围绕指针缩放，拖动空白平移，Shift+滚轮或水平滚动平移；触摸使用单指平移与双指缩放。单击事件选择，双击或 Enter 打开详情，Space 选择，空白点击或 Escape 取消选择；拖动事件或 Alt+方向键调整横向位置。时期持续至今用开放端点表示，内部关系锚点单独显示。文字测量使用浏览器实际字体，文字层置于标记层上方；浮动刻度尺独立于缩放比例绘制。
+
+**引导线与关系连线均不避让文字。** 引导线始终直连；关系线的 Avoid obstacles 只针对事件图形，不把标签作为障碍。标签彼此之间仍进行排版避让，标签背景透明。不要重新引入文字障碍路由。
+
+Settings 包含 Layout、Points、Periods、Text、Connections 与 Time range，设置和固定位置保存在按政权 ID 区分的 `polity-timeline:<ID>` 本地存储中，不修改事件 JSON。颜色、线宽等只重绘；字体、方向、间距等触发 Worker 重新布局。`gestures.ts` 维护锚定缩放与多指手势，`Ruler.tsx` 根据当前视口动态选择日历刻度。
+
 事件与政权是独立的数据对象。事件文件由 `public/data/index.json` 的 `eventFiles` 加载；政权文件继续由 `files` 加载。文件名可任意命名，只需符合清单的安全文件名规则。生产目录也可以直接更新 `dist/data/`，不需要重新编译应用。
 
 ```json

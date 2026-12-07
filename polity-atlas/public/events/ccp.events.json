@@ -1,0 +1,1298 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "prc-period": {
+      "name": "中华人民共和国（中共执政）",
+      "time": {
+        "type": "Period",
+        "start": "1949-10-01",
+        "end": null
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "ccp": {
+      "name": "中国共产党成立",
+      "time": {
+        "type": "Point",
+        "at": "1921"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "kmt-reorganization": {
+      "name": "国民党一大与国共合作",
+      "time": {
+        "type": "Point",
+        "at": "1924"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "whampoa": {
+      "name": "黄埔军校开学",
+      "time": {
+        "type": "Point",
+        "at": "1924"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "northern-expedition": {
+      "name": "北伐战争（主要阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1926",
+        "end": "1928"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "autumn-harvest": {
+      "name": "秋收起义与转向井冈山",
+      "time": {
+        "type": "Point",
+        "at": "1927"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "shanghai-purge": {
+      "name": "四一二清党与上海镇压",
+      "time": {
+        "type": "Point",
+        "at": "1927-04-12"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "wuhan-split": {
+      "name": "武汉分共",
+      "time": {
+        "type": "Point",
+        "at": "1927-07-15"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "nanchang": {
+      "name": "南昌起义",
+      "time": {
+        "type": "Point",
+        "at": "1927-08-01"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "chinese-soviet": {
+      "name": "中华苏维埃共和国临时中央政府成立",
+      "time": {
+        "type": "Point",
+        "at": "1931"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "long-march": {
+      "name": "红军长征（各路主力阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1934",
+        "end": "1936"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "zunyi": {
+      "name": "遵义会议",
+      "time": {
+        "type": "Point",
+        "at": "1935"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "xian-incident": {
+      "name": "西安事变",
+      "time": {
+        "type": "Point",
+        "at": "1936"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "resistance": {
+      "name": "全面抗日战争阶段",
+      "time": {
+        "type": "Period",
+        "start": "1937",
+        "end": "1945"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "second-united-front": {
+      "name": "第二次国共合作形成",
+      "time": {
+        "type": "Point",
+        "at": "1937"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hundred-regiments": {
+      "name": "百团大战",
+      "time": {
+        "type": "Point",
+        "at": "1940"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "new-fourth-army-incident": {
+      "name": "皖南事变",
+      "time": {
+        "type": "Point",
+        "at": "1941"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "yanan-rectification": {
+      "name": "延安整风开始",
+      "time": {
+        "type": "Point",
+        "at": "1942"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "chongqing-talks": {
+      "name": "重庆谈判与双十协定",
+      "time": {
+        "type": "Point",
+        "at": "1945"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "victory": {
+      "name": "抗日战争胜利",
+      "time": {
+        "type": "Point",
+        "at": "1945"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china",
+        "japanese-empire"
+      ],
+      "notes": []
+    },
+    "civil-war": {
+      "name": "国共内战（全面战争阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1946",
+        "end": "1949"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-constitution-adopted": {
+      "name": "中华民国宪法通过",
+      "time": {
+        "type": "Point",
+        "at": "1946-12-25"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "three-campaigns": {
+      "name": "辽沈、淮海、平津三大战役",
+      "time": {
+        "type": "Period",
+        "start": "1948",
+        "end": "1949"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "yangtze": {
+      "name": "渡江战役与南京易手",
+      "time": {
+        "type": "Point",
+        "at": "1949"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "cppcc": {
+      "name": "政协第一届全体会议",
+      "time": {
+        "type": "Period",
+        "start": "1949-09-21",
+        "end": "1949-09-30"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "prc": {
+      "name": "中华人民共和国成立",
+      "time": {
+        "type": "Point",
+        "at": "1949-10-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-relocation": {
+      "name": "中华民国政府迁台",
+      "time": {
+        "type": "Point",
+        "at": "1949-12-07"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "suppress-counterrevolutionaries": {
+      "name": "镇压反革命运动（主要阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1950",
+        "end": "1953"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sino-soviet-treaty": {
+      "name": "中苏友好同盟互助条约",
+      "time": {
+        "type": "Point",
+        "at": "1950-02-14"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "marriage-law": {
+      "name": "婚姻法公布",
+      "time": {
+        "type": "Point",
+        "at": "1950-05-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "land-reform-law": {
+      "name": "土地改革法公布",
+      "time": {
+        "type": "Point",
+        "at": "1950-06-30"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "korean-war-entry": {
+      "name": "中国人民志愿军入朝",
+      "time": {
+        "type": "Point",
+        "at": "1950-10-19"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "tibet-agreement": {
+      "name": "西藏十七条协议签订",
+      "time": {
+        "type": "Point",
+        "at": "1951-05-23"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "first-five-year-plan": {
+      "name": "第一个五年计划",
+      "time": {
+        "type": "Period",
+        "start": "1953",
+        "end": "1957"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "korean-armistice": {
+      "name": "朝鲜停战协定签署",
+      "time": {
+        "type": "Point",
+        "at": "1953-07-27"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "constitution1954": {
+      "name": "1954年宪法通过",
+      "time": {
+        "type": "Point",
+        "at": "1954-09-20"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "bandung": {
+      "name": "万隆会议",
+      "time": {
+        "type": "Point",
+        "at": "1955"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hundred-flowers": {
+      "name": "双百方针与整风前期",
+      "time": {
+        "type": "Point",
+        "at": "1956"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "socialist-transformation": {
+      "name": "社会主义改造基本完成",
+      "time": {
+        "type": "Point",
+        "at": "1956"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "anti-rightist": {
+      "name": "反右运动开始",
+      "time": {
+        "type": "Point",
+        "at": "1957"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "great-famine": {
+      "name": "大饥荒（跨地区分期）",
+      "time": {
+        "type": "Period",
+        "start": "1958",
+        "end": "1962"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "great-leap": {
+      "name": "大跃进与人民公社化",
+      "time": {
+        "type": "Point",
+        "at": "1958"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hukou1958": {
+      "name": "户口登记条例颁布",
+      "time": {
+        "type": "Point",
+        "at": "1958-01-09"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "lushan": {
+      "name": "庐山会议与批判彭德怀",
+      "time": {
+        "type": "Point",
+        "at": "1959"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "tibet-uprising": {
+      "name": "拉萨起义、镇压与达赖喇嘛出走",
+      "time": {
+        "type": "Point",
+        "at": "1959-03-10"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "soviet-experts-withdraw": {
+      "name": "苏联撤走在华专家",
+      "time": {
+        "type": "Point",
+        "at": "1960"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "seven-thousand": {
+      "name": "七千人大会",
+      "time": {
+        "type": "Point",
+        "at": "1962"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sino-indian-war": {
+      "name": "中印边境战争",
+      "time": {
+        "type": "Point",
+        "at": "1962"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "first-nuclear-test": {
+      "name": "首次原子弹试验",
+      "time": {
+        "type": "Point",
+        "at": "1964-10-16"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "cultural-revolution": {
+      "name": "文化大革命",
+      "time": {
+        "type": "Period",
+        "start": "1966",
+        "end": "1976"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sent-down-youth": {
+      "name": "知识青年上山下乡扩大",
+      "time": {
+        "type": "Point",
+        "at": "1968"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sino-soviet-border": {
+      "name": "中苏边境武装冲突",
+      "time": {
+        "type": "Point",
+        "at": "1969"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "dong-fang-hong": {
+      "name": "东方红一号发射",
+      "time": {
+        "type": "Point",
+        "at": "1970-04-24"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "lin-biao": {
+      "name": "林彪事件",
+      "time": {
+        "type": "Point",
+        "at": "1971-09-13"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "un-representation": {
+      "name": "联合国中国代表权更替",
+      "time": {
+        "type": "Point",
+        "at": "1971-10-25"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "nixon-visit": {
+      "name": "尼克松访华与上海公报",
+      "time": {
+        "type": "Point",
+        "at": "1972-02-21"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "tangshan-earthquake": {
+      "name": "唐山大地震",
+      "time": {
+        "type": "Point",
+        "at": "1976-07-28"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "mao-death": {
+      "name": "毛泽东逝世",
+      "time": {
+        "type": "Point",
+        "at": "1976-09-09"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "gang-four-arrest": {
+      "name": "四人帮被捕",
+      "time": {
+        "type": "Point",
+        "at": "1976-10-06"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "gaokao-restored": {
+      "name": "恢复高考",
+      "time": {
+        "type": "Point",
+        "at": "1977"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "democracy-wall": {
+      "name": "西单民主墙运动",
+      "time": {
+        "type": "Point",
+        "at": "1978"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "third-plenum1978": {
+      "name": "十一届三中全会",
+      "time": {
+        "type": "Point",
+        "at": "1978-12-18"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "us-normalization": {
+      "name": "中美正式建交",
+      "time": {
+        "type": "Point",
+        "at": "1979-01-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "sino-vietnamese-war": {
+      "name": "中越战争",
+      "time": {
+        "type": "Point",
+        "at": "1979-02-17"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "one-child-policy": {
+      "name": "独生子女政策强化",
+      "time": {
+        "type": "Point",
+        "at": "1980"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "special-economic-zones": {
+      "name": "首批经济特区设立",
+      "time": {
+        "type": "Point",
+        "at": "1980"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "historical-resolution1981": {
+      "name": "第二个历史决议通过",
+      "time": {
+        "type": "Point",
+        "at": "1981-06-27"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "constitution1982": {
+      "name": "1982年宪法通过",
+      "time": {
+        "type": "Point",
+        "at": "1982-12-04"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sino-british-declaration": {
+      "name": "中英联合声明签署",
+      "time": {
+        "type": "Point",
+        "at": "1984-12-19"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "protests1989": {
+      "name": "1989年学生与市民抗议",
+      "time": {
+        "type": "Period",
+        "start": "1989-04-15",
+        "end": "1989-06-04"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "martial-law1989": {
+      "name": "北京宣布戒严",
+      "time": {
+        "type": "Point",
+        "at": "1989-05-20"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "june-fourth": {
+      "name": "六四：军队镇压与平民伤亡",
+      "time": {
+        "type": "Point",
+        "at": "1989-06-04"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "southern-tour": {
+      "name": "邓小平南方谈话",
+      "time": {
+        "type": "Point",
+        "at": "1992"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "tax-sharing": {
+      "name": "分税制改革实施",
+      "time": {
+        "type": "Point",
+        "at": "1994"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hong-kong-handover": {
+      "name": "香港主权移交",
+      "time": {
+        "type": "Point",
+        "at": "1997-07-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "falun-gong-ban": {
+      "name": "取缔法轮功与镇压开始",
+      "time": {
+        "type": "Point",
+        "at": "1999-07-22"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "macao-handover": {
+      "name": "澳门主权移交",
+      "time": {
+        "type": "Point",
+        "at": "1999-12-20"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "wto-accession": {
+      "name": "中国加入世界贸易组织",
+      "time": {
+        "type": "Point",
+        "at": "2001-12-11"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sars-outbreak": {
+      "name": "SARS疫情主要阶段",
+      "time": {
+        "type": "Period",
+        "start": "2002",
+        "end": "2003"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "shenzhou-five": {
+      "name": "神舟五号载人飞行",
+      "time": {
+        "type": "Point",
+        "at": "2003-10-15"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "agricultural-tax-end": {
+      "name": "农业税废止",
+      "time": {
+        "type": "Point",
+        "at": "2006-01-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "charter08": {
+      "name": "《零八宪章》发表",
+      "time": {
+        "type": "Point",
+        "at": "2008"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "tibet-protests2008": {
+      "name": "藏区抗议、骚乱与镇压",
+      "time": {
+        "type": "Point",
+        "at": "2008"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "sichuan-earthquake": {
+      "name": "汶川大地震",
+      "time": {
+        "type": "Point",
+        "at": "2008-05-12"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "beijing-olympics": {
+      "name": "北京奥运会开幕",
+      "time": {
+        "type": "Point",
+        "at": "2008-08-08"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "urumqi2009": {
+      "name": "乌鲁木齐七五事件及后续拘押",
+      "time": {
+        "type": "Point",
+        "at": "2009-07-05"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "liu-nobel": {
+      "name": "刘晓波获诺贝尔和平奖",
+      "time": {
+        "type": "Point",
+        "at": "2010-10-08"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "xi-general-secretary": {
+      "name": "习近平当选中共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "2012-11-15"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "belt-road": {
+      "name": "丝绸之路经济带与海上丝路倡议",
+      "time": {
+        "type": "Point",
+        "at": "2013"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "reeducation-abolished": {
+      "name": "劳动教养制度废止",
+      "time": {
+        "type": "Point",
+        "at": "2013-12-28"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hong-kong-umbrella": {
+      "name": "香港雨伞运动",
+      "time": {
+        "type": "Point",
+        "at": "2014"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "two-child-policy": {
+      "name": "全面二孩政策决定",
+      "time": {
+        "type": "Point",
+        "at": "2015"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "lawyers709": {
+      "name": "709律师大抓捕",
+      "time": {
+        "type": "Point",
+        "at": "2015-07-09"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "xinjiang-detention": {
+      "name": "新疆大规模拘禁体系扩张",
+      "time": {
+        "type": "Point",
+        "at": "2017"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "trade-war2018": {
+      "name": "中美加征关税与贸易战",
+      "time": {
+        "type": "Point",
+        "at": "2018"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "term-limits-removed": {
+      "name": "修宪取消国家主席连续任职上限",
+      "time": {
+        "type": "Point",
+        "at": "2018-03-11"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hong-kong-protests2019": {
+      "name": "香港反修例抗议",
+      "time": {
+        "type": "Point",
+        "at": "2019"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "covid-reported": {
+      "name": "武汉不明原因肺炎公开通报",
+      "time": {
+        "type": "Point",
+        "at": "2019-12-31"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "wuhan-lockdown": {
+      "name": "武汉封城",
+      "time": {
+        "type": "Point",
+        "at": "2020-01-23"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "li-wenliang-death": {
+      "name": "李文亮逝世与疫情预警争议",
+      "time": {
+        "type": "Point",
+        "at": "2020-02-07"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hong-kong-nsl": {
+      "name": "香港国安法生效",
+      "time": {
+        "type": "Point",
+        "at": "2020-06-30"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "poverty-announcement": {
+      "name": "宣布完成现行标准下脱贫目标",
+      "time": {
+        "type": "Point",
+        "at": "2021-02-25"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "shanghai-reopening": {
+      "name": "上海结束全市性封控阶段",
+      "time": {
+        "type": "Point",
+        "at": "2022-06-01"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "xinjiang-report2022": {
+      "name": "联合国发布新疆人权评估",
+      "time": {
+        "type": "Point",
+        "at": "2022-08-31"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "xi-third-party-term": {
+      "name": "习近平第三次当选中共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "2022-10-23"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "white-paper-protests": {
+      "name": "白纸运动与反封控抗议",
+      "time": {
+        "type": "Point",
+        "at": "2022-11-25"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "zero-covid-exit": {
+      "name": "新十条与防疫政策转向",
+      "time": {
+        "type": "Point",
+        "at": "2022-12-07"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "xi-third-president-term": {
+      "name": "习近平开始第三届国家主席任期",
+      "time": {
+        "type": "Point",
+        "at": "2023-03-10"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "hong-kong-article23": {
+      "name": "香港《维护国家安全条例》生效",
+      "time": {
+        "type": "Point",
+        "at": "2024-03-23"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "change-six-return": {
+      "name": "嫦娥六号月背样品返回",
+      "time": {
+        "type": "Point",
+        "at": "2024-06-25"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "retirement-reform": {
+      "name": "渐进式延迟退休决定通过",
+      "time": {
+        "type": "Point",
+        "at": "2024-09-13"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "geneva-trade2025": {
+      "name": "中美日内瓦关税阶段性安排",
+      "time": {
+        "type": "Point",
+        "at": "2025-05-12"
+      },
+      "polity_ids": [
+        "communist-party-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "fifteenth-plan": {
+      "name": "十五五规划纲要获批准",
+      "time": {
+        "type": "Point",
+        "at": "2026-03-12"
+      },
+      "polity_ids": [
+        "communist-party-of-china"
+      ],
+      "notes": []
+    }
+  }
+}

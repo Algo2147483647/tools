@@ -1,0 +1,2031 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "union-of-soviet-socialist-republics",
+      "name": "Soviet polity (Russia / USSR)",
+      "color": "#b84444",
+      "existence": {
+        "start": {
+          "year": 1917,
+          "month": 11,
+          "day": 7
+        },
+        "end": {
+          "year": 1991,
+          "month": 12,
+          "day": 26
+        },
+        "status": "ended"
+      },
+      "territories": [
+        {
+          "id": "core-1918-01-01",
+          "period": {
+            "start": {
+              "year": 1918,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1919,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "unknown",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1918-01-01-23h8u7.json"
+        },
+        {
+          "id": "core-1919-01-01",
+          "period": {
+            "start": {
+              "year": 1919,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1920,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "unknown",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1919-01-01-4q31b9.json"
+        },
+        {
+          "id": "core-1920-01-01",
+          "period": {
+            "start": {
+              "year": 1920,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1922,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "unknown",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1920-01-01-r6avkd.json"
+        },
+        {
+          "id": "core-1922-01-01",
+          "period": {
+            "start": {
+              "year": 1922,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1924,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "unknown",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1922-01-01-gmm47b.json"
+        },
+        {
+          "id": "core-1924-01-01",
+          "period": {
+            "start": {
+              "year": 1924,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1926,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1924-01-01-ui8m6s.json"
+        },
+        {
+          "id": "core-1926-01-01",
+          "period": {
+            "start": {
+              "year": 1926,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1929,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1926-01-01-0x67b6.json"
+        },
+        {
+          "id": "core-1929-01-01",
+          "period": {
+            "start": {
+              "year": 1929,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1932,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1929-01-01-8a5lb3.json"
+        },
+        {
+          "id": "core-1932-01-01",
+          "period": {
+            "start": {
+              "year": 1932,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1936,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1932-01-01-mrbott.json"
+        },
+        {
+          "id": "core-1936-01-01",
+          "period": {
+            "start": {
+              "year": 1936,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1939,
+              "month": 10,
+              "day": 6
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1936-01-01-pijeud.json"
+        },
+        {
+          "id": "core-1939-10-06",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 10,
+              "day": 6
+            },
+            "end": {
+              "year": 1939,
+              "month": 11,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1936-01-01-pijeud.json"
+        },
+        {
+          "id": "core-1939-11-15",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1940,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1936-01-01-pijeud.json"
+        },
+        {
+          "id": "core-1940-01-01",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1940,
+              "month": 3,
+              "day": 14
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-01-01-46qg4h.json"
+        },
+        {
+          "id": "core-1940-03-14",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 3,
+              "day": 14
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-03-14-tq4x7o.json"
+        },
+        {
+          "id": "core-1940-06-15",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 15
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 17
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-03-14-tq4x7o.json"
+        },
+        {
+          "id": "core-1940-06-17",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 17
+            },
+            "end": {
+              "year": 1940,
+              "month": 7,
+              "day": 4
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-03-14-tq4x7o.json"
+        },
+        {
+          "id": "core-1940-07-04",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 7,
+              "day": 4
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 3
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-07-04-h77ik9.json"
+        },
+        {
+          "id": "core-1940-08-03",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 3
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 5
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-07-04-h77ik9.json"
+        },
+        {
+          "id": "core-1940-08-05",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 5
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 6
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-07-04-h77ik9.json"
+        },
+        {
+          "id": "core-1940-08-06",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 6
+            },
+            "end": {
+              "year": 1941,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1940-07-04-h77ik9.json"
+        },
+        {
+          "id": "core-1941-01-01",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1942,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1941-01-01-j9ud8c.json"
+        },
+        {
+          "id": "core-1942-01-01",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1942-01-01-idjkdt.json"
+        },
+        {
+          "id": "core-1943-01-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1943-01-01-ey7967.json"
+        },
+        {
+          "id": "core-1944-01-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 11
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1944-01-01-q62wyu.json"
+        },
+        {
+          "id": "core-1944-10-11",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 11
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1944-01-01-q62wyu.json"
+        },
+        {
+          "id": "core-1945-01-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1945-01-01-syq7vh.json"
+        },
+        {
+          "id": "core-1945-05-09",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1945,
+              "month": 9,
+              "day": 3
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1945-01-01-syq7vh.json"
+        },
+        {
+          "id": "core-1945-09-03",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 3
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1945-01-01-syq7vh.json"
+        },
+        {
+          "id": "core-1946-01-01",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 22
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1946-01-01-qgusvc.json"
+        },
+        {
+          "id": "core-1946-01-22",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 22
+            },
+            "end": {
+              "year": 1946,
+              "month": 2,
+              "day": 2
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1946-01-22-7eodsl.json"
+        },
+        {
+          "id": "core-1946-02-02",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 2,
+              "day": 2
+            },
+            "end": {
+              "year": 1946,
+              "month": 4,
+              "day": 7
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1946-02-02-bg1lje.json"
+        },
+        {
+          "id": "core-1946-04-07",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 4,
+              "day": 7
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1946-04-07-fp0ady.json"
+        },
+        {
+          "id": "core-1947-01-01",
+          "period": {
+            "start": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1947-01-01-9n9k7z.json"
+        },
+        {
+          "id": "core-1948-01-01",
+          "period": {
+            "start": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1949,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1948-01-01-289shk.json"
+        },
+        {
+          "id": "core-1949-01-01",
+          "period": {
+            "start": {
+              "year": 1949,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1950,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1949-01-01-sly2fv.json"
+        },
+        {
+          "id": "core-1950-01-01",
+          "period": {
+            "start": {
+              "year": 1950,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1953,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1950-01-01-rnvftu.json"
+        },
+        {
+          "id": "core-1953-01-01",
+          "period": {
+            "start": {
+              "year": 1953,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1969,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1953-01-01-uazj3g.json"
+        },
+        {
+          "id": "core-1969-01-01",
+          "period": {
+            "start": {
+              "year": 1969,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1973,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1969-01-01-fk1trb.json"
+        },
+        {
+          "id": "core-1973-01-01",
+          "period": {
+            "start": {
+              "year": 1973,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1976,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1973-01-01-xdzdl7.json"
+        },
+        {
+          "id": "core-1976-01-01",
+          "period": {
+            "start": {
+              "year": 1976,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1979,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1976-01-01-kicvif.json"
+        },
+        {
+          "id": "core-1979-01-01",
+          "period": {
+            "start": {
+              "year": 1979,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1983,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1979-01-01-ulmsx5.json"
+        },
+        {
+          "id": "core-1983-01-01",
+          "period": {
+            "start": {
+              "year": 1983,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1987,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1983-01-01-nbyswy.json"
+        },
+        {
+          "id": "core-1987-01-01",
+          "period": {
+            "start": {
+              "year": 1987,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1990,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1987-01-01-y3f0nl.json"
+        },
+        {
+          "id": "core-1990-01-01",
+          "period": {
+            "start": {
+              "year": 1990,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1991,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1990-01-01-c1jlm2.json"
+        },
+        {
+          "id": "core-1991-01-01",
+          "period": {
+            "start": {
+              "year": 1991,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1991,
+              "month": 9,
+              "day": 6
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1991-01-01-abhn5l.json"
+        },
+        {
+          "id": "core-1991-09-06",
+          "period": {
+            "start": {
+              "year": 1991,
+              "month": 9,
+              "day": 6
+            },
+            "end": {
+              "year": 1991,
+              "month": 12,
+              "day": 21
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-core-1991-09-06-5fr58w.json"
+        },
+        {
+          "id": "chukotka-antimeridian",
+          "period": {
+            "start": {
+              "year": 1924,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1991,
+              "month": 12,
+              "day": 21
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-chukotka-antimeridian-nnamic.json"
+        },
+        {
+          "id": "tuva-indirect",
+          "period": {
+            "start": {
+              "year": 1924,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 11
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "eastern-poland-occupation",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 10,
+              "day": 6
+            },
+            "end": {
+              "year": 1939,
+              "month": 11,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-eastern-poland-occupation-etsy87.json"
+        },
+        {
+          "id": "eastern-poland-incorporated",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1940,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-eastern-poland-occupation-etsy87.json"
+        },
+        {
+          "id": "lithuania-occupation",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 15
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 3
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-lithuania-occupation-gr0zq7.json"
+        },
+        {
+          "id": "estonia-occupation",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 17
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 6
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-estonia-occupation-v3agjv.json"
+        },
+        {
+          "id": "latvia-occupation",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 17
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 5
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-latvia-occupation-edsik8.json"
+        },
+        {
+          "id": "lithuania-incorporated",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 3
+            },
+            "end": {
+              "year": 1941,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-lithuania-occupation-gr0zq7.json"
+        },
+        {
+          "id": "latvia-incorporated",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 5
+            },
+            "end": {
+              "year": 1941,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-latvia-occupation-edsik8.json"
+        },
+        {
+          "id": "estonia-incorporated",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 6
+            },
+            "end": {
+              "year": 1941,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-estonia-occupation-v3agjv.json"
+        },
+        {
+          "id": "iran-post-campaign-1941",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 9,
+              "day": 17
+            },
+            "end": {
+              "year": 1942,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-iran-post-campaign-1941-tl8v48.json"
+        },
+        {
+          "id": "iran-military-1942",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-iran-post-campaign-1941-tl8v48.json"
+        },
+        {
+          "id": "iran-military-1943",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-iran-military-1943-ylzggv.json"
+        },
+        {
+          "id": "iran-military-1944",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-iran-military-1943-ylzggv.json"
+        },
+        {
+          "id": "romania-military-1944",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 9,
+              "day": 12
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-romania-military-1944-iej4oq.json"
+        },
+        {
+          "id": "tuva-direct-1944-10-11",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 11
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "bulgaria-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-bulgaria-military-1945-7ijt2d.json"
+        },
+        {
+          "id": "iran-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-iran-military-1945-2dey2n.json"
+        },
+        {
+          "id": "poland-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-poland-military-1945-ckbpw0.json"
+        },
+        {
+          "id": "romania-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-romania-military-1945-yqg5w0.json"
+        },
+        {
+          "id": "tuva-direct-1945-01-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "hungary-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 4,
+              "day": 5
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-hungary-military-1945-met9ha.json"
+        },
+        {
+          "id": "austria-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-austria-military-1945-9yrr5s.json"
+        },
+        {
+          "id": "bornholm-occupation",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1946,
+              "month": 4,
+              "day": 5
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/deutsches-reich-bornholm-occupied-1945-01-01-to-1945-05-08-3yqe2y.json"
+        },
+        {
+          "id": "czechoslovakia-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1945,
+              "month": 12,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-czechoslovakia-military-1945-1ig7hr.json"
+        },
+        {
+          "id": "germany-military-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-germany-military-1945-e6vg3g.json"
+        },
+        {
+          "id": "konigsberg-military-administration",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1946,
+              "month": 4,
+              "day": 7
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-konigsberg-military-administration-1504gr.json"
+        },
+        {
+          "id": "transcarpathia-military-administration",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 22
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-transcarpathia-military-administration-8jifzg.json"
+        },
+        {
+          "id": "tuva-direct-1945-05-09",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1945,
+              "month": 9,
+              "day": 3
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "china-post-surrender-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 3
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-china-post-surrender-1945-inejne.json"
+        },
+        {
+          "id": "korea-post-surrender-1945",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 3
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-korea-post-surrender-1945-q7mn2r.json"
+        },
+        {
+          "id": "south-sakhalin-kurils-military-administration",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 3
+            },
+            "end": {
+              "year": 1946,
+              "month": 2,
+              "day": 2
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-south-sakhalin-kurils-military-administration-9a82u0.json"
+        },
+        {
+          "id": "tuva-direct-1945-09-03",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 3
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "austria-soviet-zone",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1955,
+              "month": 7,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-austria-soviet-zone-vm5myo.json"
+        },
+        {
+          "id": "bulgaria-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-bulgaria-military-1946-5e59jy.json"
+        },
+        {
+          "id": "china-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 3,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-china-post-surrender-1945-inejne.json"
+        },
+        {
+          "id": "germany-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-germany-military-1945-e6vg3g.json"
+        },
+        {
+          "id": "hungary-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-hungary-military-1945-met9ha.json"
+        },
+        {
+          "id": "iran-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 3,
+              "day": 24
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-iran-military-1946-o3b3xh.json"
+        },
+        {
+          "id": "korea-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-korea-post-surrender-1945-q7mn2r.json"
+        },
+        {
+          "id": "poland-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-poland-military-1945-ckbpw0.json"
+        },
+        {
+          "id": "romania-military-1946",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-romania-military-1945-yqg5w0.json"
+        },
+        {
+          "id": "tuva-direct-1946-01-01",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1946,
+              "month": 1,
+              "day": 22
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1946-01-01-wv8e94.json"
+        },
+        {
+          "id": "tuva-direct-1946-01-22",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 1,
+              "day": 22
+            },
+            "end": {
+              "year": 1946,
+              "month": 2,
+              "day": 2
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1946-01-01-wv8e94.json"
+        },
+        {
+          "id": "tuva-direct-1946-02-02",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 2,
+              "day": 2
+            },
+            "end": {
+              "year": 1946,
+              "month": 4,
+              "day": 7
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1946-01-01-wv8e94.json"
+        },
+        {
+          "id": "tuva-direct-1946-04-07",
+          "period": {
+            "start": {
+              "year": 1946,
+              "month": 4,
+              "day": 7
+            },
+            "end": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1946-01-01-wv8e94.json"
+        },
+        {
+          "id": "germany-military-1947",
+          "period": {
+            "start": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-germany-military-1947-k12ol0.json"
+        },
+        {
+          "id": "korea-military-1947",
+          "period": {
+            "start": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-korea-post-surrender-1945-q7mn2r.json"
+        },
+        {
+          "id": "tuva-direct-1947-01-01",
+          "period": {
+            "start": {
+              "year": 1947,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1946-01-01-wv8e94.json"
+        },
+        {
+          "id": "germany-military-1948",
+          "period": {
+            "start": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1949,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-germany-military-1947-k12ol0.json"
+        },
+        {
+          "id": "korea-occupation-1948",
+          "period": {
+            "start": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1948,
+              "month": 9,
+              "day": 9
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-korea-post-surrender-1945-q7mn2r.json"
+        },
+        {
+          "id": "tuva-direct-1948-01-01",
+          "period": {
+            "start": {
+              "year": 1948,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1949,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "germany-occupation-1949",
+          "period": {
+            "start": {
+              "year": 1949,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1949,
+              "month": 10,
+              "day": 7
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-germany-military-1947-k12ol0.json"
+        },
+        {
+          "id": "tuva-direct-1949-01-01",
+          "period": {
+            "start": {
+              "year": 1949,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1950,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "gdr-indirect",
+          "period": {
+            "start": {
+              "year": 1949,
+              "month": 10,
+              "day": 7
+            },
+            "end": {
+              "year": 1989,
+              "month": 11,
+              "day": 9
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/soviet-polity-russia-ussr-gdr-indirect-uuxzyc.json"
+        },
+        {
+          "id": "tuva-direct-1950-01-01",
+          "period": {
+            "start": {
+              "year": 1950,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1953,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "tuva-direct-1953-01-01",
+          "period": {
+            "start": {
+              "year": 1953,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1969,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "hungary-post-intervention",
+          "period": {
+            "start": {
+              "year": 1956,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1957,
+              "month": 5,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-hungary-post-intervention-a812ra.json"
+        },
+        {
+          "id": "hungary-kadar-dependency",
+          "period": {
+            "start": {
+              "year": 1957,
+              "month": 5,
+              "day": 27
+            },
+            "end": {
+              "year": 1989,
+              "month": 10,
+              "day": 23
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/soviet-polity-russia-ussr-hungary-post-intervention-a812ra.json"
+        },
+        {
+          "id": "czechoslovakia-post-invasion",
+          "period": {
+            "start": {
+              "year": 1968,
+              "month": 8,
+              "day": 27
+            },
+            "end": {
+              "year": 1968,
+              "month": 11,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-czechoslovakia-post-invasion-54kiih.json"
+        },
+        {
+          "id": "czechoslovakia-normalization-dependency",
+          "period": {
+            "start": {
+              "year": 1968,
+              "month": 11,
+              "day": 1
+            },
+            "end": {
+              "year": 1989,
+              "month": 11,
+              "day": 17
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/soviet-polity-russia-ussr-czechoslovakia-post-invasion-54kiih.json"
+        },
+        {
+          "id": "tuva-direct-1969-01-01",
+          "period": {
+            "start": {
+              "year": 1969,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1973,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "tuva-direct-1973-01-01",
+          "period": {
+            "start": {
+              "year": 1973,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1976,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "tuva-direct-1976-01-01",
+          "period": {
+            "start": {
+              "year": 1976,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1979,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "tuva-direct-1979-01-01",
+          "period": {
+            "start": {
+              "year": 1979,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1983,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "afghanistan-military-1979",
+          "period": {
+            "start": {
+              "year": 1979,
+              "month": 12,
+              "day": 27
+            },
+            "end": {
+              "year": 1983,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-afghanistan-military-1979-zxh9ac.json"
+        },
+        {
+          "id": "afghanistan-military-1983",
+          "period": {
+            "start": {
+              "year": 1983,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1987,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-afghanistan-military-1983-rl6wqi.json"
+        },
+        {
+          "id": "tuva-direct-1983-01-01",
+          "period": {
+            "start": {
+              "year": 1983,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1987,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "afghanistan-military-1987",
+          "period": {
+            "start": {
+              "year": 1987,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1988,
+              "month": 5,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/soviet-polity-russia-ussr-afghanistan-military-1987-7o9kp2.json"
+        },
+        {
+          "id": "tuva-direct-1987-01-01",
+          "period": {
+            "start": {
+              "year": 1987,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1990,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "tuva-direct-1990-01-01",
+          "period": {
+            "start": {
+              "year": 1990,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1991,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "tuva-direct-1991-01-01",
+          "period": {
+            "start": {
+              "year": 1991,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1991,
+              "month": 9,
+              "day": 6
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        },
+        {
+          "id": "tuva-direct-1991-09-06",
+          "period": {
+            "start": {
+              "year": 1991,
+              "month": 9,
+              "day": 6
+            },
+            "end": {
+              "year": 1991,
+              "month": 12,
+              "day": 21
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/soviet-polity-russia-ussr-tuva-direct-1944-10-11-g1n44d.json"
+        }
+      ]
+    }
+  ]
+}

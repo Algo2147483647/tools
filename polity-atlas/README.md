@@ -167,6 +167,10 @@ historical cross-check are documented in [Israel data notes](docs/israel.md).
 
 United States of America and Confederate States of America are separate datasets. The United States has 84 intervals covering 1776–2024, with the final footprint carried forward to the present; the Confederacy has five annual geometries for 1861–1865, clipped to its government existence. Coastal display geometry is normalized to the independent basemap. See [data notes](docs/american-polities.md).
 
+## 苏维埃政权资料
+
+`public/data/soviet-polity.json` 保留 `union-of-soviet-socialist-republics` 事件关联 ID，将苏维埃俄国与苏联作为连续展示实例，存在区间为 1917-11-07—1991-12-26。主体、境外军事占领与部分从属政权的间接控制分别记录；来源不明的早期记录保留 `unknown`。本数据以年度概略轮廓为基础，**不是全部战争的逐日实控地图**：1917 年、部分内战与战役阶段、撤军阶段和解体最后五天有明确缺口。范围、逐条依据、许可及重建命令见[苏维埃政权数据说明](docs/soviet-polity.md)。
+
 ## Territory geometry and cache
 
 Every territory references a `TerritoryGeometry` JSON document through a path relative to its dataset. Filenames combine a meaningful name with a six-character random suffix; identical documents can be shared across periods. Embedded geometry and runtime GeoJSON input are no longer supported. Internal rendering still uses assembled GeoJSON polygons.

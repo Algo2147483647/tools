@@ -106,7 +106,7 @@ export default function App() {
       </div>
     </aside>
     {(selectedEvent || selectedPolityIsCurrent) && <aside className={`inspector panel ${details ? '' : 'collapsed'}`} aria-label={selectedEvent ? 'Selected event' : 'Selected polity'}>
-      <div className="inspector-toggle"><button className="icon-button" onClick={() => setDetails(s => !s)} aria-label={details ? 'Collapse details' : 'Expand details'} aria-expanded={details}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/>{!details && <path d="M12 4v16"/>}</svg></button></div>
+      <div className="inspector-toggle">{!selectedEvent && polity && <a className="icon-button event-page-link" href={`./events.html?polity=${encodeURIComponent(polity.id)}`} target="_blank" rel="noopener noreferrer" title="Historical events" aria-label="Historical events (new page)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18M6 6h12M6 12h8M6 18h12"/><circle cx="6" cy="6" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="6" cy="18" r="2"/></svg></a>}<button className="icon-button" onClick={() => setDetails(s => !s)} aria-label={details ? 'Collapse details' : 'Expand details'} aria-expanded={details}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16"/>{!details && <path d="M12 4v16"/>}</svg></button></div>
       {details && selectedEvent && <EventDetails event={selectedEvent} catalog={catalog} polities={polities} onPolity={id => { select(id); setPane('polities'); }}/>}
       {details && !selectedEvent && selectedPolityIsCurrent && polity && <>
         <h3><span className="swatch" style={{ background: polity.color }}/>{polity.name}</h3>

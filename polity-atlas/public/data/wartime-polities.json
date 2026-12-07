@@ -34,25 +34,6 @@
       "territories": []
     },
     {
-      "id": "soviet-union",
-      "name": "Soviet Union",
-      "color": "#727b83",
-      "existence": {
-        "start": {
-          "year": 1922,
-          "month": 12,
-          "day": 30
-        },
-        "end": {
-          "year": 1991,
-          "month": 12,
-          "day": 26
-        },
-        "status": "ended"
-      },
-      "territories": []
-    },
-    {
       "id": "poland-pre-exile-government",
       "name": "Polish Republic (pre-exile government)",
       "color": "#727b83",

@@ -1,0 +1,953 @@
+{
+  "sourceSHA256": {
+    "cliopatria.zip": "20d8e38baf8ea958d149883bc9b8e10f72c703bfdc79cb655b4fe16534c2f003",
+    "cshapes.geojson": "384b1ea90b9419f30a858d7ec237c85a22c60d1b35b5f85f215a1204f9989d42",
+    "ne-admin1.geojson": "22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5"
+  },
+  "records": [
+    {
+      "id": "core-1918-01-01",
+      "start": "1918-01-01",
+      "end": "1919-01-01",
+      "controlType": "unknown",
+      "basis": "Cliopatria Russian Republic 1918–1918; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1919-01-01",
+      "start": "1919-01-01",
+      "end": "1920-01-01",
+      "controlType": "unknown",
+      "basis": "Cliopatria Russian Republic 1919–1919; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1920-01-01",
+      "start": "1920-01-01",
+      "end": "1922-01-01",
+      "controlType": "unknown",
+      "basis": "Cliopatria Republics of the Soviet Union 1920–1921; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1922-01-01",
+      "start": "1922-01-01",
+      "end": "1924-01-01",
+      "controlType": "unknown",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1922–1923; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "chukotka-antimeridian",
+      "start": "1924-01-01",
+      "end": "1991-12-21",
+      "controlType": "direct",
+      "basis": "CShapes 1924 eastern Chukotka: Cliopatria source is truncated at +180 longitude",
+      "precision": "post-civil-war state footprint; excludes Wrangel and the unresolved early civil-war interval"
+    },
+    {
+      "id": "core-1924-01-01",
+      "start": "1924-01-01",
+      "end": "1926-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1924–1925; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-indirect",
+      "start": "1924-01-01",
+      "end": "1944-10-11",
+      "controlType": "indirect",
+      "basis": "Soviet-dependent Tuvan republic; first stable post-civil-war source used; modern partition mask",
+      "precision": "approximate dependent-state envelope; 1921–1923 not reconstructed"
+    },
+    {
+      "id": "core-1926-01-01",
+      "start": "1926-01-01",
+      "end": "1929-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1926–1928; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1929-01-01",
+      "start": "1929-01-01",
+      "end": "1932-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1929–1931; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1932-01-01",
+      "start": "1932-01-01",
+      "end": "1936-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1932–1935; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1936-01-01",
+      "start": "1936-01-01",
+      "end": "1939-10-06",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1936–1939; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1939-10-06",
+      "start": "1939-10-06",
+      "end": "1939-11-15",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1936–1939; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "eastern-poland-occupation",
+      "start": "1939-10-06",
+      "end": "1939-11-15",
+      "controlType": "military",
+      "basis": "Cliopatria 1940 minus 1936, clipped to prewar Poland; post-campaign observation",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1939-11-15",
+      "start": "1939-11-15",
+      "end": "1940-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1936–1939; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "eastern-poland-incorporated",
+      "start": "1939-11-15",
+      "end": "1940-01-01",
+      "controlType": "direct",
+      "basis": "Same footprint after incorporation into Soviet republics",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-01-01",
+      "start": "1940-01-01",
+      "end": "1940-03-14",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-03-14",
+      "start": "1940-03-14",
+      "end": "1940-06-15",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-06-15",
+      "start": "1940-06-15",
+      "end": "1940-06-17",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "lithuania-occupation",
+      "start": "1940-06-15",
+      "end": "1940-08-03",
+      "controlType": "military",
+      "basis": "Cliopatria 1940 intersected with prewar state; occupation chronology",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-06-17",
+      "start": "1940-06-17",
+      "end": "1940-07-04",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "estonia-occupation",
+      "start": "1940-06-17",
+      "end": "1940-08-06",
+      "controlType": "military",
+      "basis": "Cliopatria 1940 intersected with prewar state; occupation chronology",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "latvia-occupation",
+      "start": "1940-06-17",
+      "end": "1940-08-05",
+      "controlType": "military",
+      "basis": "Cliopatria 1940 intersected with prewar state; occupation chronology",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-07-04",
+      "start": "1940-07-04",
+      "end": "1940-08-03",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-08-03",
+      "start": "1940-08-03",
+      "end": "1940-08-05",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "lithuania-incorporated",
+      "start": "1940-08-03",
+      "end": "1941-01-01",
+      "controlType": "direct",
+      "basis": "De facto Soviet administration; not a recognition-of-sovereignty claim",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-08-05",
+      "start": "1940-08-05",
+      "end": "1940-08-06",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "latvia-incorporated",
+      "start": "1940-08-05",
+      "end": "1941-01-01",
+      "controlType": "direct",
+      "basis": "De facto Soviet administration; not a recognition-of-sovereignty claim",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1940-08-06",
+      "start": "1940-08-06",
+      "end": "1941-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1940–1940; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "estonia-incorporated",
+      "start": "1940-08-06",
+      "end": "1941-01-01",
+      "controlType": "direct",
+      "basis": "De facto Soviet administration; not a recognition-of-sovereignty claim",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1941-01-01",
+      "start": "1941-01-01",
+      "end": "1942-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1941–1941; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "iran-post-campaign-1941",
+      "start": "1941-09-17",
+      "end": "1942-01-01",
+      "controlType": "military",
+      "basis": "1942 source northern occupation footprint used only after the 1941 campaign",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1942-01-01",
+      "start": "1942-01-01",
+      "end": "1943-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1942–1942; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "iran-military-1942",
+      "start": "1942-01-01",
+      "end": "1943-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1942–1942 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1943-01-01",
+      "start": "1943-01-01",
+      "end": "1944-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1943–1943; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "iran-military-1943",
+      "start": "1943-01-01",
+      "end": "1944-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1943–1943 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1944-01-01",
+      "start": "1944-01-01",
+      "end": "1944-10-11",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1944–1944; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "iran-military-1944",
+      "start": "1944-01-01",
+      "end": "1945-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1944–1944 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "romania-military-1944",
+      "start": "1944-09-12",
+      "end": "1945-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1944–1944 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1944-10-11",
+      "start": "1944-10-11",
+      "end": "1945-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1944–1944; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1944-10-11",
+      "start": "1944-10-11",
+      "end": "1945-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "bulgaria-military-1945",
+      "start": "1945-01-01",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1945-01-01",
+      "start": "1945-01-01",
+      "end": "1945-05-09",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1945–1945; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "iran-military-1945",
+      "start": "1945-01-01",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "poland-military-1945",
+      "start": "1945-01-01",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "romania-military-1945",
+      "start": "1945-01-01",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1945-01-01",
+      "start": "1945-01-01",
+      "end": "1945-05-09",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "hungary-military-1945",
+      "start": "1945-04-05",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "austria-military-1945",
+      "start": "1945-05-09",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "bornholm-occupation",
+      "start": "1945-05-09",
+      "end": "1946-04-05",
+      "controlType": "military",
+      "basis": "CShapes Danish island; Bornholm Museum arrival/departure dates",
+      "precision": "dated island occupation"
+    },
+    {
+      "id": "core-1945-05-09",
+      "start": "1945-05-09",
+      "end": "1945-09-03",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1945–1945; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "czechoslovakia-military-1945",
+      "start": "1945-05-09",
+      "end": "1945-12-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "germany-military-1945",
+      "start": "1945-05-09",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1945–1945 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "konigsberg-military-administration",
+      "start": "1945-05-09",
+      "end": "1946-04-07",
+      "controlType": "military",
+      "basis": "Post-campaign source footprint; military administration before establishment of Soviet oblast",
+      "precision": "generalized postwar area; no campaign advance reconstruction"
+    },
+    {
+      "id": "transcarpathia-military-administration",
+      "start": "1945-05-09",
+      "end": "1946-01-22",
+      "controlType": "military",
+      "basis": "Post-campaign source footprint; military administration before establishment of Soviet oblast",
+      "precision": "generalized postwar area; no campaign advance reconstruction"
+    },
+    {
+      "id": "tuva-direct-1945-05-09",
+      "start": "1945-05-09",
+      "end": "1945-09-03",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "china-post-surrender-1945",
+      "start": "1945-09-03",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "1946 source footprint used as post-campaign reconstruction; not advance front lines",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1945-09-03",
+      "start": "1945-09-03",
+      "end": "1946-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1945–1945; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "korea-post-surrender-1945",
+      "start": "1945-09-03",
+      "end": "1946-01-01",
+      "controlType": "military",
+      "basis": "1946 source footprint used as post-campaign reconstruction; not advance front lines",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "south-sakhalin-kurils-military-administration",
+      "start": "1945-09-03",
+      "end": "1946-02-02",
+      "controlType": "military",
+      "basis": "Post-campaign source footprint; military administration before establishment of Soviet oblast",
+      "precision": "generalized postwar area; no campaign advance reconstruction"
+    },
+    {
+      "id": "tuva-direct-1945-09-03",
+      "start": "1945-09-03",
+      "end": "1946-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "austria-soviet-zone",
+      "start": "1946-01-01",
+      "end": "1955-07-27",
+      "controlType": "military",
+      "basis": "Cliopatria 1946 Austrian component; Vienna omitted; capped at State Treaty entry into force",
+      "precision": "generalized occupation zone"
+    },
+    {
+      "id": "bulgaria-military-1946",
+      "start": "1946-01-01",
+      "end": "1947-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "china-military-1946",
+      "start": "1946-01-01",
+      "end": "1946-03-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1946-01-01",
+      "start": "1946-01-01",
+      "end": "1946-01-22",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1946–1946; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "germany-military-1946",
+      "start": "1946-01-01",
+      "end": "1947-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "hungary-military-1946",
+      "start": "1946-01-01",
+      "end": "1947-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "iran-military-1946",
+      "start": "1946-01-01",
+      "end": "1946-03-24",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "korea-military-1946",
+      "start": "1946-01-01",
+      "end": "1947-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "poland-military-1946",
+      "start": "1946-01-01",
+      "end": "1947-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "romania-military-1946",
+      "start": "1946-01-01",
+      "end": "1947-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1946–1946 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1946-01-01",
+      "start": "1946-01-01",
+      "end": "1946-01-22",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1946-01-22",
+      "start": "1946-01-22",
+      "end": "1946-02-02",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1946–1946; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1946-01-22",
+      "start": "1946-01-22",
+      "end": "1946-02-02",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1946-02-02",
+      "start": "1946-02-02",
+      "end": "1946-04-07",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1946–1946; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1946-02-02",
+      "start": "1946-02-02",
+      "end": "1946-04-07",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1946-04-07",
+      "start": "1946-04-07",
+      "end": "1947-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1946–1946; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1946-04-07",
+      "start": "1946-04-07",
+      "end": "1947-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1947-01-01",
+      "start": "1947-01-01",
+      "end": "1948-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1947–1947; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "germany-military-1947",
+      "start": "1947-01-01",
+      "end": "1948-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1947–1947 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "korea-military-1947",
+      "start": "1947-01-01",
+      "end": "1948-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1947–1947 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1947-01-01",
+      "start": "1947-01-01",
+      "end": "1948-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1948-01-01",
+      "start": "1948-01-01",
+      "end": "1949-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1948–1948; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "germany-military-1948",
+      "start": "1948-01-01",
+      "end": "1949-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1948–1948 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "korea-occupation-1948",
+      "start": "1948-01-01",
+      "end": "1948-09-09",
+      "controlType": "military",
+      "basis": "1947 footprint carried to creation of DPRK; December troop withdrawal does not define a whole-country area",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1948-01-01",
+      "start": "1948-01-01",
+      "end": "1949-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1949-01-01",
+      "start": "1949-01-01",
+      "end": "1950-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1949–1949; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "germany-occupation-1949",
+      "start": "1949-01-01",
+      "end": "1949-10-07",
+      "controlType": "military",
+      "basis": "1948 source occupation footprint carried to establishment of GDR",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1949-01-01",
+      "start": "1949-01-01",
+      "end": "1950-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "gdr-indirect",
+      "start": "1949-10-07",
+      "end": "1989-11-09",
+      "controlType": "indirect",
+      "basis": "Soviet-established East German state; endpoint is a conservative end of mapped dependency, not troop departure",
+      "precision": "generalized state envelope"
+    },
+    {
+      "id": "core-1950-01-01",
+      "start": "1950-01-01",
+      "end": "1953-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1950–1952; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1950-01-01",
+      "start": "1950-01-01",
+      "end": "1953-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1953-01-01",
+      "start": "1953-01-01",
+      "end": "1969-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1953–1968; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1953-01-01",
+      "start": "1953-01-01",
+      "end": "1969-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "hungary-post-intervention",
+      "start": "1956-11-15",
+      "end": "1957-05-27",
+      "controlType": "military",
+      "basis": "Post-suppression country envelope; UN Special Committee findings on Soviet occupation",
+      "precision": "post-campaign national envelope, not street fighting or complete absence of resistance"
+    },
+    {
+      "id": "hungary-kadar-dependency",
+      "start": "1957-05-27",
+      "end": "1989-10-23",
+      "controlType": "indirect",
+      "basis": "Soviet-supported government after the 1957 forces agreement; capped at republic proclamation",
+      "precision": "generalized state dependency; not exclusive Soviet civil administration"
+    },
+    {
+      "id": "czechoslovakia-post-invasion",
+      "start": "1968-08-27",
+      "end": "1968-11-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1969 component, used after Moscow Protocol; not backdated to invasion night",
+      "precision": "post-campaign occupation envelope"
+    },
+    {
+      "id": "czechoslovakia-normalization-dependency",
+      "start": "1968-11-01",
+      "end": "1989-11-17",
+      "controlType": "indirect",
+      "basis": "After October 1968 basing agreement; capped at Velvet Revolution start, not troop withdrawal",
+      "precision": "generalized Soviet-imposed political dependency; 1990–1991 source full-country coverage rejected"
+    },
+    {
+      "id": "core-1969-01-01",
+      "start": "1969-01-01",
+      "end": "1973-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1969–1972; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1969-01-01",
+      "start": "1969-01-01",
+      "end": "1973-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1973-01-01",
+      "start": "1973-01-01",
+      "end": "1976-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1973–1975; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1973-01-01",
+      "start": "1973-01-01",
+      "end": "1976-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1976-01-01",
+      "start": "1976-01-01",
+      "end": "1979-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1976–1978; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1976-01-01",
+      "start": "1976-01-01",
+      "end": "1979-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1979-01-01",
+      "start": "1979-01-01",
+      "end": "1983-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1979–1982; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1979-01-01",
+      "start": "1979-01-01",
+      "end": "1983-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "afghanistan-military-1979",
+      "start": "1979-12-27",
+      "end": "1983-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1979–1982 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "afghanistan-military-1983",
+      "start": "1983-01-01",
+      "end": "1987-01-01",
+      "controlType": "military",
+      "basis": "Cliopatria 1983–1986 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1983-01-01",
+      "start": "1983-01-01",
+      "end": "1987-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1983–1986; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1983-01-01",
+      "start": "1983-01-01",
+      "end": "1987-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "afghanistan-military-1987",
+      "start": "1987-01-01",
+      "end": "1988-05-15",
+      "controlType": "military",
+      "basis": "Cliopatria 1987–1989 component; dated conservative coverage cap",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "core-1987-01-01",
+      "start": "1987-01-01",
+      "end": "1990-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1987–1989; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1987-01-01",
+      "start": "1987-01-01",
+      "end": "1990-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1990-01-01",
+      "start": "1990-01-01",
+      "end": "1991-01-01",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1990–1990; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1990-01-01",
+      "start": "1990-01-01",
+      "end": "1991-01-01",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1991-01-01",
+      "start": "1991-01-01",
+      "end": "1991-09-06",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1991–1991; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1991-01-01",
+      "start": "1991-01-01",
+      "end": "1991-09-06",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    },
+    {
+      "id": "core-1991-09-06",
+      "start": "1991-09-06",
+      "end": "1991-12-21",
+      "controlType": "direct",
+      "basis": "Cliopatria Union of Soviet Socialist Republics 1991–1991; foreign/Tuva masks subtracted",
+      "precision": "annual generalized footprint"
+    },
+    {
+      "id": "tuva-direct-1991-09-06",
+      "start": "1991-09-06",
+      "end": "1991-12-21",
+      "controlType": "direct",
+      "basis": "Tuva incorporation 1944-10-11; modern Tuva partition mask",
+      "precision": "approximate historical partition"
+    }
+  ]
+}
