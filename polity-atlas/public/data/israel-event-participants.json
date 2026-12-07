@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "kingdom-of-egypt",
+      "name": "Kingdom of Egypt",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1922,
+          "month": 2,
+          "day": 28
+        },
+        "end": {
+          "year": 1953,
+          "month": 6,
+          "day": 18
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "republic-of-egypt-1953",
+      "name": "Republic of Egypt",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1953,
+          "month": 6,
+          "day": 18
+        },
+        "end": {
+          "year": 1958,
+          "month": 2,
+          "day": 22
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "united-arab-republic",
+      "name": "United Arab Republic",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1958,
+          "month": 2,
+          "day": 22
+        },
+        "end": {
+          "year": 1971,
+          "month": 9,
+          "day": 2
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "hashemite-kingdom-of-jordan",
+      "name": "Hashemite Kingdom of Jordan",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1946,
+          "month": 5,
+          "day": 25
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "syrian-republic-1946",
+      "name": "Syrian Republic",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1946,
+          "month": 4,
+          "day": 17
+        },
+        "end": {
+          "year": 1958,
+          "month": 2,
+          "day": 22
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "syrian-arab-republic",
+      "name": "Syrian Arab Republic",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1961,
+          "month": 9,
+          "day": 28
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "lebanese-republic",
+      "name": "Lebanese Republic",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1943,
+          "month": 11,
+          "day": 22
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-iraq",
+      "name": "Kingdom of Iraq",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1932,
+          "month": 10,
+          "day": 3
+        },
+        "end": {
+          "year": 1958,
+          "month": 7,
+          "day": 14
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "palestine-liberation-organization",
+      "name": "Palestine Liberation Organization",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1964,
+          "month": 5,
+          "day": 28
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "palestinian-national-authority",
+      "name": "Palestinian National Authority",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1994,
+          "month": 5,
+          "day": 4
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "republic-of-uganda",
+      "name": "Republic of Uganda",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1962,
+          "month": 10,
+          "day": 9
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "peoples-democratic-republic-of-ethiopia",
+      "name": "People\u9225\u6a9a Democratic Republic of Ethiopia",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1987,
+          "month": 9,
+          "day": 10
+        },
+        "end": {
+          "year": 1991,
+          "month": 5,
+          "day": 28
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "united-arab-emirates",
+      "name": "United Arab Emirates",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1971,
+          "month": 12,
+          "day": 2
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-bahrain",
+      "name": "Kingdom of Bahrain",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 2002,
+          "month": 2,
+          "day": 14
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "state-of-qatar",
+      "name": "State of Qatar",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1971,
+          "month": 9,
+          "day": 3
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "hamas-gaza-government",
+      "name": "Hamas administration in Gaza",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 2007,
+          "month": 6,
+          "day": 14
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "hezbollah",
+      "name": "Hezbollah",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1982
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "mutawakkilite-kingdom-of-yemen",
+      "name": "Mutawakkilite Kingdom of Yemen",
+      "color": "#7b8790",
+      "existence": {
+        "start": {
+          "year": 1918
+        },
+        "end": {
+          "year": 1962,
+          "month": 9,
+          "day": 26
+        },
+        "status": "ended"
+      },
+      "territories": []
+    }
+  ]
+}

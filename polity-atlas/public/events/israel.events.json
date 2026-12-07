@@ -1,0 +1,2161 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "il-independence": {
+      "name": "Declaration of the State of Israel",
+      "time": {
+        "type": "Point",
+        "at": "1948-05-14"
+      },
+      "polity_ids": [
+        "israel",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.78,
+          32.08
+        ]
+      }
+    },
+    "il-war1948": {
+      "name": "First Arab-Israeli War",
+      "time": {
+        "type": "Period",
+        "start": "1948-05-15",
+        "end": "1949-07-20"
+      },
+      "polity_ids": [
+        "israel",
+        "kingdom-of-egypt",
+        "hashemite-kingdom-of-jordan",
+        "syrian-republic-1946",
+        "lebanese-republic",
+        "kingdom-of-iraq"
+      ],
+      "notes": []
+    },
+    "il-idf": {
+      "name": "Israel Defense Forces established",
+      "time": {
+        "type": "Point",
+        "at": "1948-05-26"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.78,
+          32.08
+        ]
+      }
+    },
+    "il-altalena": {
+      "name": "Altalena confrontation",
+      "time": {
+        "type": "Point",
+        "at": "1948-06-22"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.78,
+          32.08
+        ]
+      }
+    },
+    "il-lydda": {
+      "name": "Expulsion of Palestinians from Lydda and Ramle",
+      "time": {
+        "type": "Period",
+        "start": "1948-07-12",
+        "end": "1948-07-13"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.9,
+          31.95
+        ]
+      }
+    },
+    "il-bernadotte": {
+      "name": "UN mediator Folke Bernadotte assassinated by Lehi",
+      "time": {
+        "type": "Point",
+        "at": "1948-09-17"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-first-election": {
+      "name": "First Constituent Assembly election",
+      "time": {
+        "type": "Point",
+        "at": "1949-01-25"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-first-knesset": {
+      "name": "Constituent Assembly holds its first sitting",
+      "time": {
+        "type": "Point",
+        "at": "1949-02-14"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-transition-law": {
+      "name": "Transition Law establishes the Knesset and presidency",
+      "time": {
+        "type": "Point",
+        "at": "1949-02-16"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-egypt-armistice": {
+      "name": "General Armistice Agreement signed with Egypt",
+      "time": {
+        "type": "Point",
+        "at": "1949-02-24"
+      },
+      "polity_ids": [
+        "israel",
+        "kingdom-of-egypt"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          28.22,
+          36.44
+        ]
+      }
+    },
+    "il-first-government": {
+      "name": "First elected government takes office under David Ben-Gurion",
+      "time": {
+        "type": "Point",
+        "at": "1949-03-08"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.78,
+          32.08
+        ]
+      }
+    },
+    "il-lebanon-armistice": {
+      "name": "General Armistice Agreement signed with Lebanon",
+      "time": {
+        "type": "Point",
+        "at": "1949-03-23"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.1,
+          33.09
+        ]
+      }
+    },
+    "il-jordan-armistice": {
+      "name": "General Armistice Agreement signed with Jordan",
+      "time": {
+        "type": "Point",
+        "at": "1949-04-03"
+      },
+      "polity_ids": [
+        "israel",
+        "hashemite-kingdom-of-jordan"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          28.22,
+          36.44
+        ]
+      }
+    },
+    "il-un-admission": {
+      "name": "Israel admitted to the United Nations",
+      "time": {
+        "type": "Point",
+        "at": "1949-05-11"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "il-syria-armistice": {
+      "name": "General Armistice Agreement signed with Syria",
+      "time": {
+        "type": "Point",
+        "at": "1949-07-20"
+      },
+      "polity_ids": [
+        "israel",
+        "syrian-republic-1946"
+      ],
+      "notes": []
+    },
+    "il-harari": {
+      "name": "Harari Resolution adopts the Basic Laws approach to a constitution",
+      "time": {
+        "type": "Point",
+        "at": "1950-06-13"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-return-law": {
+      "name": "Law of Return passed",
+      "time": {
+        "type": "Point",
+        "at": "1950-07-05"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-nationality-law": {
+      "name": "Nationality Law passed",
+      "time": {
+        "type": "Point",
+        "at": "1952-04-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-reparations": {
+      "name": "Reparations Agreement signed with West Germany",
+      "time": {
+        "type": "Point",
+        "at": "1952-09-10"
+      },
+      "polity_ids": [
+        "israel",
+        "federal-republic-of-germany"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          6.13,
+          49.61
+        ]
+      }
+    },
+    "il-sharett": {
+      "name": "Moshe Sharett becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1954-01-26"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-bank": {
+      "name": "Bank of Israel begins operations",
+      "time": {
+        "type": "Point",
+        "at": "1954-12-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-ben-gurion-return": {
+      "name": "David Ben-Gurion returns as Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1955-11-03"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-suez-war": {
+      "name": "Suez War and Israeli invasion of Sinai",
+      "time": {
+        "type": "Period",
+        "start": "1956-10-29",
+        "end": "1956-11-07"
+      },
+      "polity_ids": [
+        "israel",
+        "republic-of-egypt-1953",
+        "united-kingdom",
+        "french-fourth-republic"
+      ],
+      "notes": []
+    },
+    "il-kafr-qasim": {
+      "name": "Kafr Qasim massacre by Israeli Border Police",
+      "time": {
+        "type": "Point",
+        "at": "1956-10-29"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.98,
+          32.11
+        ]
+      }
+    },
+    "il-sinai-withdrawal1957": {
+      "name": "Withdrawal from Sinai and Gaza completed",
+      "time": {
+        "type": "Point",
+        "at": "1957-03-08"
+      },
+      "polity_ids": [
+        "israel",
+        "republic-of-egypt-1953"
+      ],
+      "notes": []
+    },
+    "il-basic-knesset": {
+      "name": "Basic Law: The Knesset passed",
+      "time": {
+        "type": "Point",
+        "at": "1958-02-12"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-wadi-salib": {
+      "name": "Wadi Salib protests begin",
+      "time": {
+        "type": "Point",
+        "at": "1959-07-09"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.99,
+          32.82
+        ]
+      }
+    },
+    "il-eichmann-trial": {
+      "name": "Trial of Adolf Eichmann opens",
+      "time": {
+        "type": "Point",
+        "at": "1961-04-11"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-eshkol": {
+      "name": "Levi Eshkol becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1963-06-26"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-water-carrier": {
+      "name": "National Water Carrier begins operation",
+      "time": {
+        "type": "Point",
+        "at": "1964-06-10"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-germany-relations": {
+      "name": "Diplomatic relations established with West Germany",
+      "time": {
+        "type": "Point",
+        "at": "1965-05-12"
+      },
+      "polity_ids": [
+        "israel",
+        "federal-republic-of-germany"
+      ],
+      "notes": []
+    },
+    "il-military-government-end": {
+      "name": "Military government over Arab citizens abolished",
+      "time": {
+        "type": "Point",
+        "at": "1966-12-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-six-day-war": {
+      "name": "Six-Day War",
+      "time": {
+        "type": "Period",
+        "start": "1967-06-05",
+        "end": "1967-06-10"
+      },
+      "polity_ids": [
+        "israel",
+        "united-arab-republic",
+        "hashemite-kingdom-of-jordan",
+        "syrian-arab-republic"
+      ],
+      "notes": []
+    },
+    "il-east-jerusalem": {
+      "name": "Israeli law and municipal administration extended to East Jerusalem",
+      "time": {
+        "type": "Point",
+        "at": "1967-06-28"
+      },
+      "polity_ids": [
+        "israel",
+        "hashemite-kingdom-of-jordan"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-resolution242": {
+      "name": "UN Security Council adopts Resolution 242",
+      "time": {
+        "type": "Point",
+        "at": "1967-11-22"
+      },
+      "polity_ids": [
+        "israel",
+        "united-arab-republic",
+        "hashemite-kingdom-of-jordan",
+        "syrian-arab-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "il-meir": {
+      "name": "Golda Meir becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1969-03-17"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-attrition": {
+      "name": "War of Attrition on the Egyptian front",
+      "time": {
+        "type": "Period",
+        "start": "1969-03-08",
+        "end": "1970-08-07"
+      },
+      "polity_ids": [
+        "israel",
+        "united-arab-republic"
+      ],
+      "notes": []
+    },
+    "il-black-panthers": {
+      "name": "Israeli Black Panthers hold their first demonstration",
+      "time": {
+        "type": "Point",
+        "at": "1971-03-03"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-munich": {
+      "name": "Israeli Olympic team members killed in Munich attack",
+      "time": {
+        "type": "Period",
+        "start": "1972-09-05",
+        "end": "1972-09-06"
+      },
+      "polity_ids": [
+        "israel",
+        "federal-republic-of-germany"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          11.58,
+          48.14
+        ]
+      }
+    },
+    "il-october-war": {
+      "name": "October War (Yom Kippur War)",
+      "time": {
+        "type": "Period",
+        "start": "1973-10-06",
+        "end": "1973-10-25"
+      },
+      "polity_ids": [
+        "israel",
+        "arab-republic-of-egypt",
+        "syrian-arab-republic"
+      ],
+      "notes": []
+    },
+    "il-sinai-i": {
+      "name": "First Sinai disengagement agreement signed",
+      "time": {
+        "type": "Point",
+        "at": "1974-01-18"
+      },
+      "polity_ids": [
+        "israel",
+        "arab-republic-of-egypt"
+      ],
+      "notes": []
+    },
+    "il-agranat": {
+      "name": "Agranat Commission issues its interim report",
+      "time": {
+        "type": "Point",
+        "at": "1974-04-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-golan-disengagement": {
+      "name": "Israel-Syria disengagement agreement signed",
+      "time": {
+        "type": "Point",
+        "at": "1974-05-31"
+      },
+      "polity_ids": [
+        "israel",
+        "syrian-arab-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          6.14,
+          46.2
+        ]
+      }
+    },
+    "il-rabin-first": {
+      "name": "Yitzhak Rabin becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1974-06-03"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-sinai-ii": {
+      "name": "Second Sinai disengagement agreement signed",
+      "time": {
+        "type": "Point",
+        "at": "1975-09-04"
+      },
+      "polity_ids": [
+        "israel",
+        "arab-republic-of-egypt"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          6.14,
+          46.2
+        ]
+      }
+    },
+    "il-land-day": {
+      "name": "Land Day protests and killings of Arab demonstrators",
+      "time": {
+        "type": "Point",
+        "at": "1976-03-30"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-entebbe": {
+      "name": "Entebbe hostage rescue operation",
+      "time": {
+        "type": "Point",
+        "at": "1976-07-04"
+      },
+      "polity_ids": [
+        "israel",
+        "republic-of-uganda"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          32.44,
+          0.04
+        ]
+      }
+    },
+    "il-likud-election": {
+      "name": "Likud wins the Knesset election",
+      "time": {
+        "type": "Point",
+        "at": "1977-05-17"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-begin": {
+      "name": "Menachem Begin becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1977-06-20"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-sadat": {
+      "name": "Anwar Sadat addresses the Knesset",
+      "time": {
+        "type": "Point",
+        "at": "1977-11-20"
+      },
+      "polity_ids": [
+        "israel",
+        "arab-republic-of-egypt"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-litani": {
+      "name": "Israeli invasion of southern Lebanon (Operation Litani)",
+      "time": {
+        "type": "Period",
+        "start": "1978-03-14",
+        "end": "1978-06-13"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic",
+        "palestine-liberation-organization"
+      ],
+      "notes": []
+    },
+    "il-egypt-peace": {
+      "name": "Egypt-Israel Peace Treaty signed",
+      "time": {
+        "type": "Point",
+        "at": "1979-03-26"
+      },
+      "polity_ids": [
+        "israel",
+        "arab-republic-of-egypt",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.04,
+          38.91
+        ]
+      }
+    },
+    "il-jerusalem-law": {
+      "name": "Basic Law: Jerusalem, Capital of Israel passed",
+      "time": {
+        "type": "Point",
+        "at": "1980-07-30"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-osirak": {
+      "name": "Israeli air strike destroys the Osirak reactor",
+      "time": {
+        "type": "Point",
+        "at": "1981-06-07"
+      },
+      "polity_ids": [
+        "israel",
+        "iraq-baathist-government"
+      ],
+      "notes": []
+    },
+    "il-golan-law": {
+      "name": "Golan Heights Law passed",
+      "time": {
+        "type": "Point",
+        "at": "1981-12-14"
+      },
+      "polity_ids": [
+        "israel",
+        "syrian-arab-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-sinai-withdrawal1982": {
+      "name": "Final withdrawal from Sinai under the peace treaty",
+      "time": {
+        "type": "Point",
+        "at": "1982-04-25"
+      },
+      "polity_ids": [
+        "israel",
+        "arab-republic-of-egypt"
+      ],
+      "notes": []
+    },
+    "il-lebanon-war": {
+      "name": "Israeli invasion of Lebanon begins",
+      "time": {
+        "type": "Point",
+        "at": "1982-06-06"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic",
+        "palestine-liberation-organization",
+        "syrian-arab-republic"
+      ],
+      "notes": []
+    },
+    "il-sabra-shatila": {
+      "name": "Sabra and Shatila massacre by Lebanese Christian militias",
+      "time": {
+        "type": "Period",
+        "start": "1982-09-16",
+        "end": "1982-09-18"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic",
+        "palestine-liberation-organization"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.5,
+          33.89
+        ]
+      }
+    },
+    "il-kahan": {
+      "name": "Kahan Commission publishes its report on Sabra and Shatila",
+      "time": {
+        "type": "Point",
+        "at": "1983-02-08"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-shamir": {
+      "name": "Yitzhak Shamir becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1983-10-10"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-bank-crisis": {
+      "name": "Bank share crisis and government rescue",
+      "time": {
+        "type": "Point",
+        "at": "1983-10"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-unity-government": {
+      "name": "Peres-Shamir national unity government takes office",
+      "time": {
+        "type": "Point",
+        "at": "1984-09-13"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-stabilization": {
+      "name": "Economic Stabilization Plan adopted",
+      "time": {
+        "type": "Point",
+        "at": "1985-07-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-intifada1": {
+      "name": "First Intifada begins",
+      "time": {
+        "type": "Point",
+        "at": "1987-12-09"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.49,
+          31.53
+        ]
+      }
+    },
+    "il-ofeq": {
+      "name": "Ofeq 1 satellite launched",
+      "time": {
+        "type": "Point",
+        "at": "1988-09-19"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-taba": {
+      "name": "Taba returned to Egypt",
+      "time": {
+        "type": "Point",
+        "at": "1989-03-19"
+      },
+      "polity_ids": [
+        "israel",
+        "arab-republic-of-egypt"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.9,
+          29.49
+        ]
+      }
+    },
+    "il-iraqi-missiles": {
+      "name": "Iraqi missile attacks on Israel begin",
+      "time": {
+        "type": "Point",
+        "at": "1991-01-18"
+      },
+      "polity_ids": [
+        "israel",
+        "iraq-baathist-government"
+      ],
+      "notes": []
+    },
+    "il-solomon": {
+      "name": "Operation Solomon airlifts Ethiopian Jews to Israel",
+      "time": {
+        "type": "Period",
+        "start": "1991-05-24",
+        "end": "1991-05-25"
+      },
+      "polity_ids": [
+        "israel",
+        "peoples-democratic-republic-of-ethiopia"
+      ],
+      "notes": []
+    },
+    "il-madrid": {
+      "name": "Madrid Peace Conference opens",
+      "time": {
+        "type": "Point",
+        "at": "1991-10-30"
+      },
+      "polity_ids": [
+        "israel",
+        "united-states",
+        "union-of-soviet-socialist-republics",
+        "hashemite-kingdom-of-jordan",
+        "syrian-arab-republic",
+        "lebanese-republic",
+        "palestine-liberation-organization"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -3.7,
+          40.42
+        ]
+      }
+    },
+    "il-dignity": {
+      "name": "Basic Law: Human Dignity and Liberty passed",
+      "time": {
+        "type": "Point",
+        "at": "1992-03-17"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-rabin-second": {
+      "name": "Yitzhak Rabin returns as Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1992-07-13"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-plo-recognition": {
+      "name": "Israel and PLO exchange letters of mutual recognition",
+      "time": {
+        "type": "Point",
+        "at": "1993-09-09"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization"
+      ],
+      "notes": []
+    },
+    "il-oslo-i": {
+      "name": "Oslo Declaration of Principles signed",
+      "time": {
+        "type": "Point",
+        "at": "1993-09-13"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.04,
+          38.91
+        ]
+      }
+    },
+    "il-hebron-massacre": {
+      "name": "Baruch Goldstein kills Palestinian worshippers in Hebron",
+      "time": {
+        "type": "Point",
+        "at": "1994-02-25"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.1,
+          31.53
+        ]
+      }
+    },
+    "il-gaza-jericho": {
+      "name": "Gaza-Jericho Agreement signed",
+      "time": {
+        "type": "Point",
+        "at": "1994-05-04"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "arab-republic-of-egypt"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          31.24,
+          30.04
+        ]
+      }
+    },
+    "il-jordan-peace": {
+      "name": "Israel-Jordan Peace Treaty signed",
+      "time": {
+        "type": "Point",
+        "at": "1994-10-26"
+      },
+      "polity_ids": [
+        "israel",
+        "hashemite-kingdom-of-jordan",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.04,
+          29.57
+        ]
+      }
+    },
+    "il-health-insurance": {
+      "name": "National Health Insurance Law takes effect",
+      "time": {
+        "type": "Point",
+        "at": "1995-01-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-oslo-ii": {
+      "name": "Israeli-Palestinian Interim Agreement signed (Oslo II)",
+      "time": {
+        "type": "Point",
+        "at": "1995-09-28"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "palestinian-national-authority",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.04,
+          38.91
+        ]
+      }
+    },
+    "il-rabin-assassination": {
+      "name": "Yitzhak Rabin assassinated",
+      "time": {
+        "type": "Point",
+        "at": "1995-11-04"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.78,
+          32.08
+        ]
+      }
+    },
+    "il-bank-mizrahi": {
+      "name": "Supreme Court delivers the United Mizrahi Bank judgment",
+      "time": {
+        "type": "Point",
+        "at": "1995-11-09"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-peres": {
+      "name": "Shimon Peres forms a government after Rabin assassination",
+      "time": {
+        "type": "Point",
+        "at": "1995-11-22"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-netanyahu-first": {
+      "name": "Benjamin Netanyahu becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1996-06-18"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-hebron-protocol": {
+      "name": "Hebron redeployment protocol signed",
+      "time": {
+        "type": "Point",
+        "at": "1997-01-17"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "palestinian-national-authority"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-wye": {
+      "name": "Wye River Memorandum signed",
+      "time": {
+        "type": "Point",
+        "at": "1998-10-23"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "palestinian-national-authority",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.04,
+          38.91
+        ]
+      }
+    },
+    "il-barak": {
+      "name": "Ehud Barak becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "1999-07-06"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-sharm-memorandum": {
+      "name": "Sharm el-Sheikh Memorandum signed",
+      "time": {
+        "type": "Point",
+        "at": "1999-09-04"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "palestinian-national-authority",
+        "arab-republic-of-egypt",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.3,
+          27.91
+        ]
+      }
+    },
+    "il-lebanon-withdrawal": {
+      "name": "Israeli withdrawal from southern Lebanon completed",
+      "time": {
+        "type": "Point",
+        "at": "2000-05-24"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic"
+      ],
+      "notes": []
+    },
+    "il-camp-david2000": {
+      "name": "Camp David summit on a final-status agreement",
+      "time": {
+        "type": "Period",
+        "start": "2000-07-11",
+        "end": "2000-07-25"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "palestinian-national-authority",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "il-intifada2": {
+      "name": "Second Intifada begins",
+      "time": {
+        "type": "Point",
+        "at": "2000-09-28"
+      },
+      "polity_ids": [
+        "israel",
+        "palestine-liberation-organization",
+        "palestinian-national-authority"
+      ],
+      "notes": []
+    },
+    "il-sharon": {
+      "name": "Ariel Sharon becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "2001-03-07"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-defensive-shield": {
+      "name": "Operation Defensive Shield in the West Bank",
+      "time": {
+        "type": "Period",
+        "start": "2002-03-29",
+        "end": "2002-05-10"
+      },
+      "polity_ids": [
+        "israel",
+        "palestinian-national-authority"
+      ],
+      "notes": []
+    },
+    "il-barrier": {
+      "name": "Government approves construction of the West Bank separation barrier",
+      "time": {
+        "type": "Point",
+        "at": "2002-06-16"
+      },
+      "polity_ids": [
+        "israel",
+        "palestinian-national-authority"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-roadmap": {
+      "name": "Quartet publishes the Road Map for Peace",
+      "time": {
+        "type": "Point",
+        "at": "2003-04-30"
+      },
+      "polity_ids": [
+        "israel",
+        "palestinian-national-authority",
+        "united-states",
+        "russian-federation"
+      ],
+      "notes": []
+    },
+    "il-gaza-disengagement": {
+      "name": "Evacuation of Israeli settlements from Gaza begins",
+      "time": {
+        "type": "Point",
+        "at": "2005-08-15"
+      },
+      "polity_ids": [
+        "israel",
+        "palestinian-national-authority"
+      ],
+      "notes": []
+    },
+    "il-gaza-withdrawal": {
+      "name": "Israeli military withdrawal from inside Gaza completed",
+      "time": {
+        "type": "Point",
+        "at": "2005-09-12"
+      },
+      "polity_ids": [
+        "israel",
+        "palestinian-national-authority"
+      ],
+      "notes": []
+    },
+    "il-olmert": {
+      "name": "Ehud Olmert becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "2006-05-04"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-lebanon2006": {
+      "name": "Israel-Hezbollah war",
+      "time": {
+        "type": "Period",
+        "start": "2006-07-12",
+        "end": "2006-08-14"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic",
+        "hezbollah"
+      ],
+      "notes": []
+    },
+    "il-gaza-blockade": {
+      "name": "Blockade tightened following Hamas takeover of Gaza",
+      "time": {
+        "type": "Point",
+        "at": "2007-06"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government",
+        "arab-republic-of-egypt"
+      ],
+      "notes": []
+    },
+    "il-cast-lead": {
+      "name": "Gaza war (Operation Cast Lead)",
+      "time": {
+        "type": "Period",
+        "start": "2008-12-27",
+        "end": "2009-01-18"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-netanyahu-return": {
+      "name": "Benjamin Netanyahu returns as Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "2009-03-31"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-oecd": {
+      "name": "Israel joins the OECD",
+      "time": {
+        "type": "Point",
+        "at": "2010-09-07"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-social-protests": {
+      "name": "Housing and social justice protests begin",
+      "time": {
+        "type": "Point",
+        "at": "2011-07-14"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.78,
+          32.08
+        ]
+      }
+    },
+    "il-pillar-defense": {
+      "name": "Israel-Gaza hostilities (Operation Pillar of Defense)",
+      "time": {
+        "type": "Period",
+        "start": "2012-11-14",
+        "end": "2012-11-21"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-protective-edge": {
+      "name": "Gaza war (Operation Protective Edge)",
+      "time": {
+        "type": "Period",
+        "start": "2014-07-08",
+        "end": "2014-08-26"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-nation-state": {
+      "name": "Basic Law: Israel as the Nation-State of the Jewish People passed",
+      "time": {
+        "type": "Point",
+        "at": "2018-07-19"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-abraham": {
+      "name": "Abraham Accords signed with the UAE and Bahrain",
+      "time": {
+        "type": "Point",
+        "at": "2020-09-15"
+      },
+      "polity_ids": [
+        "israel",
+        "united-arab-emirates",
+        "kingdom-of-bahrain",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.04,
+          38.91
+        ]
+      }
+    },
+    "il-covid-vaccination": {
+      "name": "National COVID-19 vaccination campaign begins",
+      "time": {
+        "type": "Point",
+        "at": "2020-12-20"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-gaza2021": {
+      "name": "Israel-Gaza hostilities in May 2021",
+      "time": {
+        "type": "Period",
+        "start": "2021-05-10",
+        "end": "2021-05-21"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-bennett": {
+      "name": "Naftali Bennett coalition government takes office",
+      "time": {
+        "type": "Point",
+        "at": "2021-06-13"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-lapid": {
+      "name": "Yair Lapid becomes Prime Minister",
+      "time": {
+        "type": "Point",
+        "at": "2022-07-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-netanyahu2022": {
+      "name": "Benjamin Netanyahu forms a new government",
+      "time": {
+        "type": "Point",
+        "at": "2022-12-29"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-judicial-plan": {
+      "name": "Justice Minister presents judicial overhaul proposals",
+      "time": {
+        "type": "Point",
+        "at": "2023-01-04"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-reasonableness": {
+      "name": "Knesset passes amendment restricting reasonableness review",
+      "time": {
+        "type": "Point",
+        "at": "2023-07-24"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-october7": {
+      "name": "Hamas-led attacks on Israel",
+      "time": {
+        "type": "Point",
+        "at": "2023-10-07"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-gaza-ground": {
+      "name": "Israeli ground offensive in Gaza expands",
+      "time": {
+        "type": "Point",
+        "at": "2023-10-27"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-hostage-truce": {
+      "name": "Temporary truce and hostage-prisoner exchanges",
+      "time": {
+        "type": "Period",
+        "start": "2023-11-24",
+        "end": "2023-12-01"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-judicial-ruling": {
+      "name": "Supreme Court invalidates the reasonableness amendment",
+      "time": {
+        "type": "Point",
+        "at": "2024-01-01"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-iran-april": {
+      "name": "Iran launches missiles and drones at Israel",
+      "time": {
+        "type": "Period",
+        "start": "2024-04-13",
+        "end": "2024-04-14"
+      },
+      "polity_ids": [
+        "israel",
+        "islamic-republic-of-iran"
+      ],
+      "notes": []
+    },
+    "il-haredi-conscription": {
+      "name": "Supreme Court rules that ultra-Orthodox students must be drafted",
+      "time": {
+        "type": "Point",
+        "at": "2024-06-25"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-lebanon2024": {
+      "name": "Israeli ground operations in southern Lebanon begin",
+      "time": {
+        "type": "Point",
+        "at": "2024-10-01"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic",
+        "hezbollah"
+      ],
+      "notes": []
+    },
+    "il-lebanon-ceasefire": {
+      "name": "Israel-Lebanon cessation of hostilities takes effect",
+      "time": {
+        "type": "Point",
+        "at": "2024-11-27"
+      },
+      "polity_ids": [
+        "israel",
+        "lebanese-republic",
+        "united-states",
+        "french-fifth-republic",
+        "hezbollah"
+      ],
+      "notes": []
+    },
+    "il-syria-buffer": {
+      "name": "Israeli forces enter the UN-monitored separation area in Syria",
+      "time": {
+        "type": "Point",
+        "at": "2024-12-08"
+      },
+      "polity_ids": [
+        "israel",
+        "syrian-arab-republic"
+      ],
+      "notes": []
+    },
+    "il-gaza-ceasefire2025": {
+      "name": "Gaza ceasefire and hostage-release agreement takes effect",
+      "time": {
+        "type": "Point",
+        "at": "2025-01-19"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government",
+        "united-states",
+        "arab-republic-of-egypt",
+        "state-of-qatar"
+      ],
+      "notes": []
+    },
+    "il-gaza-resumption2025": {
+      "name": "Large-scale Israeli air strikes resume in Gaza",
+      "time": {
+        "type": "Point",
+        "at": "2025-03-18"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government"
+      ],
+      "notes": []
+    },
+    "il-partition-plan": {
+      "name": "UN General Assembly adopts the Palestine partition plan",
+      "time": {
+        "type": "Point",
+        "at": "1947-11-29"
+      },
+      "polity_ids": [
+        "israel",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -74.01,
+          40.71
+        ]
+      }
+    },
+    "il-nakba": {
+      "name": "Palestinian displacement during the 1948 war (Nakba)",
+      "time": {
+        "type": "Period",
+        "start": "1947-11",
+        "end": "1949-07"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-absentees-property": {
+      "name": "Absentees Property Law passed",
+      "time": {
+        "type": "Point",
+        "at": "1950-03-14"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          35.22,
+          31.78
+        ]
+      }
+    },
+    "il-gaza-october-ceasefire": {
+      "name": "Gaza ceasefire takes effect and forces redeploy to the Yellow Line",
+      "time": {
+        "type": "Point",
+        "at": "2025-10-10"
+      },
+      "polity_ids": [
+        "israel",
+        "hamas-gaza-government",
+        "united-states",
+        "arab-republic-of-egypt",
+        "state-of-qatar"
+      ],
+      "notes": []
+    },
+    "il-election2026": {
+      "name": "Election to the 26th Knesset",
+      "time": {
+        "type": "Point",
+        "at": "2026-10-27"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-eisenkot-coalition-announcement": {
+      "name": "Gadi Eisenkot announces a coalition agreement pending a confidence vote",
+      "time": {
+        "type": "Point",
+        "at": "2026-12-06"
+      },
+      "polity_ids": [
+        "israel"
+      ],
+      "notes": []
+    },
+    "il-yemen-airlift": {
+      "name": "Air migration of Yemenite Jews to Israel (Operation Magic Carpet)",
+      "time": {
+        "type": "Period",
+        "start": "1948-12",
+        "end": "1950-09"
+      },
+      "polity_ids": [
+        "israel",
+        "mutawakkilite-kingdom-of-yemen",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "il-iraq-airlift": {
+      "name": "Air migration of Iraqi Jews to Israel (Operation Ezra and Nehemiah)",
+      "time": {
+        "type": "Period",
+        "start": "1950",
+        "end": "1952"
+      },
+      "polity_ids": [
+        "israel",
+        "kingdom-of-iraq"
+      ],
+      "notes": []
+    },
+    "il-soviet-aliyah": {
+      "name": "Large-scale immigration from the Soviet Union and its successor states",
+      "time": {
+        "type": "Period",
+        "start": "1989",
+        "end": "2000"
+      },
+      "polity_ids": [
+        "israel",
+        "union-of-soviet-socialist-republics",
+        "russian-federation"
+      ],
+      "notes": []
+    }
+  }
+}

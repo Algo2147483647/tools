@@ -4,7 +4,7 @@
     {
       "id": "israel",
       "name": "State of Israel",
-      "color": "#667e4b",
+      "color": "#5383b8",
       "existence": {
         "start": {
           "year": 1948,
@@ -16,129 +16,187 @@
       },
       "territories": [
         {
-          "id": "cliopatria-1948-1948",
+          "id": "war1948-first-truce",
           "period": {
             "start": {
               "year": 1948,
+              "month": 6,
+              "day": 11
+            },
+            "end": {
+              "year": 1948,
+              "month": 7,
+              "day": 9
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-june1948-00f895a16f69.json"
+        },
+        {
+          "id": "war1948-october-front",
+          "period": {
+            "start": {
+              "year": 1948,
+              "month": 10,
+              "day": 1
+            },
+            "end": {
+              "year": 1948,
+              "month": 10,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-october1948-736a138131bb.json"
+        },
+        {
+          "id": "war1948-negev-enclaves",
+          "period": {
+            "start": {
+              "year": 1948,
+              "month": 10,
+              "day": 1
+            },
+            "end": {
+              "year": 1948,
+              "month": 10,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-negev-oct1948-91ca91221c16.json"
+        },
+        {
+          "id": "armistice-core",
+          "period": {
+            "start": {
+              "year": 1949,
+              "month": 7,
+              "day": 20
+            },
+            "end": null
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/israel-rebuilt-core-8eee5db1c43e.json"
+        },
+        {
+          "id": "suez-war-sinai",
+          "period": {
+            "start": {
+              "year": 1956,
+              "month": 11,
+              "day": 5
+            },
+            "end": {
+              "year": 1956,
+              "month": 12,
+              "day": 3
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-sinai1956-5f9e8583bac9.json"
+        },
+        {
+          "id": "suez-war-gaza",
+          "period": {
+            "start": {
+              "year": 1956,
+              "month": 11,
+              "day": 3
+            },
+            "end": {
+              "year": 1957,
+              "month": 3,
+              "day": 8
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-gaza-bd5fabb1de98.json"
+        },
+        {
+          "id": "six-day-war-gaza",
+          "period": {
+            "start": {
+              "year": 1967,
+              "month": 6,
+              "day": 6
+            },
+            "end": {
+              "year": 1994,
               "month": 5,
-              "day": 14
-            },
-            "end": {
-              "year": 1949
+              "day": 18
             }
           },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1948-05-14-to-1948-jo8sbj.json"
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-gaza-bd5fabb1de98.json"
         },
         {
-          "id": "cliopatria-1949-1952",
+          "id": "six-day-war-west-bank",
           "period": {
             "start": {
-              "year": 1949
+              "year": 1967,
+              "month": 6,
+              "day": 8
             },
             "end": {
-              "year": 1953
+              "year": 1994,
+              "month": 5,
+              "day": 13
             }
           },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1949-to-1952-ipklf1.json"
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-west-bank-d90000b45d15.json"
         },
         {
-          "id": "cliopatria-1953-1955",
+          "id": "east-jerusalem-military",
           "period": {
             "start": {
-              "year": 1953
+              "year": 1967,
+              "month": 6,
+              "day": 7
             },
             "end": {
-              "year": 1956
+              "year": 1967,
+              "month": 6,
+              "day": 28
             }
           },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1953-to-1955-ntld6i.json"
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-east-jerusalem-e2948c751c5b.json"
         },
         {
-          "id": "cliopatria-1956-1957",
+          "id": "east-jerusalem-administration",
           "period": {
             "start": {
-              "year": 1956
+              "year": 1967,
+              "month": 6,
+              "day": 28
             },
-            "end": {
-              "year": 1958
-            }
+            "end": null
           },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1956-to-1957-yl33f4.json"
+          "controlType": "direct",
+          "geometry": "../geometries/israel-rebuilt-east-jerusalem-e2948c751c5b.json"
         },
         {
-          "id": "cliopatria-1958-1960",
+          "id": "latrun-and-jerusalem-former-no-mans-land",
           "period": {
             "start": {
-              "year": 1958
+              "year": 1967,
+              "month": 6,
+              "day": 7
             },
-            "end": {
-              "year": 1961
-            }
+            "end": null
           },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-u0a5i5.json"
+          "controlType": "direct",
+          "geometry": "../geometries/israel-rebuilt-latrun-a555a7102e54.json"
         },
         {
-          "id": "cliopatria-1961-1962",
+          "id": "sinai-before-october-war",
           "period": {
             "start": {
-              "year": 1961
-            },
-            "end": {
-              "year": 1963
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1961-to-1962-583npf.json"
-        },
-        {
-          "id": "cliopatria-1963-1966",
-          "period": {
-            "start": {
-              "year": 1963
-            },
-            "end": {
-              "year": 1967
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-u0a5i5.json"
-        },
-        {
-          "id": "cliopatria-1967-1972",
-          "period": {
-            "start": {
-              "year": 1967
-            },
-            "end": {
-              "year": 1973
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1967-to-1972-8k66mi.json"
-        },
-        {
-          "id": "cliopatria-1973-1975",
-          "period": {
-            "start": {
-              "year": 1973
-            },
-            "end": {
-              "year": 1976
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1973-to-1975-nho3qv.json"
-        },
-        {
-          "id": "sinai-prewar-1973",
-          "period": {
-            "start": {
-              "year": 1973
+              "year": 1967,
+              "month": 6,
+              "day": 9
             },
             "end": {
               "year": 1973,
@@ -147,13 +205,151 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/state-of-israel-sinai-prewar-1973-to-1973-10-05-aundj1.json"
+          "geometry": "../geometries/israel-rebuilt-sinai-full-88563fe5f690.json"
         },
         {
-          "id": "sinai-repair-1976-1982",
+          "id": "golan-purple-line",
           "period": {
             "start": {
-              "year": 1976
+              "year": 1967,
+              "month": 6,
+              "day": 10
+            },
+            "end": {
+              "year": 1973,
+              "month": 10,
+              "day": 6
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-golan1967-f04343b8d897.json"
+        },
+        {
+          "id": "sinai-egyptian-bridgeheads",
+          "period": {
+            "start": {
+              "year": 1973,
+              "month": 10,
+              "day": 13
+            },
+            "end": {
+              "year": 1973,
+              "month": 10,
+              "day": 16
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-sinai-oct13-0d4d281d090e.json"
+        },
+        {
+          "id": "sinai-october-ceasefire",
+          "period": {
+            "start": {
+              "year": 1973,
+              "month": 10,
+              "day": 24
+            },
+            "end": {
+              "year": 1974,
+              "month": 1,
+              "day": 25
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-sinai-oct24-31102247ed24.json"
+        },
+        {
+          "id": "egypt-west-of-canal-bridgehead",
+          "period": {
+            "start": {
+              "year": 1973,
+              "month": 10,
+              "day": 24
+            },
+            "end": {
+              "year": 1974,
+              "month": 1,
+              "day": 25
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-west-canal-oct24-ba2b3ebc4108.json"
+        },
+        {
+          "id": "golan-october-ceasefire",
+          "period": {
+            "start": {
+              "year": 1973,
+              "month": 10,
+              "day": 24
+            },
+            "end": {
+              "year": 1974,
+              "month": 6,
+              "day": 6
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-golan1973-980a0b0e8865.json"
+        },
+        {
+          "id": "sinai-first-disengagement",
+          "period": {
+            "start": {
+              "year": 1974,
+              "month": 3,
+              "day": 5
+            },
+            "end": {
+              "year": 1975,
+              "month": 11,
+              "day": 17
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-sinai1974-9e5a65ab72d2.json"
+        },
+        {
+          "id": "golan-after-disengagement",
+          "period": {
+            "start": {
+              "year": 1974,
+              "month": 6,
+              "day": 26
+            },
+            "end": {
+              "year": 1981,
+              "month": 12,
+              "day": 14
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-golan-post1974-f8e969224bea.json"
+        },
+        {
+          "id": "sinai-second-disengagement",
+          "period": {
+            "start": {
+              "year": 1976,
+              "month": 2,
+              "day": 22
+            },
+            "end": {
+              "year": 1979,
+              "month": 5,
+              "day": 25
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-sinai1976-ad1e206f3165.json"
+        },
+        {
+          "id": "sinai-el-arish-ras-muhammad",
+          "period": {
+            "start": {
+              "year": 1980,
+              "month": 1,
+              "day": 25
             },
             "end": {
               "year": 1982,
@@ -161,73 +357,158 @@
               "day": 25
             }
           },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-bnbg0j.json"
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-sinai1980-d0cd9ac6ee0c.json"
         },
         {
-          "id": "sinai-withdrawal-1982",
+          "id": "golan-israeli-civil-administration",
           "period": {
             "start": {
-              "year": 1982,
-              "month": 4,
-              "day": 25
-            },
-            "end": {
-              "year": 1983
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-shared-bnbg0j.json"
-        },
-        {
-          "id": "cliopatria-1983-1986",
-          "period": {
-            "start": {
-              "year": 1983
-            },
-            "end": {
-              "year": 1987
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1983-to-1986-szwau6.json"
-        },
-        {
-          "id": "cliopatria-1987-2005",
-          "period": {
-            "start": {
-              "year": 1987
-            },
-            "end": {
-              "year": 2006
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-1987-to-2005-npgem5.json"
-        },
-        {
-          "id": "cliopatria-2006-2013",
-          "period": {
-            "start": {
-              "year": 2006
-            },
-            "end": {
-              "year": 2014
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-2006-to-2013-hef1t1.json"
-        },
-        {
-          "id": "cliopatria-2014-2024",
-          "period": {
-            "start": {
-              "year": 2014
+              "year": 1981,
+              "month": 12,
+              "day": 14
             },
             "end": null
           },
-          "controlType": "unknown",
-          "geometry": "../geometries/state-of-israel-2014-to-present-9384y2.json"
+          "controlType": "direct",
+          "geometry": "../geometries/israel-rebuilt-golan-post1974-f8e969224bea.json"
+        },
+        {
+          "id": "lebanon-september1982-maximum",
+          "period": {
+            "start": {
+              "year": 1982,
+              "month": 9,
+              "day": 18
+            },
+            "end": {
+              "year": 1982,
+              "month": 9,
+              "day": 29
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-lebanon-sep1982-81cfd4abaafd.json"
+        },
+        {
+          "id": "lebanon-after-beirut-withdrawal",
+          "period": {
+            "start": {
+              "year": 1982,
+              "month": 9,
+              "day": 29
+            },
+            "end": {
+              "year": 1983,
+              "month": 9,
+              "day": 3
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-lebanon-sep29-1982-a2a3b1d7caac.json"
+        },
+        {
+          "id": "lebanon-awali-line",
+          "period": {
+            "start": {
+              "year": 1983,
+              "month": 9,
+              "day": 4
+            },
+            "end": {
+              "year": 1985,
+              "month": 2,
+              "day": 16
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-lebanon-awali1983-d4c9951cbef0.json"
+        },
+        {
+          "id": "lebanon-security-zone",
+          "period": {
+            "start": {
+              "year": 1985,
+              "month": 6,
+              "day": 10
+            },
+            "end": {
+              "year": 2000,
+              "month": 5,
+              "day": 24
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-lebanon-zone1999-1c5d10966213.json"
+        },
+        {
+          "id": "lebanon-jezzine-sla",
+          "period": {
+            "start": {
+              "year": 1985,
+              "month": 6,
+              "day": 10
+            },
+            "end": {
+              "year": 1999,
+              "month": 6,
+              "day": 3
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/israel-rebuilt-jezzine-d64535e7e1e5.json"
+        },
+        {
+          "id": "west-bank-area-c",
+          "period": {
+            "start": {
+              "year": 2000,
+              "month": 3,
+              "day": 21
+            },
+            "end": null
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-area-c-4b89e6e48b4c.json"
+        },
+        {
+          "id": "west-bank-area-b-shared-jurisdiction",
+          "period": {
+            "start": {
+              "year": 2000,
+              "month": 3,
+              "day": 21
+            },
+            "end": null
+          },
+          "controlType": "contested",
+          "geometry": "../geometries/israel-rebuilt-area-b-1b719e628dcb.json"
+        },
+        {
+          "id": "hebron-h2",
+          "period": {
+            "start": {
+              "year": 2000,
+              "month": 3,
+              "day": 21
+            },
+            "end": null
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-hebron-h2-acedba286960.json"
+        },
+        {
+          "id": "gaza-october2025-military-presence",
+          "period": {
+            "start": {
+              "year": 2025,
+              "month": 10,
+              "day": 10
+            },
+            "end": null
+          },
+          "controlType": "military",
+          "geometry": "../geometries/israel-rebuilt-gaza-yellow-line2025-665baa6100f5.json"
         }
       ]
     }

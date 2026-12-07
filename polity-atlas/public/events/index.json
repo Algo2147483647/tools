@@ -6,7 +6,8 @@
     "roc.events.json",
     "germany.events.json",
     "union-of-soviet-socialist-republics.events.json",
-    "united-states.events.json"
+    "united-states.events.json",
+    "israel.events.json"
   ],
   "edgeFiles": [
     "ccp.edges.json",
@@ -14,6 +15,7 @@
     "roc.edges.json",
     "germany.edges.json",
     "union-of-soviet-socialist-republics.edges.json",
-    "united-states.edges.json"
+    "united-states.edges.json",
+    "israel.edges.json"
   ]
 }

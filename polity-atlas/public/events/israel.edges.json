@@ -1,0 +1,1997 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "il:sequence:il-independence:il-idf": {
+      "source": "il-independence",
+      "target": "il-idf",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-idf:il-altalena": {
+      "source": "il-idf",
+      "target": "il-altalena",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-altalena:il-first-knesset": {
+      "source": "il-altalena",
+      "target": "il-first-knesset",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-first-knesset:il-transition-law": {
+      "source": "il-first-knesset",
+      "target": "il-transition-law",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-transition-law:il-harari": {
+      "source": "il-transition-law",
+      "target": "il-harari",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-harari:il-return-law": {
+      "source": "il-harari",
+      "target": "il-return-law",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-return-law:il-nationality-law": {
+      "source": "il-return-law",
+      "target": "il-nationality-law",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-nationality-law:il-basic-knesset": {
+      "source": "il-nationality-law",
+      "target": "il-basic-knesset",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-basic-knesset:il-jerusalem-law": {
+      "source": "il-basic-knesset",
+      "target": "il-jerusalem-law",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-jerusalem-law:il-golan-law": {
+      "source": "il-jerusalem-law",
+      "target": "il-golan-law",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-golan-law:il-dignity": {
+      "source": "il-golan-law",
+      "target": "il-dignity",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-dignity:il-nation-state": {
+      "source": "il-dignity",
+      "target": "il-nation-state",
+      "kind": "sequence",
+      "value": "Chronological sequence of institutions events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-war1948:il-suez-war": {
+      "source": "il-war1948",
+      "target": "il-suez-war",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-suez-war:il-six-day-war": {
+      "source": "il-suez-war",
+      "target": "il-six-day-war",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-six-day-war:il-attrition": {
+      "source": "il-six-day-war",
+      "target": "il-attrition",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-attrition:il-munich": {
+      "source": "il-attrition",
+      "target": "il-munich",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-munich:il-october-war": {
+      "source": "il-munich",
+      "target": "il-october-war",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-october-war:il-entebbe": {
+      "source": "il-october-war",
+      "target": "il-entebbe",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-entebbe:il-litani": {
+      "source": "il-entebbe",
+      "target": "il-litani",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-litani:il-osirak": {
+      "source": "il-litani",
+      "target": "il-osirak",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-osirak:il-lebanon-war": {
+      "source": "il-osirak",
+      "target": "il-lebanon-war",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lebanon-war:il-intifada1": {
+      "source": "il-lebanon-war",
+      "target": "il-intifada1",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-intifada1:il-iraqi-missiles": {
+      "source": "il-intifada1",
+      "target": "il-iraqi-missiles",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-iraqi-missiles:il-intifada2": {
+      "source": "il-iraqi-missiles",
+      "target": "il-intifada2",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-intifada2:il-defensive-shield": {
+      "source": "il-intifada2",
+      "target": "il-defensive-shield",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-defensive-shield:il-lebanon2006": {
+      "source": "il-defensive-shield",
+      "target": "il-lebanon2006",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lebanon2006:il-gaza-blockade": {
+      "source": "il-lebanon2006",
+      "target": "il-gaza-blockade",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-gaza-blockade:il-cast-lead": {
+      "source": "il-gaza-blockade",
+      "target": "il-cast-lead",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-cast-lead:il-pillar-defense": {
+      "source": "il-cast-lead",
+      "target": "il-pillar-defense",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-pillar-defense:il-protective-edge": {
+      "source": "il-pillar-defense",
+      "target": "il-protective-edge",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-protective-edge:il-gaza2021": {
+      "source": "il-protective-edge",
+      "target": "il-gaza2021",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-gaza2021:il-october7": {
+      "source": "il-gaza2021",
+      "target": "il-october7",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-october7:il-gaza-ground": {
+      "source": "il-october7",
+      "target": "il-gaza-ground",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-gaza-ground:il-iran-april": {
+      "source": "il-gaza-ground",
+      "target": "il-iran-april",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-iran-april:il-lebanon2024": {
+      "source": "il-iran-april",
+      "target": "il-lebanon2024",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lebanon2024:il-gaza-resumption2025": {
+      "source": "il-lebanon2024",
+      "target": "il-gaza-resumption2025",
+      "kind": "sequence",
+      "value": "Chronological sequence of war events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lydda:il-kafr-qasim": {
+      "source": "il-lydda",
+      "target": "il-kafr-qasim",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-kafr-qasim:il-wadi-salib": {
+      "source": "il-kafr-qasim",
+      "target": "il-wadi-salib",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-wadi-salib:il-military-government-end": {
+      "source": "il-wadi-salib",
+      "target": "il-military-government-end",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-military-government-end:il-black-panthers": {
+      "source": "il-military-government-end",
+      "target": "il-black-panthers",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-black-panthers:il-land-day": {
+      "source": "il-black-panthers",
+      "target": "il-land-day",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-land-day:il-sabra-shatila": {
+      "source": "il-land-day",
+      "target": "il-sabra-shatila",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sabra-shatila:il-solomon": {
+      "source": "il-sabra-shatila",
+      "target": "il-solomon",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-solomon:il-hebron-massacre": {
+      "source": "il-solomon",
+      "target": "il-hebron-massacre",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-hebron-massacre:il-health-insurance": {
+      "source": "il-hebron-massacre",
+      "target": "il-health-insurance",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-health-insurance:il-social-protests": {
+      "source": "il-health-insurance",
+      "target": "il-social-protests",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-social-protests:il-covid-vaccination": {
+      "source": "il-social-protests",
+      "target": "il-covid-vaccination",
+      "kind": "sequence",
+      "value": "Chronological sequence of society events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-bernadotte:il-un-admission": {
+      "source": "il-bernadotte",
+      "target": "il-un-admission",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-un-admission:il-reparations": {
+      "source": "il-un-admission",
+      "target": "il-reparations",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-reparations:il-germany-relations": {
+      "source": "il-reparations",
+      "target": "il-germany-relations",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-germany-relations:il-resolution242": {
+      "source": "il-germany-relations",
+      "target": "il-resolution242",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-resolution242:il-sadat": {
+      "source": "il-resolution242",
+      "target": "il-sadat",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sadat:il-egypt-peace": {
+      "source": "il-sadat",
+      "target": "il-egypt-peace",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-egypt-peace:il-madrid": {
+      "source": "il-egypt-peace",
+      "target": "il-madrid",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-madrid:il-plo-recognition": {
+      "source": "il-madrid",
+      "target": "il-plo-recognition",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-plo-recognition:il-oslo-i": {
+      "source": "il-plo-recognition",
+      "target": "il-oslo-i",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-oslo-i:il-jordan-peace": {
+      "source": "il-oslo-i",
+      "target": "il-jordan-peace",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-jordan-peace:il-camp-david2000": {
+      "source": "il-jordan-peace",
+      "target": "il-camp-david2000",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-camp-david2000:il-roadmap": {
+      "source": "il-camp-david2000",
+      "target": "il-roadmap",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-roadmap:il-abraham": {
+      "source": "il-roadmap",
+      "target": "il-abraham",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-abraham:il-hostage-truce": {
+      "source": "il-abraham",
+      "target": "il-hostage-truce",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-hostage-truce:il-lebanon-ceasefire": {
+      "source": "il-hostage-truce",
+      "target": "il-lebanon-ceasefire",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lebanon-ceasefire:il-gaza-ceasefire2025": {
+      "source": "il-lebanon-ceasefire",
+      "target": "il-gaza-ceasefire2025",
+      "kind": "sequence",
+      "value": "Chronological sequence of diplomacy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-first-election:il-first-government": {
+      "source": "il-first-election",
+      "target": "il-first-government",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-first-government:il-sharett": {
+      "source": "il-first-government",
+      "target": "il-sharett",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sharett:il-ben-gurion-return": {
+      "source": "il-sharett",
+      "target": "il-ben-gurion-return",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-ben-gurion-return:il-eshkol": {
+      "source": "il-ben-gurion-return",
+      "target": "il-eshkol",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-eshkol:il-meir": {
+      "source": "il-eshkol",
+      "target": "il-meir",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-meir:il-rabin-first": {
+      "source": "il-meir",
+      "target": "il-rabin-first",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-rabin-first:il-likud-election": {
+      "source": "il-rabin-first",
+      "target": "il-likud-election",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-likud-election:il-begin": {
+      "source": "il-likud-election",
+      "target": "il-begin",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-begin:il-shamir": {
+      "source": "il-begin",
+      "target": "il-shamir",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-shamir:il-unity-government": {
+      "source": "il-shamir",
+      "target": "il-unity-government",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-unity-government:il-rabin-second": {
+      "source": "il-unity-government",
+      "target": "il-rabin-second",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-rabin-second:il-rabin-assassination": {
+      "source": "il-rabin-second",
+      "target": "il-rabin-assassination",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-rabin-assassination:il-peres": {
+      "source": "il-rabin-assassination",
+      "target": "il-peres",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-peres:il-netanyahu-first": {
+      "source": "il-peres",
+      "target": "il-netanyahu-first",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-netanyahu-first:il-barak": {
+      "source": "il-netanyahu-first",
+      "target": "il-barak",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-barak:il-sharon": {
+      "source": "il-barak",
+      "target": "il-sharon",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sharon:il-olmert": {
+      "source": "il-sharon",
+      "target": "il-olmert",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-olmert:il-netanyahu-return": {
+      "source": "il-olmert",
+      "target": "il-netanyahu-return",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-netanyahu-return:il-bennett": {
+      "source": "il-netanyahu-return",
+      "target": "il-bennett",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-bennett:il-lapid": {
+      "source": "il-bennett",
+      "target": "il-lapid",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lapid:il-netanyahu2022": {
+      "source": "il-lapid",
+      "target": "il-netanyahu2022",
+      "kind": "sequence",
+      "value": "Chronological sequence of government events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-egypt-armistice:il-lebanon-armistice": {
+      "source": "il-egypt-armistice",
+      "target": "il-lebanon-armistice",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lebanon-armistice:il-jordan-armistice": {
+      "source": "il-lebanon-armistice",
+      "target": "il-jordan-armistice",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-jordan-armistice:il-syria-armistice": {
+      "source": "il-jordan-armistice",
+      "target": "il-syria-armistice",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-syria-armistice:il-sinai-withdrawal1957": {
+      "source": "il-syria-armistice",
+      "target": "il-sinai-withdrawal1957",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sinai-withdrawal1957:il-east-jerusalem": {
+      "source": "il-sinai-withdrawal1957",
+      "target": "il-east-jerusalem",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-east-jerusalem:il-sinai-i": {
+      "source": "il-east-jerusalem",
+      "target": "il-sinai-i",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sinai-i:il-golan-disengagement": {
+      "source": "il-sinai-i",
+      "target": "il-golan-disengagement",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-golan-disengagement:il-sinai-ii": {
+      "source": "il-golan-disengagement",
+      "target": "il-sinai-ii",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sinai-ii:il-sinai-withdrawal1982": {
+      "source": "il-sinai-ii",
+      "target": "il-sinai-withdrawal1982",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sinai-withdrawal1982:il-taba": {
+      "source": "il-sinai-withdrawal1982",
+      "target": "il-taba",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-taba:il-gaza-jericho": {
+      "source": "il-taba",
+      "target": "il-gaza-jericho",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-gaza-jericho:il-oslo-ii": {
+      "source": "il-gaza-jericho",
+      "target": "il-oslo-ii",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-oslo-ii:il-hebron-protocol": {
+      "source": "il-oslo-ii",
+      "target": "il-hebron-protocol",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-hebron-protocol:il-wye": {
+      "source": "il-hebron-protocol",
+      "target": "il-wye",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-wye:il-sharm-memorandum": {
+      "source": "il-wye",
+      "target": "il-sharm-memorandum",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-sharm-memorandum:il-lebanon-withdrawal": {
+      "source": "il-sharm-memorandum",
+      "target": "il-lebanon-withdrawal",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-lebanon-withdrawal:il-barrier": {
+      "source": "il-lebanon-withdrawal",
+      "target": "il-barrier",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-barrier:il-gaza-disengagement": {
+      "source": "il-barrier",
+      "target": "il-gaza-disengagement",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-gaza-disengagement:il-gaza-withdrawal": {
+      "source": "il-gaza-disengagement",
+      "target": "il-gaza-withdrawal",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-gaza-withdrawal:il-syria-buffer": {
+      "source": "il-gaza-withdrawal",
+      "target": "il-syria-buffer",
+      "kind": "sequence",
+      "value": "Chronological sequence of borders events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-bank:il-water-carrier": {
+      "source": "il-bank",
+      "target": "il-water-carrier",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-water-carrier:il-bank-crisis": {
+      "source": "il-water-carrier",
+      "target": "il-bank-crisis",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-bank-crisis:il-stabilization": {
+      "source": "il-bank-crisis",
+      "target": "il-stabilization",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-stabilization:il-ofeq": {
+      "source": "il-stabilization",
+      "target": "il-ofeq",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-ofeq:il-oecd": {
+      "source": "il-ofeq",
+      "target": "il-oecd",
+      "kind": "sequence",
+      "value": "Chronological sequence of economy events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-eichmann-trial:il-agranat": {
+      "source": "il-eichmann-trial",
+      "target": "il-agranat",
+      "kind": "sequence",
+      "value": "Chronological sequence of justice events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-agranat:il-kahan": {
+      "source": "il-agranat",
+      "target": "il-kahan",
+      "kind": "sequence",
+      "value": "Chronological sequence of justice events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-kahan:il-bank-mizrahi": {
+      "source": "il-kahan",
+      "target": "il-bank-mizrahi",
+      "kind": "sequence",
+      "value": "Chronological sequence of justice events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-bank-mizrahi:il-judicial-plan": {
+      "source": "il-bank-mizrahi",
+      "target": "il-judicial-plan",
+      "kind": "sequence",
+      "value": "Chronological sequence of justice events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-judicial-plan:il-reasonableness": {
+      "source": "il-judicial-plan",
+      "target": "il-reasonableness",
+      "kind": "sequence",
+      "value": "Chronological sequence of justice events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-reasonableness:il-judicial-ruling": {
+      "source": "il-reasonableness",
+      "target": "il-judicial-ruling",
+      "kind": "sequence",
+      "value": "Chronological sequence of justice events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:sequence:il-judicial-ruling:il-haredi-conscription": {
+      "source": "il-judicial-ruling",
+      "target": "il-haredi-conscription",
+      "kind": "sequence",
+      "value": "Chronological sequence of justice events",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-independence:il-idf": {
+      "source": "il-independence",
+      "target": "il-idf",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-independence:il-first-election": {
+      "source": "il-independence",
+      "target": "il-first-election",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-first-election:il-first-knesset": {
+      "source": "il-first-election",
+      "target": "il-first-knesset",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-first-knesset:il-transition-law": {
+      "source": "il-first-knesset",
+      "target": "il-transition-law",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-war1948:il-egypt-armistice": {
+      "source": "il-war1948",
+      "target": "il-egypt-armistice",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-war1948:il-lebanon-armistice": {
+      "source": "il-war1948",
+      "target": "il-lebanon-armistice",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-war1948:il-jordan-armistice": {
+      "source": "il-war1948",
+      "target": "il-jordan-armistice",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-war1948:il-syria-armistice": {
+      "source": "il-war1948",
+      "target": "il-syria-armistice",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-suez-war:il-sinai-withdrawal1957": {
+      "source": "il-suez-war",
+      "target": "il-sinai-withdrawal1957",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-six-day-war:il-east-jerusalem": {
+      "source": "il-six-day-war",
+      "target": "il-east-jerusalem",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-six-day-war:il-resolution242": {
+      "source": "il-six-day-war",
+      "target": "il-resolution242",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-october-war:il-sinai-i": {
+      "source": "il-october-war",
+      "target": "il-sinai-i",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-october-war:il-golan-disengagement": {
+      "source": "il-october-war",
+      "target": "il-golan-disengagement",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-october-war:il-agranat": {
+      "source": "il-october-war",
+      "target": "il-agranat",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-sinai-i:il-sinai-ii": {
+      "source": "il-sinai-i",
+      "target": "il-sinai-ii",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-egypt-peace:il-sinai-withdrawal1982": {
+      "source": "il-egypt-peace",
+      "target": "il-sinai-withdrawal1982",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-egypt-peace:il-taba": {
+      "source": "il-egypt-peace",
+      "target": "il-taba",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-lebanon-war:il-sabra-shatila": {
+      "source": "il-lebanon-war",
+      "target": "il-sabra-shatila",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-sabra-shatila:il-kahan": {
+      "source": "il-sabra-shatila",
+      "target": "il-kahan",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-plo-recognition:il-oslo-i": {
+      "source": "il-plo-recognition",
+      "target": "il-oslo-i",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-oslo-i:il-gaza-jericho": {
+      "source": "il-oslo-i",
+      "target": "il-gaza-jericho",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-gaza-jericho:il-oslo-ii": {
+      "source": "il-gaza-jericho",
+      "target": "il-oslo-ii",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-oslo-ii:il-hebron-protocol": {
+      "source": "il-oslo-ii",
+      "target": "il-hebron-protocol",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-oslo-ii:il-wye": {
+      "source": "il-oslo-ii",
+      "target": "il-wye",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-rabin-assassination:il-peres": {
+      "source": "il-rabin-assassination",
+      "target": "il-peres",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-dignity:il-bank-mizrahi": {
+      "source": "il-dignity",
+      "target": "il-bank-mizrahi",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-intifada2:il-defensive-shield": {
+      "source": "il-intifada2",
+      "target": "il-defensive-shield",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-gaza-disengagement:il-gaza-withdrawal": {
+      "source": "il-gaza-disengagement",
+      "target": "il-gaza-withdrawal",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-judicial-plan:il-reasonableness": {
+      "source": "il-judicial-plan",
+      "target": "il-reasonableness",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-reasonableness:il-judicial-ruling": {
+      "source": "il-reasonableness",
+      "target": "il-judicial-ruling",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-october7:il-gaza-ground": {
+      "source": "il-october7",
+      "target": "il-gaza-ground",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-gaza-ground:il-hostage-truce": {
+      "source": "il-gaza-ground",
+      "target": "il-hostage-truce",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-lebanon2024:il-lebanon-ceasefire": {
+      "source": "il-lebanon2024",
+      "target": "il-lebanon-ceasefire",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-gaza-ceasefire2025:il-gaza-resumption2025": {
+      "source": "il-gaza-ceasefire2025",
+      "target": "il-gaza-resumption2025",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-sadat:us-camp-david": {
+      "source": "il-sadat",
+      "target": "us-camp-david",
+      "kind": "reference",
+      "value": "Related diplomatic or military developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:us-camp-david:il-egypt-peace": {
+      "source": "us-camp-david",
+      "target": "il-egypt-peace",
+      "kind": "reference",
+      "value": "Related diplomatic or military developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-iran-april:iran-war2025": {
+      "source": "il-iran-april",
+      "target": "iran-war2025",
+      "kind": "reference",
+      "value": "Related diplomatic or military developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:iran-war2025:iran-ceasefire2025": {
+      "source": "iran-war2025",
+      "target": "iran-ceasefire2025",
+      "kind": "reference",
+      "value": "Related diplomatic or military developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:iran-ceasefire2025:iran-attacks2026": {
+      "source": "iran-ceasefire2025",
+      "target": "iran-attacks2026",
+      "kind": "reference",
+      "value": "Related diplomatic or military developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:iran-attacks2026:iran-khamenei-death": {
+      "source": "iran-attacks2026",
+      "target": "iran-khamenei-death",
+      "kind": "reference",
+      "value": "Related diplomatic or military developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-partition-plan:il-independence": {
+      "source": "il-partition-plan",
+      "target": "il-independence",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-nakba:il-lydda": {
+      "source": "il-nakba",
+      "target": "il-lydda",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-nakba:il-absentees-property": {
+      "source": "il-nakba",
+      "target": "il-absentees-property",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-absentees-property:il-nationality-law": {
+      "source": "il-absentees-property",
+      "target": "il-nationality-law",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-gaza-resumption2025:il-gaza-october-ceasefire": {
+      "source": "il-gaza-resumption2025",
+      "target": "il-gaza-october-ceasefire",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-netanyahu2022:il-election2026": {
+      "source": "il-netanyahu2022",
+      "target": "il-election2026",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-election2026:il-eisenkot-coalition-announcement": {
+      "source": "il-election2026",
+      "target": "il-eisenkot-coalition-announcement",
+      "kind": "reference",
+      "value": "Related developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-independence:il-yemen-airlift": {
+      "source": "il-independence",
+      "target": "il-yemen-airlift",
+      "kind": "reference",
+      "value": "Immigration and citizenship developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-yemen-airlift:il-iraq-airlift": {
+      "source": "il-yemen-airlift",
+      "target": "il-iraq-airlift",
+      "kind": "reference",
+      "value": "Immigration and citizenship developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "il:reference:il-return-law:il-soviet-aliyah": {
+      "source": "il-return-law",
+      "target": "il-soviet-aliyah",
+      "kind": "reference",
+      "value": "Immigration and citizenship developments",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,895 @@
+{
+  "asOf": "2026-12-08",
+  "inputs": [
+    {
+      "file": "ne.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/117488dc884bad03366ff727eca013e434615127/geojson/ne_10m_admin_0_map_units.geojson",
+      "sha256": "57da82be755f4afccd8f3b14251bb2752f5df1395f47d2d86f817470c4a48862"
+    },
+    {
+      "file": "ne-disputed.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/117488dc884bad03366ff727eca013e434615127/geojson/ne_10m_admin_0_disputed_areas.geojson",
+      "sha256": "9cafef8b7dfb6b164dc58f218f981f4ace9f716f6c03795d4c62d1ac9f3d50f5"
+    },
+    {
+      "file": "abc.json",
+      "url": "https://orthophotos.geomolg.ps/adaptor/rest/services/ABC_Areas_JurisdictionBorders_07/MapServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+      "sha256": "9ed084d910f2fd1f55e26eb8b765c2221d4cf919c6c771cb87f0123d81148d5d"
+    },
+    {
+      "file": "gaza2025.pdf",
+      "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_22_October_2025_0.pdf",
+      "sha256": "181e47da06e3c7272e3a837a0806a7ce4c6de85e701daea0d7954ac29521589b"
+    },
+    {
+      "file": "ocha/pse_admin1.geojson",
+      "url": "https://data.humdata.org/dataset/2caf8373-816f-458c-9913-71bddb9cab7c/resource/ca372385-4c79-4378-abf1-cb506fb98023/download/pse_admin_boundaries.geojson.zip",
+      "sha256": "071de8f71a154671fdb575c52ba80228b3da16c9a3de7020ea4c81ea7d24cf28",
+      "zipMember": "pse_admin1.geojson"
+    }
+  ],
+  "stages": [
+    {
+      "id": "war1948-first-truce",
+      "start": "1948-06-11",
+      "end": "1948-07-09",
+      "controlType": "military",
+      "sourceGeometry": "june1948",
+      "sources": [
+        "cia1948"
+      ]
+    },
+    {
+      "id": "war1948-october-front",
+      "start": "1948-10-01",
+      "end": "1948-10-15",
+      "controlType": "military",
+      "sourceGeometry": "october1948",
+      "sources": [
+        "westpoint37"
+      ]
+    },
+    {
+      "id": "war1948-negev-enclaves",
+      "start": "1948-10-01",
+      "end": "1948-10-15",
+      "controlType": "military",
+      "sourceGeometry": "negev-oct1948",
+      "sources": [
+        "westpoint37"
+      ]
+    },
+    {
+      "id": "armistice-core",
+      "start": "1949-07-20",
+      "end": null,
+      "controlType": "direct",
+      "sourceGeometry": "core",
+      "sources": [
+        "natural-earth",
+        "ocha-boundaries",
+        "armistice1949"
+      ]
+    },
+    {
+      "id": "suez-war-sinai",
+      "start": "1956-11-05",
+      "end": "1956-12-03",
+      "controlType": "military",
+      "sourceGeometry": "sinai1956",
+      "sources": [
+        "westpoint40",
+        "unef1"
+      ]
+    },
+    {
+      "id": "suez-war-gaza",
+      "start": "1956-11-03",
+      "end": "1957-03-08",
+      "controlType": "military",
+      "sourceGeometry": "gaza",
+      "sources": [
+        "ocha-boundaries",
+        "unef1"
+      ]
+    },
+    {
+      "id": "six-day-war-gaza",
+      "start": "1967-06-06",
+      "end": "1994-05-18",
+      "controlType": "military",
+      "sourceGeometry": "gaza",
+      "sources": [
+        "ocha-boundaries",
+        "gaza-jericho"
+      ]
+    },
+    {
+      "id": "six-day-war-west-bank",
+      "start": "1967-06-08",
+      "end": "1994-05-13",
+      "controlType": "military",
+      "sourceGeometry": "west-bank",
+      "sources": [
+        "ocha-boundaries",
+        "gaza-jericho"
+      ]
+    },
+    {
+      "id": "east-jerusalem-military",
+      "start": "1967-06-07",
+      "end": "1967-06-28",
+      "controlType": "military",
+      "sourceGeometry": "east-jerusalem",
+      "sources": [
+        "natural-earth",
+        "jerusalem1967"
+      ]
+    },
+    {
+      "id": "east-jerusalem-administration",
+      "start": "1967-06-28",
+      "end": null,
+      "controlType": "direct",
+      "sourceGeometry": "east-jerusalem",
+      "sources": [
+        "natural-earth",
+        "jerusalem1967"
+      ]
+    },
+    {
+      "id": "latrun-and-jerusalem-former-no-mans-land",
+      "start": "1967-06-07",
+      "end": null,
+      "controlType": "direct",
+      "sourceGeometry": "latrun",
+      "sources": [
+        "natural-earth"
+      ]
+    },
+    {
+      "id": "sinai-before-october-war",
+      "start": "1967-06-09",
+      "end": "1973-10-06",
+      "controlType": "military",
+      "sourceGeometry": "sinai-full",
+      "sources": [
+        "natural-earth",
+        "westpoint42"
+      ]
+    },
+    {
+      "id": "golan-purple-line",
+      "start": "1967-06-10",
+      "end": "1973-10-06",
+      "controlType": "military",
+      "sourceGeometry": "golan1967",
+      "sources": [
+        "natural-earth",
+        "westpoint11b"
+      ]
+    },
+    {
+      "id": "sinai-egyptian-bridgeheads",
+      "start": "1973-10-13",
+      "end": "1973-10-16",
+      "controlType": "military",
+      "sourceGeometry": "sinai-oct13",
+      "sources": [
+        "westpoint12a"
+      ]
+    },
+    {
+      "id": "sinai-october-ceasefire",
+      "start": "1973-10-24",
+      "end": "1974-01-25",
+      "controlType": "military",
+      "sourceGeometry": "sinai-oct24",
+      "sources": [
+        "westpoint13b"
+      ]
+    },
+    {
+      "id": "egypt-west-of-canal-bridgehead",
+      "start": "1973-10-24",
+      "end": "1974-01-25",
+      "controlType": "military",
+      "sourceGeometry": "west-canal-oct24",
+      "sources": [
+        "westpoint13b"
+      ]
+    },
+    {
+      "id": "golan-october-ceasefire",
+      "start": "1973-10-24",
+      "end": "1974-06-06",
+      "controlType": "military",
+      "sourceGeometry": "golan1973",
+      "sources": [
+        "westpoint11b",
+        "undof1974"
+      ]
+    },
+    {
+      "id": "sinai-first-disengagement",
+      "start": "1974-03-05",
+      "end": "1975-11-17",
+      "controlType": "military",
+      "sourceGeometry": "sinai1974",
+      "sources": [
+        "sandia-sinai",
+        "unef2"
+      ]
+    },
+    {
+      "id": "golan-after-disengagement",
+      "start": "1974-06-26",
+      "end": "1981-12-14",
+      "controlType": "military",
+      "sourceGeometry": "golan-post1974",
+      "sources": [
+        "natural-earth",
+        "undof1974",
+        "undof2024"
+      ]
+    },
+    {
+      "id": "sinai-second-disengagement",
+      "start": "1976-02-22",
+      "end": "1979-05-25",
+      "controlType": "military",
+      "sourceGeometry": "sinai1976",
+      "sources": [
+        "sinai1975",
+        "unef2"
+      ]
+    },
+    {
+      "id": "sinai-el-arish-ras-muhammad",
+      "start": "1980-01-25",
+      "end": "1982-04-25",
+      "controlType": "military",
+      "sourceGeometry": "sinai1980",
+      "sources": [
+        "peace1979",
+        "sinai-withdrawal1980"
+      ]
+    },
+    {
+      "id": "golan-israeli-civil-administration",
+      "start": "1981-12-14",
+      "end": null,
+      "controlType": "direct",
+      "sourceGeometry": "golan-post1974",
+      "sources": [
+        "natural-earth",
+        "golan-law",
+        "undof2024"
+      ]
+    },
+    {
+      "id": "lebanon-september1982-maximum",
+      "start": "1982-09-18",
+      "end": "1982-09-29",
+      "controlType": "military",
+      "sourceGeometry": "lebanon-sep1982",
+      "sources": [
+        "lebanon-jhu"
+      ]
+    },
+    {
+      "id": "lebanon-after-beirut-withdrawal",
+      "start": "1982-09-29",
+      "end": "1983-09-03",
+      "controlType": "military",
+      "sourceGeometry": "lebanon-sep29-1982",
+      "sources": [
+        "lebanon-jhu"
+      ]
+    },
+    {
+      "id": "lebanon-awali-line",
+      "start": "1983-09-04",
+      "end": "1985-02-16",
+      "controlType": "military",
+      "sourceGeometry": "lebanon-awali1983",
+      "sources": [
+        "lebanon-jhu"
+      ]
+    },
+    {
+      "id": "lebanon-security-zone",
+      "start": "1985-06-10",
+      "end": "2000-05-24",
+      "controlType": "military",
+      "sourceGeometry": "lebanon-zone1999",
+      "sources": [
+        "lebanon-jhu",
+        "sandia-lebanon"
+      ]
+    },
+    {
+      "id": "lebanon-jezzine-sla",
+      "start": "1985-06-10",
+      "end": "1999-06-03",
+      "controlType": "indirect",
+      "sourceGeometry": "jezzine",
+      "sources": [
+        "lebanon-jhu"
+      ]
+    },
+    {
+      "id": "west-bank-area-c",
+      "start": "2000-03-21",
+      "end": null,
+      "controlType": "military",
+      "sourceGeometry": "area-c",
+      "sources": [
+        "geomolg-abc",
+        "redeployment2000"
+      ]
+    },
+    {
+      "id": "west-bank-area-b-shared-jurisdiction",
+      "start": "2000-03-21",
+      "end": null,
+      "controlType": "contested",
+      "sourceGeometry": "area-b",
+      "sources": [
+        "geomolg-abc",
+        "redeployment2000"
+      ]
+    },
+    {
+      "id": "hebron-h2",
+      "start": "2000-03-21",
+      "end": null,
+      "controlType": "military",
+      "sourceGeometry": "hebron-h2",
+      "sources": [
+        "geomolg-abc",
+        "redeployment2000"
+      ]
+    },
+    {
+      "id": "gaza-october2025-military-presence",
+      "start": "2025-10-10",
+      "end": null,
+      "controlType": "military",
+      "sourceGeometry": "gaza-yellow-line2025",
+      "sources": [
+        "ocha-gaza2025",
+        "ocha-gaza2026"
+      ]
+    }
+  ],
+  "georeferencing": {
+    "cia1948": {
+      "controls": [
+        [
+          258,
+          226,
+          34.99,
+          32.82
+        ],
+        [
+          187,
+          454,
+          34.75,
+          32.05
+        ],
+        [
+          315,
+          553,
+          35.22,
+          31.78
+        ],
+        [
+          193,
+          709,
+          34.79,
+          31.25
+        ],
+        [
+          396,
+          100,
+          35.58,
+          33.24
+        ],
+        [
+          405,
+          258,
+          35.53,
+          32.79
+        ]
+      ],
+      "matrix": [
+        [
+          0.003727199269673914,
+          0.00040033276528270373
+        ],
+        [
+          -7.520943145239434e-06,
+          -0.0031766265520432047
+        ],
+        [
+          34.0566317750402,
+          33.42234289990142
+        ]
+      ],
+      "maxResidualDegrees": 0.0534524405255449
+    },
+    "oct1948": {
+      "controls": [
+        [
+          535,
+          230,
+          34.99,
+          32.82
+        ],
+        [
+          484,
+          470,
+          34.78,
+          32.08
+        ],
+        [
+          606,
+          578,
+          35.22,
+          31.78
+        ],
+        [
+          475,
+          745,
+          34.79,
+          31.25
+        ],
+        [
+          690,
+          165,
+          35.5,
+          32.96
+        ],
+        [
+          567,
+          134,
+          35.1,
+          33.09
+        ]
+      ],
+      "matrix": [
+        [
+          0.0033839579991041366,
+          -9.906972880349402e-05
+        ],
+        [
+          -3.843993350530206e-06,
+          -0.002995143252588678
+        ],
+        [
+          33.17149645826133,
+          33.54454995201749
+        ]
+      ],
+      "maxResidualDegrees": 0.02892327818063461
+    },
+    "sinai1956": {
+      "controls": [
+        [
+          104,
+          132,
+          32.3,
+          31.26
+        ],
+        [
+          381,
+          160,
+          33.8,
+          31.13
+        ],
+        [
+          146,
+          411,
+          32.55,
+          29.97
+        ],
+        [
+          592,
+          493,
+          34.96,
+          29.55
+        ],
+        [
+          460,
+          859,
+          34.3,
+          27.91
+        ]
+      ],
+      "matrix": [
+        [
+          0.005386604943559025,
+          -7.847700510768417e-05
+        ],
+        [
+          0.00010763272533099999,
+          -0.004588939025202063
+        ],
+        [
+          31.724631725887004,
+          31.876469299277293
+        ]
+      ],
+      "maxResidualDegrees": 0.0188444249618448
+    },
+    "sinai1973": {
+      "controls": [
+        [
+          605,
+          193,
+          32.3,
+          31.26
+        ],
+        [
+          612,
+          358,
+          32.31,
+          30.85
+        ],
+        [
+          589,
+          468,
+          32.27,
+          30.59
+        ],
+        [
+          686,
+          728,
+          32.55,
+          29.97
+        ],
+        [
+          799,
+          299,
+          32.71,
+          31.02
+        ]
+      ],
+      "matrix": [
+        [
+          0.002168381243652497,
+          0.0001077251748394901
+        ],
+        [
+          0.00015259938644052173,
+          -0.002422266991917943
+        ],
+        [
+          30.93832779649685,
+          31.658286943013852
+        ]
+      ],
+      "maxResidualDegrees": 0.020746406739848854
+    },
+    "sinai1974": {
+      "controls": [
+        [
+          362,
+          146,
+          32.3,
+          31.26
+        ],
+        [
+          357,
+          387,
+          32.27,
+          30.59
+        ],
+        [
+          444,
+          610,
+          32.55,
+          29.97
+        ],
+        [
+          365,
+          303,
+          32.31,
+          30.85
+        ]
+      ],
+      "matrix": [
+        [
+          0.003323296482187781,
+          -0.00011083463277885198
+        ],
+        [
+          -5.28824975260106e-05,
+          -0.002774151388081278
+        ],
+        [
+          31.107117766660448,
+          31.712694556513433
+        ]
+      ],
+      "maxResidualDegrees": 0.019254932563768954
+    },
+    "sinai1975": {
+      "controls": [
+        [
+          176,
+          98,
+          32.3,
+          31.26
+        ],
+        [
+          174,
+          293,
+          32.27,
+          30.59
+        ],
+        [
+          239,
+          462,
+          32.55,
+          29.97
+        ],
+        [
+          513,
+          130,
+          33.8,
+          31.13
+        ],
+        [
+          391,
+          754,
+          33.18,
+          28.9
+        ]
+      ],
+      "matrix": [
+        [
+          0.004448895133519342,
+          -9.833913572506363e-05
+        ],
+        [
+          -0.00011547464813398134,
+          -0.003577386425966167
+        ],
+        [
+          31.531675805892874,
+          31.64214811030815
+        ]
+      ],
+      "maxResidualDegrees": 0.014648255910064998
+    },
+    "sinai1980": {
+      "controls": [
+        [
+          156,
+          257,
+          32.3,
+          31.26
+        ],
+        [
+          491,
+          287,
+          33.8,
+          31.13
+        ],
+        [
+          215,
+          585,
+          32.55,
+          29.97
+        ],
+        [
+          750,
+          684,
+          34.96,
+          29.55
+        ],
+        [
+          608,
+          1126,
+          34.3,
+          27.91
+        ]
+      ],
+      "matrix": [
+        [
+          0.004503033517065357,
+          -7.667109607332078e-05
+        ],
+        [
+          -3.579392822199157e-05,
+          -0.0038278750158163358
+        ],
+        [
+          31.60369278943188,
+          32.248066900953404
+        ]
+      ],
+      "maxResidualDegrees": 0.022572445841801295
+    },
+    "golan1973": {
+      "controls": [
+        [
+          946,
+          316,
+          35.82,
+          33.125
+        ],
+        [
+          1008,
+          423,
+          35.91,
+          32.99
+        ],
+        [
+          768,
+          549,
+          35.53,
+          32.79
+        ],
+        [
+          825,
+          401,
+          35.62,
+          33.02
+        ],
+        [
+          840,
+          234,
+          35.65,
+          33.24
+        ],
+        [
+          1150,
+          671,
+          36.1,
+          32.62
+        ]
+      ],
+      "matrix": [
+        [
+          0.0015343210392905998,
+          1.1642352297478114e-05
+        ],
+        [
+          -6.336312546943723e-05,
+          -0.0014334082096857242
+        ],
+        [
+          34.383138058820585,
+          33.573132865210205
+        ]
+      ],
+      "maxResidualDegrees": 0.013467645429621337
+    },
+    "lebanon2000": {
+      "controls": [
+        [
+          579,
+          902,
+          35.37,
+          33.56
+        ],
+        [
+          470,
+          1105,
+          35.2,
+          33.27
+        ],
+        [
+          430,
+          1208,
+          35.14,
+          33.12
+        ],
+        [
+          747,
+          1054,
+          35.59,
+          33.36
+        ],
+        [
+          681,
+          926,
+          35.58,
+          33.54
+        ]
+      ],
+      "matrix": [
+        [
+          0.0014281705137722384,
+          7.611686380994581e-05
+        ],
+        [
+          -0.000176575076834308,
+          -0.0014083210893434256
+        ],
+        [
+          34.72912316812368,
+          34.788991267208715
+        ]
+      ],
+      "maxResidualDegrees": 0.0419296017835546
+    },
+    "lebanon-jhu": {
+      "controls": [
+        [
+          1049,
+          230,
+          35.501,
+          33.895
+        ],
+        [
+          945,
+          506,
+          35.371,
+          33.561
+        ],
+        [
+          818,
+          753,
+          35.196,
+          33.27
+        ],
+        [
+          1024,
+          669,
+          35.483,
+          33.378
+        ],
+        [
+          1283,
+          563,
+          35.843,
+          33.501
+        ],
+        [
+          1096,
+          530,
+          35.584,
+          33.542
+        ]
+      ],
+      "matrix": [
+        [
+          0.0014046025901517532,
+          1.7540875727426506e-05
+        ],
+        [
+          3.622410013622013e-05,
+          -0.0011831104924174274
+        ],
+        [
+          34.02177172544398,
+          34.14737927803381
+        ]
+      ],
+      "maxResidualDegrees": 0.0055768575793866985
+    },
+    "gaza-ocha2025": {
+      "utmMatrix": [
+        [
+          154.79776202100513,
+          -0.15514387361979715
+        ],
+        [
+          -0.13504229651607602,
+          -154.68634695790752
+        ],
+        [
+          525699.0518289751,
+          3500330.93101596
+        ]
+      ],
+      "rmsMeters": 45.746228555787845,
+      "p95Meters": 51.477174087026164,
+      "method": "affine ICP of OCHA PDF Gaza boundary against OCHA COD-AB Gaza boundary; 700 uniformly sampled boundary points"
+    }
+  }
+}

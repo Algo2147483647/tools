@@ -4,38 +4,35 @@ import { describe, expect, it } from 'vitest';
 import { geoContains } from 'd3-geo';
 import { activeAt, mergeDatasets } from '../src/domain';
 import { sphericalGeometry } from '../src/geo';
-
-const read = (name: string) => resolvedDataset(JSON.parse(readFileSync(`public/data/${name}`, 'utf8')));
-const israel = read('israel.json').polities[0];
-describe('Israel source import and Sinai corrections', () => {
-  it('registers a unique independent polity', () => {
-    const manifest = JSON.parse(readFileSync('public/data/index.json', 'utf8'));
-    expect(mergeDatasets(manifest.files.map((f:string)=>JSON.parse(readFileSync('public/data/'+f,'utf8')))).filter(p => p.id === 'israel')).toHaveLength(1);
-    expect(israel.territories).toHaveLength(16);
-  });
-  it('has continuous annual recall and preserves declaration and half-open boundaries', () => {
-    for (let year = 1948; year <= 2026; year++) {
-      expect(israel.territories.filter(t => activeAt(t.period, { year, month: 6, day: 1 }))).toHaveLength(year === 1973 ? 2 : 1);
-    }
-    expect(israel.territories.some(t => activeAt(t.period, { year: 1948, month: 5, day: 13 }))).toBe(false);
-    expect(israel.territories.some(t => activeAt(t.period, { year: 1948, month: 5, day: 14 }))).toBe(true);
-    for (const t of israel.territories) if (t.period.end) expect(activeAt(t.period, t.period.end)).toBe(false);
-    expect(israel.territories.at(-1)?.period).toEqual({ start: { year: 2014 }, end: null });
-  });
-  it('restores prewar Sinai and leaves unresolved withdrawal stages unpainted', () => {
-    for (const [year, inside] of [[1972, true], [1973, true], [1975, false], [1976, false], [1982, false], [1983, false]] as const) {
-      const ts = israel.territories.filter(t => activeAt(t.period, { year, month: 7, day: 1 }));
-      for (const point of [[33.8, 29.5], [34.25, 28.0]] as [number, number][]) {
-        expect(ts.some(t => geoContains(sphericalGeometry(t.geometry), point))).toBe(inside);
-      }
-    }
-  });
-  it('stops the prewar snapshot on October 6 and marks the April 25 withdrawal boundary', () => {
-    const prewar = israel.territories.find(t => t.id === 'sinai-prewar-1973')!;
-    expect(activeAt(prewar.period, {year:1973,month:10,day:5})).toBe(true);
-    expect(activeAt(prewar.period, {year:1973,month:10,day:6})).toBe(false);
-    const post = israel.territories.find(t => t.id === 'sinai-withdrawal-1982')!;
-    expect(activeAt(post.period, {year:1982,month:4,day:24})).toBe(false);
-    expect(activeAt(post.period, {year:1982,month:4,day:25})).toBe(true);
-  });
+const read = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
+const israel = resolvedDataset(read('public/data/israel.json')).polities[0];
+const contains = (year:number, month:number, day:number, point:[number,number]) => israel.territories.some(t => activeAt(t.period,{year,month,day}) && geoContains(sphericalGeometry(t.geometry),point));
+describe('Independent Israeli territorial reconstruction', () => {
+ it('loads unique polity and independently reconstructed geometries', () => {
+  const all=mergeDatasets(read('public/data/index.json').files.map((f:string)=>read('public/data/'+f)));
+  expect(all.filter(p=>p.id==='israel')).toHaveLength(1);
+  const raw=read('public/data/israel.json').polities[0];
+  expect(raw.territories).toHaveLength(31);
+  for(const t of raw.territories) expect(t.geometry).toMatch(/israel-rebuilt-/);
+  for(const t of israel.territories) if(t.period.end) expect(activeAt(t.period,t.period.end)).toBe(false);
+ });
+ it('does not back-project later armistice boundaries into the 1948 war', () => {
+  expect(contains(1948,6,15,[34.95,29.56])).toBe(false);
+  expect(contains(1950,1,1,[34.95,29.56])).toBe(true);
+  expect(contains(1950,1,1,[34.78,32.08])).toBe(true);
+  expect(contains(1950,1,1,[35.21,31.90])).toBe(false);
+ });
+ it('separates Sinai conquest, phased withdrawals and final evacuation', () => {
+  expect(contains(1967,6,10,[34.62,29.05])).toBe(true);
+  expect(contains(1980,2,1,[34.62,29.05])).toBe(true);
+  expect(contains(1982,4,25,[34.62,29.05])).toBe(false);
+  expect(contains(1972,1,1,[31.24,30.04])).toBe(false);
+  const pre=israel.territories.find(t=>t.id==='sinai-before-october-war')!;
+  expect(activeAt(pre.period,{year:1973,month:10,day:6})).toBe(false);
+ });
+ it('keeps Area A out of Israeli control layers and ends the Lebanon security zone', () => {
+  expect(contains(2020,1,1,[35.204,31.903])).toBe(false);
+  expect(contains(1990,1,1,[35.59,33.36])).toBe(true);
+  expect(contains(2000,5,24,[35.59,33.36])).toBe(false);
+ });
 });
