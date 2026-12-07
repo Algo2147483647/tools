@@ -1,0 +1,1589 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "su:sequence:su-october-revolution:su-sovnarkom": {
+      "source": "su-october-revolution",
+      "target": "su-sovnarkom",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-sovnarkom:su-constituent-assembly": {
+      "source": "su-sovnarkom",
+      "target": "su-constituent-assembly",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-constituent-assembly:su-capital-moscow": {
+      "source": "su-constituent-assembly",
+      "target": "su-capital-moscow",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-capital-moscow:su-constitution1918": {
+      "source": "su-capital-moscow",
+      "target": "su-constitution1918",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-constitution1918:su-party-unity": {
+      "source": "su-constitution1918",
+      "target": "su-party-unity",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-party-unity:su-stalin-secretary": {
+      "source": "su-party-unity",
+      "target": "su-stalin-secretary",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-stalin-secretary:su-union-formation": {
+      "source": "su-stalin-secretary",
+      "target": "su-union-formation",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-union-formation:su-lenin-death": {
+      "source": "su-union-formation",
+      "target": "su-lenin-death",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-lenin-death:su-constitution1924": {
+      "source": "su-lenin-death",
+      "target": "su-constitution1924",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-constitution1924:su-constitution1936": {
+      "source": "su-constitution1924",
+      "target": "su-constitution1936",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-constitution1936:su-state-defense": {
+      "source": "su-constitution1936",
+      "target": "su-state-defense",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-state-defense:su-council-ministers": {
+      "source": "su-state-defense",
+      "target": "su-council-ministers",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-council-ministers:su-stalin-death": {
+      "source": "su-council-ministers",
+      "target": "su-stalin-death",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-stalin-death:su-khrushchev-secretary": {
+      "source": "su-stalin-death",
+      "target": "su-khrushchev-secretary",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-khrushchev-secretary:su-crimea-transfer": {
+      "source": "su-khrushchev-secretary",
+      "target": "su-crimea-transfer",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-crimea-transfer:su-secret-speech": {
+      "source": "su-crimea-transfer",
+      "target": "su-secret-speech",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-secret-speech:su-brezhnev-secretary": {
+      "source": "su-secret-speech",
+      "target": "su-brezhnev-secretary",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-brezhnev-secretary:su-constitution1977": {
+      "source": "su-brezhnev-secretary",
+      "target": "su-constitution1977",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-constitution1977:su-andropov-secretary": {
+      "source": "su-constitution1977",
+      "target": "su-andropov-secretary",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-andropov-secretary:su-chernenko-secretary": {
+      "source": "su-andropov-secretary",
+      "target": "su-chernenko-secretary",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-chernenko-secretary:su-gorbachev-secretary": {
+      "source": "su-chernenko-secretary",
+      "target": "su-gorbachev-secretary",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-gorbachev-secretary:su-congress-election": {
+      "source": "su-gorbachev-secretary",
+      "target": "su-congress-election",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-congress-election:su-article6": {
+      "source": "su-congress-election",
+      "target": "su-article6",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-article6:su-president": {
+      "source": "su-article6",
+      "target": "su-president",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-president:su-russian-sovereignty": {
+      "source": "su-president",
+      "target": "su-russian-sovereignty",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-russian-sovereignty:su-union-referendum": {
+      "source": "su-russian-sovereignty",
+      "target": "su-union-referendum",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-union-referendum:su-august-coup": {
+      "source": "su-union-referendum",
+      "target": "su-august-coup",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-august-coup:su-belovezha": {
+      "source": "su-august-coup",
+      "target": "su-belovezha",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-belovezha:su-gorbachev-resigns": {
+      "source": "su-belovezha",
+      "target": "su-gorbachev-resigns",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-gorbachev-resigns:su-union-dissolution": {
+      "source": "su-gorbachev-resigns",
+      "target": "su-union-dissolution",
+      "kind": "sequence",
+      "value": "政权与制度事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-peace-decree:su-brest-treaty": {
+      "source": "su-peace-decree",
+      "target": "su-brest-treaty",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-brest-treaty:su-comintern": {
+      "source": "su-brest-treaty",
+      "target": "su-comintern",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-comintern:su-rapallo": {
+      "source": "su-comintern",
+      "target": "su-rapallo",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-rapallo:su-us-recognition": {
+      "source": "su-rapallo",
+      "target": "su-us-recognition",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-us-recognition:su-league-entry": {
+      "source": "su-us-recognition",
+      "target": "su-league-entry",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-league-entry:su-moscow-peace": {
+      "source": "su-league-entry",
+      "target": "su-moscow-peace",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-moscow-peace:su-japan-neutrality": {
+      "source": "su-moscow-peace",
+      "target": "su-japan-neutrality",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-japan-neutrality:su-tehran": {
+      "source": "su-japan-neutrality",
+      "target": "su-tehran",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-tehran:su-yalta": {
+      "source": "su-tehran",
+      "target": "su-yalta",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-yalta:su-potsdam": {
+      "source": "su-yalta",
+      "target": "su-potsdam",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-potsdam:su-japan-war-declaration": {
+      "source": "su-potsdam",
+      "target": "su-japan-war-declaration",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-japan-war-declaration:su-berlin-blockade": {
+      "source": "su-japan-war-declaration",
+      "target": "su-berlin-blockade",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-berlin-blockade:su-warsaw-pact": {
+      "source": "su-berlin-blockade",
+      "target": "su-warsaw-pact",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-warsaw-pact:su-cuban-crisis": {
+      "source": "su-warsaw-pact",
+      "target": "su-cuban-crisis",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-cuban-crisis:su-partial-test-ban": {
+      "source": "su-cuban-crisis",
+      "target": "su-partial-test-ban",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-partial-test-ban:su-salt1": {
+      "source": "su-partial-test-ban",
+      "target": "su-salt1",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-salt1:su-salt2": {
+      "source": "su-salt1",
+      "target": "su-salt2",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-salt2:su-inf-treaty": {
+      "source": "su-salt2",
+      "target": "su-inf-treaty",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-inf-treaty:su-start1": {
+      "source": "su-inf-treaty",
+      "target": "su-start1",
+      "kind": "sequence",
+      "value": "外交事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-land-decree:su-goelro": {
+      "source": "su-land-decree",
+      "target": "su-goelro",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-goelro:su-nep-tax": {
+      "source": "su-goelro",
+      "target": "su-nep-tax",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-nep-tax:su-first-five-year": {
+      "source": "su-nep-tax",
+      "target": "su-first-five-year",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-first-five-year:su-collectivization-decision": {
+      "source": "su-first-five-year",
+      "target": "su-collectivization-decision",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-collectivization-decision:su-second-five-year": {
+      "source": "su-collectivization-decision",
+      "target": "su-second-five-year",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-second-five-year:su-fourth-five-year": {
+      "source": "su-second-five-year",
+      "target": "su-fourth-five-year",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-fourth-five-year:su-currency-reform": {
+      "source": "su-fourth-five-year",
+      "target": "su-currency-reform",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-currency-reform:su-kosygin-reform": {
+      "source": "su-currency-reform",
+      "target": "su-kosygin-reform",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-kosygin-reform:su-enterprise-law": {
+      "source": "su-kosygin-reform",
+      "target": "su-enterprise-law",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-enterprise-law:su-cooperatives-law": {
+      "source": "su-enterprise-law",
+      "target": "su-cooperatives-law",
+      "kind": "sequence",
+      "value": "经济政策与计划的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-cheka:su-red-terror-decree": {
+      "source": "su-cheka",
+      "target": "su-red-terror-decree",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-red-terror-decree:su-kronstadt": {
+      "source": "su-red-terror-decree",
+      "target": "su-kronstadt",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-kronstadt:su-kirov-assassination": {
+      "source": "su-kronstadt",
+      "target": "su-kirov-assassination",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-kirov-assassination:su-great-purge": {
+      "source": "su-kirov-assassination",
+      "target": "su-great-purge",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-great-purge:su-order00447": {
+      "source": "su-great-purge",
+      "target": "su-order00447",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-order00447:su-katyn-decision": {
+      "source": "su-order00447",
+      "target": "su-katyn-decision",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-katyn-decision:su-katyn-massacre": {
+      "source": "su-katyn-decision",
+      "target": "su-katyn-massacre",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-katyn-massacre:su-crimean-deportation": {
+      "source": "su-katyn-massacre",
+      "target": "su-crimean-deportation",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-crimean-deportation:su-novocherkassk": {
+      "source": "su-crimean-deportation",
+      "target": "su-novocherkassk",
+      "kind": "sequence",
+      "value": "国内安全与政治镇压事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-civil-war:su-red-army": {
+      "source": "su-civil-war",
+      "target": "su-red-army",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-red-army:su-poland-invasion": {
+      "source": "su-red-army",
+      "target": "su-poland-invasion",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-poland-invasion:su-winter-war": {
+      "source": "su-poland-invasion",
+      "target": "su-winter-war",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-winter-war:su-leningrad-siege": {
+      "source": "su-winter-war",
+      "target": "su-leningrad-siege",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-leningrad-siege:su-moscow-counteroffensive": {
+      "source": "su-leningrad-siege",
+      "target": "su-moscow-counteroffensive",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-moscow-counteroffensive:su-kursk": {
+      "source": "su-moscow-counteroffensive",
+      "target": "su-kursk",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-kursk:su-hungary-intervention": {
+      "source": "su-kursk",
+      "target": "su-hungary-intervention",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-hungary-intervention:su-czechoslovakia-invasion": {
+      "source": "su-hungary-intervention",
+      "target": "su-czechoslovakia-invasion",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-czechoslovakia-invasion:su-afghan-deployment": {
+      "source": "su-czechoslovakia-invasion",
+      "target": "su-afghan-deployment",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-afghan-deployment:su-afghan-withdrawal": {
+      "source": "su-afghan-deployment",
+      "target": "su-afghan-withdrawal",
+      "kind": "sequence",
+      "value": "军事事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-literacy-decree:su-famine1921": {
+      "source": "su-literacy-decree",
+      "target": "su-famine1921",
+      "kind": "sequence",
+      "value": "教育、社会与民生事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-famine1921:su-primary-education": {
+      "source": "su-famine1921",
+      "target": "su-primary-education",
+      "kind": "sequence",
+      "value": "教育、社会与民生事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-primary-education:su-famine1931": {
+      "source": "su-primary-education",
+      "target": "su-famine1931",
+      "kind": "sequence",
+      "value": "教育、社会与民生事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-famine1931:su-housing-resolution": {
+      "source": "su-famine1931",
+      "target": "su-housing-resolution",
+      "kind": "sequence",
+      "value": "教育、社会与民生事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-atomic-test:su-obninsk": {
+      "source": "su-atomic-test",
+      "target": "su-obninsk",
+      "kind": "sequence",
+      "value": "科技与航天事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-obninsk:su-sputnik": {
+      "source": "su-obninsk",
+      "target": "su-sputnik",
+      "kind": "sequence",
+      "value": "科技与航天事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-sputnik:su-gagarin": {
+      "source": "su-sputnik",
+      "target": "su-gagarin",
+      "kind": "sequence",
+      "value": "科技与航天事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-gagarin:su-apollo-soyuz": {
+      "source": "su-gagarin",
+      "target": "su-apollo-soyuz",
+      "kind": "sequence",
+      "value": "科技与航天事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-apollo-soyuz:su-chernobyl": {
+      "source": "su-apollo-soyuz",
+      "target": "su-chernobyl",
+      "kind": "sequence",
+      "value": "科技与航天事件的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-october-revolution:su-sovnarkom": {
+      "source": "su-october-revolution",
+      "target": "su-sovnarkom",
+      "kind": "reference",
+      "value": "起义后全俄苏维埃二大成立中央政府",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-sovnarkom:su-land-decree": {
+      "source": "su-sovnarkom",
+      "target": "su-land-decree",
+      "kind": "reference",
+      "value": "全俄苏维埃二大的政府组织与土地政策决议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-sovnarkom:su-peace-decree": {
+      "source": "su-sovnarkom",
+      "target": "su-peace-decree",
+      "kind": "reference",
+      "value": "全俄苏维埃二大的政府组织与和平政策决议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-peace-decree:su-brest-treaty": {
+      "source": "su-peace-decree",
+      "target": "su-brest-treaty",
+      "kind": "reference",
+      "value": "退出第一次世界大战的外交过程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-civil-war:su-red-terror-decree": {
+      "source": "su-civil-war",
+      "target": "su-red-terror-decree",
+      "kind": "reference",
+      "value": "内战时期的国内镇压政策",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-civil-war:su-nep-tax": {
+      "source": "su-civil-war",
+      "target": "su-nep-tax",
+      "kind": "reference",
+      "value": "内战末期经济政策转变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-kronstadt:su-nep-tax": {
+      "source": "su-kronstadt",
+      "target": "su-nep-tax",
+      "kind": "reference",
+      "value": "1921年3月的政治危机与经济政策调整",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-union-formation:su-constitution1924": {
+      "source": "su-union-formation",
+      "target": "su-constitution1924",
+      "kind": "reference",
+      "value": "联盟成立条约与联盟宪法",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-first-five-year:su-collectivization-decision": {
+      "source": "su-first-five-year",
+      "target": "su-collectivization-decision",
+      "kind": "reference",
+      "value": "第一个五年计划时期的农业政策",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-collectivization-decision:su-famine1931": {
+      "source": "su-collectivization-decision",
+      "target": "su-famine1931",
+      "kind": "reference",
+      "value": "农业集体化时期的粮食危机",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-great-purge:su-order00447": {
+      "source": "su-great-purge",
+      "target": "su-order00447",
+      "kind": "reference",
+      "value": "大清洗期间的大规模行动命令",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:dependency:su-katyn-decision:su-katyn-massacre": {
+      "source": "su-katyn-decision",
+      "target": "su-katyn-massacre",
+      "kind": "dependency",
+      "value": "政治局决议与后续处决行动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-winter-war:su-moscow-peace": {
+      "source": "su-winter-war",
+      "target": "su-moscow-peace",
+      "kind": "reference",
+      "value": "结束冬季战争的和平条约",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-state-defense:su-moscow-counteroffensive": {
+      "source": "su-state-defense",
+      "target": "su-moscow-counteroffensive",
+      "kind": "reference",
+      "value": "苏德战争中的战争指挥机构与作战",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-stalin-death:su-secret-speech": {
+      "source": "su-stalin-death",
+      "target": "su-secret-speech",
+      "kind": "reference",
+      "value": "斯大林去世后的党内政策调整",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-warsaw-pact:su-hungary-intervention": {
+      "source": "su-warsaw-pact",
+      "target": "su-hungary-intervention",
+      "kind": "reference",
+      "value": "华约体系下的苏联对匈军事干预",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-warsaw-pact:su-czechoslovakia-invasion": {
+      "source": "su-warsaw-pact",
+      "target": "su-czechoslovakia-invasion",
+      "kind": "reference",
+      "value": "华约成员国参与的军事干预",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-brezhnev-secretary:su-kosygin-reform": {
+      "source": "su-brezhnev-secretary",
+      "target": "su-kosygin-reform",
+      "kind": "reference",
+      "value": "领导层更替后的经济管理改革",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-gorbachev-secretary:su-enterprise-law": {
+      "source": "su-gorbachev-secretary",
+      "target": "su-enterprise-law",
+      "kind": "reference",
+      "value": "戈尔巴乔夫时期的企业改革",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-enterprise-law:su-cooperatives-law": {
+      "source": "su-enterprise-law",
+      "target": "su-cooperatives-law",
+      "kind": "reference",
+      "value": "改革时期的企业与合作经济立法",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-afghan-deployment:su-afghan-withdrawal": {
+      "source": "su-afghan-deployment",
+      "target": "su-afghan-withdrawal",
+      "kind": "reference",
+      "value": "苏军进入与撤离阿富汗",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:dependency:su-article6:su-president": {
+      "source": "su-article6",
+      "target": "su-president",
+      "kind": "dependency",
+      "value": "总统职位设立与首任总统选举",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-russian-sovereignty:su-belovezha": {
+      "source": "su-russian-sovereignty",
+      "target": "su-belovezha",
+      "kind": "reference",
+      "value": "俄罗斯共和国主权与联盟解体过程",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-belovezha:su-union-dissolution": {
+      "source": "su-belovezha",
+      "target": "su-union-dissolution",
+      "kind": "reference",
+      "value": "独联体成立与联盟终止",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-comintern:kmt-reorganization": {
+      "source": "su-comintern",
+      "target": "kmt-reorganization",
+      "kind": "reference",
+      "value": "共产国际与第一次国共合作的组织背景",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-rapallo:de-soviet-pact": {
+      "source": "su-rapallo",
+      "target": "de-soviet-pact",
+      "kind": "reference",
+      "value": "苏德双边条约的历史对照",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:de-soviet-pact:su-poland-invasion": {
+      "source": "de-soviet-pact",
+      "target": "su-poland-invasion",
+      "kind": "reference",
+      "value": "苏德秘密议定书与苏军进入波兰东部",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-poland-invasion:de-soviet-boundary-treaty": {
+      "source": "su-poland-invasion",
+      "target": "de-soviet-boundary-treaty",
+      "kind": "reference",
+      "value": "军事行动后的苏德边界安排",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-japan-neutrality:de-barbarossa": {
+      "source": "su-japan-neutrality",
+      "target": "de-barbarossa",
+      "kind": "reference",
+      "value": "1941年苏联东西两线安全形势",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:de-barbarossa:su-state-defense": {
+      "source": "de-barbarossa",
+      "target": "su-state-defense",
+      "kind": "reference",
+      "value": "德国进攻后成立国防委员会",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:de-barbarossa:su-leningrad-siege": {
+      "source": "de-barbarossa",
+      "target": "su-leningrad-siege",
+      "kind": "reference",
+      "value": "德国进攻苏联后的列宁格勒战事",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:de-barbarossa:de-stalingrad-defeat": {
+      "source": "de-barbarossa",
+      "target": "de-stalingrad-defeat",
+      "kind": "reference",
+      "value": "苏德战争中的斯大林格勒战役结果",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:de-stalingrad-defeat:su-kursk": {
+      "source": "de-stalingrad-defeat",
+      "target": "su-kursk",
+      "kind": "reference",
+      "value": "苏德战争主要战役的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-kursk:de-berlin-offensive": {
+      "source": "su-kursk",
+      "target": "de-berlin-offensive",
+      "kind": "reference",
+      "value": "苏德战争从库尔斯克至柏林战事",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:de-berlin-surrender:su-potsdam": {
+      "source": "de-berlin-surrender",
+      "target": "su-potsdam",
+      "kind": "reference",
+      "value": "德国投降后的战后安排",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-japan-war-declaration:sino-soviet-treaty": {
+      "source": "su-japan-war-declaration",
+      "target": "sino-soviet-treaty",
+      "kind": "reference",
+      "value": "战后苏联对东亚关系的演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:sino-soviet-treaty:soviet-experts-withdraw": {
+      "source": "sino-soviet-treaty",
+      "target": "soviet-experts-withdraw",
+      "kind": "reference",
+      "value": "中苏合作与撤回专家",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:soviet-experts-withdraw:sino-soviet-border": {
+      "source": "soviet-experts-withdraw",
+      "target": "sino-soviet-border",
+      "kind": "reference",
+      "value": "中苏关系恶化与边境冲突",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-cheka:su-ulag": {
+      "source": "su-cheka",
+      "target": "su-ulag",
+      "kind": "reference",
+      "value": "苏联安全机关与劳动营管理机构的沿革",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-ulag:su-great-purge": {
+      "source": "su-ulag",
+      "target": "su-great-purge",
+      "kind": "reference",
+      "value": "劳动营体系与大清洗时期的政治镇压",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-lithuanian-independence:su-vilnius": {
+      "source": "su-lithuanian-independence",
+      "target": "su-vilnius",
+      "kind": "reference",
+      "value": "立陶宛恢复独立过程中的苏联军事行动",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:sequence:su-vilnius:su-baltic-recognition": {
+      "source": "su-vilnius",
+      "target": "su-baltic-recognition",
+      "kind": "sequence",
+      "value": "军事冲突与后续独立承认的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-august-coup:su-baltic-recognition": {
+      "source": "su-august-coup",
+      "target": "su-baltic-recognition",
+      "kind": "reference",
+      "value": "八月政变后的联盟与加盟共和国关系变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-belovezha:su-alma-ata": {
+      "source": "su-belovezha",
+      "target": "su-alma-ata",
+      "kind": "reference",
+      "value": "独联体成立协议与十一国宣言",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "su:reference:su-alma-ata:su-union-dissolution": {
+      "source": "su-alma-ata",
+      "target": "su-union-dissolution",
+      "kind": "reference",
+      "value": "十一国宣言与苏联共和国院宣告终止",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1754 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "su-civil-war": {
+      "name": "俄国内战",
+      "time": {
+        "type": "Period",
+        "start": "1917",
+        "end": "1922"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": []
+    },
+    "su-october-revolution": {
+      "name": "十月革命：彼得格勒武装起义",
+      "time": {
+        "type": "Period",
+        "start": "1917-11-07",
+        "end": "1917-11-08"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-sovnarkom": {
+      "name": "全俄苏维埃二大成立人民委员会",
+      "time": {
+        "type": "Point",
+        "at": "1917-11-08"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-peace-decree": {
+      "name": "《和平法令》通过",
+      "time": {
+        "type": "Point",
+        "at": "1917-11-08"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-land-decree": {
+      "name": "《土地法令》通过",
+      "time": {
+        "type": "Point",
+        "at": "1917-11-08"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-cheka": {
+      "name": "全俄肃反委员会成立",
+      "time": {
+        "type": "Point",
+        "at": "1917-12-20"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-constituent-assembly": {
+      "name": "全俄立宪会议开会并被解散",
+      "time": {
+        "type": "Period",
+        "start": "1918-01-18",
+        "end": "1918-01-19"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-red-army": {
+      "name": "人民委员会颁布组建工农红军的法令",
+      "time": {
+        "type": "Point",
+        "at": "1918-01-28"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-brest-treaty": {
+      "name": "《布列斯特—立托夫斯克和约》签署",
+      "time": {
+        "type": "Point",
+        "at": "1918-03-03"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "german-empire",
+        "austria-hungary",
+        "ottoman-empire",
+        "kingdom-of-bulgaria",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          23.66,
+          52.13
+        ]
+      }
+    },
+    "su-capital-moscow": {
+      "name": "苏俄政府迁都莫斯科",
+      "time": {
+        "type": "Point",
+        "at": "1918-03-12"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-constitution1918": {
+      "name": "第一部俄罗斯苏维埃联邦社会主义共和国宪法通过",
+      "time": {
+        "type": "Point",
+        "at": "1918-07-10"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-red-terror-decree": {
+      "name": "人民委员会通过《红色恐怖》决议",
+      "time": {
+        "type": "Point",
+        "at": "1918-09-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-comintern": {
+      "name": "共产国际第一次代表大会",
+      "time": {
+        "type": "Period",
+        "start": "1919-03-02",
+        "end": "1919-03-06"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-literacy-decree": {
+      "name": "人民委员会颁布扫除文盲法令",
+      "time": {
+        "type": "Point",
+        "at": "1919-12-26"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-goelro": {
+      "name": "全俄苏维埃八大批准国家电气化计划",
+      "time": {
+        "type": "Point",
+        "at": "1920-12-22"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-famine1921": {
+      "name": "苏俄饥荒",
+      "time": {
+        "type": "Period",
+        "start": "1921",
+        "end": "1922"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": []
+    },
+    "su-kronstadt": {
+      "name": "喀琅施塔得起义及红军镇压",
+      "time": {
+        "type": "Period",
+        "start": "1921-03-01",
+        "end": "1921-03-18"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          29.77,
+          59.99
+        ]
+      }
+    },
+    "su-party-unity": {
+      "name": "俄共十大通过禁止党内派别的决议",
+      "time": {
+        "type": "Point",
+        "at": "1921-03-16"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-nep-tax": {
+      "name": "实物税法令颁布，取代余粮收集制",
+      "time": {
+        "type": "Point",
+        "at": "1921-03-21"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-stalin-secretary": {
+      "name": "斯大林当选俄共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "1922-04-03"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-rapallo": {
+      "name": "苏俄与德国签署《拉巴洛条约》",
+      "time": {
+        "type": "Point",
+        "at": "1922-04-16"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "weimar-republic",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          9.22,
+          44.33
+        ]
+      }
+    },
+    "su-union-formation": {
+      "name": "苏联第一次苏维埃代表大会批准成立苏联",
+      "time": {
+        "type": "Point",
+        "at": "1922-12-30"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr",
+        "ukrainian-soviet-socialist-republic",
+        "byelorussian-soviet-socialist-republic",
+        "transcaucasian-soviet-federative-socialist-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-lenin-death": {
+      "name": "列宁逝世",
+      "time": {
+        "type": "Point",
+        "at": "1924-01-21"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.77,
+          55.5
+        ]
+      }
+    },
+    "su-constitution1924": {
+      "name": "苏联第二次苏维埃代表大会批准1924年宪法",
+      "time": {
+        "type": "Point",
+        "at": "1924-01-31"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-first-five-year": {
+      "name": "苏联第一个五年计划",
+      "time": {
+        "type": "Period",
+        "start": "1928",
+        "end": "1932"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-collectivization-decision": {
+      "name": "联共（布）中央通过农业集体化速度与国家援助决议",
+      "time": {
+        "type": "Point",
+        "at": "1930-01-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-ulag": {
+      "name": "国家政治保卫总局设立劳动营管理局（古拉格前身）",
+      "time": {
+        "type": "Point",
+        "at": "1930-04-25"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-primary-education": {
+      "name": "苏联颁布普及义务初等教育决议",
+      "time": {
+        "type": "Point",
+        "at": "1930-08-14"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-famine1931": {
+      "name": "苏联饥荒：哈萨克斯坦、乌克兰及其他地区",
+      "time": {
+        "type": "Period",
+        "start": "1931",
+        "end": "1933"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-second-five-year": {
+      "name": "苏联第二个五年计划",
+      "time": {
+        "type": "Period",
+        "start": "1933",
+        "end": "1937"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-us-recognition": {
+      "name": "美国与苏联建立外交关系",
+      "time": {
+        "type": "Point",
+        "at": "1933-11-16"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "su-league-entry": {
+      "name": "苏联加入国际联盟",
+      "time": {
+        "type": "Point",
+        "at": "1934-09-18"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          6.15,
+          46.2
+        ]
+      }
+    },
+    "su-kirov-assassination": {
+      "name": "基洛夫在列宁格勒遇刺",
+      "time": {
+        "type": "Point",
+        "at": "1934-12-01"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-great-purge": {
+      "name": "苏联大清洗",
+      "time": {
+        "type": "Period",
+        "start": "1936",
+        "end": "1938"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-constitution1936": {
+      "name": "苏联第八次非常苏维埃代表大会通过1936年宪法",
+      "time": {
+        "type": "Point",
+        "at": "1936-12-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-order00447": {
+      "name": "内务人民委员部签发第00447号大规模逮捕与处决命令",
+      "time": {
+        "type": "Point",
+        "at": "1937-07-30"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-poland-invasion": {
+      "name": "苏军进攻波兰东部",
+      "time": {
+        "type": "Point",
+        "at": "1939-09-17"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "poland-pre-exile-government"
+      ],
+      "notes": []
+    },
+    "su-winter-war": {
+      "name": "苏芬冬季战争",
+      "time": {
+        "type": "Period",
+        "start": "1939-11-30",
+        "end": "1940-03-13"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "finland"
+      ],
+      "notes": []
+    },
+    "su-katyn-decision": {
+      "name": "联共（布）中央政治局批准处决波兰战俘等人员的决议",
+      "time": {
+        "type": "Point",
+        "at": "1940-03-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "polish-government-in-exile"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-moscow-peace": {
+      "name": "苏联与芬兰签署《莫斯科和平条约》",
+      "time": {
+        "type": "Point",
+        "at": "1940-03-12"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "finland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-katyn-massacre": {
+      "name": "卡廷及其他地点的波兰战俘与囚犯屠杀",
+      "time": {
+        "type": "Period",
+        "start": "1940-04",
+        "end": "1940-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "polish-government-in-exile"
+      ],
+      "notes": []
+    },
+    "su-japan-neutrality": {
+      "name": "《苏日中立条约》签署",
+      "time": {
+        "type": "Point",
+        "at": "1941-04-13"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-state-defense": {
+      "name": "苏联国防委员会成立",
+      "time": {
+        "type": "Point",
+        "at": "1941-06-30"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-leningrad-siege": {
+      "name": "列宁格勒围城",
+      "time": {
+        "type": "Period",
+        "start": "1941-09-08",
+        "end": "1944-01-27"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "germany-nazi-government",
+        "finland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.31,
+          59.94
+        ]
+      }
+    },
+    "su-moscow-counteroffensive": {
+      "name": "苏军发动莫斯科反攻",
+      "time": {
+        "type": "Point",
+        "at": "1941-12-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "su-kursk": {
+      "name": "库尔斯克会战",
+      "time": {
+        "type": "Period",
+        "start": "1943-07-05",
+        "end": "1943-08-23"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "su-tehran": {
+      "name": "德黑兰会议",
+      "time": {
+        "type": "Period",
+        "start": "1943-11-28",
+        "end": "1943-12-01"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          51.39,
+          35.69
+        ]
+      }
+    },
+    "su-crimean-deportation": {
+      "name": "克里米亚鞑靼人被集体强制迁徙",
+      "time": {
+        "type": "Period",
+        "start": "1944-05-18",
+        "end": "1944-05-20"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-yalta": {
+      "name": "雅尔塔会议",
+      "time": {
+        "type": "Period",
+        "start": "1945-02-04",
+        "end": "1945-02-11"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          34.17,
+          44.5
+        ]
+      }
+    },
+    "su-potsdam": {
+      "name": "波茨坦会议",
+      "time": {
+        "type": "Period",
+        "start": "1945-07-17",
+        "end": "1945-08-02"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.06,
+          52.4
+        ]
+      }
+    },
+    "su-japan-war-declaration": {
+      "name": "苏联向日本宣战",
+      "time": {
+        "type": "Point",
+        "at": "1945-08-08"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-fourth-five-year": {
+      "name": "苏联第四个五年计划与战后重建",
+      "time": {
+        "type": "Period",
+        "start": "1946",
+        "end": "1950"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-council-ministers": {
+      "name": "苏联人民委员会改组为部长会议",
+      "time": {
+        "type": "Point",
+        "at": "1946-03-15"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-currency-reform": {
+      "name": "苏联发布货币改革与取消配给制决议",
+      "time": {
+        "type": "Point",
+        "at": "1947-12-14"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-berlin-blockade": {
+      "name": "苏联封锁西柏林陆路与水路交通",
+      "time": {
+        "type": "Period",
+        "start": "1948-06-24",
+        "end": "1949-05-12"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states",
+        "united-kingdom",
+        "french-fourth-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "su-atomic-test": {
+      "name": "苏联首次原子弹试验",
+      "time": {
+        "type": "Point",
+        "at": "1949-08-29"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-stalin-death": {
+      "name": "斯大林逝世",
+      "time": {
+        "type": "Point",
+        "at": "1953-03-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-khrushchev-secretary": {
+      "name": "赫鲁晓夫当选苏共中央第一书记",
+      "time": {
+        "type": "Point",
+        "at": "1953-09-07"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-crimea-transfer": {
+      "name": "苏联最高苏维埃主席团批准克里米亚州划归乌克兰苏维埃社会主义共和国",
+      "time": {
+        "type": "Point",
+        "at": "1954-02-19"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr",
+        "ukrainian-soviet-socialist-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-obninsk": {
+      "name": "奥布宁斯克核电站首次并网发电",
+      "time": {
+        "type": "Point",
+        "at": "1954-06-27"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          36.61,
+          55.09
+        ]
+      }
+    },
+    "su-warsaw-pact": {
+      "name": "《华沙条约》签署",
+      "time": {
+        "type": "Point",
+        "at": "1955-05-14"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "polish-peoples-republic",
+        "german-democratic-republic",
+        "czechoslovak-communist-government",
+        "hungarian-peoples-republic",
+        "romanian-communist-government",
+        "peoples-republic-of-bulgaria",
+        "socialist-albania"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          21.01,
+          52.23
+        ]
+      }
+    },
+    "su-secret-speech": {
+      "name": "赫鲁晓夫在苏共二十大作《关于个人崇拜及其后果》的秘密报告",
+      "time": {
+        "type": "Point",
+        "at": "1956-02-25"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-hungary-intervention": {
+      "name": "苏军发动对匈牙利的新一轮军事干预",
+      "time": {
+        "type": "Point",
+        "at": "1956-11-04"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "hungarian-peoples-republic"
+      ],
+      "notes": []
+    },
+    "su-housing-resolution": {
+      "name": "苏联通过发展住宅建设的决议",
+      "time": {
+        "type": "Point",
+        "at": "1957-07-31"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-sputnik": {
+      "name": "苏联发射第一颗人造地球卫星",
+      "time": {
+        "type": "Point",
+        "at": "1957-10-04"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          63.34,
+          45.92
+        ]
+      }
+    },
+    "su-gagarin": {
+      "name": "加加林搭乘东方一号完成人类首次载人航天飞行",
+      "time": {
+        "type": "Point",
+        "at": "1961-04-12"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          63.34,
+          45.92
+        ]
+      }
+    },
+    "su-novocherkassk": {
+      "name": "苏军向新切尔卡斯克示威工人开枪",
+      "time": {
+        "type": "Point",
+        "at": "1962-06-02"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          40.09,
+          47.42
+        ]
+      }
+    },
+    "su-cuban-crisis": {
+      "name": "古巴导弹危机",
+      "time": {
+        "type": "Period",
+        "start": "1962-10-16",
+        "end": "1962-10-28"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states",
+        "cuba-revolutionary-government"
+      ],
+      "notes": []
+    },
+    "su-partial-test-ban": {
+      "name": "苏美英签署《部分禁止核试验条约》",
+      "time": {
+        "type": "Point",
+        "at": "1963-08-05"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-brezhnev-secretary": {
+      "name": "赫鲁晓夫被解除职务，勃列日涅夫任苏共中央第一书记",
+      "time": {
+        "type": "Point",
+        "at": "1964-10-14"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-kosygin-reform": {
+      "name": "苏联通过改进计划工作和加强工业生产经济刺激的决议",
+      "time": {
+        "type": "Point",
+        "at": "1965-10-04"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-czechoslovakia-invasion": {
+      "name": "苏联等华约国家出兵捷克斯洛伐克",
+      "time": {
+        "type": "Point",
+        "at": "1968-08-20"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "czechoslovak-communist-government",
+        "polish-peoples-republic",
+        "hungarian-peoples-republic",
+        "peoples-republic-of-bulgaria",
+        "german-democratic-republic"
+      ],
+      "notes": []
+    },
+    "su-salt1": {
+      "name": "苏美签署第一阶段限制战略武器协定与《反弹道导弹条约》",
+      "time": {
+        "type": "Point",
+        "at": "1972-05-26"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-apollo-soyuz": {
+      "name": "阿波罗与联盟号飞船首次对接",
+      "time": {
+        "type": "Point",
+        "at": "1975-07-17"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "su-constitution1977": {
+      "name": "苏联最高苏维埃通过1977年宪法",
+      "time": {
+        "type": "Point",
+        "at": "1977-10-07"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-salt2": {
+      "name": "苏美签署第二阶段限制战略武器条约",
+      "time": {
+        "type": "Point",
+        "at": "1979-06-18"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          16.37,
+          48.21
+        ]
+      }
+    },
+    "su-afghan-deployment": {
+      "name": "苏军大规模进入阿富汗",
+      "time": {
+        "type": "Point",
+        "at": "1979-12-25"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "democratic-republic-of-afghanistan"
+      ],
+      "notes": []
+    },
+    "su-andropov-secretary": {
+      "name": "安德罗波夫当选苏共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "1982-11-12"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-chernenko-secretary": {
+      "name": "契尔年科当选苏共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "1984-02-13"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-gorbachev-secretary": {
+      "name": "戈尔巴乔夫当选苏共中央总书记",
+      "time": {
+        "type": "Point",
+        "at": "1985-03-11"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-chernobyl": {
+      "name": "切尔诺贝利核电站四号机组发生事故",
+      "time": {
+        "type": "Point",
+        "at": "1986-04-26"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "ukrainian-soviet-socialist-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.1,
+          51.39
+        ]
+      }
+    },
+    "su-enterprise-law": {
+      "name": "苏联《国营企业法》通过",
+      "time": {
+        "type": "Point",
+        "at": "1987-06-30"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-inf-treaty": {
+      "name": "苏美签署《中导条约》",
+      "time": {
+        "type": "Point",
+        "at": "1987-12-08"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -77.02,
+          38.9
+        ]
+      }
+    },
+    "su-cooperatives-law": {
+      "name": "苏联《合作社法》通过",
+      "time": {
+        "type": "Point",
+        "at": "1988-05-26"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-afghan-withdrawal": {
+      "name": "苏军完成撤出阿富汗",
+      "time": {
+        "type": "Point",
+        "at": "1989-02-15"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "democratic-republic-of-afghanistan"
+      ],
+      "notes": []
+    },
+    "su-congress-election": {
+      "name": "苏联人民代表大会选举举行",
+      "time": {
+        "type": "Point",
+        "at": "1989-03-26"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-lithuanian-independence": {
+      "name": "立陶宛通过恢复独立国家法案",
+      "time": {
+        "type": "Point",
+        "at": "1990-03-11"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "lithuania-restored"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          25.28,
+          54.69
+        ]
+      }
+    },
+    "su-article6": {
+      "name": "苏联修宪取消苏共法定领导地位并设立总统职位",
+      "time": {
+        "type": "Point",
+        "at": "1990-03-14"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-president": {
+      "name": "戈尔巴乔夫当选苏联总统",
+      "time": {
+        "type": "Point",
+        "at": "1990-03-15"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-russian-sovereignty": {
+      "name": "俄罗斯苏维埃联邦社会主义共和国通过国家主权宣言",
+      "time": {
+        "type": "Point",
+        "at": "1990-06-12"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-vilnius": {
+      "name": "苏军攻占维尔纽斯电视塔等设施并造成平民伤亡",
+      "time": {
+        "type": "Point",
+        "at": "1991-01-13"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "lithuania-restored"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          25.28,
+          54.69
+        ]
+      }
+    },
+    "su-union-referendum": {
+      "name": "苏联举行关于保留联盟的全民公决",
+      "time": {
+        "type": "Point",
+        "at": "1991-03-17"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "su-start1": {
+      "name": "苏美签署第一阶段削减战略武器条约",
+      "time": {
+        "type": "Point",
+        "at": "1991-07-31"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-august-coup": {
+      "name": "八一九政变",
+      "time": {
+        "type": "Period",
+        "start": "1991-08-19",
+        "end": "1991-08-21"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-baltic-recognition": {
+      "name": "苏联国务委员会承认波罗的海三国独立",
+      "time": {
+        "type": "Point",
+        "at": "1991-09-06"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "lithuania-restored",
+        "latvia-restored",
+        "estonia-restored"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-belovezha": {
+      "name": "俄、乌、白签署《别洛韦日协议》，宣布成立独联体",
+      "time": {
+        "type": "Point",
+        "at": "1991-12-08"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr",
+        "ukraine",
+        "belarus"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          23.95,
+          52.62
+        ]
+      }
+    },
+    "su-alma-ata": {
+      "name": "十一国签署《阿拉木图宣言》，确认成立独联体及苏联停止存在",
+      "time": {
+        "type": "Point",
+        "at": "1991-12-21"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics",
+        "russian-sfsr",
+        "ukraine",
+        "belarus",
+        "armenia",
+        "azerbaijan",
+        "kazakhstan",
+        "kyrgyzstan",
+        "moldova",
+        "tajikistan",
+        "turkmenistan",
+        "uzbekistan"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          76.95,
+          43.23
+        ]
+      }
+    },
+    "su-gorbachev-resigns": {
+      "name": "戈尔巴乔夫辞去苏联总统职务",
+      "time": {
+        "type": "Point",
+        "at": "1991-12-25"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "su-union-dissolution": {
+      "name": "苏联最高苏维埃共和国院宣布苏联停止存在",
+      "time": {
+        "type": "Point",
+        "at": "1991-12-26"
+      },
+      "polity_ids": [
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    }
+  }
+}

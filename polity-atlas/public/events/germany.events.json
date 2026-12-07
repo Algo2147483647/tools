@@ -1,0 +1,1164 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "de-hitler-chancellor": {
+      "name": "希特勒获任德国总理",
+      "time": {
+        "type": "Point",
+        "at": "1933-01-30"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-reichstag-fire": {
+      "name": "国会大厦火灾",
+      "time": {
+        "type": "Point",
+        "at": "1933-02-27"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-fire-decree": {
+      "name": "《国会纵火法令》颁布",
+      "time": {
+        "type": "Point",
+        "at": "1933-02-28"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-election1933": {
+      "name": "德国国会选举与纳粹党获得43.9%选票",
+      "time": {
+        "type": "Point",
+        "at": "1933-03-05"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-propaganda-ministry": {
+      "name": "国民教育与宣传部设立",
+      "time": {
+        "type": "Point",
+        "at": "1933-03-13"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-dachau-open": {
+      "name": "达豪集中营接收首批囚犯",
+      "time": {
+        "type": "Point",
+        "at": "1933-03-22"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          11.47,
+          48.27
+        ]
+      }
+    },
+    "de-enabling-act": {
+      "name": "国会通过《授权法》",
+      "time": {
+        "type": "Point",
+        "at": "1933-03-23"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-jewish-boycott": {
+      "name": "针对犹太人商店与企业的全国抵制行动",
+      "time": {
+        "type": "Point",
+        "at": "1933-04-01"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-civil-service-law": {
+      "name": "《恢复职业公务员制度法》颁布",
+      "time": {
+        "type": "Point",
+        "at": "1933-04-07"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-unions-dissolved": {
+      "name": "自由工会遭取缔与工会资产被接管",
+      "time": {
+        "type": "Point",
+        "at": "1933-05-02"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-labor-front": {
+      "name": "德国劳工阵线成立",
+      "time": {
+        "type": "Point",
+        "at": "1933-05-10"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-book-burning": {
+      "name": "德国多地焚书行动",
+      "time": {
+        "type": "Point",
+        "at": "1933-05-10"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-employment-law": {
+      "name": "《减少失业法》颁布",
+      "time": {
+        "type": "Point",
+        "at": "1933-06-01"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-spd-banned": {
+      "name": "德国社会民主党被取缔",
+      "time": {
+        "type": "Point",
+        "at": "1933-06-22"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-one-party-law": {
+      "name": "《禁止新建政党法》确立一党制",
+      "time": {
+        "type": "Point",
+        "at": "1933-07-14"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-sterilization-law": {
+      "name": "《预防遗传病后代法》颁布并规定强制绝育",
+      "time": {
+        "type": "Point",
+        "at": "1933-07-14"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-league-withdrawal": {
+      "name": "德国宣布退出国际联盟及裁军会议",
+      "time": {
+        "type": "Point",
+        "at": "1933-10-14"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-reconstruction-law": {
+      "name": "《帝国重建法》将各邦主权移交中央",
+      "time": {
+        "type": "Point",
+        "at": "1934-01-30"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-long-knives": {
+      "name": "长刀之夜：冲锋队领导人及其他政治人物遭清洗",
+      "time": {
+        "type": "Period",
+        "start": "1934-06-30",
+        "end": "1934-07-02"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-head-of-state": {
+      "name": "兴登堡去世后希特勒兼掌国家元首职权",
+      "time": {
+        "type": "Point",
+        "at": "1934-08-02"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-new-plan": {
+      "name": "沙赫特经济“新计划”开始实施",
+      "time": {
+        "type": "Point",
+        "at": "1934-09"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-saar-referendum": {
+      "name": "萨尔公投选择重新并入德国",
+      "time": {
+        "type": "Point",
+        "at": "1935-01-13"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-saar-return": {
+      "name": "萨尔地区重新并入德国",
+      "time": {
+        "type": "Point",
+        "at": "1935-03-01"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-conscription": {
+      "name": "德国宣布恢复义务兵役制",
+      "time": {
+        "type": "Point",
+        "at": "1935-03-16"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-naval-agreement": {
+      "name": "《英德海军协定》签署",
+      "time": {
+        "type": "Point",
+        "at": "1935-06-18"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.13,
+          51.51
+        ]
+      }
+    },
+    "de-labor-service": {
+      "name": "《国家劳动役法》颁布",
+      "time": {
+        "type": "Point",
+        "at": "1935-06-26"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-nuremberg-laws": {
+      "name": "《纽伦堡法》通过",
+      "time": {
+        "type": "Point",
+        "at": "1935-09-15"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          11.08,
+          49.45
+        ]
+      }
+    },
+    "de-rhineland": {
+      "name": "德军进入莱茵非军事区",
+      "time": {
+        "type": "Point",
+        "at": "1936-03-07"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-berlin-olympics": {
+      "name": "柏林夏季奥运会",
+      "time": {
+        "type": "Period",
+        "start": "1936-08-01",
+        "end": "1936-08-16"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-four-year-plan": {
+      "name": "四年计划实施条例颁布",
+      "time": {
+        "type": "Point",
+        "at": "1936-10-18"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.0,
+          47.63
+        ]
+      }
+    },
+    "de-anti-comintern": {
+      "name": "德国与日本签署《反共产国际协定》",
+      "time": {
+        "type": "Point",
+        "at": "1936-11-25"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-hitler-youth-law": {
+      "name": "《希特勒青年团法》颁布",
+      "time": {
+        "type": "Point",
+        "at": "1936-12-01"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-hossbach-meeting": {
+      "name": "希特勒向军政高层阐述扩张计划（霍斯巴赫会议）",
+      "time": {
+        "type": "Point",
+        "at": "1937-11-05"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-wehrmacht-command": {
+      "name": "希特勒接掌国防军最高指挥权并改组军政领导层",
+      "time": {
+        "type": "Point",
+        "at": "1938-02-04"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-anschluss": {
+      "name": "德军进入奥地利并实施德奥合并",
+      "time": {
+        "type": "Period",
+        "start": "1938-03-12",
+        "end": "1938-03-13"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "federal-state-of-austria"
+      ],
+      "notes": []
+    },
+    "de-munich-agreement": {
+      "name": "慕尼黑会议与协定签署",
+      "time": {
+        "type": "Period",
+        "start": "1938-09-29",
+        "end": "1938-09-30"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-kingdom",
+        "french-third-republic",
+        "kingdom-of-italy",
+        "czechoslovak-republic-interwar"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          11.57,
+          48.14
+        ]
+      }
+    },
+    "de-november-pogrom": {
+      "name": "十一月反犹暴力事件（水晶之夜）",
+      "time": {
+        "type": "Period",
+        "start": "1938-11-09",
+        "end": "1938-11-10"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-prague-occupation": {
+      "name": "德军进入布拉格",
+      "time": {
+        "type": "Point",
+        "at": "1939-03-15"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "czechoslovak-republic-interwar"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          14.42,
+          50.09
+        ]
+      }
+    },
+    "de-protectorate": {
+      "name": "波希米亚和摩拉维亚保护国宣布设立",
+      "time": {
+        "type": "Point",
+        "at": "1939-03-16"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "czechoslovak-republic-interwar",
+        "protectorate-of-bohemia-and-moravia"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          14.42,
+          50.09
+        ]
+      }
+    },
+    "de-steel-pact": {
+      "name": "德国与意大利签署《钢铁条约》",
+      "time": {
+        "type": "Point",
+        "at": "1939-05-22"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "kingdom-of-italy"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-soviet-pact": {
+      "name": "《苏德互不侵犯条约》及秘密附加议定书签署",
+      "time": {
+        "type": "Point",
+        "at": "1939-08-23"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "de-poland-invasion": {
+      "name": "德国进攻波兰，欧洲战争爆发",
+      "time": {
+        "type": "Point",
+        "at": "1939-09-01"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "poland-pre-exile-government"
+      ],
+      "notes": []
+    },
+    "de-britain-france-war": {
+      "name": "英国与法国对德国宣战",
+      "time": {
+        "type": "Point",
+        "at": "1939-09-03"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-kingdom",
+        "french-third-republic"
+      ],
+      "notes": []
+    },
+    "de-soviet-boundary-treaty": {
+      "name": "《苏德边界与友好条约》签署",
+      "time": {
+        "type": "Point",
+        "at": "1939-09-28"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics",
+        "poland-pre-exile-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          37.62,
+          55.76
+        ]
+      }
+    },
+    "de-t4-authorization": {
+      "name": "希特勒签署杀害残障患者的授权书（T4行动）",
+      "time": {
+        "type": "Point",
+        "at": "1939-10"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-denmark-norway": {
+      "name": "德国进攻丹麦和挪威",
+      "time": {
+        "type": "Point",
+        "at": "1940-04-09"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "kingdom-of-denmark",
+        "kingdom-of-norway"
+      ],
+      "notes": []
+    },
+    "de-western-offensive": {
+      "name": "德军发动西线攻势",
+      "time": {
+        "type": "Point",
+        "at": "1940-05-10"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "french-third-republic",
+        "united-kingdom",
+        "kingdom-of-belgium",
+        "kingdom-of-netherlands",
+        "grand-duchy-of-luxembourg"
+      ],
+      "notes": []
+    },
+    "de-auschwitz-transport": {
+      "name": "奥斯维辛集中营接收首批波兰政治犯",
+      "time": {
+        "type": "Point",
+        "at": "1940-06-14"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "polish-government-in-exile"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          19.22,
+          50.04
+        ]
+      }
+    },
+    "de-france-armistice": {
+      "name": "法国与德国签署贡比涅停战协定",
+      "time": {
+        "type": "Point",
+        "at": "1940-06-22"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "french-third-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          2.91,
+          49.43
+        ]
+      }
+    },
+    "de-britain-battle": {
+      "name": "不列颠空战开始",
+      "time": {
+        "type": "Point",
+        "at": "1940-07-10"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "de-tripartite": {
+      "name": "德意日三国同盟条约签署",
+      "time": {
+        "type": "Point",
+        "at": "1940-09-27"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "kingdom-of-italy",
+        "japanese-empire"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-balkan-invasion": {
+      "name": "德国进攻南斯拉夫与希腊",
+      "time": {
+        "type": "Point",
+        "at": "1941-04-06"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "kingdom-of-yugoslavia",
+        "kingdom-of-greece",
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "de-barbarossa": {
+      "name": "德国发动对苏联的进攻（巴巴罗萨行动）",
+      "time": {
+        "type": "Point",
+        "at": "1941-06-22"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "de-babyn-yar": {
+      "name": "娘子谷犹太人大屠杀",
+      "time": {
+        "type": "Period",
+        "start": "1941-09-29",
+        "end": "1941-09-30"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          30.52,
+          50.45
+        ]
+      }
+    },
+    "de-us-war": {
+      "name": "德国对美国宣战",
+      "time": {
+        "type": "Point",
+        "at": "1941-12-11"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-wannsee": {
+      "name": "万湖会议协调欧洲犹太人驱逐与灭绝政策",
+      "time": {
+        "type": "Point",
+        "at": "1942-01-20"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.17,
+          52.43
+        ]
+      }
+    },
+    "de-stalingrad-defeat": {
+      "name": "斯大林格勒被围德军最后部队投降",
+      "time": {
+        "type": "Point",
+        "at": "1943-02-02"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          44.51,
+          48.71
+        ]
+      }
+    },
+    "de-total-war-speech": {
+      "name": "戈培尔发表“总体战”演说",
+      "time": {
+        "type": "Point",
+        "at": "1943-02-18"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-white-rose-executions": {
+      "name": "白玫瑰成员朔尔兄妹及普罗布斯特被处决",
+      "time": {
+        "type": "Point",
+        "at": "1943-02-22"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          11.57,
+          48.14
+        ]
+      }
+    },
+    "de-warsaw-ghetto-uprising": {
+      "name": "华沙犹太区起义及德军镇压",
+      "time": {
+        "type": "Period",
+        "start": "1943-04-19",
+        "end": "1943-05-16"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          21.01,
+          52.23
+        ]
+      }
+    },
+    "de-hungary-occupation": {
+      "name": "德军占领匈牙利",
+      "time": {
+        "type": "Point",
+        "at": "1944-03-19"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "kingdom-of-hungary"
+      ],
+      "notes": []
+    },
+    "de-normandy": {
+      "name": "盟军诺曼底登陆",
+      "time": {
+        "type": "Point",
+        "at": "1944-06-06"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-states",
+        "united-kingdom",
+        "canada",
+        "french-provisional-government"
+      ],
+      "notes": []
+    },
+    "de-july20": {
+      "name": "七二〇刺杀希特勒行动与政变未遂",
+      "time": {
+        "type": "Point",
+        "at": "1944-07-20"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "de-auschwitz-liberation": {
+      "name": "苏军解放奥斯维辛集中营",
+      "time": {
+        "type": "Point",
+        "at": "1945-01-27"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          19.22,
+          50.04
+        ]
+      }
+    },
+    "de-berlin-offensive": {
+      "name": "苏军发动柏林战役",
+      "time": {
+        "type": "Point",
+        "at": "1945-04-16"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": []
+    },
+    "de-dachau-liberation": {
+      "name": "美军解放达豪集中营",
+      "time": {
+        "type": "Point",
+        "at": "1945-04-29"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          11.47,
+          48.27
+        ]
+      }
+    },
+    "de-hitler-death": {
+      "name": "希特勒在柏林自杀",
+      "time": {
+        "type": "Point",
+        "at": "1945-04-30"
+      },
+      "polity_ids": [
+        "germany-nazi-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-reims-surrender": {
+      "name": "德国代表在兰斯签署无条件投降书",
+      "time": {
+        "type": "Point",
+        "at": "1945-05-07"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-states",
+        "united-kingdom",
+        "union-of-soviet-socialist-republics",
+        "french-provisional-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          4.03,
+          49.26
+        ]
+      }
+    },
+    "de-berlin-surrender": {
+      "name": "德国代表在柏林签署军事投降书",
+      "time": {
+        "type": "Point",
+        "at": "1945-05-08"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "union-of-soviet-socialist-republics",
+        "united-kingdom",
+        "united-states",
+        "french-provisional-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.52
+        ]
+      }
+    },
+    "de-flensburg-arrests": {
+      "name": "弗伦斯堡政府成员被英军拘捕",
+      "time": {
+        "type": "Point",
+        "at": "1945-05-23"
+      },
+      "polity_ids": [
+        "germany-nazi-government",
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          9.44,
+          54.78
+        ]
+      }
+    }
+  }
+}

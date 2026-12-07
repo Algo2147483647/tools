@@ -10,7 +10,9 @@
     "iran.json",
     "union-of-soviet-socialist-republics.json",
     "iran-event-participants.json",
-    "roc-event-participants.json"
+    "roc-event-participants.json",
+    "germany-event-participants.json",
+    "soviet-event-participants.json"
   ],
   "title": "Polity Atlas",
   "notice": "Historical coverage varies by polity. Unverified control boundaries remain gaps. See the dataset documentation.",

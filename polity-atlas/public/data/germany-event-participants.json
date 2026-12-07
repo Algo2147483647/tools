@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "federal-state-of-austria",
+      "name": "Federal State of Austria",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1934,
+          "month": 5,
+          "day": 1
+        },
+        "end": {
+          "year": 1938,
+          "month": 3,
+          "day": 13
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "czechoslovak-republic-interwar",
+      "name": "Czechoslovak Republic (1918–1939)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1918,
+          "month": 10,
+          "day": 28
+        },
+        "end": {
+          "year": 1939,
+          "month": 3,
+          "day": 16
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "protectorate-of-bohemia-and-moravia",
+      "name": "Protectorate of Bohemia and Moravia",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1939,
+          "month": 3,
+          "day": 16
+        },
+        "end": {
+          "year": 1945,
+          "month": 5,
+          "day": 9
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-denmark",
+      "name": "Kingdom of Denmark",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1849,
+          "month": 6,
+          "day": 5
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-norway",
+      "name": "Kingdom of Norway (since 1905)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1905,
+          "month": 6,
+          "day": 7
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "grand-duchy-of-luxembourg",
+      "name": "Grand Duchy of Luxembourg",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1815,
+          "month": 6,
+          "day": 9
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-yugoslavia",
+      "name": "Kingdom of Yugoslavia",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1929,
+          "month": 10,
+          "day": 3
+        },
+        "end": {
+          "year": 1945,
+          "month": 11,
+          "day": 29
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-greece",
+      "name": "Kingdom of Greece (restored monarchy)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1935,
+          "month": 11,
+          "day": 3
+        },
+        "end": {
+          "year": 1973,
+          "month": 6,
+          "day": 1
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-hungary",
+      "name": "Kingdom of Hungary (1920–1946)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1920,
+          "month": 3,
+          "day": 1
+        },
+        "end": {
+          "year": 1946,
+          "month": 2,
+          "day": 1
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "canada",
+      "name": "Canada",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1867,
+          "month": 7,
+          "day": 1
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "polish-government-in-exile",
+      "name": "Polish Government-in-Exile",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1939,
+          "month": 9,
+          "day": 30
+        },
+        "end": {
+          "year": 1990,
+          "month": 12,
+          "day": 22
+        },
+        "status": "ended"
+      },
+      "territories": []
+    }
+  ]
+}

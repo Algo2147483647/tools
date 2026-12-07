@@ -1,0 +1,977 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "sequence:de-hitler-chancellor:de-reichstag-fire": {
+      "source": "de-hitler-chancellor",
+      "target": "de-reichstag-fire",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-reichstag-fire:de-fire-decree": {
+      "source": "de-reichstag-fire",
+      "target": "de-fire-decree",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-fire-decree:de-election1933": {
+      "source": "de-fire-decree",
+      "target": "de-election1933",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-election1933:de-enabling-act": {
+      "source": "de-election1933",
+      "target": "de-enabling-act",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-enabling-act:de-spd-banned": {
+      "source": "de-enabling-act",
+      "target": "de-spd-banned",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-spd-banned:de-one-party-law": {
+      "source": "de-spd-banned",
+      "target": "de-one-party-law",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-one-party-law:de-reconstruction-law": {
+      "source": "de-one-party-law",
+      "target": "de-reconstruction-law",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-reconstruction-law:de-long-knives": {
+      "source": "de-reconstruction-law",
+      "target": "de-long-knives",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-long-knives:de-head-of-state": {
+      "source": "de-long-knives",
+      "target": "de-head-of-state",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-head-of-state:de-wehrmacht-command": {
+      "source": "de-head-of-state",
+      "target": "de-wehrmacht-command",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-wehrmacht-command:de-july20": {
+      "source": "de-wehrmacht-command",
+      "target": "de-july20",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-july20:de-hitler-death": {
+      "source": "de-july20",
+      "target": "de-hitler-death",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-hitler-death:de-reims-surrender": {
+      "source": "de-hitler-death",
+      "target": "de-reims-surrender",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-reims-surrender:de-berlin-surrender": {
+      "source": "de-reims-surrender",
+      "target": "de-berlin-surrender",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-berlin-surrender:de-flensburg-arrests": {
+      "source": "de-berlin-surrender",
+      "target": "de-flensburg-arrests",
+      "kind": "sequence",
+      "value": "政权与制度变化的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-hitler-chancellor:de-propaganda-ministry": {
+      "source": "de-hitler-chancellor",
+      "target": "de-propaganda-ministry",
+      "kind": "sequence",
+      "value": "文化、宣传与社会组织相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-propaganda-ministry:de-book-burning": {
+      "source": "de-propaganda-ministry",
+      "target": "de-book-burning",
+      "kind": "sequence",
+      "value": "文化、宣传与社会组织相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-book-burning:de-hitler-youth-law": {
+      "source": "de-book-burning",
+      "target": "de-hitler-youth-law",
+      "kind": "sequence",
+      "value": "文化、宣传与社会组织相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-hitler-youth-law:de-white-rose-executions": {
+      "source": "de-hitler-youth-law",
+      "target": "de-white-rose-executions",
+      "kind": "sequence",
+      "value": "文化、宣传与社会组织相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-unions-dissolved:de-labor-front": {
+      "source": "de-unions-dissolved",
+      "target": "de-labor-front",
+      "kind": "sequence",
+      "value": "劳动与经济政策相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-labor-front:de-employment-law": {
+      "source": "de-labor-front",
+      "target": "de-employment-law",
+      "kind": "sequence",
+      "value": "劳动与经济政策相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-employment-law:de-new-plan": {
+      "source": "de-employment-law",
+      "target": "de-new-plan",
+      "kind": "sequence",
+      "value": "劳动与经济政策相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-new-plan:de-labor-service": {
+      "source": "de-new-plan",
+      "target": "de-labor-service",
+      "kind": "sequence",
+      "value": "劳动与经济政策相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-labor-service:de-four-year-plan": {
+      "source": "de-labor-service",
+      "target": "de-four-year-plan",
+      "kind": "sequence",
+      "value": "劳动与经济政策相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-four-year-plan:de-total-war-speech": {
+      "source": "de-four-year-plan",
+      "target": "de-total-war-speech",
+      "kind": "sequence",
+      "value": "劳动与经济政策相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-hitler-chancellor:de-jewish-boycott": {
+      "source": "de-hitler-chancellor",
+      "target": "de-jewish-boycott",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-jewish-boycott:de-civil-service-law": {
+      "source": "de-jewish-boycott",
+      "target": "de-civil-service-law",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-civil-service-law:de-sterilization-law": {
+      "source": "de-civil-service-law",
+      "target": "de-sterilization-law",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-sterilization-law:de-nuremberg-laws": {
+      "source": "de-sterilization-law",
+      "target": "de-nuremberg-laws",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-nuremberg-laws:de-november-pogrom": {
+      "source": "de-nuremberg-laws",
+      "target": "de-november-pogrom",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-november-pogrom:de-t4-authorization": {
+      "source": "de-november-pogrom",
+      "target": "de-t4-authorization",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-t4-authorization:de-auschwitz-transport": {
+      "source": "de-t4-authorization",
+      "target": "de-auschwitz-transport",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-auschwitz-transport:de-babyn-yar": {
+      "source": "de-auschwitz-transport",
+      "target": "de-babyn-yar",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-babyn-yar:de-wannsee": {
+      "source": "de-babyn-yar",
+      "target": "de-wannsee",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-wannsee:de-warsaw-ghetto-uprising": {
+      "source": "de-wannsee",
+      "target": "de-warsaw-ghetto-uprising",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-warsaw-ghetto-uprising:de-auschwitz-liberation": {
+      "source": "de-warsaw-ghetto-uprising",
+      "target": "de-auschwitz-liberation",
+      "kind": "sequence",
+      "value": "迫害与大屠杀相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-dachau-open:de-auschwitz-transport": {
+      "source": "de-dachau-open",
+      "target": "de-auschwitz-transport",
+      "kind": "sequence",
+      "value": "集中营相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-auschwitz-transport:de-auschwitz-liberation": {
+      "source": "de-auschwitz-transport",
+      "target": "de-auschwitz-liberation",
+      "kind": "sequence",
+      "value": "集中营相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-auschwitz-liberation:de-dachau-liberation": {
+      "source": "de-auschwitz-liberation",
+      "target": "de-dachau-liberation",
+      "kind": "sequence",
+      "value": "集中营相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-league-withdrawal:de-conscription": {
+      "source": "de-league-withdrawal",
+      "target": "de-conscription",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-conscription:de-naval-agreement": {
+      "source": "de-conscription",
+      "target": "de-naval-agreement",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-naval-agreement:de-rhineland": {
+      "source": "de-naval-agreement",
+      "target": "de-rhineland",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-rhineland:de-anti-comintern": {
+      "source": "de-rhineland",
+      "target": "de-anti-comintern",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-anti-comintern:de-hossbach-meeting": {
+      "source": "de-anti-comintern",
+      "target": "de-hossbach-meeting",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-hossbach-meeting:de-anschluss": {
+      "source": "de-hossbach-meeting",
+      "target": "de-anschluss",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-anschluss:de-munich-agreement": {
+      "source": "de-anschluss",
+      "target": "de-munich-agreement",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-munich-agreement:de-prague-occupation": {
+      "source": "de-munich-agreement",
+      "target": "de-prague-occupation",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-prague-occupation:de-protectorate": {
+      "source": "de-prague-occupation",
+      "target": "de-protectorate",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-protectorate:de-steel-pact": {
+      "source": "de-protectorate",
+      "target": "de-steel-pact",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-steel-pact:de-soviet-pact": {
+      "source": "de-steel-pact",
+      "target": "de-soviet-pact",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-soviet-pact:de-poland-invasion": {
+      "source": "de-soviet-pact",
+      "target": "de-poland-invasion",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-poland-invasion:de-britain-france-war": {
+      "source": "de-poland-invasion",
+      "target": "de-britain-france-war",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-britain-france-war:de-denmark-norway": {
+      "source": "de-britain-france-war",
+      "target": "de-denmark-norway",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-denmark-norway:de-western-offensive": {
+      "source": "de-denmark-norway",
+      "target": "de-western-offensive",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-western-offensive:de-france-armistice": {
+      "source": "de-western-offensive",
+      "target": "de-france-armistice",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-france-armistice:de-britain-battle": {
+      "source": "de-france-armistice",
+      "target": "de-britain-battle",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-britain-battle:de-tripartite": {
+      "source": "de-britain-battle",
+      "target": "de-tripartite",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-tripartite:de-balkan-invasion": {
+      "source": "de-tripartite",
+      "target": "de-balkan-invasion",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-balkan-invasion:de-barbarossa": {
+      "source": "de-balkan-invasion",
+      "target": "de-barbarossa",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-barbarossa:de-us-war": {
+      "source": "de-barbarossa",
+      "target": "de-us-war",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-us-war:de-stalingrad-defeat": {
+      "source": "de-us-war",
+      "target": "de-stalingrad-defeat",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-stalingrad-defeat:de-hungary-occupation": {
+      "source": "de-stalingrad-defeat",
+      "target": "de-hungary-occupation",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-hungary-occupation:de-normandy": {
+      "source": "de-hungary-occupation",
+      "target": "de-normandy",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-normandy:de-berlin-offensive": {
+      "source": "de-normandy",
+      "target": "de-berlin-offensive",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sequence:de-berlin-offensive:de-reims-surrender": {
+      "source": "de-berlin-offensive",
+      "target": "de-reims-surrender",
+      "kind": "sequence",
+      "value": "外交与战争相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-berlin-olympics:de-four-year-plan": {
+      "source": "de-berlin-olympics",
+      "target": "de-four-year-plan",
+      "kind": "reference",
+      "value": "1936年的公共活动与经济政策节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-fire-decree:de-enabling-act": {
+      "source": "de-fire-decree",
+      "target": "de-enabling-act",
+      "kind": "reference",
+      "value": "紧急法令与立法授权构成权力集中过程中的不同法律措施",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-one-party-law:de-hitler-youth-law": {
+      "source": "de-one-party-law",
+      "target": "de-hitler-youth-law",
+      "kind": "reference",
+      "value": "政党制度与青年组织制度的关联",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-four-year-plan:de-wehrmacht-command": {
+      "source": "de-four-year-plan",
+      "target": "de-wehrmacht-command",
+      "kind": "reference",
+      "value": "经济动员与军事指挥体制调整",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-anti-comintern:de-tripartite": {
+      "source": "de-anti-comintern",
+      "target": "de-tripartite",
+      "kind": "reference",
+      "value": "德日协定与后续德意日军事同盟",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-soviet-pact:de-barbarossa": {
+      "source": "de-soviet-pact",
+      "target": "de-barbarossa",
+      "kind": "reference",
+      "value": "德国进攻苏联使互不侵犯关系破裂",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-barbarossa:de-babyn-yar": {
+      "source": "de-barbarossa",
+      "target": "de-babyn-yar",
+      "kind": "reference",
+      "value": "苏德战争期间发生的占领区屠杀",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-stalingrad-defeat:de-total-war-speech": {
+      "source": "de-stalingrad-defeat",
+      "target": "de-total-war-speech",
+      "kind": "reference",
+      "value": "斯大林格勒战败后的战时动员演说",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-berlin-offensive:de-hitler-death": {
+      "source": "de-berlin-offensive",
+      "target": "de-hitler-death",
+      "kind": "reference",
+      "value": "柏林战役期间的领导人死亡",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-auschwitz-transport:de-auschwitz-liberation": {
+      "source": "de-auschwitz-transport",
+      "target": "de-auschwitz-liberation",
+      "kind": "reference",
+      "value": "同一集中营的囚犯抵达与解放节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-dachau-open:de-dachau-liberation": {
+      "source": "de-dachau-open",
+      "target": "de-dachau-liberation",
+      "kind": "reference",
+      "value": "同一集中营的设立与解放节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-league-withdrawal:de-saar-referendum": {
+      "source": "de-league-withdrawal",
+      "target": "de-saar-referendum",
+      "kind": "reference",
+      "value": "外交相关节点的时间先后",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-saar-referendum:de-saar-return": {
+      "source": "de-saar-referendum",
+      "target": "de-saar-return",
+      "kind": "reference",
+      "value": "公投后的领土归属变更",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-saar-return:de-conscription": {
+      "source": "de-saar-return",
+      "target": "de-conscription",
+      "kind": "reference",
+      "value": "1935年的领土与军事政策节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-soviet-pact:de-soviet-boundary-treaty": {
+      "source": "de-soviet-pact",
+      "target": "de-soviet-boundary-treaty",
+      "kind": "reference",
+      "value": "互不侵犯条约之后进一步划分势力范围",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:de-poland-invasion:de-soviet-boundary-treaty": {
+      "source": "de-poland-invasion",
+      "target": "de-soviet-boundary-treaty",
+      "kind": "reference",
+      "value": "波兰遭入侵后的德苏边界安排",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

@@ -3,11 +3,15 @@
   "eventFiles": [
     "ccp.events.json",
     "iran.events.json",
-    "roc.events.json"
+    "roc.events.json",
+    "germany.events.json",
+    "union-of-soviet-socialist-republics.events.json"
   ],
   "edgeFiles": [
     "ccp.edges.json",
     "iran.edges.json",
-    "roc.edges.json"
+    "roc.edges.json",
+    "germany.edges.json",
+    "union-of-soviet-socialist-republics.edges.json"
   ]
 }

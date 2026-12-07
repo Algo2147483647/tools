@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "russian-sfsr",
+      "name": "Russian Soviet Federative Socialist Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1917,
+          "month": 11,
+          "day": 7
+        },
+        "end": {
+          "year": 1991,
+          "month": 12,
+          "day": 25
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "ukrainian-soviet-socialist-republic",
+      "name": "Ukrainian Soviet Socialist Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1919
+        },
+        "end": {
+          "year": 1991,
+          "month": 8,
+          "day": 24
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "byelorussian-soviet-socialist-republic",
+      "name": "Byelorussian Soviet Socialist Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1920,
+          "month": 7,
+          "day": 31
+        },
+        "end": {
+          "year": 1991,
+          "month": 8,
+          "day": 25
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "transcaucasian-soviet-federative-socialist-republic",
+      "name": "Transcaucasian Socialist Federative Soviet Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1922,
+          "month": 12,
+          "day": 13
+        },
+        "end": {
+          "year": 1936,
+          "month": 12,
+          "day": 5
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "ottoman-empire",
+      "name": "Ottoman Empire",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1299
+        },
+        "end": {
+          "year": 1922,
+          "month": 11,
+          "day": 1
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-bulgaria",
+      "name": "Kingdom of Bulgaria",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1908,
+          "month": 10,
+          "day": 5
+        },
+        "end": {
+          "year": 1946,
+          "month": 9,
+          "day": 15
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "weimar-republic",
+      "name": "German Reich (Weimar Republic)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1918,
+          "month": 11,
+          "day": 9
+        },
+        "end": {
+          "year": 1933,
+          "month": 1,
+          "day": 30
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "finland",
+      "name": "Republic of Finland",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1917,
+          "month": 12,
+          "day": 6
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "french-fourth-republic",
+      "name": "French Fourth Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1946,
+          "month": 10,
+          "day": 27
+        },
+        "end": {
+          "year": 1958,
+          "month": 10,
+          "day": 4
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "german-democratic-republic",
+      "name": "German Democratic Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1949,
+          "month": 10,
+          "day": 7
+        },
+        "end": {
+          "year": 1990,
+          "month": 10,
+          "day": 3
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "polish-peoples-republic",
+      "name": "Polish People's Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1952,
+          "month": 7,
+          "day": 22
+        },
+        "end": {
+          "year": 1989,
+          "month": 12,
+          "day": 31
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "hungarian-peoples-republic",
+      "name": "Hungarian People's Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1949,
+          "month": 8,
+          "day": 20
+        },
+        "end": {
+          "year": 1989,
+          "month": 10,
+          "day": 23
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "czechoslovak-communist-government",
+      "name": "Czechoslovakia (Communist government)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1948,
+          "month": 2,
+          "day": 25
+        },
+        "end": {
+          "year": 1989,
+          "month": 12,
+          "day": 29
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "romanian-communist-government",
+      "name": "Romania (Communist government)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1947,
+          "month": 12,
+          "day": 30
+        },
+        "end": {
+          "year": 1989,
+          "month": 12,
+          "day": 22
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "peoples-republic-of-bulgaria",
+      "name": "People's Republic of Bulgaria",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1946,
+          "month": 9,
+          "day": 15
+        },
+        "end": {
+          "year": 1990,
+          "month": 11,
+          "day": 15
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "socialist-albania",
+      "name": "Albania (Socialist government)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1946,
+          "month": 1,
+          "day": 11
+        },
+        "end": {
+          "year": 1991,
+          "month": 4,
+          "day": 29
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "cuba-revolutionary-government",
+      "name": "Cuba (Revolutionary government)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1959,
+          "month": 1,
+          "day": 1
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "democratic-republic-of-afghanistan",
+      "name": "Afghanistan (PDPA government)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1978,
+          "month": 4,
+          "day": 30
+        },
+        "end": {
+          "year": 1992,
+          "month": 4,
+          "day": 28
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 24
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "belarus",
+      "name": "Republic of Belarus",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 25
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "lithuania-restored",
+      "name": "Republic of Lithuania (Restored independence)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1990,
+          "month": 3,
+          "day": 11
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "estonia-restored",
+      "name": "Republic of Estonia (Restored independence)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 20
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "latvia-restored",
+      "name": "Republic of Latvia (Restored independence)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 21
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "armenia",
+      "name": "Republic of Armenia",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 9,
+          "day": 23
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "azerbaijan",
+      "name": "Republic of Azerbaijan",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 30
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kazakhstan",
+      "name": "Republic of Kazakhstan",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 12,
+          "day": 16
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kyrgyzstan",
+      "name": "Kyrgyz Republic",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 31
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "moldova",
+      "name": "Republic of Moldova",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 27
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "tajikistan",
+      "name": "Republic of Tajikistan",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 9,
+          "day": 9
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "turkmenistan",
+      "name": "Turkmenistan",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 10,
+          "day": 27
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "uzbekistan",
+      "name": "Republic of Uzbekistan",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1991,
+          "month": 8,
+          "day": 31
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    }
+  ]
+}
