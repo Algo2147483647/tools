@@ -10,7 +10,7 @@ import type { PointEvent } from './events';
 import { VectorMap } from './VectorMap';
 import type { Basemap } from './mapRenderer';
 import type { PerspectiveCamera } from 'three';
-import { rotationSpeed } from './navigation';
+import { rotationSpeed, wheelZoomDistance } from './navigation';
 import type { MapLod } from './mapLod';
 
 async function loadBasemap(suffix: string, signal: AbortSignal): Promise<Basemap> {
@@ -34,13 +34,26 @@ function Controls({ focus }: { focus: [number, number] | null }) {
     orbit.minDistance = 1 + 100 / earthRadiusKm;
     orbit.maxDistance = 1 + 35000 / earthRadiusKm;
     orbit.zoomSpeed = 0.6;
+    const wheel = (event: WheelEvent) => {
+      if (!orbit.enabled || !orbit.enableZoom) return;
+      event.preventDefault();
+      // Consume the wheel before OrbitControls applies its center-distance zoom.
+      event.stopImmediatePropagation();
+      const distance = camera.position.distanceTo(orbit.target);
+      const next = wheelZoomDistance(distance, event.deltaY, event.deltaMode, event.ctrlKey);
+      camera.position.sub(orbit.target).multiplyScalar(next / distance).add(orbit.target);
+      orbit.update();
+      // Near the surface a valid step can be below OrbitControls' change threshold.
+      updateSpeed();
+    };
+    gl.domElement.addEventListener('wheel', wheel, { capture: true, passive: false });
     const updateSpeed = () => {
       orbit.rotateSpeed = rotationSpeed(camera.position.distanceTo(orbit.target), (camera as PerspectiveCamera).fov);
       invalidate();
     };
     updateSpeed();
     orbit.addEventListener('change', updateSpeed);
-    return () => { orbit.dispose(); controls.current = null; };
+    return () => { gl.domElement.removeEventListener('wheel', wheel, true); orbit.dispose(); controls.current = null; };
   }, [camera, gl, invalidate]);
   useEffect(() => {
     if (!focus) return;
@@ -62,6 +75,7 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
   const mapAbort = useRef<AbortController | null>(null), requestedDetail = useRef(new Set<string>());
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(true);
+  const [preparationError, setPreparationError] = useState('');
   const [focus, setFocus] = useState<[number, number] | null>(null);
   const initialFocus = useRef(false);
   useEffect(() => {
@@ -95,7 +109,7 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
     <canvas className="vector-map" ref={setMapCanvas} aria-hidden="true"/>
     <Canvas style={{ position: 'absolute', inset: 0 }} frameloop="demand" camera={{ position: [3.15, 0, 0], fov: 42, near: 0.01, far: 30 }} dpr={[1, 2]} gl={{ antialias: true, alpha: true }} fallback={<p className="map-status error">WebGL is unavailable in this browser.</p>}>
       <Controls focus={focus}/>
-      <VectorMap canvas={mapCanvas} timingOutput={timingOutput} maps={maps} onDetailNeeded={ensureDetail} regions={regions} selected={selected}/>
+      <VectorMap canvas={mapCanvas} timingOutput={timingOutput} maps={maps} onDetailNeeded={ensureDetail} onPreparationError={setPreparationError} regions={regions} selected={selected}/>
       <mesh onClick={e => { if (e.delta < 4 && !busy) onPick(vectorToLonLat(e.point)); }}>
         <sphereGeometry args={[1, 192, 128]} />
         <meshBasicMaterial colorWrite={false}/>
@@ -104,7 +118,7 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
     </Canvas>
     <output className="render-timing" ref={setTimingOutput} aria-label="Latest map render time" aria-live="off">Render — ms</output>
     {busy && <div className="map-status" role="status">Drawing map…</div>}
-    {error && <div className="map-status error" role="alert">{error}</div>}
+    {(error || preparationError) && <div className="map-status error" role="alert">{error || preparationError}</div>}
     <button className="globe-home icon-button" title={selectedEvent ? 'Center selected event' : 'Center selected polity'} aria-label={selectedEvent ? 'Center selected event' : 'Center selected polity'} disabled={!focusRegion && !selectedEvent} onClick={() => selectedEvent ? setFocus([...selectedEvent.geometry.coordinates]) : focusRegion && setFocus(geoCentroid(sphericalGeometry(focusRegion.territory.geometry)))}>
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg>
     </button>

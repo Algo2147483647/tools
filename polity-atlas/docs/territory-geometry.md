@@ -39,8 +39,10 @@ Source importers publish through `scripts/territory_export.py`. Identical conten
 
 ## Runtime
 
-The Worker owns source loading, hashing, source/index sharing, ring assembly and GEOS preparation. Four inland levels combine with six independent coastline levels. Coast paths are not independently simplified. Prepared output must be valid before it is sent to the renderer. Coarse chords can intersect local edges: GEOS nodes intersections and removes non-polygon remnants without altering the basemap.
+A module Worker owns territory source loading, hashing, source/index sharing, ring assembly, GEOS inland simplification, ring orientation, and IndexedDB reads/writes. All six display levels are requested asynchronously. The main thread receives transferable packed coordinate buffers and unpacks them for D3 drawing; it never calls the geometry preparation engine. Geometry lookup on the main thread only returns already prepared results.
 
-The main thread retains the previous coherent layer pair during zoom preparation. Obsolete queued work is cancelled; old results cannot replace new selections. Source, coastal-path and derived caches are bounded. IndexedDB stores disposable packed display results with document, source, LOD, algorithm and selected-level identities. Clearing it loses only performance, not source data.
+The main thread retains the previous coherent basemap/territory pair during zoom preparation. Date transitions retain the old regions until the entire new selection is ready. Explicit hiding applies immediately. Obsolete queued jobs are removed; active synchronous work cannot be interrupted, but its result is ignored after cancellation. Worker failures reject outstanding requests and a subsequent request creates a new Worker.
 
-The migration does not guarantee fewer bytes: reference overhead and normalizing coarse historical coastlines to a richer baseline can increase document size. It establishes consistent coastal geometry and reusable computation. It does not add spatial tiling or GPU polygon rendering.
+Worker document caching has a 64 MiB estimated budget, shared coast paths 16 MiB, and packed prepared geometry 32 MiB. The main-thread ready cache has a 64 MiB estimated budget. Active displayed objects and shared baseline data are additional memory. IndexedDB stores disposable prepared results; clearing it only loses cached performance.
+
+Preparation retains the existing geometry algorithm: inland simplification, coast assembly, and orientation. This change adds no new topology repair, spatial tiling, GPU polygon rendering, or playback prefetching.

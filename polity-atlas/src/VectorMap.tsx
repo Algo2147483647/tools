@@ -1,16 +1,16 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import type { PerspectiveCamera } from 'three';
 import type { Region } from './domain';
-import { setDisplayedTerritoryLevel } from './territoryClient';
+
 import { useTerritoryLayers } from './useTerritoryLayers';
 import { vectorToLonLat } from './geo';
 import { mapLevels, pixelsPerMeter, selectMapLod, toleranceMeters, type MapLod } from './mapLod';
 import { drawMap, prepareBasemap, type Basemap, type MapFrame, type PreparedBasemap } from './mapRenderer';
 
-export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions, selected }: {
+export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions, selected, onPreparationError }: {
   canvas: HTMLCanvasElement | null; maps: Partial<Record<MapLod, Basemap>>;
-  timingOutput: HTMLOutputElement | null;
+  timingOutput: HTMLOutputElement | null; onPreparationError: (error: string) => void;
   onDetailNeeded: (level: MapLod) => void; regions: Region[]; selected: string;
 }) {
   const { camera, size, invalidate } = useThree();
@@ -18,8 +18,10 @@ export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions,
   const currentLod = useRef<MapLod>('10km');
   const lastDraw = useRef<{ key: string; map: Basemap | null; layers: unknown } | null>(null);
   const cache = useRef(new WeakMap<Basemap, PreparedBasemap>());
-  setDisplayedTerritoryLevel(coastLevel);
-  const { layers, profile } = useTerritoryLayers(regions, selected, coastLevel, invalidate);
+
+  const { layers, profile, level: readyLevel, pending, error: preparationError } = useTerritoryLayers(regions, selected, coastLevel, invalidate);
+
+  useEffect(() => onPreparationError(preparationError), [preparationError, onPreparationError]);
 
   useFrame(() => {
     if (!canvas) return;
@@ -31,12 +33,13 @@ export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions,
     // Keep loaded coarser detail visible while the requested level loads.
     const lod = mapLevels.slice(0, mapLevels.indexOf(desiredLod) + 1).reverse().find(level => maps[level]);
     if (lod && lod !== coastLevel) setCoastLevel(lod);
-    const drawnLod = maps[coastLevel] ? coastLevel : undefined;
+    const drawnLod = maps[readyLevel] ? readyLevel : undefined;
     const map = drawnLod ? maps[drawnLod]! : null;
     canvas.dataset.territoryProfile = JSON.stringify(profile);
     canvas.dataset.territoryLodTarget = desiredLod;
-    canvas.dataset.mapPreparing = String(lod !== desiredLod || coastLevel !== lod);
+    canvas.dataset.mapPreparing = String(lod !== desiredLod || coastLevel !== lod || pending);
     canvas.dataset.mapLodTarget = desiredLod;
+    canvas.dataset.territoryError = preparationError;
     const dpr = Math.min(3, Math.max(2, window.devicePixelRatio || 1));
     const width = Math.round(size.width * dpr), height = Math.round(size.height * dpr);
     const key = `${width},${height},${camera.position.x},${camera.position.y},${camera.position.z},${(camera as PerspectiveCamera).fov}`;

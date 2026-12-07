@@ -50,7 +50,7 @@ export class RegionLoader {
   try {
    for (let i = 0; i < entries.length; i++) {
     const entry = entries[i], reference = this.target[i], loaded = entry.loaded!;
-    // This getter synchronously prepares geometry at the latest displayed LOD.
+    // The Worker has already prepared this asset; this only reads a ready result.
     // Do it for the whole target before replacing any displayed record.
     void loaded.geometry;
     if (!entry.region || entry.reference.territory !== reference.territory || entry.reference.color !== reference.color) {
