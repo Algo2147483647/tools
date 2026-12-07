@@ -64,19 +64,6 @@
       "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
       "disposition": "migrated"
     },
-    "roc-period": {
-      "sourceNode": "roc-period",
-      "sources": [
-        "https://www.president.gov.tw/Page/49",
-        "https://ahonline.drnh.gov.tw/docs/zong/001.pdf",
-        "https://www.president.gov.tw/qrcode/16c",
-        "https://www.president.gov.tw/Page/88",
-        "https://www.president.gov.tw/Page/5"
-      ],
-      "dateBasis": "起点精确到公历日；开放终点表示持续至今，不把1949年或政党轮替作为政权终止。",
-      "polityBasis": "保留现有参与方，补入中华民国；建国前节点作为形成背景。按事件直接参与方补充其他政权，不按所在地机械归为单一政权。",
-      "disposition": "migrated"
-    },
     "abdication": {
       "sourceNode": "abdication",
       "sources": [
@@ -786,9 +773,6 @@
   },
   "edges": {
     "reference:republic:provisional-constitution": "migration-background-link",
-    "part-of:republic:roc-period": "part-of:roc-period:republic",
-    "part-of:roc-relocation:roc-period": "part-of:roc-period:roc-relocation",
-    "part-of:first-party-transfer:roc-period": "part-of:roc-period:first-party-transfer",
     "sequence:wuchang:republic": "sequence:wuchang:republic",
     "reference:wuchang:abdication": "reference:wuchang:abdication",
     "sequence:republic:may-fourth": "sequence:republic:may-fourth",

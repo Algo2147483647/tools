@@ -5,7 +5,7 @@
       "name": "中国同盟会成立",
       "time": {
         "type": "Point",
-        "at": "1905"
+        "at": "1905-08-20"
       },
       "polity_ids": [
         "republic-of-china",
@@ -17,7 +17,7 @@
       "name": "黄花岗起义",
       "time": {
         "type": "Point",
-        "at": "1911"
+        "at": "1911-04-27"
       },
       "polity_ids": [
         "republic-of-china",
@@ -26,10 +26,10 @@
       "notes": []
     },
     "yq-railway1911": {
-      "name": "铁路国有化与保路运动",
+      "name": "清廷宣布铁路干线国有化并引发保路风潮",
       "time": {
         "type": "Point",
-        "at": "1911"
+        "at": "1911-05-09"
       },
       "polity_ids": [
         "republic-of-china",
@@ -53,7 +53,7 @@
       "name": "《中华民国临时约法》公布",
       "time": {
         "type": "Point",
-        "at": "1912"
+        "at": "1912-03-11"
       },
       "polity_ids": [
         "republic-of-china"
@@ -65,18 +65,6 @@
       "time": {
         "type": "Point",
         "at": "1912-01-01"
-      },
-      "polity_ids": [
-        "republic-of-china"
-      ],
-      "notes": []
-    },
-    "roc-period": {
-      "name": "中华民国（政权存续）",
-      "time": {
-        "type": "Period",
-        "start": "1912-01-01",
-        "end": null
       },
       "polity_ids": [
         "republic-of-china"
@@ -107,10 +95,10 @@
       "notes": []
     },
     "second-revolution": {
-      "name": "二次革命",
+      "name": "二次革命爆发",
       "time": {
         "type": "Point",
-        "at": "1913"
+        "at": "1913-07-12"
       },
       "polity_ids": [
         "republic-of-china"
@@ -143,7 +131,7 @@
       "name": "护国战争",
       "time": {
         "type": "Period",
-        "start": "1915",
+        "start": "1915-12-25",
         "end": "1916"
       },
       "polity_ids": [
@@ -155,7 +143,7 @@
       "name": "《青年杂志》创刊",
       "time": {
         "type": "Point",
-        "at": "1915"
+        "at": "1915-09-15"
       },
       "polity_ids": [
         "republic-of-china",
@@ -167,7 +155,7 @@
       "name": "袁世凯接受帝位",
       "time": {
         "type": "Point",
-        "at": "1915"
+        "at": "1915-12-12"
       },
       "polity_ids": [
         "republic-of-china"
@@ -201,7 +189,7 @@
       "name": "蔡元培出任北京大学校长",
       "time": {
         "type": "Point",
-        "at": "1917"
+        "at": "1917-01-04"
       },
       "polity_ids": [
         "republic-of-china"
@@ -212,7 +200,7 @@
       "name": "广州护法军政府成立",
       "time": {
         "type": "Point",
-        "at": "1917"
+        "at": "1917-09-01"
       },
       "polity_ids": [
         "republic-of-china"
@@ -220,10 +208,10 @@
       "notes": []
     },
     "zhang-xun-restoration": {
-      "name": "张勋复辟",
+      "name": "张勋拥溥仪复辟",
       "time": {
         "type": "Point",
-        "at": "1917"
+        "at": "1917-07-01"
       },
       "polity_ids": [
         "republic-of-china",
@@ -248,7 +236,7 @@
       "name": "《狂人日记》发表",
       "time": {
         "type": "Point",
-        "at": "1918"
+        "at": "1918-05-15"
       },
       "polity_ids": [
         "republic-of-china"
@@ -281,10 +269,10 @@
       "notes": []
     },
     "zhili-anhui-war": {
-      "name": "直皖战争",
+      "name": "直皖战争爆发",
       "time": {
         "type": "Point",
-        "at": "1920"
+        "at": "1920-07-14"
       },
       "polity_ids": [
         "republic-of-china"
@@ -294,8 +282,9 @@
     "washington-conference": {
       "name": "华盛顿会议与山东交涉",
       "time": {
-        "type": "Point",
-        "at": "1922"
+        "type": "Period",
+        "start": "1921-11-12",
+        "end": "1922-02-06"
       },
       "polity_ids": [
         "republic-of-china",
@@ -314,7 +303,7 @@
       "name": "北京政变",
       "time": {
         "type": "Point",
-        "at": "1924"
+        "at": "1924-10-23"
       },
       "polity_ids": [
         "republic-of-china"
@@ -351,7 +340,7 @@
       "name": "南京国民政府成立",
       "time": {
         "type": "Point",
-        "at": "1927"
+        "at": "1927-04-18"
       },
       "polity_ids": [
         "republic-of-china"
@@ -381,10 +370,10 @@
       "notes": []
     },
     "central-plains-war": {
-      "name": "中原大战",
+      "name": "中原大战爆发",
       "time": {
         "type": "Point",
-        "at": "1930"
+        "at": "1930-05"
       },
       "polity_ids": [
         "republic-of-china"
@@ -395,7 +384,7 @@
       "name": "九一八事变",
       "time": {
         "type": "Point",
-        "at": "1931"
+        "at": "1931-09-18"
       },
       "polity_ids": [
         "republic-of-china",
@@ -407,7 +396,7 @@
       "name": "日本扶植满洲国成立",
       "time": {
         "type": "Point",
-        "at": "1932"
+        "at": "1932-03-01"
       },
       "polity_ids": [
         "republic-of-china",
@@ -466,7 +455,7 @@
       "name": "七七事变",
       "time": {
         "type": "Point",
-        "at": "1937"
+        "at": "1937-07-07"
       },
       "polity_ids": [
         "republic-of-china",
@@ -501,8 +490,9 @@
     "taierzhuang": {
       "name": "台儿庄战役",
       "time": {
-        "type": "Point",
-        "at": "1938"
+        "type": "Period",
+        "start": "1938-03-16",
+        "end": "1938-04-15"
       },
       "polity_ids": [
         "republic-of-china",
@@ -513,8 +503,9 @@
     "wuhan-battle": {
       "name": "武汉会战与战时格局转变",
       "time": {
-        "type": "Point",
-        "at": "1938"
+        "type": "Period",
+        "start": "1938-06",
+        "end": "1938-10"
       },
       "polity_ids": [
         "republic-of-china",
@@ -523,10 +514,10 @@
       "notes": []
     },
     "yellow-river-breach": {
-      "name": "国民政府决黄河堤与黄泛灾难",
+      "name": "国民政府花园口决堤与黄泛灾难",
       "time": {
         "type": "Point",
-        "at": "1938"
+        "at": "1938-06-09"
       },
       "polity_ids": [
         "republic-of-china",
@@ -573,8 +564,9 @@
     "cairo-conference": {
       "name": "开罗会议",
       "time": {
-        "type": "Point",
-        "at": "1943"
+        "type": "Period",
+        "start": "1943-11-22",
+        "end": "1943-11-26"
       },
       "polity_ids": [
         "republic-of-china",
@@ -623,8 +615,9 @@
     "political-consultative1946": {
       "name": "1946年政治协商会议",
       "time": {
-        "type": "Point",
-        "at": "1946"
+        "type": "Period",
+        "start": "1946-01-10",
+        "end": "1946-01-31"
       },
       "polity_ids": [
         "republic-of-china",
@@ -644,10 +637,10 @@
       "notes": []
     },
     "temporary-provisions": {
-      "name": "动员戡乱时期临时条款制定",
+      "name": "动员戡乱时期临时条款通过",
       "time": {
         "type": "Point",
-        "at": "1948"
+        "at": "1948-04-18"
       },
       "polity_ids": [
         "republic-of-china"
@@ -677,10 +670,10 @@
       "notes": []
     },
     "taiwan-land-reform": {
-      "name": "台湾实施耕者有其田",
+      "name": "台湾《实施耕者有其田条例》公布",
       "time": {
         "type": "Point",
-        "at": "1953"
+        "at": "1953-01-26"
       },
       "polity_ids": [
         "republic-of-china"
@@ -736,6 +729,526 @@
       "time": {
         "type": "Point",
         "at": "2000-05-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-yuan-formal-president": {
+      "name": "袁世凯就任正式大总统",
+      "time": {
+        "type": "Point",
+        "at": "1913-10-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-kmt-mps-expelled": {
+      "name": "袁世凯取消国民党籍国会议员资格",
+      "time": {
+        "type": "Point",
+        "at": "1913-11-04"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-parliament-dissolved": {
+      "name": "袁世凯解散国会",
+      "time": {
+        "type": "Point",
+        "at": "1914-01-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-constitution1914": {
+      "name": "《中华民国约法》公布",
+      "time": {
+        "type": "Point",
+        "at": "1914-05-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-cao-election": {
+      "name": "曹锟贿选当选大总统",
+      "time": {
+        "type": "Point",
+        "at": "1923-10-05"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-constitution1923": {
+      "name": "1923年《中华民国宪法》公布",
+      "time": {
+        "type": "Point",
+        "at": "1923-10-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-guangzhou-government": {
+      "name": "广州国民政府成立",
+      "time": {
+        "type": "Point",
+        "at": "1925-07-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-tutelage-program": {
+      "name": "国民党《训政纲领》公布",
+      "time": {
+        "type": "Point",
+        "at": "1928-10-03"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-tutelage-constitution": {
+      "name": "《中华民国训政时期约法》公布",
+      "time": {
+        "type": "Point",
+        "at": "1931-06-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-constitution-promulgated": {
+      "name": "中华民国宪法公布",
+      "time": {
+        "type": "Point",
+        "at": "1947-01-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-constitution-effective": {
+      "name": "中华民国宪法施行",
+      "time": {
+        "type": "Point",
+        "at": "1947-12-25"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-first-constitutional-president": {
+      "name": "蒋介石与李宗仁就任首届行宪总统、副总统",
+      "time": {
+        "type": "Point",
+        "at": "1948-05-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-temporary-provisions-promulgated": {
+      "name": "动员戡乱时期临时条款公布施行",
+      "time": {
+        "type": "Point",
+        "at": "1948-05-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-chiang-steps-down": {
+      "name": "蒋介石下野与李宗仁代行总统职权",
+      "time": {
+        "type": "Point",
+        "at": "1949-01-21"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-chiang-resumes": {
+      "name": "蒋介石复行总统职权",
+      "time": {
+        "type": "Point",
+        "at": "1950-03-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-lei-zhen-arrest": {
+      "name": "雷震因筹组反对党等活动被捕",
+      "time": {
+        "type": "Point",
+        "at": "1960-09-04"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-zhongli-incident": {
+      "name": "中坜事件",
+      "time": {
+        "type": "Point",
+        "at": "1977-11-19"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-dpp-founded": {
+      "name": "民主进步党成立",
+      "time": {
+        "type": "Point",
+        "at": "1986-09-28"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-chiang-death-yen-succession": {
+      "name": "蒋介石逝世与严家淦继任总统",
+      "time": {
+        "type": "Point",
+        "at": "1975-04-05"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-chiang-ching-kuo-president": {
+      "name": "蒋经国就任总统",
+      "time": {
+        "type": "Point",
+        "at": "1978-05-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-lee-succession": {
+      "name": "蒋经国逝世与李登辉继任总统",
+      "time": {
+        "type": "Point",
+        "at": "1988-01-13"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-wild-lily": {
+      "name": "野百合学运爆发",
+      "time": {
+        "type": "Point",
+        "at": "1990-03-16"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-interpretation261": {
+      "name": "释字第261号要求第一届中央民意代表限期退职",
+      "time": {
+        "type": "Point",
+        "at": "1990-06-21"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-amendment1991": {
+      "name": "第一次宪法增修条文公布",
+      "time": {
+        "type": "Point",
+        "at": "1991-05-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-national-assembly-election1991": {
+      "name": "第二届国民大会代表全面改选",
+      "time": {
+        "type": "Point",
+        "at": "1991-12-21"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-legislative-election1992": {
+      "name": "第二届立法委员全面改选",
+      "time": {
+        "type": "Point",
+        "at": "1992-12-19"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-amendment1994": {
+      "name": "第三次修宪公布并确立总统直接选举",
+      "time": {
+        "type": "Point",
+        "at": "1994-08-01"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-amendment1997": {
+      "name": "第四次修宪公布并调整中央政府与省制",
+      "time": {
+        "type": "Point",
+        "at": "1997-07-21"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-amendment2005-vote": {
+      "name": "国民大会复决通过第七次修宪案",
+      "time": {
+        "type": "Point",
+        "at": "2005-06-07"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-amendment2005-promulgated": {
+      "name": "第七次修宪公布并废除国民大会",
+      "time": {
+        "type": "Point",
+        "at": "2005-06-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-strait-crisis1954": {
+      "name": "九三炮战与第一次台海危机爆发",
+      "time": {
+        "type": "Point",
+        "at": "1954-09-03"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-bombardment1958": {
+      "name": "八二三炮战爆发",
+      "time": {
+        "type": "Point",
+        "at": "1958-08-23"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-strait-crisis1995": {
+      "name": "解放军对台导弹试射与第三次台海危机升级",
+      "time": {
+        "type": "Point",
+        "at": "1995-07-21"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-missile-tests1996": {
+      "name": "总统直选前台海导弹试射开始",
+      "time": {
+        "type": "Point",
+        "at": "1996-03-08"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-us-defense-treaty": {
+      "name": "《中美共同防御条约》签署",
+      "time": {
+        "type": "Point",
+        "at": "1954-12-02"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "roc-japan-diplomatic-break": {
+      "name": "中华民国与日本断交",
+      "time": {
+        "type": "Point",
+        "at": "1972-09-29"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "japan-postwar"
+      ],
+      "notes": []
+    },
+    "roc-us-diplomatic-break": {
+      "name": "中华民国与美国断交",
+      "time": {
+        "type": "Point",
+        "at": "1979-01-01"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "roc-taiwan-relations-act": {
+      "name": "美国《台湾关系法》签署成法",
+      "time": {
+        "type": "Point",
+        "at": "1979-04-10"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "roc-mainland-family-visits": {
+      "name": "开放台湾居民赴大陆探亲",
+      "time": {
+        "type": "Point",
+        "at": "1987-11-02"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-koo-wang-talks": {
+      "name": "辜汪会谈",
+      "time": {
+        "type": "Period",
+        "start": "1993-04-27",
+        "end": "1993-04-29"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-ecfa": {
+      "name": "海峡两岸经济合作框架协议签署",
+      "time": {
+        "type": "Point",
+        "at": "2010-06-29"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-ma-xi-meeting": {
+      "name": "马英九与习近平在新加坡会面",
+      "time": {
+        "type": "Point",
+        "at": "2015-11-07"
+      },
+      "polity_ids": [
+        "republic-of-china",
+        "communist-party-of-china"
+      ],
+      "notes": []
+    },
+    "roc-ma-inauguration": {
+      "name": "马英九就职与第二次总统政党轮替",
+      "time": {
+        "type": "Point",
+        "at": "2008-05-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-sunflower-movement": {
+      "name": "太阳花运动占领立法院阶段",
+      "time": {
+        "type": "Period",
+        "start": "2014-03-18",
+        "end": "2014-04-10"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-tsai-inauguration": {
+      "name": "蔡英文就职与第三次总统政党轮替",
+      "time": {
+        "type": "Point",
+        "at": "2016-05-20"
+      },
+      "polity_ids": [
+        "republic-of-china"
+      ],
+      "notes": []
+    },
+    "roc-lai-inauguration": {
+      "name": "赖清德就任总统",
+      "time": {
+        "type": "Point",
+        "at": "2024-05-20"
       },
       "polity_ids": [
         "republic-of-china"

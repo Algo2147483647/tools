@@ -13,45 +13,6 @@
         }
       }
     },
-    "part-of:republic:roc-period": {
-      "source": "republic",
-      "target": "roc-period",
-      "kind": "part-of",
-      "value": "政权存续起点：中华民国成立",
-      "metadata": {
-        "timeline": {
-          "targetTime": "1912-01-01",
-          "sourceAnchor": "start",
-          "targetAnchor": "start"
-        }
-      }
-    },
-    "part-of:roc-relocation:roc-period": {
-      "source": "roc-relocation",
-      "target": "roc-period",
-      "kind": "part-of",
-      "value": "中央政府迁台，政权存续未在1949年终止",
-      "metadata": {
-        "timeline": {
-          "targetTime": "1949-12-07",
-          "sourceAnchor": "start",
-          "targetAnchor": "start"
-        }
-      }
-    },
-    "part-of:first-party-transfer:roc-period": {
-      "source": "first-party-transfer",
-      "target": "roc-period",
-      "kind": "part-of",
-      "value": "国民党执政阶段结束，政权存续与政党轮替分别记录",
-      "metadata": {
-        "timeline": {
-          "targetTime": "2000-05-20",
-          "sourceAnchor": "start",
-          "targetAnchor": "start"
-        }
-      }
-    },
     "sequence:wuchang:republic": {
       "source": "wuchang",
       "target": "republic",
@@ -1069,6 +1030,822 @@
       "target": "abdication",
       "kind": "reference",
       "value": "共和建立后清帝退位",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:yuan-provisional-president:roc-yuan-formal-president": {
+      "source": "yuan-provisional-president",
+      "target": "roc-yuan-formal-president",
+      "kind": "reference",
+      "value": "袁世凯时期权力集中与制度变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-yuan-formal-president:roc-kmt-mps-expelled": {
+      "source": "roc-yuan-formal-president",
+      "target": "roc-kmt-mps-expelled",
+      "kind": "reference",
+      "value": "袁世凯时期权力集中与制度变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-kmt-mps-expelled:roc-parliament-dissolved": {
+      "source": "roc-kmt-mps-expelled",
+      "target": "roc-parliament-dissolved",
+      "kind": "reference",
+      "value": "袁世凯时期权力集中与制度变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-parliament-dissolved:roc-constitution1914": {
+      "source": "roc-parliament-dissolved",
+      "target": "roc-constitution1914",
+      "kind": "reference",
+      "value": "袁世凯时期权力集中与制度变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-constitution1914:yuan-monarchy": {
+      "source": "roc-constitution1914",
+      "target": "yuan-monarchy",
+      "kind": "reference",
+      "value": "袁世凯时期权力集中与制度变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:first-parliament:roc-parliament-dissolved": {
+      "source": "first-parliament",
+      "target": "roc-parliament-dissolved",
+      "kind": "reference",
+      "value": "首届国会遭解散",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-constitution1914:roc-cao-election": {
+      "source": "roc-constitution1914",
+      "target": "roc-cao-election",
+      "kind": "reference",
+      "value": "北洋政局与宪制变化的历史节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-cao-election:roc-constitution1923": {
+      "source": "roc-cao-election",
+      "target": "roc-constitution1923",
+      "kind": "reference",
+      "value": "北洋政局与宪制变化的历史节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-constitution1923:beijing-coup1924": {
+      "source": "roc-constitution1923",
+      "target": "beijing-coup1924",
+      "kind": "reference",
+      "value": "北洋政局与宪制变化的历史节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:constitutional-protection:roc-guangzhou-government": {
+      "source": "constitutional-protection",
+      "target": "roc-guangzhou-government",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-guangzhou-government:nanjing-government": {
+      "source": "roc-guangzhou-government",
+      "target": "nanjing-government",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:nanjing-government:roc-tutelage-program": {
+      "source": "nanjing-government",
+      "target": "roc-tutelage-program",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-tutelage-program:roc-tutelage-constitution": {
+      "source": "roc-tutelage-program",
+      "target": "roc-tutelage-constitution",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-tutelage-constitution:roc-constitution-adopted": {
+      "source": "roc-tutelage-constitution",
+      "target": "roc-constitution-adopted",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-constitution-adopted:roc-constitution-promulgated": {
+      "source": "roc-constitution-adopted",
+      "target": "roc-constitution-promulgated",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-constitution-promulgated:roc-constitution-effective": {
+      "source": "roc-constitution-promulgated",
+      "target": "roc-constitution-effective",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-constitution-effective:roc-first-constitutional-president": {
+      "source": "roc-constitution-effective",
+      "target": "roc-first-constitutional-president",
+      "kind": "reference",
+      "value": "从军政府、训政到行宪的制度演变",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-constitution-effective:temporary-provisions": {
+      "source": "roc-constitution-effective",
+      "target": "temporary-provisions",
+      "kind": "reference",
+      "value": "行宪初期的紧急权力安排",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:temporary-provisions:roc-temporary-provisions-promulgated": {
+      "source": "temporary-provisions",
+      "target": "roc-temporary-provisions-promulgated",
+      "kind": "reference",
+      "value": "行宪初期的紧急权力安排",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-temporary-provisions-promulgated:roc-first-constitutional-president": {
+      "source": "roc-temporary-provisions-promulgated",
+      "target": "roc-first-constitutional-president",
+      "kind": "reference",
+      "value": "行宪初期的紧急权力安排",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-first-constitutional-president:roc-chiang-steps-down": {
+      "source": "roc-first-constitutional-president",
+      "target": "roc-chiang-steps-down",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-chiang-steps-down:roc-chiang-resumes": {
+      "source": "roc-chiang-steps-down",
+      "target": "roc-chiang-resumes",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-chiang-resumes:roc-chiang-death-yen-succession": {
+      "source": "roc-chiang-resumes",
+      "target": "roc-chiang-death-yen-succession",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-chiang-death-yen-succession:roc-chiang-ching-kuo-president": {
+      "source": "roc-chiang-death-yen-succession",
+      "target": "roc-chiang-ching-kuo-president",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-chiang-ching-kuo-president:roc-lee-succession": {
+      "source": "roc-chiang-ching-kuo-president",
+      "target": "roc-lee-succession",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-lee-succession:first-party-transfer": {
+      "source": "roc-lee-succession",
+      "target": "first-party-transfer",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:first-party-transfer:roc-ma-inauguration": {
+      "source": "first-party-transfer",
+      "target": "roc-ma-inauguration",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-ma-inauguration:roc-tsai-inauguration": {
+      "source": "roc-ma-inauguration",
+      "target": "roc-tsai-inauguration",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-tsai-inauguration:roc-lai-inauguration": {
+      "source": "roc-tsai-inauguration",
+      "target": "roc-lai-inauguration",
+      "kind": "reference",
+      "value": "总统职权交接中的关键节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-relocation:roc-chiang-resumes": {
+      "source": "roc-relocation",
+      "target": "roc-chiang-resumes",
+      "kind": "reference",
+      "value": "中央政府迁台后的总统职权恢复",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:taiwan-martial-law:roc-lei-zhen-arrest": {
+      "source": "taiwan-martial-law",
+      "target": "roc-lei-zhen-arrest",
+      "kind": "reference",
+      "value": "威权统治下的反对运动与政治开放",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-lei-zhen-arrest:roc-zhongli-incident": {
+      "source": "roc-lei-zhen-arrest",
+      "target": "roc-zhongli-incident",
+      "kind": "reference",
+      "value": "威权统治下的反对运动与政治开放",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-zhongli-incident:formosa1979": {
+      "source": "roc-zhongli-incident",
+      "target": "formosa1979",
+      "kind": "reference",
+      "value": "威权统治下的反对运动与政治开放",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:formosa1979:roc-dpp-founded": {
+      "source": "formosa1979",
+      "target": "roc-dpp-founded",
+      "kind": "reference",
+      "value": "威权统治下的反对运动与政治开放",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-dpp-founded:martial-law-lifted": {
+      "source": "roc-dpp-founded",
+      "target": "martial-law-lifted",
+      "kind": "reference",
+      "value": "威权统治下的反对运动与政治开放",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:martial-law-lifted:roc-wild-lily": {
+      "source": "martial-law-lifted",
+      "target": "roc-wild-lily",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-wild-lily:roc-interpretation261": {
+      "source": "roc-wild-lily",
+      "target": "roc-interpretation261",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-interpretation261:roc-amendment1991": {
+      "source": "roc-interpretation261",
+      "target": "roc-amendment1991",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-amendment1991:roc-national-assembly-election1991": {
+      "source": "roc-amendment1991",
+      "target": "roc-national-assembly-election1991",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-national-assembly-election1991:roc-legislative-election1992": {
+      "source": "roc-national-assembly-election1991",
+      "target": "roc-legislative-election1992",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-legislative-election1992:roc-amendment1994": {
+      "source": "roc-legislative-election1992",
+      "target": "roc-amendment1994",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-amendment1994:direct-president-election": {
+      "source": "roc-amendment1994",
+      "target": "direct-president-election",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:direct-president-election:roc-amendment1997": {
+      "source": "direct-president-election",
+      "target": "roc-amendment1997",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-amendment1997:roc-amendment2005-vote": {
+      "source": "roc-amendment1997",
+      "target": "roc-amendment2005-vote",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-amendment2005-vote:roc-amendment2005-promulgated": {
+      "source": "roc-amendment2005-vote",
+      "target": "roc-amendment2005-promulgated",
+      "kind": "reference",
+      "value": "民主化与宪政改革的重要节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-lee-succession:roc-wild-lily": {
+      "source": "roc-lee-succession",
+      "target": "roc-wild-lily",
+      "kind": "reference",
+      "value": "李登辉任内的民主化诉求",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:temporary-provisions-end:roc-amendment1991": {
+      "source": "temporary-provisions-end",
+      "target": "roc-amendment1991",
+      "kind": "reference",
+      "value": "终止动员戡乱与首次增修宪法同日实施",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-interpretation261:roc-national-assembly-election1991": {
+      "source": "roc-interpretation261",
+      "target": "roc-national-assembly-election1991",
+      "kind": "reference",
+      "value": "限期退职解释与国民大会全面改选",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-interpretation261:roc-legislative-election1992": {
+      "source": "roc-interpretation261",
+      "target": "roc-legislative-election1992",
+      "kind": "reference",
+      "value": "限期退职解释与立法院全面改选",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-relocation:roc-strait-crisis1954": {
+      "source": "roc-relocation",
+      "target": "roc-strait-crisis1954",
+      "kind": "reference",
+      "value": "台海安全局势与政治发展的相关节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-strait-crisis1954:roc-us-defense-treaty": {
+      "source": "roc-strait-crisis1954",
+      "target": "roc-us-defense-treaty",
+      "kind": "reference",
+      "value": "台海安全局势与政治发展的相关节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-us-defense-treaty:roc-bombardment1958": {
+      "source": "roc-us-defense-treaty",
+      "target": "roc-bombardment1958",
+      "kind": "reference",
+      "value": "台海安全局势与政治发展的相关节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-bombardment1958:roc-strait-crisis1995": {
+      "source": "roc-bombardment1958",
+      "target": "roc-strait-crisis1995",
+      "kind": "reference",
+      "value": "台海安全局势与政治发展的相关节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-strait-crisis1995:roc-missile-tests1996": {
+      "source": "roc-strait-crisis1995",
+      "target": "roc-missile-tests1996",
+      "kind": "reference",
+      "value": "台海安全局势与政治发展的相关节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-missile-tests1996:direct-president-election": {
+      "source": "roc-missile-tests1996",
+      "target": "direct-president-election",
+      "kind": "reference",
+      "value": "台海安全局势与政治发展的相关节点",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-us-defense-treaty:roc-us-diplomatic-break": {
+      "source": "roc-us-defense-treaty",
+      "target": "roc-us-diplomatic-break",
+      "kind": "reference",
+      "value": "美台关系由邦交与共同防御条约转为非官方关系框架",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-us-diplomatic-break:roc-taiwan-relations-act": {
+      "source": "roc-us-diplomatic-break",
+      "target": "roc-taiwan-relations-act",
+      "kind": "reference",
+      "value": "美台关系由邦交与共同防御条约转为非官方关系框架",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:un-representation:roc-japan-diplomatic-break": {
+      "source": "un-representation",
+      "target": "roc-japan-diplomatic-break",
+      "kind": "reference",
+      "value": "联合国代表权更替后的外交变化",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-japan-diplomatic-break:roc-us-diplomatic-break": {
+      "source": "roc-japan-diplomatic-break",
+      "target": "roc-us-diplomatic-break",
+      "kind": "reference",
+      "value": "对日与对美邦交先后终止",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:us-normalization:roc-us-diplomatic-break": {
+      "source": "us-normalization",
+      "target": "roc-us-diplomatic-break",
+      "kind": "reference",
+      "value": "美国对华外交承认转换的同日两端",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:martial-law-lifted:roc-mainland-family-visits": {
+      "source": "martial-law-lifted",
+      "target": "roc-mainland-family-visits",
+      "kind": "reference",
+      "value": "两岸民间往来与制度化协商的发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-mainland-family-visits:roc-koo-wang-talks": {
+      "source": "roc-mainland-family-visits",
+      "target": "roc-koo-wang-talks",
+      "kind": "reference",
+      "value": "两岸民间往来与制度化协商的发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-koo-wang-talks:roc-ecfa": {
+      "source": "roc-koo-wang-talks",
+      "target": "roc-ecfa",
+      "kind": "reference",
+      "value": "两岸民间往来与制度化协商的发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-ecfa:roc-ma-xi-meeting": {
+      "source": "roc-ecfa",
+      "target": "roc-ma-xi-meeting",
+      "kind": "reference",
+      "value": "两岸民间往来与制度化协商的发展",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-ma-inauguration:roc-ecfa": {
+      "source": "roc-ma-inauguration",
+      "target": "roc-ecfa",
+      "kind": "reference",
+      "value": "马英九任内签署两岸经贸协议",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-ecfa:roc-sunflower-movement": {
+      "source": "roc-ecfa",
+      "target": "roc-sunflower-movement",
+      "kind": "reference",
+      "value": "两岸经贸协商与后续服贸审议争议的背景联系",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-amendment2005-promulgated:roc-sunflower-movement": {
+      "source": "roc-amendment2005-promulgated",
+      "target": "roc-sunflower-movement",
+      "kind": "reference",
+      "value": "宪政体制下的国会监督与公民参与议题",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "reference:roc-sunflower-movement:roc-tsai-inauguration": {
+      "source": "roc-sunflower-movement",
+      "target": "roc-tsai-inauguration",
+      "kind": "reference",
+      "value": "公民运动与后续政党轮替的历史节点，不主张单一因果",
       "metadata": {
         "timeline": {
           "sourceAnchor": "start",

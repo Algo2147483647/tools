@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "events": {
     "ccp": {
-      "name": "中国共产党成立",
+      "name": "中共一大开幕与中国共产党成立",
       "time": {
         "type": "Point",
-        "at": "1921"
+        "at": "1921-07-23"
       },
       "polity_ids": [
         "communist-party-of-china",
@@ -16,8 +16,9 @@
     "kmt-reorganization": {
       "name": "国民党一大与国共合作",
       "time": {
-        "type": "Point",
-        "at": "1924"
+        "type": "Period",
+        "start": "1924-01-20",
+        "end": "1924-01-30"
       },
       "polity_ids": [
         "republic-of-china",
@@ -27,10 +28,10 @@
       "notes": []
     },
     "whampoa": {
-      "name": "黄埔军校开学",
+      "name": "黄埔军校举行开学典礼",
       "time": {
         "type": "Point",
-        "at": "1924"
+        "at": "1924-06-16"
       },
       "polity_ids": [
         "republic-of-china",
@@ -43,7 +44,7 @@
       "name": "北伐战争（主要阶段）",
       "time": {
         "type": "Period",
-        "start": "1926",
+        "start": "1926-07-09",
         "end": "1928"
       },
       "polity_ids": [
@@ -56,8 +57,9 @@
     "autumn-harvest": {
       "name": "秋收起义与转向井冈山",
       "time": {
-        "type": "Point",
-        "at": "1927"
+        "type": "Period",
+        "start": "1927-09-09",
+        "end": "1927-10"
       },
       "polity_ids": [
         "republic-of-china",
@@ -105,7 +107,7 @@
       "name": "中华苏维埃共和国临时中央政府成立",
       "time": {
         "type": "Point",
-        "at": "1931"
+        "at": "1931-11-07"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -116,8 +118,8 @@
       "name": "红军长征（各路主力阶段）",
       "time": {
         "type": "Period",
-        "start": "1934",
-        "end": "1936"
+        "start": "1934-10",
+        "end": "1936-10"
       },
       "polity_ids": [
         "republic-of-china",
@@ -128,8 +130,9 @@
     "zunyi": {
       "name": "遵义会议",
       "time": {
-        "type": "Point",
-        "at": "1935"
+        "type": "Period",
+        "start": "1935-01-15",
+        "end": "1935-01-17"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -140,7 +143,7 @@
       "name": "西安事变",
       "time": {
         "type": "Point",
-        "at": "1936"
+        "at": "1936-12-12"
       },
       "polity_ids": [
         "republic-of-china",
@@ -152,8 +155,8 @@
       "name": "全面抗日战争阶段",
       "time": {
         "type": "Period",
-        "start": "1937",
-        "end": "1945"
+        "start": "1937-07-07",
+        "end": "1945-09-02"
       },
       "polity_ids": [
         "republic-of-china",
@@ -165,8 +168,9 @@
     "second-united-front": {
       "name": "第二次国共合作形成",
       "time": {
-        "type": "Point",
-        "at": "1937"
+        "type": "Period",
+        "start": "1937-09-22",
+        "end": "1937-09-23"
       },
       "polity_ids": [
         "republic-of-china",
@@ -175,10 +179,10 @@
       "notes": []
     },
     "hundred-regiments": {
-      "name": "百团大战",
+      "name": "百团大战开始",
       "time": {
         "type": "Point",
-        "at": "1940"
+        "at": "1940-08-20"
       },
       "polity_ids": [
         "communist-party-of-china",
@@ -187,10 +191,10 @@
       "notes": []
     },
     "new-fourth-army-incident": {
-      "name": "皖南事变",
+      "name": "皖南事变爆发",
       "time": {
         "type": "Point",
-        "at": "1941"
+        "at": "1941-01-06"
       },
       "polity_ids": [
         "republic-of-china",
@@ -202,7 +206,7 @@
       "name": "延安整风开始",
       "time": {
         "type": "Point",
-        "at": "1942"
+        "at": "1942-02"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -212,8 +216,9 @@
     "chongqing-talks": {
       "name": "重庆谈判与双十协定",
       "time": {
-        "type": "Point",
-        "at": "1945"
+        "type": "Period",
+        "start": "1945-08-28",
+        "end": "1945-10-10"
       },
       "polity_ids": [
         "republic-of-china",
@@ -222,10 +227,10 @@
       "notes": []
     },
     "victory": {
-      "name": "抗日战争胜利",
+      "name": "日本签署投降书与抗日战争胜利",
       "time": {
         "type": "Point",
-        "at": "1945"
+        "at": "1945-09-02"
       },
       "polity_ids": [
         "republic-of-china",
@@ -238,7 +243,7 @@
       "name": "国共内战（全面战争阶段）",
       "time": {
         "type": "Period",
-        "start": "1946",
+        "start": "1946-06-26",
         "end": "1949"
       },
       "polity_ids": [
@@ -263,8 +268,8 @@
       "name": "辽沈、淮海、平津三大战役",
       "time": {
         "type": "Period",
-        "start": "1948",
-        "end": "1949"
+        "start": "1948-09-12",
+        "end": "1949-01-31"
       },
       "polity_ids": [
         "republic-of-china",
@@ -275,8 +280,9 @@
     "yangtze": {
       "name": "渡江战役与南京易手",
       "time": {
-        "type": "Point",
-        "at": "1949"
+        "type": "Period",
+        "start": "1949-04-20",
+        "end": "1949-04-23"
       },
       "polity_ids": [
         "republic-of-china",
@@ -426,8 +432,9 @@
     "bandung": {
       "name": "万隆会议",
       "time": {
-        "type": "Point",
-        "at": "1955"
+        "type": "Period",
+        "start": "1955-04-18",
+        "end": "1955-04-24"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -435,10 +442,10 @@
       "notes": []
     },
     "hundred-flowers": {
-      "name": "双百方针与整风前期",
+      "name": "双百方针正式提出",
       "time": {
         "type": "Point",
-        "at": "1956"
+        "at": "1956-05-02"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -460,7 +467,7 @@
       "name": "反右运动开始",
       "time": {
         "type": "Point",
-        "at": "1957"
+        "at": "1957-06-08"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -504,8 +511,9 @@
     "lushan": {
       "name": "庐山会议与批判彭德怀",
       "time": {
-        "type": "Point",
-        "at": "1959"
+        "type": "Period",
+        "start": "1959-07-02",
+        "end": "1959-08-16"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -524,10 +532,10 @@
       "notes": []
     },
     "soviet-experts-withdraw": {
-      "name": "苏联撤走在华专家",
+      "name": "苏联通知撤走全部在华专家",
       "time": {
         "type": "Point",
-        "at": "1960"
+        "at": "1960-07-16"
       },
       "polity_ids": [
         "communist-party-of-china",
@@ -538,8 +546,9 @@
     "seven-thousand": {
       "name": "七千人大会",
       "time": {
-        "type": "Point",
-        "at": "1962"
+        "type": "Period",
+        "start": "1962-01-11",
+        "end": "1962-02-07"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -547,10 +556,10 @@
       "notes": []
     },
     "sino-indian-war": {
-      "name": "中印边境战争",
+      "name": "中印边境战争爆发",
       "time": {
         "type": "Point",
-        "at": "1962"
+        "at": "1962-10-20"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -581,10 +590,10 @@
       "notes": []
     },
     "sent-down-youth": {
-      "name": "知识青年上山下乡扩大",
+      "name": "毛泽东上山下乡指示发表与运动扩大",
       "time": {
         "type": "Point",
-        "at": "1968"
+        "at": "1968-12-22"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -592,10 +601,10 @@
       "notes": []
     },
     "sino-soviet-border": {
-      "name": "中苏边境武装冲突",
+      "name": "珍宝岛武装冲突爆发",
       "time": {
         "type": "Point",
-        "at": "1969"
+        "at": "1969-03-02"
       },
       "polity_ids": [
         "communist-party-of-china",
@@ -683,10 +692,10 @@
       "notes": []
     },
     "gaokao-restored": {
-      "name": "恢复高考",
+      "name": "国务院批准恢复高考",
       "time": {
         "type": "Point",
-        "at": "1977"
+        "at": "1977-10-12"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -739,10 +748,10 @@
       "notes": []
     },
     "one-child-policy": {
-      "name": "独生子女政策强化",
+      "name": "中共中央公开信倡导一对夫妇只生育一个孩子",
       "time": {
         "type": "Point",
-        "at": "1980"
+        "at": "1980-09-25"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -750,10 +759,10 @@
       "notes": []
     },
     "special-economic-zones": {
-      "name": "首批经济特区设立",
+      "name": "全国人大常委会批准首批经济特区设置方案",
       "time": {
         "type": "Point",
-        "at": "1980"
+        "at": "1980-08-26"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -831,8 +840,9 @@
     "southern-tour": {
       "name": "邓小平南方谈话",
       "time": {
-        "type": "Point",
-        "at": "1992"
+        "type": "Period",
+        "start": "1992-01-18",
+        "end": "1992-02-21"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -843,7 +853,7 @@
       "name": "分税制改革实施",
       "time": {
         "type": "Point",
-        "at": "1994"
+        "at": "1994-01-01"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -896,11 +906,11 @@
       "notes": []
     },
     "sars-outbreak": {
-      "name": "SARS疫情主要阶段",
+      "name": "SARS首轮疫情（已知首例至世卫宣布传播链受控）",
       "time": {
         "type": "Period",
-        "start": "2002",
-        "end": "2003"
+        "start": "2002-11-16",
+        "end": "2003-07-05"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -933,7 +943,7 @@
       "name": "《零八宪章》发表",
       "time": {
         "type": "Point",
-        "at": "2008"
+        "at": "2008-12"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -941,10 +951,10 @@
       "notes": []
     },
     "tibet-protests2008": {
-      "name": "藏区抗议、骚乱与镇压",
+      "name": "拉萨抗议开始并引发藏区抗议浪潮",
       "time": {
         "type": "Point",
-        "at": "2008"
+        "at": "2008-03-10"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -1009,8 +1019,9 @@
     "belt-road": {
       "name": "丝绸之路经济带与海上丝路倡议",
       "time": {
-        "type": "Point",
-        "at": "2013"
+        "type": "Period",
+        "start": "2013-09-07",
+        "end": "2013-10-03"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -1031,8 +1042,9 @@
     "hong-kong-umbrella": {
       "name": "香港雨伞运动",
       "time": {
-        "type": "Point",
-        "at": "2014"
+        "type": "Period",
+        "start": "2014-09-28",
+        "end": "2014-12-15"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -1043,7 +1055,7 @@
       "name": "全面二孩政策决定",
       "time": {
         "type": "Point",
-        "at": "2015"
+        "at": "2015-10-29"
       },
       "polity_ids": [
         "communist-party-of-china"
@@ -1073,10 +1085,10 @@
       "notes": []
     },
     "trade-war2018": {
-      "name": "中美加征关税与贸易战",
+      "name": "中美首轮三〇一关税与对等反制生效",
       "time": {
         "type": "Point",
-        "at": "2018"
+        "at": "2018-07-06"
       },
       "polity_ids": [
         "communist-party-of-china",
@@ -1485,7 +1497,7 @@
       "name": "上海一月夺权",
       "time": {
         "type": "Point",
-        "at": "1967-01"
+        "at": "1967-01-06"
       },
       "polity_ids": [
         "communist-party-of-china"

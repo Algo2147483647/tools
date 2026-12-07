@@ -1,0 +1,523 @@
+{
+  "checkedOn": "2026-12-08",
+  "scope": "补齐此前盘点的重要政治节点，保留用户删除的 roc-period 不恢复。",
+  "datePolicy": "区分投票、公布、生效、就职；危机采用明确爆发节点而不填造结束日。",
+  "polityPolicy": "内部政治只关联中华民国；两岸事件加中共政权；美台事项加美国；1972年对日断交使用战后日本。政党及授权民间组织不冒充独立政权。",
+  "relationshipPolicy": "reference 表示标签所述联系，不自动表示因果。",
+  "events": {
+    "roc-yuan-formal-president": {
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1913/d126"
+      ],
+      "dateBasis": "10月6日当选，10月10日就职；区别于1912年就任临时大总统。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-kmt-mps-expelled": {
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1914/d55"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-parliament-dissolved": {
+      "sources": [
+        "https://www.jacar.go.jp/exhibition/universalsuffrage/chronology/",
+        "https://history.state.gov/historicaldocuments/frus1914/d55"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-constitution1914": {
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1914/d55"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-cao-election": {
+      "sources": [
+        "https://history.state.gov/historicaldocuments/frus1923v01/d362",
+        "https://www.dcqjw.gov.cn/ljcq/lsbl/201705/t20170526_477859.html"
+      ],
+      "dateBasis": "选举日期；不与10月10日就职及公布宪法合并。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-constitution1923": {
+      "sources": [
+        "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1935/site/attach/0/ach0/160930144712260.pdf"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-guangzhou-government": {
+      "sources": [
+        "https://ahonline.drnh.gov.tw/docs/zong/001.pdf"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-tutelage-program": {
+      "sources": [
+        "https://www.jacar.archives.go.jp/das/meta/B02130913500"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-tutelage-constitution": {
+      "sources": [
+        "https://www.drnh.gov.tw/p/404-1003-7107.php"
+      ],
+      "dateBasis": "5月12日制定，6月1日公布；选取公布节点。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-constitution-promulgated": {
+      "sources": [
+        "https://www.president.gov.tw/Page/94"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-constitution-effective": {
+      "sources": [
+        "https://www.president.gov.tw/Page/94"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-first-constitutional-president": {
+      "sources": [
+        "https://cons.judicial.gov.tw/download/download.aspx?id=280948"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-temporary-provisions-promulgated": {
+      "sources": [
+        "https://www.president.gov.tw/Page/48"
+      ],
+      "dateBasis": "4月18日通过；5月10日公布施行。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-chiang-steps-down": {
+      "sources": [
+        "https://art.archives.gov.tw/tw/art/1502.html"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-chiang-resumes": {
+      "sources": [
+        "https://art.archives.gov.tw/tw/art/1502.html"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-lei-zhen-arrest": {
+      "sources": [
+        "https://leichencenter.nccu.edu.tw/pages1.php"
+      ],
+      "dateBasis": "以被捕日为节点，不将后续判刑日期混入。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-zhongli-incident": {
+      "sources": [
+        "https://www.cy.gov.tw/News_Content.aspx?n=125&s=34709"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-dpp-founded": {
+      "sources": [
+        "https://www.president.gov.tw/NEWS/10143"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-chiang-death-yen-succession": {
+      "sources": [
+        "https://www.president.gov.tw/Page/84"
+      ],
+      "dateBasis": "总统府列任期自4月5日起；不是次日宣誓仪式日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-chiang-ching-kuo-president": {
+      "sources": [
+        "https://www.president.gov.tw/Page/85"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-lee-succession": {
+      "sources": [
+        "https://www.president.gov.tw/Page/85",
+        "https://www.president.gov.tw/Page/86"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-wild-lily": {
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=28310050996&indexCode=MOCCOLLECTIONS"
+      ],
+      "dateBasis": "采用首次静坐的开始节点，不设推测的运动结束时间。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-interpretation261": {
+      "sources": [
+        "https://cons.judicial.gov.tw/docdata.aspx?fid=100&id=310442&rn=21518"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-amendment1991": {
+      "sources": [
+        "https://www.president.gov.tw/Page/48"
+      ],
+      "dateBasis": "4月22日通过；5月1日公布。与终止动员戡乱为同日不同制度事件。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-national-assembly-election1991": {
+      "sources": [
+        "https://web.cec.gov.tw/central/article/24"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-legislative-election1992": {
+      "sources": [
+        "https://web.cec.gov.tw/central/article/24"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-amendment1994": {
+      "sources": [
+        "https://www.mac.gov.tw/News_Content.aspx?n=FCE654B9A9575A97&s=4F05BD906B615505",
+        "https://www.president.gov.tw/Page/48"
+      ],
+      "dateBasis": "选取正式公布日期，不与7月修宪表决或1996年首次直选混同。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-amendment1997": {
+      "sources": [
+        "https://www.mac.gov.tw/News_Content.aspx?n=FCE654B9A9575A97&s=4F05BD906B615505",
+        "https://www.president.gov.tw/Page/48"
+      ],
+      "dateBasis": "记录修宪公布日，省政府组织实际调整另有实施时间。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-amendment2005-vote": {
+      "sources": [
+        "https://www.president.gov.tw/NEWS/9625"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-amendment2005-promulgated": {
+      "sources": [
+        "https://www.mac.gov.tw/News_Content.aspx?n=FCE654B9A9575A97&s=4F05BD906B615505",
+        "https://www.president.gov.tw/Page/48"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-strait-crisis1954": {
+      "sources": [
+        "https://www.mnd.gov.tw/File/29734",
+        "https://history.state.gov/milestones/1953-1960/taiwan-strait-crises"
+      ],
+      "dateBasis": "选取金门遭炮击的爆发日；不为1954—1955年危机补造统一结束日。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-bombardment1958": {
+      "sources": [
+        "https://www.mnd.gov.tw/File/29734",
+        "https://history.state.gov/milestones/1953-1960/taiwan-strait-crises"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-strait-crisis1995": {
+      "sources": [
+        "https://gpwd.mnd.gov.tw/filectrl/%E5%85%A8%E6%B0%91%E5%9C%8B%E9%98%B2_%E9%AB%98%E4%B8%AD%E6%9A%A8%E7%A4%BE%E6%9C%83%E6%95%99%E8%82%B2%E6%8E%88%E8%AA%B2%E5%8F%83%E8%80%836.pdf"
+      ],
+      "dateBasis": "7月21日首轮导弹试射开始；不是把整个危机强制定义为这一天开始。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-missile-tests1996": {
+      "sources": [
+        "https://www.mjib.gov.tw/FileUploads/eBooks/a79900597d7045228f16b235119c6dae/Section_file/d2bb3d5f86134fdf8107dfe6aab8d80a.pdf"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-us-defense-treaty": {
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/CHRG-96shrg43968O/pdf/CHRG-96shrg43968O.pdf"
+      ],
+      "dateBasis": "签署日；不是1955年生效日。",
+      "polityBasis": "中华民国与事件直接涉及的政权；united-states。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-japan-diplomatic-break": {
+      "sources": [
+        "https://subsite.mofa.gov.tw/aear/cp.aspx?n=5830"
+      ],
+      "dateBasis": "外交部沿革明确的断交日期；采用战后日本而非日本帝国 ID。",
+      "polityBasis": "中华民国与事件直接涉及的政权；japan-postwar。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-us-diplomatic-break": {
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/STATUTE-93/pdf/STATUTE-93-Pg14.pdf"
+      ],
+      "dateBasis": "正式断交生效日；不是1978年宣布建交转换之日，也不是共同防御条约终止日。",
+      "polityBasis": "中华民国与事件直接涉及的政权；united-states。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-taiwan-relations-act": {
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/STATUTE-93/pdf/STATUTE-93-Pg14.pdf"
+      ],
+      "dateBasis": "公法96-8批准日期；该法部分规定追溯自1月1日起生效。",
+      "polityBasis": "中华民国与事件直接涉及的政权；united-states。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-mainland-family-visits": {
+      "sources": [
+        "https://www.sef.org.tw/article-1-129-4788"
+      ],
+      "dateBasis": "开放实施、办理探亲日期；不与此前政策讨论或公布日期混同。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-koo-wang-talks": {
+      "sources": [
+        "https://art.archives.gov.tw/tw/art/1614.html"
+      ],
+      "dateBasis": "新加坡会谈起止日；海基会、海协会是双方授权组织，不另作政权 ID。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-ecfa": {
+      "sources": [
+        "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=10070&pid=139479"
+      ],
+      "dateBasis": "签署日；协议于9月12日生效。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-ma-xi-meeting": {
+      "sources": [
+        "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=73864"
+      ],
+      "dateBasis": "会面发生日；新加坡为会址，不自动作为会谈一方。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "added"
+    },
+    "roc-ma-inauguration": {
+      "sources": [
+        "https://english.president.gov.tw/Page/88"
+      ],
+      "dateBasis": "就职及政权交接日，不是3月22日投票日。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-sunflower-movement": {
+      "sources": [
+        "https://srda.sinica.edu.tw/search/metadata/detail/D00118"
+      ],
+      "dateBasis": "限定为占领议场阶段，3月18日进入，4月10日退出；国内抗议不自动将大陆列作参与政权。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-tsai-inauguration": {
+      "sources": [
+        "https://www.president.gov.tw/Page/705"
+      ],
+      "dateBasis": "记录名称所指事件的发生日期。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "roc-lai-inauguration": {
+      "sources": [
+        "https://www.president.gov.tw/NEWS/28424"
+      ],
+      "dateBasis": "同一执政党内总统交接，不标注为政党轮替。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "added"
+    },
+    "provisional-constitution": {
+      "sources": [
+        "https://ahdas.drnh.gov.tw/docs/zong/024.pdf"
+      ],
+      "dateBasis": "由原年精度核准到具体日；日期对应当前事件名称。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "date-refined",
+      "previousTime": {
+        "type": "Point",
+        "at": "1912"
+      }
+    },
+    "nanjing-government": {
+      "sources": [
+        "https://ahonline.drnh.gov.tw/docs/zong/001.pdf"
+      ],
+      "dateBasis": "由原年精度核准到具体日；日期对应当前事件名称。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "date-refined",
+      "previousTime": {
+        "type": "Point",
+        "at": "1927"
+      }
+    },
+    "xian-incident": {
+      "sources": [
+        "https://www.wra.gov.tw/epaper/Article_Detail.aspx?n=30173&s=2727"
+      ],
+      "dateBasis": "由原年精度核准到具体日；日期对应当前事件名称。",
+      "polityBasis": "中华民国与事件直接涉及的政权；communist-party-of-china。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "date-refined",
+      "previousTime": {
+        "type": "Point",
+        "at": "1936"
+      }
+    },
+    "marco-polo": {
+      "sources": [
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2006.009.1178.0008"
+      ],
+      "dateBasis": "由原年精度核准到具体日；日期对应当前事件名称。",
+      "polityBasis": "中华民国与事件直接涉及的政权；japanese-empire。沿用项目以 communist-party-of-china 表示中共及其执政实例的约定。",
+      "action": "date-refined",
+      "previousTime": {
+        "type": "Point",
+        "at": "1937"
+      }
+    },
+    "temporary-provisions": {
+      "sources": [
+        "https://www.president.gov.tw/Page/48"
+      ],
+      "dateBasis": "4月18日国民大会议决通过；5月10日公布施行另立节点。",
+      "polityBasis": "中华民国内部制度、政党活动或领导交接；不因时代背景自动加入其他政权。",
+      "action": "date-refined",
+      "previousTime": {
+        "type": "Point",
+        "at": "1948"
+      }
+    }
+  },
+  "addedEdges": [
+    "reference:yuan-provisional-president:roc-yuan-formal-president",
+    "reference:roc-yuan-formal-president:roc-kmt-mps-expelled",
+    "reference:roc-kmt-mps-expelled:roc-parliament-dissolved",
+    "reference:roc-parliament-dissolved:roc-constitution1914",
+    "reference:roc-constitution1914:yuan-monarchy",
+    "reference:first-parliament:roc-parliament-dissolved",
+    "reference:roc-constitution1914:roc-cao-election",
+    "reference:roc-cao-election:roc-constitution1923",
+    "reference:roc-constitution1923:beijing-coup1924",
+    "reference:constitutional-protection:roc-guangzhou-government",
+    "reference:roc-guangzhou-government:nanjing-government",
+    "reference:nanjing-government:roc-tutelage-program",
+    "reference:roc-tutelage-program:roc-tutelage-constitution",
+    "reference:roc-tutelage-constitution:roc-constitution-adopted",
+    "reference:roc-constitution-adopted:roc-constitution-promulgated",
+    "reference:roc-constitution-promulgated:roc-constitution-effective",
+    "reference:roc-constitution-effective:roc-first-constitutional-president",
+    "reference:roc-constitution-effective:temporary-provisions",
+    "reference:temporary-provisions:roc-temporary-provisions-promulgated",
+    "reference:roc-temporary-provisions-promulgated:roc-first-constitutional-president",
+    "reference:roc-first-constitutional-president:roc-chiang-steps-down",
+    "reference:roc-chiang-steps-down:roc-chiang-resumes",
+    "reference:roc-chiang-resumes:roc-chiang-death-yen-succession",
+    "reference:roc-chiang-death-yen-succession:roc-chiang-ching-kuo-president",
+    "reference:roc-chiang-ching-kuo-president:roc-lee-succession",
+    "reference:roc-lee-succession:first-party-transfer",
+    "reference:first-party-transfer:roc-ma-inauguration",
+    "reference:roc-ma-inauguration:roc-tsai-inauguration",
+    "reference:roc-tsai-inauguration:roc-lai-inauguration",
+    "reference:roc-relocation:roc-chiang-resumes",
+    "reference:taiwan-martial-law:roc-lei-zhen-arrest",
+    "reference:roc-lei-zhen-arrest:roc-zhongli-incident",
+    "reference:roc-zhongli-incident:formosa1979",
+    "reference:formosa1979:roc-dpp-founded",
+    "reference:roc-dpp-founded:martial-law-lifted",
+    "reference:martial-law-lifted:roc-wild-lily",
+    "reference:roc-wild-lily:roc-interpretation261",
+    "reference:roc-interpretation261:roc-amendment1991",
+    "reference:roc-amendment1991:roc-national-assembly-election1991",
+    "reference:roc-national-assembly-election1991:roc-legislative-election1992",
+    "reference:roc-legislative-election1992:roc-amendment1994",
+    "reference:roc-amendment1994:direct-president-election",
+    "reference:direct-president-election:roc-amendment1997",
+    "reference:roc-amendment1997:roc-amendment2005-vote",
+    "reference:roc-amendment2005-vote:roc-amendment2005-promulgated",
+    "reference:roc-lee-succession:roc-wild-lily",
+    "reference:temporary-provisions-end:roc-amendment1991",
+    "reference:roc-interpretation261:roc-national-assembly-election1991",
+    "reference:roc-interpretation261:roc-legislative-election1992",
+    "reference:roc-relocation:roc-strait-crisis1954",
+    "reference:roc-strait-crisis1954:roc-us-defense-treaty",
+    "reference:roc-us-defense-treaty:roc-bombardment1958",
+    "reference:roc-bombardment1958:roc-strait-crisis1995",
+    "reference:roc-strait-crisis1995:roc-missile-tests1996",
+    "reference:roc-missile-tests1996:direct-president-election",
+    "reference:roc-us-defense-treaty:roc-us-diplomatic-break",
+    "reference:roc-us-diplomatic-break:roc-taiwan-relations-act",
+    "reference:un-representation:roc-japan-diplomatic-break",
+    "reference:roc-japan-diplomatic-break:roc-us-diplomatic-break",
+    "reference:us-normalization:roc-us-diplomatic-break",
+    "reference:martial-law-lifted:roc-mainland-family-visits",
+    "reference:roc-mainland-family-visits:roc-koo-wang-talks",
+    "reference:roc-koo-wang-talks:roc-ecfa",
+    "reference:roc-ecfa:roc-ma-xi-meeting",
+    "reference:roc-ma-inauguration:roc-ecfa",
+    "reference:roc-ecfa:roc-sunflower-movement",
+    "reference:roc-amendment2005-promulgated:roc-sunflower-movement",
+    "reference:roc-sunflower-movement:roc-tsai-inauguration"
+  ],
+  "participantSources": {
+    "japan-postwar": {
+      "sources": [
+        "https://www.digital.archives.go.jp/pickup-en"
+      ],
+      "dateBasis": "采用1947年宪法生效作为战后宪政实例的起点，不宣称日本国家于当日新成立。"
+    }
+  }
+}

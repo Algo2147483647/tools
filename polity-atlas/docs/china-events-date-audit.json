@@ -1,0 +1,1247 @@
+{
+  "checkedOn": "2026-12-08",
+  "policy": "只提高有证据的精度；复合事件可改为区间，名称在必要时明确为典礼、宣布、生效或爆发节点。ID、参与政权及 notes 不变。",
+  "events": {
+    "ccp": {
+      "previousName": "中国共产党成立",
+      "previousTime": {
+        "type": "Point",
+        "at": "1921"
+      },
+      "name": "中共一大开幕与中国共产党成立",
+      "time": {
+        "type": "Point",
+        "at": "1921-07-23"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "采用一大开幕日；7月1日是纪念日，闭幕日存在争议，不补造。"
+    },
+    "kmt-reorganization": {
+      "previousName": "国民党一大与国共合作",
+      "previousTime": {
+        "type": "Point",
+        "at": "1924"
+      },
+      "name": "国民党一大与国共合作",
+      "time": {
+        "type": "Period",
+        "start": "1924-01-20",
+        "end": "1924-01-30"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "whampoa": {
+      "previousName": "黄埔军校开学",
+      "previousTime": {
+        "type": "Point",
+        "at": "1924"
+      },
+      "name": "黄埔军校举行开学典礼",
+      "time": {
+        "type": "Point",
+        "at": "1924-06-16"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "5月已开学，6月16日举行开学典礼，名称明确对应典礼日。"
+    },
+    "autumn-harvest": {
+      "previousName": "秋收起义与转向井冈山",
+      "previousTime": {
+        "type": "Point",
+        "at": "1927"
+      },
+      "name": "秋收起义与转向井冈山",
+      "time": {
+        "type": "Period",
+        "start": "1927-09-09",
+        "end": "1927-10"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "9月9日起义，10月到达井冈山；复合事件用区间，后端只核实到月。"
+    },
+    "chinese-soviet": {
+      "previousName": "中华苏维埃共和国临时中央政府成立",
+      "previousTime": {
+        "type": "Point",
+        "at": "1931"
+      },
+      "name": "中华苏维埃共和国临时中央政府成立",
+      "time": {
+        "type": "Point",
+        "at": "1931-11-07"
+      },
+      "sources": [
+        "https://www.mod.gov.cn/gfbw/jmsd/4854633.html"
+      ],
+      "dateBasis": "采用宣告成立的纪念日期；大会持续至20日，政府选举与首次会议另有日期。"
+    },
+    "zunyi": {
+      "previousName": "遵义会议",
+      "previousTime": {
+        "type": "Point",
+        "at": "1935"
+      },
+      "name": "遵义会议",
+      "time": {
+        "type": "Period",
+        "start": "1935-01-15",
+        "end": "1935-01-17"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "resistance": {
+      "previousName": "全面抗日战争阶段",
+      "previousTime": {
+        "type": "Period",
+        "start": "1937",
+        "end": "1945"
+      },
+      "name": "全面抗日战争阶段",
+      "time": {
+        "type": "Period",
+        "start": "1937-07-07",
+        "end": "1945-09-02"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "七七事变至日本签署投降书；9月3日为胜利纪念日。"
+    },
+    "second-united-front": {
+      "previousName": "第二次国共合作形成",
+      "previousTime": {
+        "type": "Point",
+        "at": "1937"
+      },
+      "name": "第二次国共合作形成",
+      "time": {
+        "type": "Period",
+        "start": "1937-09-22",
+        "end": "1937-09-23"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "22日公布合作宣言，23日蒋介石发表谈话，两项共同构成形成节点。"
+    },
+    "hundred-regiments": {
+      "previousName": "百团大战",
+      "previousTime": {
+        "type": "Point",
+        "at": "1940"
+      },
+      "name": "百团大战开始",
+      "time": {
+        "type": "Point",
+        "at": "1940-08-20"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "只记录开始日；结束范围存在不同分期。"
+    },
+    "new-fourth-army-incident": {
+      "previousName": "皖南事变",
+      "previousTime": {
+        "type": "Point",
+        "at": "1941"
+      },
+      "name": "皖南事变爆发",
+      "time": {
+        "type": "Point",
+        "at": "1941-01-06"
+      },
+      "sources": [
+        "https://sswgw.org.cn/wcm.files/upload/CMSsszxw/202003/202003270436000.pdf"
+      ],
+      "dateBasis": "采用军事冲突爆发日，非17日撤销新四军番号之日。"
+    },
+    "yanan-rectification": {
+      "previousName": "延安整风开始",
+      "previousTime": {
+        "type": "Point",
+        "at": "1942"
+      },
+      "name": "延安整风开始",
+      "time": {
+        "type": "Point",
+        "at": "1942-02"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "核实到2月上旬全党普遍展开；早期高级干部学习始于1941年，不将准备阶段混同。"
+    },
+    "chongqing-talks": {
+      "previousName": "重庆谈判与双十协定",
+      "previousTime": {
+        "type": "Point",
+        "at": "1945"
+      },
+      "name": "重庆谈判与双十协定",
+      "time": {
+        "type": "Period",
+        "start": "1945-08-28",
+        "end": "1945-10-10"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "抵达重庆开始谈判至双十协定签署。"
+    },
+    "victory": {
+      "previousName": "抗日战争胜利",
+      "previousTime": {
+        "type": "Point",
+        "at": "1945"
+      },
+      "name": "日本签署投降书与抗日战争胜利",
+      "time": {
+        "type": "Point",
+        "at": "1945-09-02"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "采用签署投降书日，区分8月15日宣布接受投降条件及9月3日纪念日。"
+    },
+    "civil-war": {
+      "previousName": "国共内战（全面战争阶段）",
+      "previousTime": {
+        "type": "Period",
+        "start": "1946",
+        "end": "1949"
+      },
+      "name": "国共内战（全面战争阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1946-06-26",
+        "end": "1949"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "全国性战争爆发日明确，原条目以1949年为主要阶段分界，不能据此虚设终战日。"
+    },
+    "three-campaigns": {
+      "previousName": "辽沈、淮海、平津三大战役",
+      "previousTime": {
+        "type": "Period",
+        "start": "1948",
+        "end": "1949"
+      },
+      "name": "辽沈、淮海、平津三大战役",
+      "time": {
+        "type": "Period",
+        "start": "1948-09-12",
+        "end": "1949-01-31"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "辽沈战役开始至平津战役结束。"
+    },
+    "yangtze": {
+      "previousName": "渡江战役与南京易手",
+      "previousTime": {
+        "type": "Point",
+        "at": "1949"
+      },
+      "name": "渡江战役与南京易手",
+      "time": {
+        "type": "Period",
+        "start": "1949-04-20",
+        "end": "1949-04-23"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "限定原名称所指渡江开始至南京易手，不声称整个渡江战役23日结束。"
+    },
+    "bandung": {
+      "previousName": "万隆会议",
+      "previousTime": {
+        "type": "Point",
+        "at": "1955"
+      },
+      "name": "万隆会议",
+      "time": {
+        "type": "Period",
+        "start": "1955-04-18",
+        "end": "1955-04-24"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "hundred-flowers": {
+      "previousName": "双百方针与整风前期",
+      "previousTime": {
+        "type": "Point",
+        "at": "1956"
+      },
+      "name": "双百方针正式提出",
+      "time": {
+        "type": "Point",
+        "at": "1956-05-02"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "4月28日政治局讲话提出，5月2日最高国务会议正式提出；与1957年整风分开。"
+    },
+    "anti-rightist": {
+      "previousName": "反右运动开始",
+      "previousTime": {
+        "type": "Point",
+        "at": "1957"
+      },
+      "name": "反右运动开始",
+      "time": {
+        "type": "Point",
+        "at": "1957-06-08"
+      },
+      "sources": [
+        "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11736711.html"
+      ],
+      "dateBasis": "中央部署反击右派的指示及人民日报社论为开始节点。"
+    },
+    "lushan": {
+      "previousName": "庐山会议与批判彭德怀",
+      "previousTime": {
+        "type": "Point",
+        "at": "1959"
+      },
+      "name": "庐山会议与批判彭德怀",
+      "time": {
+        "type": "Period",
+        "start": "1959-07-02",
+        "end": "1959-08-16"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "包含7月2日至8月1日政治局扩大会议及8月2日至16日八届八中全会。"
+    },
+    "soviet-experts-withdraw": {
+      "previousName": "苏联撤走在华专家",
+      "previousTime": {
+        "type": "Point",
+        "at": "1960"
+      },
+      "name": "苏联通知撤走全部在华专家",
+      "time": {
+        "type": "Point",
+        "at": "1960-07-16"
+      },
+      "sources": [
+        "https://cpc.people.com.cn/n1/2024/1009/c443712-40334978.html"
+      ],
+      "dateBasis": "记录照会通知日，不将随后分批撤离说成同日完成。"
+    },
+    "seven-thousand": {
+      "previousName": "七千人大会",
+      "previousTime": {
+        "type": "Point",
+        "at": "1962"
+      },
+      "name": "七千人大会",
+      "time": {
+        "type": "Period",
+        "start": "1962-01-11",
+        "end": "1962-02-07"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "sino-indian-war": {
+      "previousName": "中印边境战争",
+      "previousTime": {
+        "type": "Point",
+        "at": "1962"
+      },
+      "name": "中印边境战争爆发",
+      "time": {
+        "type": "Point",
+        "at": "1962-10-20"
+      },
+      "sources": [
+        "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11734914.html"
+      ],
+      "dateBasis": "采用爆发日；11月21日声明与22日停火生效须区分。"
+    },
+    "sent-down-youth": {
+      "previousName": "知识青年上山下乡扩大",
+      "previousTime": {
+        "type": "Point",
+        "at": "1968"
+      },
+      "name": "毛泽东上山下乡指示发表与运动扩大",
+      "time": {
+        "type": "Point",
+        "at": "1968-12-22"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "人民日报刊登指示的日期，不将此前已经存在的上山下乡运动说成当日才开始。"
+    },
+    "gaokao-restored": {
+      "previousName": "恢复高考",
+      "previousTime": {
+        "type": "Point",
+        "at": "1977"
+      },
+      "name": "国务院批准恢复高考",
+      "time": {
+        "type": "Point",
+        "at": "1977-10-12"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "10月5日政治局原则批准，12日国务院批转，实际考试分省在11至12月举行。"
+    },
+    "one-child-policy": {
+      "previousName": "独生子女政策强化",
+      "previousTime": {
+        "type": "Point",
+        "at": "1980"
+      },
+      "name": "中共中央公开信倡导一对夫妇只生育一个孩子",
+      "time": {
+        "type": "Point",
+        "at": "1980-09-25"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "special-economic-zones": {
+      "previousName": "首批经济特区设立",
+      "previousTime": {
+        "type": "Point",
+        "at": "1980"
+      },
+      "name": "全国人大常委会批准首批经济特区设置方案",
+      "time": {
+        "type": "Point",
+        "at": "1980-08-26"
+      },
+      "sources": [
+        "https://www.yantian.gov.cn/ytdayszxxw/lsjt/content/post_11735327.html"
+      ],
+      "dateBasis": "对应全国人大常委会批准节点，不等同各特区具体批复、开工日期。"
+    },
+    "southern-tour": {
+      "previousName": "邓小平南方谈话",
+      "previousTime": {
+        "type": "Point",
+        "at": "1992"
+      },
+      "name": "邓小平南方谈话",
+      "time": {
+        "type": "Period",
+        "start": "1992-01-18",
+        "end": "1992-02-21"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "tax-sharing": {
+      "previousName": "分税制改革实施",
+      "previousTime": {
+        "type": "Point",
+        "at": "1994"
+      },
+      "name": "分税制改革实施",
+      "time": {
+        "type": "Point",
+        "at": "1994-01-01"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "1993年12月15日作出决定，1994年1月1日起实施。"
+    },
+    "belt-road": {
+      "previousName": "丝绸之路经济带与海上丝路倡议",
+      "previousTime": {
+        "type": "Point",
+        "at": "2013"
+      },
+      "name": "丝绸之路经济带与海上丝路倡议",
+      "time": {
+        "type": "Period",
+        "start": "2013-09-07",
+        "end": "2013-10-03"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "两个倡议分别于9月7日、10月3日提出；区间覆盖两个节点。"
+    },
+    "two-child-policy": {
+      "previousName": "全面二孩政策决定",
+      "previousTime": {
+        "type": "Point",
+        "at": "2015"
+      },
+      "name": "全面二孩政策决定",
+      "time": {
+        "type": "Point",
+        "at": "2015-10-29"
+      },
+      "sources": [
+        "https://yjt.hunan.gov.cn/yjt/tszt/aqscdtjb/202112/t20211201_21321125.html"
+      ],
+      "dateBasis": "十八届五中全会公报公布政策决定，不是2016年修法生效日。"
+    },
+    "trade-war2018": {
+      "previousName": "中美加征关税与贸易战",
+      "previousTime": {
+        "type": "Point",
+        "at": "2018"
+      },
+      "name": "中美首轮三〇一关税与对等反制生效",
+      "time": {
+        "type": "Point",
+        "at": "2018-07-06"
+      },
+      "sources": [
+        "https://www.mofcom.gov.cn/zcfb/zgdwjjmywg/art/2018/art_a7275d09eb414019981433381b0b50cd.html"
+      ],
+      "dateBasis": "限定340亿美元301措施及对等反制正式生效，非更早调查、钢铝关税或政策宣布日。"
+    },
+    "hong-kong-umbrella": {
+      "previousName": "香港雨伞运动",
+      "previousTime": {
+        "type": "Point",
+        "at": "2014"
+      },
+      "name": "香港雨伞运动",
+      "time": {
+        "type": "Period",
+        "start": "2014-09-28",
+        "end": "2014-12-15"
+      },
+      "sources": [
+        "https://www.hrw.org/news/2018/11/14/hong-kong-drop-case-against-umbrella-9"
+      ],
+      "dateBasis": "采用占领运动阶段；不包含此前罢课等前奏。"
+    },
+    "tongmenghui": {
+      "previousName": "中国同盟会成立",
+      "previousTime": {
+        "type": "Point",
+        "at": "1905"
+      },
+      "name": "中国同盟会成立",
+      "time": {
+        "type": "Point",
+        "at": "1905-08-20"
+      },
+      "sources": [
+        "https://da.gd.gov.cn/portal_home/archives/viewImg/4087"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "yq-huanghuagang1911": {
+      "previousName": "黄花岗起义",
+      "previousTime": {
+        "type": "Point",
+        "at": "1911"
+      },
+      "name": "黄花岗起义",
+      "time": {
+        "type": "Point",
+        "at": "1911-04-27"
+      },
+      "sources": [
+        "https://dangshi.people.com.cn/n/2014/1009/c85037-25798367.html"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "yq-railway1911": {
+      "previousName": "铁路国有化与保路运动",
+      "previousTime": {
+        "type": "Point",
+        "at": "1911"
+      },
+      "name": "清廷宣布铁路干线国有化并引发保路风潮",
+      "time": {
+        "type": "Point",
+        "at": "1911-05-09"
+      },
+      "sources": [
+        "https://daj.yueyang.gov.cn/6658/6667/content_370337.html"
+      ],
+      "dateBasis": "铁路国有化上谕发布日；不是各地保路组织成立日。"
+    },
+    "second-revolution": {
+      "previousName": "二次革命",
+      "previousTime": {
+        "type": "Point",
+        "at": "1913"
+      },
+      "name": "二次革命爆发",
+      "time": {
+        "type": "Point",
+        "at": "1913-07-12"
+      },
+      "sources": [
+        "https://1911museum.cn/list_30.html"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "national-protection": {
+      "previousName": "护国战争",
+      "previousTime": {
+        "type": "Period",
+        "start": "1915",
+        "end": "1916"
+      },
+      "name": "护国战争",
+      "time": {
+        "type": "Period",
+        "start": "1915-12-25",
+        "end": "1916"
+      },
+      "sources": [
+        "https://www.jzgjcy.gov.cn/jzgxjcy/c110131/202104/8c581e9af52145088dcdeccc30ae85a3.shtml"
+      ],
+      "dateBasis": "云南独立及护国起点明确；撤销帝制、袁死及军务院撤销不是同一天，暂保留结束年的精度。"
+    },
+    "new-youth": {
+      "previousName": "《青年杂志》创刊",
+      "previousTime": {
+        "type": "Point",
+        "at": "1915"
+      },
+      "name": "《青年杂志》创刊",
+      "time": {
+        "type": "Point",
+        "at": "1915-09-15"
+      },
+      "sources": [
+        "https://www.thepaper.cn/newsDetail_forward_11034418"
+      ],
+      "dateBasis": "北京大学发布的原刊卷期表，第一卷第一号发行日。"
+    },
+    "yuan-monarchy": {
+      "previousName": "袁世凯接受帝位",
+      "previousTime": {
+        "type": "Point",
+        "at": "1915"
+      },
+      "name": "袁世凯接受帝位",
+      "time": {
+        "type": "Point",
+        "at": "1915-12-12"
+      },
+      "sources": [
+        "https://baoshan.gov.cn/info/4889/10117164.htm"
+      ],
+      "dateBasis": "接受帝位令的发布日期；不采用前一日推戴或次年改元日期。"
+    },
+    "cai-pku": {
+      "previousName": "蔡元培出任北京大学校长",
+      "previousTime": {
+        "type": "Point",
+        "at": "1917"
+      },
+      "name": "蔡元培出任北京大学校长",
+      "time": {
+        "type": "Point",
+        "at": "1917-01-04"
+      },
+      "sources": [
+        "https://news.pku.edu.cn/info/3021/860211.htm"
+      ],
+      "dateBasis": "就职通告记载4日到校就职，9日为就职演说。"
+    },
+    "constitutional-protection": {
+      "previousName": "广州护法军政府成立",
+      "previousTime": {
+        "type": "Point",
+        "at": "1917"
+      },
+      "name": "广州护法军政府成立",
+      "time": {
+        "type": "Point",
+        "at": "1917-09-01"
+      },
+      "sources": [
+        "https://www.mh.sinica.edu.tw/MHDocument/PublicationDetail/PublicationDetail_27.pdf"
+      ],
+      "dateBasis": "军政府成立日；9月10日是孙中山就职大元帅。"
+    },
+    "zhang-xun-restoration": {
+      "previousName": "张勋复辟",
+      "previousTime": {
+        "type": "Point",
+        "at": "1917"
+      },
+      "name": "张勋拥溥仪复辟",
+      "time": {
+        "type": "Point",
+        "at": "1917-07-01"
+      },
+      "sources": [
+        "https://www.dpm.org.cn/Uploads/File/2020/04/10/u5e9020ae0125c.pdf"
+      ],
+      "dateBasis": "采用复辟宣布日，非随后讨逆结束日。"
+    },
+    "diary-madman": {
+      "previousName": "《狂人日记》发表",
+      "previousTime": {
+        "type": "Point",
+        "at": "1918"
+      },
+      "name": "《狂人日记》发表",
+      "time": {
+        "type": "Point",
+        "at": "1918-05-15"
+      },
+      "sources": [
+        "https://www.thepaper.cn/newsDetail_forward_11034418"
+      ],
+      "dateBasis": "新青年第四卷第五号标注发行日期，不是写作完成日期。"
+    },
+    "zhili-anhui-war": {
+      "previousName": "直皖战争",
+      "previousTime": {
+        "type": "Point",
+        "at": "1920"
+      },
+      "name": "直皖战争爆发",
+      "time": {
+        "type": "Point",
+        "at": "1920-07-14"
+      },
+      "sources": [
+        "https://www.bnasie.eu/Asset/Source/bnBook_ID-2718_No-05.pdf"
+      ],
+      "dateBasis": "采用交战爆发日；停战与接管北京日期不同，不虚设统一终点。"
+    },
+    "washington-conference": {
+      "previousName": "华盛顿会议与山东交涉",
+      "previousTime": {
+        "type": "Point",
+        "at": "1922"
+      },
+      "name": "华盛顿会议与山东交涉",
+      "time": {
+        "type": "Period",
+        "start": "1921-11-12",
+        "end": "1922-02-06"
+      },
+      "sources": [
+        "https://www.archives.gov/research/guide-fed-records/groups/043.html"
+      ],
+      "dateBasis": "会期跨年，原1922仅覆盖结果年；区间包含山东问题交涉。"
+    },
+    "beijing-coup1924": {
+      "previousName": "北京政变",
+      "previousTime": {
+        "type": "Point",
+        "at": "1924"
+      },
+      "name": "北京政变",
+      "time": {
+        "type": "Point",
+        "at": "1924-10-23"
+      },
+      "sources": [
+        "https://www.dpm.org.cn/Uploads/File/2018/06/04/u5b14f3c357223.pdf"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "central-plains-war": {
+      "previousName": "中原大战",
+      "previousTime": {
+        "type": "Point",
+        "at": "1930"
+      },
+      "name": "中原大战爆发",
+      "time": {
+        "type": "Point",
+        "at": "1930-05"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202103/t20210329_382251.shtml"
+      ],
+      "dateBasis": "权威年表明确至月；各地交火与总攻击令日期不同，暂不将总攻击日冒充唯一开始日。"
+    },
+    "mukden": {
+      "previousName": "九一八事变",
+      "previousTime": {
+        "type": "Point",
+        "at": "1931"
+      },
+      "name": "九一八事变",
+      "time": {
+        "type": "Point",
+        "at": "1931-09-18"
+      },
+      "sources": [
+        "https://www.president.gov.tw/NEWS/19532"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "manchukuo-established": {
+      "previousName": "日本扶植满洲国成立",
+      "previousTime": {
+        "type": "Point",
+        "at": "1932"
+      },
+      "name": "日本扶植满洲国成立",
+      "time": {
+        "type": "Point",
+        "at": "1932-03-01"
+      },
+      "sources": [
+        "https://tb.changzhou.gov.cn/html/twsw/2017/QJMQKMHJ_0920/8637.html"
+      ],
+      "dateBasis": "宣告成立日；3月9日是溥仪就职执政。"
+    },
+    "taierzhuang": {
+      "previousName": "台儿庄战役",
+      "previousTime": {
+        "type": "Point",
+        "at": "1938"
+      },
+      "name": "台儿庄战役",
+      "time": {
+        "type": "Period",
+        "start": "1938-03-16",
+        "end": "1938-04-15"
+      },
+      "sources": [
+        "https://sdkrzzjng.com/wzdz/jdzy/201506/t20150613_12546767.htm"
+      ],
+      "dateBasis": "采用纪念馆明示的一般战役分期，包括滕县、临沂、台儿庄及追击，不与4月上旬台儿庄核心战斗混同。"
+    },
+    "yellow-river-breach": {
+      "previousName": "国民政府决黄河堤与黄泛灾难",
+      "previousTime": {
+        "type": "Point",
+        "at": "1938"
+      },
+      "name": "国民政府花园口决堤与黄泛灾难",
+      "time": {
+        "type": "Point",
+        "at": "1938-06-09"
+      },
+      "sources": [
+        "https://jda.cq.gov.cn/web/article/web/content_1463122812620779520.html"
+      ],
+      "dateBasis": "花园口决堤日；灾难影响持续多年，不以单日表示灾害结束。"
+    },
+    "cairo-conference": {
+      "previousName": "开罗会议",
+      "previousTime": {
+        "type": "Point",
+        "at": "1943"
+      },
+      "name": "开罗会议",
+      "time": {
+        "type": "Period",
+        "start": "1943-11-22",
+        "end": "1943-11-26"
+      },
+      "sources": [
+        "https://www.fmprc.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/qtzt/twwt/zylswj/202206/t20220606_10699034.html"
+      ],
+      "dateBasis": "会议会期；宣言于12月1日公布。"
+    },
+    "political-consultative1946": {
+      "previousName": "1946年政治协商会议",
+      "previousTime": {
+        "type": "Point",
+        "at": "1946"
+      },
+      "name": "1946年政治协商会议",
+      "time": {
+        "type": "Period",
+        "start": "1946-01-10",
+        "end": "1946-01-31"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按史料记载的日期；多日会议采用起止日，不把整个过程压成单日。"
+    },
+    "taiwan-land-reform": {
+      "previousName": "台湾实施耕者有其田",
+      "previousTime": {
+        "type": "Point",
+        "at": "1953"
+      },
+      "name": "台湾《实施耕者有其田条例》公布",
+      "time": {
+        "type": "Point",
+        "at": "1953-01-26"
+      },
+      "sources": [
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2017.015.0113.0041"
+      ],
+      "dateBasis": "公布法律的具体节点；不将分期实施的土地改革全部压到同一天。"
+    },
+    "northern-expedition": {
+      "previousName": "北伐战争（主要阶段）",
+      "previousTime": {
+        "type": "Period",
+        "start": "1926",
+        "end": "1928"
+      },
+      "name": "北伐战争（主要阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1926-07-09",
+        "end": "1928"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "7月9日广州誓师明确；1928年军事阶段结束与12月东北易帜属不同节点，保留原结束年。"
+    },
+    "long-march": {
+      "previousName": "红军长征（各路主力阶段）",
+      "previousTime": {
+        "type": "Period",
+        "start": "1934",
+        "end": "1936"
+      },
+      "name": "红军长征（各路主力阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1934-10",
+        "end": "1936-10"
+      },
+      "sources": [
+        "https://www.mem.gov.cn/xw/ztzl/2021/dsxxjy/xxfd/202106/t20210628_390140.shtml"
+      ],
+      "dateBasis": "按各路主力长征的汇总范围，中央红军出发及各部会师并非同日，不将单一路部队日期代替整体。"
+    },
+    "sino-soviet-border": {
+      "previousName": "中苏边境武装冲突",
+      "previousTime": {
+        "type": "Point",
+        "at": "1969"
+      },
+      "name": "珍宝岛武装冲突爆发",
+      "time": {
+        "type": "Point",
+        "at": "1969-03-02"
+      },
+      "sources": [
+        "https://ybj.fujian.gov.cn/ztzl/dsxxjy/dssdjt/202203/t20220302_5847364.htm"
+      ],
+      "dateBasis": "明确限定珍宝岛首次交战，不把全年其他边境冲突算作同一天。"
+    },
+    "january-power-seizure": {
+      "previousName": "上海一月夺权",
+      "previousTime": {
+        "type": "Point",
+        "at": "1967-01"
+      },
+      "name": "上海一月夺权",
+      "time": {
+        "type": "Point",
+        "at": "1967-01-06"
+      },
+      "sources": [
+        "https://www.hebeicourt.gov.cn/article/detail/2021/05/id/6028441.shtml"
+      ],
+      "dateBasis": "上海打倒市委大会与夺权节点；此前报社夺权及其后人民公社成立另有日期。"
+    },
+    "tibet-protests2008": {
+      "previousName": "藏区抗议、骚乱与镇压",
+      "previousTime": {
+        "type": "Point",
+        "at": "2008"
+      },
+      "name": "拉萨抗议开始并引发藏区抗议浪潮",
+      "time": {
+        "type": "Point",
+        "at": "2008-03-10"
+      },
+      "sources": [
+        "https://www.hrw.org/news/2010/03/12/china-accountability-overdue-tibet-protests"
+      ],
+      "dateBasis": "采用抗议开始日，区别于3月14日拉萨骚乱，不声称各地抗议和镇压同日发生。"
+    },
+    "sars-outbreak": {
+      "previousName": "SARS疫情主要阶段",
+      "previousTime": {
+        "type": "Period",
+        "start": "2002",
+        "end": "2003"
+      },
+      "name": "SARS首轮疫情（已知首例至世卫宣布传播链受控）",
+      "time": {
+        "type": "Period",
+        "start": "2002-11-16",
+        "end": "2003-07-05"
+      },
+      "sources": [
+        "https://iris.who.int/bitstream/handle/10665/207501/9290612134_eng.pdf",
+        "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide"
+      ],
+      "dateBasis": "限定全球首轮疫情，采用WHO回溯首例发病日期与最后已知传播链受控公告，不等于病毒从此消失。"
+    },
+    "charter08": {
+      "previousName": "《零八宪章》发表",
+      "previousTime": {
+        "type": "Point",
+        "at": "2008"
+      },
+      "name": "《零八宪章》发表",
+      "time": {
+        "type": "Point",
+        "at": "2008-12"
+      },
+      "sources": [
+        "https://www.hrw.org/news/2010/10/08/china-q-and-nobel-peace-prize-winner-liu-xiaobo",
+        "https://www.amnesty.org.uk/knowledge-hub/all-resources/charter-08/"
+      ],
+      "dateBasis": "人权观察记正式发布为10日，但大赦国际转载9日材料已记述宪章流传；未区分早期流传与正式发表的现名称保留到月。"
+    },
+    "wuhan-battle": {
+      "previousName": "武汉会战与战时格局转变",
+      "previousTime": {
+        "type": "Point",
+        "at": "1938"
+      },
+      "name": "武汉会战与战时格局转变",
+      "time": {
+        "type": "Period",
+        "start": "1938-06",
+        "end": "1938-10"
+      },
+      "sources": [
+        "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/s3579/moe_1071/tnull_11651.html"
+      ],
+      "dateBasis": "起点有安庆战斗、占领等不同口径，武汉三镇失守也非同日；汇总会战采用6至10月，不选单城日期作为整体边界。"
+    }
+  },
+  "edgeAnchorAdjustments": [
+    {
+      "file": "ccp.edges.json",
+      "edge": "part-of:january-power-seizure:cultural-revolution",
+      "field": "targetTime",
+      "previous": "1967-01",
+      "value": "1967-01-06"
+    }
+  ],
+  "remainingCoarseDates": {
+    "northern-expedition": {
+      "name": "北伐战争（主要阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1926-07-09",
+        "end": "1928"
+      },
+      "reason": "7月9日广州誓师明确；1928年军事阶段结束与12月东北易帜属不同节点，保留原结束年。"
+    },
+    "autumn-harvest": {
+      "name": "秋收起义与转向井冈山",
+      "time": {
+        "type": "Period",
+        "start": "1927-09-09",
+        "end": "1927-10"
+      },
+      "reason": "9月9日起义，10月到达井冈山；复合事件用区间，后端只核实到月。"
+    },
+    "long-march": {
+      "name": "红军长征（各路主力阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1934-10",
+        "end": "1936-10"
+      },
+      "reason": "按各路主力长征的汇总范围，中央红军出发及各部会师并非同日，不将单一路部队日期代替整体。"
+    },
+    "yanan-rectification": {
+      "name": "延安整风开始",
+      "time": {
+        "type": "Point",
+        "at": "1942-02"
+      },
+      "reason": "核实到2月上旬全党普遍展开；早期高级干部学习始于1941年，不将准备阶段混同。"
+    },
+    "civil-war": {
+      "name": "国共内战（全面战争阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1946-06-26",
+        "end": "1949"
+      },
+      "reason": "全国性战争爆发日明确，原条目以1949年为主要阶段分界，不能据此虚设终战日。"
+    },
+    "suppress-counterrevolutionaries": {
+      "name": "镇压反革命运动（主要阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1950",
+        "end": "1953"
+      },
+      "reason": "原条目涵盖1950—1953主要阶段；1950年10月10日指示、1951年全国大规模阶段结束与1953年延续阶段不是同一分期，保留原汇总范围。"
+    },
+    "first-five-year-plan": {
+      "name": "第一个五年计划",
+      "time": {
+        "type": "Period",
+        "start": "1953",
+        "end": "1957"
+      },
+      "reason": "这是1953—1957年度计划期，不是一次会议或文件发布；保留年精度，不以1955年计划获批日替代执行期。"
+    },
+    "socialist-transformation": {
+      "name": "社会主义改造基本完成",
+      "time": {
+        "type": "Point",
+        "at": "1956"
+      },
+      "reason": "基本完成是1956年底的年度总结判断，各行业各地不同步，不存在统一完成日。"
+    },
+    "great-famine": {
+      "name": "大饥荒（跨地区分期）",
+      "time": {
+        "type": "Period",
+        "start": "1958",
+        "end": "1962"
+      },
+      "reason": "跨地区饥荒的起止随地区和统计口径不同；年精度比虚构全国统一起止日更准确。"
+    },
+    "great-leap": {
+      "name": "大跃进与人民公社化",
+      "time": {
+        "type": "Point",
+        "at": "1958"
+      },
+      "reason": "标题合并大跃进与人民公社化两个进程，1958年多次会议和地方实践不能压为一个日点。"
+    },
+    "democracy-wall": {
+      "name": "西单民主墙运动",
+      "time": {
+        "type": "Point",
+        "at": "1978"
+      },
+      "reason": "运动由不同大字报、民刊与集会累积形成；未以某张大字报的发表日替代整个运动起点。"
+    },
+    "charter08": {
+      "name": "《零八宪章》发表",
+      "time": {
+        "type": "Point",
+        "at": "2008-12"
+      },
+      "reason": "人权观察记正式发布为10日，但大赦国际转载9日材料已记述宪章流传；未区分早期流传与正式发表的现名称保留到月。"
+    },
+    "xinjiang-detention": {
+      "name": "新疆大规模拘禁体系扩张",
+      "time": {
+        "type": "Point",
+        "at": "2017"
+      },
+      "reason": "拘禁体系扩张为跨地区渐进过程，2017年制度文件或单个设施启用日不能代表全部扩张。"
+    },
+    "hong-kong-protests2019": {
+      "name": "香港反修例抗议",
+      "time": {
+        "type": "Point",
+        "at": "2019"
+      },
+      "reason": "反修例抗议在3月、4月已有活动，6月9日是大规模升级而非唯一开始日；现名称涵盖全年运动，暂保留年。"
+    },
+    "three-anti-campaign": {
+      "name": "三反运动（全国展开阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1951-12-01",
+        "end": "1952-10"
+      },
+      "reason": "起点已精确到日；全国收尾阶段只能核实到1952年10月，不补造月底日。"
+    },
+    "five-anti-campaign": {
+      "name": "五反运动",
+      "time": {
+        "type": "Period",
+        "start": "1952-01-26",
+        "end": "1952-10"
+      },
+      "reason": "起点已精确到日；全国收尾阶段只能核实到1952年10月，不补造月底日。"
+    },
+    "internal-purge1955": {
+      "name": "肃反运动（主要阶段）",
+      "time": {
+        "type": "Period",
+        "start": "1955-07-01",
+        "end": "1957-12"
+      },
+      "reason": "起点已精确到日；原范围的结束阶段只核实到1957年12月，不虚设最后一天。"
+    },
+    "national-protection": {
+      "name": "护国战争",
+      "time": {
+        "type": "Period",
+        "start": "1915-12-25",
+        "end": "1916"
+      },
+      "reason": "云南独立及护国起点明确；撤销帝制、袁死及军务院撤销不是同一天，暂保留结束年的精度。"
+    },
+    "central-plains-war": {
+      "name": "中原大战爆发",
+      "time": {
+        "type": "Point",
+        "at": "1930-05"
+      },
+      "reason": "权威年表明确至月；各地交火与总攻击令日期不同，暂不将总攻击日冒充唯一开始日。"
+    },
+    "wuhan-battle": {
+      "name": "武汉会战与战时格局转变",
+      "time": {
+        "type": "Period",
+        "start": "1938-06",
+        "end": "1938-10"
+      },
+      "reason": "起点有安庆战斗、占领等不同口径，武汉三镇失守也非同日；汇总会战采用6至10月，不选单城日期作为整体边界。"
+    },
+    "henan-famine1942": {
+      "name": "河南大饥荒",
+      "time": {
+        "type": "Period",
+        "start": "1942",
+        "end": "1943"
+      },
+      "reason": "旱灾、粮食危机、死亡与救济在各地不同步，保留跨年灾害范围。"
+    },
+    "ichigo": {
+      "name": "日军一号作战与豫湘桂战役",
+      "time": {
+        "type": "Point",
+        "at": "1944"
+      },
+      "reason": "现名称涵盖豫、湘、桂多个战役；本轮尚未取得足够的一手或机构史料统一校准完整战役的日界，保留原年精度。"
+    }
+  }
+}

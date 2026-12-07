@@ -131,6 +131,21 @@
         "status": "ended"
       },
       "territories": []
+    },
+    {
+      "id": "japan-postwar",
+      "name": "Japan (postwar constitutional government)",
+      "color": "#727b83",
+      "existence": {
+        "start": {
+          "year": 1947,
+          "month": 5,
+          "day": 3
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
     }
   ]
 }
