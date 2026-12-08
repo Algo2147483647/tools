@@ -1,0 +1,12 @@
+import { mkdir, cp, copyFile, access } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+const root = new URL('../', import.meta.url);
+const source = new URL('./', import.meta.url);
+const out = new URL('./site-dist/', root);
+await access(new URL('entry.vault.json', source));
+await access(new URL('polity-atlas/dist/index.html', root));
+await mkdir(new URL('entrance/', out), { recursive: true });
+await copyFile(new URL('index.html', source), new URL('index.html', out));
+for (const name of ['main.mjs', 'vault.mjs', 'style.css', 'entry.vault.json']) await copyFile(new URL(name, source), new URL(`entrance/${name}`, out));
+await cp(new URL('polity-atlas/dist/', root), new URL('polity-atlas/', out), { recursive: true });
+console.log(`Site assembled at ${fileURLToPath(out)}`);

@@ -1,0 +1,16 @@
+{
+  "format": "tools-entry-vault",
+  "version": 1,
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "WQryLAub0f1dBldXl3e/7w=="
+  },
+  "cipher": {
+    "name": "AES-GCM",
+    "iv": "f9i5JivLsbIbenuC",
+    "tagLength": 128
+  },
+  "ciphertext": "jFxWRZEla5m4fIYur30KttVwog/sEMLgRP+lIec54A78ULfx4ihVUeHIkiCVX7YJ9MuROYQ9bLThOohxhhqoP00QYQ=="
+}

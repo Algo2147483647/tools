@@ -3,6 +3,7 @@
 /.vscode/
 /.npm-cache
 /node_modules/
+/site-dist/
 /.venv/
 
 # Operating-system metadata

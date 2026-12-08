@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'polity-atlas/**'
+      - 'portal/**'
       - '.github/workflows/polity-atlas-pages.yml'
   workflow_dispatch:
 
@@ -36,10 +37,14 @@ jobs:
       - run: npm ci
       - run: npm test -- --testTimeout=30000
       - run: npm run build
+      - run: node --test portal/vault.test.mjs
+        working-directory: .
+      - run: node portal/build.mjs
+        working-directory: .
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: polity-atlas/dist
+          path: site-dist
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

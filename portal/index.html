@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Polity Atlas</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./entrance/style.css">
+  <script type="module" src="./entrance/main.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Polity Atlas</h1>
+    <form>
+      <label for="password">Password</label>
+      <div class="entry">
+        <input id="password" type="password" autocomplete="current-password" required maxlength="1024" autofocus spellcheck="false" autocapitalize="off">
+        <button type="submit">Enter <span aria-hidden="true">↗</span></button>
+      </div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <noscript>Enable JavaScript to unlock this page.</noscript>
+  </main>
+</body>
+</html>
