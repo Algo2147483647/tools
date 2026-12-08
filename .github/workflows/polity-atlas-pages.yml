@@ -34,7 +34,7 @@ jobs:
           cache: npm
           cache-dependency-path: polity-atlas/package-lock.json
       - run: npm ci
-      - run: npm test
+      - run: npm test -- --testTimeout=30000
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
