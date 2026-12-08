@@ -1,0 +1,3306 @@
+{
+  "schemaVersion": 1,
+  "events": {
+    "uk-landing": {
+      "name": "William of Orange lands at Brixham",
+      "time": {
+        "type": "Point",
+        "at": "1688-11-15"
+      },
+      "polity_ids": [
+        "kingdom-of-england",
+        "dutch-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -3.514,
+          50.395
+        ]
+      }
+    },
+    "uk-james-flight": {
+      "name": "James II leaves England for France",
+      "time": {
+        "type": "Point",
+        "at": "1689-01-02"
+      },
+      "polity_ids": [
+        "kingdom-of-england",
+        "kingdom-of-france"
+      ],
+      "notes": []
+    },
+    "uk-declaration-right": {
+      "name": "Declaration of Right and accession of William III and Mary II",
+      "time": {
+        "type": "Point",
+        "at": "1689-02-23"
+      },
+      "polity_ids": [
+        "kingdom-of-england"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-mutiny-act": {
+      "name": "Mutiny Act establishes parliamentary control over military discipline",
+      "time": {
+        "type": "Point",
+        "at": "1689-04-13"
+      },
+      "polity_ids": [
+        "kingdom-of-england"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-scottish-claim": {
+      "name": "Scottish Convention adopts the Claim of Right",
+      "time": {
+        "type": "Point",
+        "at": "1689-04-21"
+      },
+      "polity_ids": [
+        "kingdom-of-scotland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -3.1883,
+          55.9533
+        ]
+      }
+    },
+    "uk-toleration": {
+      "name": "Toleration Act permits specified Protestant dissenting worship",
+      "time": {
+        "type": "Point",
+        "at": "1689-06-03"
+      },
+      "polity_ids": [
+        "kingdom-of-england"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-bill-rights": {
+      "name": "Bill of Rights receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1689-12-26"
+      },
+      "polity_ids": [
+        "kingdom-of-england"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-boyne": {
+      "name": "Battle of the Boyne",
+      "time": {
+        "type": "Point",
+        "at": "1690-07-11"
+      },
+      "polity_ids": [
+        "kingdom-of-england",
+        "kingdom-of-france",
+        "kingdom-of-ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -6.419,
+          53.723
+        ]
+      }
+    },
+    "uk-limerick": {
+      "name": "Treaty of Limerick ends the Williamite War",
+      "time": {
+        "type": "Point",
+        "at": "1691-10-13"
+      },
+      "polity_ids": [
+        "kingdom-of-england",
+        "kingdom-of-ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -8.6267,
+          52.6638
+        ]
+      }
+    },
+    "uk-glencoe": {
+      "name": "Massacre of Glencoe",
+      "time": {
+        "type": "Point",
+        "at": "1692-02-23"
+      },
+      "polity_ids": [
+        "kingdom-of-scotland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -5.103,
+          56.681
+        ]
+      }
+    },
+    "uk-bank": {
+      "name": "Bank of England receives its royal charter",
+      "time": {
+        "type": "Point",
+        "at": "1694-08-06"
+      },
+      "polity_ids": [
+        "kingdom-of-england"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-triennial": {
+      "name": "Triennial Act limits the duration of Parliament",
+      "time": {
+        "type": "Point",
+        "at": "1695-01-01"
+      },
+      "polity_ids": [
+        "kingdom-of-england"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-settlement": {
+      "name": "Act of Settlement establishes the Protestant succession",
+      "time": {
+        "type": "Point",
+        "at": "1701-06-23"
+      },
+      "polity_ids": [
+        "kingdom-of-england"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-union1707": {
+      "name": "Union of England and Scotland takes effect",
+      "time": {
+        "type": "Point",
+        "at": "1707-05-12"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain",
+        "kingdom-of-england",
+        "kingdom-of-scotland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-hanover": {
+      "name": "George I succeeds to the British throne",
+      "time": {
+        "type": "Point",
+        "at": "1714-08-12"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain",
+        "electorate-of-hanover"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-rising1715": {
+      "name": "Jacobite rising of 1715",
+      "time": {
+        "type": "Period",
+        "start": "1715-09-17",
+        "end": "1716-02"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": []
+    },
+    "uk-preston1715": {
+      "name": "Jacobite forces surrender at Preston",
+      "time": {
+        "type": "Point",
+        "at": "1715-11-25"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -2.704,
+          53.759
+        ]
+      }
+    },
+    "uk-septennial": {
+      "name": "Septennial Act extends the maximum duration of Parliament",
+      "time": {
+        "type": "Point",
+        "at": "1716-05-18"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-south-sea": {
+      "name": "South Sea Bubble and financial crisis",
+      "time": {
+        "type": "Point",
+        "at": "1720"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": []
+    },
+    "uk-walpole": {
+      "name": "Robert Walpole becomes First Lord of the Treasury",
+      "time": {
+        "type": "Point",
+        "at": "1721-04-14"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-rising1745": {
+      "name": "Jacobite rising of 1745",
+      "time": {
+        "type": "Period",
+        "start": "1745-08-30",
+        "end": "1746-04-27"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": []
+    },
+    "uk-edinburgh1745": {
+      "name": "Jacobite forces occupy Edinburgh while the castle remains government-held",
+      "time": {
+        "type": "Point",
+        "at": "1745-09-28"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -3.1883,
+          55.9533
+        ]
+      }
+    },
+    "uk-derby1745": {
+      "name": "Jacobite army reaches Derby",
+      "time": {
+        "type": "Point",
+        "at": "1745-12-15"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -1.477,
+          52.922
+        ]
+      }
+    },
+    "uk-culloden": {
+      "name": "Battle of Culloden",
+      "time": {
+        "type": "Point",
+        "at": "1746-04-27"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -4.094,
+          57.477
+        ]
+      }
+    },
+    "uk-heritable": {
+      "name": "Heritable Jurisdictions Act curtails hereditary judicial powers in Scotland",
+      "time": {
+        "type": "Point",
+        "at": "1747-06-28"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-calendar": {
+      "name": "Gregorian calendar reform takes effect",
+      "time": {
+        "type": "Point",
+        "at": "1752-09-14"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": []
+    },
+    "uk-seven-years": {
+      "name": "Britain declares war on France in the Seven Years War",
+      "time": {
+        "type": "Point",
+        "at": "1756-05-17"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain",
+        "kingdom-of-france"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-paris1763": {
+      "name": "Treaty of Paris ends the Seven Years War",
+      "time": {
+        "type": "Point",
+        "at": "1763-02-10"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain",
+        "kingdom-of-france",
+        "kingdom-of-spain-bourbon"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          2.3522,
+          48.8566
+        ]
+      }
+    },
+    "uk-stamp": {
+      "name": "Stamp Act imposes direct taxation on the American colonies",
+      "time": {
+        "type": "Point",
+        "at": "1765-03-22"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-gordon": {
+      "name": "Gordon Riots in London",
+      "time": {
+        "type": "Period",
+        "start": "1780-06-02",
+        "end": "1780-06-09"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-india-act": {
+      "name": "Pitt's India Act establishes parliamentary oversight of company rule",
+      "time": {
+        "type": "Point",
+        "at": "1784-08-13"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain",
+        "east-india-company"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-french-war": {
+      "name": "France declares war on Britain and the Netherlands",
+      "time": {
+        "type": "Point",
+        "at": "1793-02-01"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain",
+        "french-first-republic",
+        "dutch-republic"
+      ],
+      "notes": []
+    },
+    "uk-ireland1798": {
+      "name": "Irish Rebellion of 1798",
+      "time": {
+        "type": "Period",
+        "start": "1798-05-23",
+        "end": "1798-09"
+      },
+      "polity_ids": [
+        "kingdom-of-great-britain",
+        "kingdom-of-ireland",
+        "french-first-republic"
+      ],
+      "notes": []
+    },
+    "uk-union1801": {
+      "name": "Union of Great Britain and Ireland takes effect",
+      "time": {
+        "type": "Point",
+        "at": "1801-01-01"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "kingdom-of-great-britain",
+        "kingdom-of-ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-slave-trade": {
+      "name": "Slave Trade Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1807-03-25"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-waterloo": {
+      "name": "Battle of Waterloo",
+      "time": {
+        "type": "Point",
+        "at": "1815-06-18"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "french-first-empire",
+        "kingdom-of-prussia",
+        "kingdom-of-netherlands"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          4.412,
+          50.68
+        ]
+      }
+    },
+    "uk-peterloo": {
+      "name": "Peterloo Massacre",
+      "time": {
+        "type": "Point",
+        "at": "1819-08-16"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -2.2453,
+          53.4789
+        ]
+      }
+    },
+    "uk-catholic": {
+      "name": "Roman Catholic Relief Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1829-04-13"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-reform1832": {
+      "name": "Reform Act redistributes seats and extends the male franchise",
+      "time": {
+        "type": "Point",
+        "at": "1832-06-07"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-slavery-act": {
+      "name": "Slavery Abolition Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1833-08-28"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-factory": {
+      "name": "Factory Act restricts child labour and establishes inspectors",
+      "time": {
+        "type": "Point",
+        "at": "1833-08-29"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-poor-law": {
+      "name": "Poor Law Amendment Act reorganizes poor relief",
+      "time": {
+        "type": "Point",
+        "at": "1834-08-14"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-charter": {
+      "name": "People's Charter publishes six demands for parliamentary reform",
+      "time": {
+        "type": "Point",
+        "at": "1838-05-08"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-famine": {
+      "name": "Great Famine in Ireland",
+      "time": {
+        "type": "Period",
+        "start": "1845",
+        "end": "1852"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-corn-laws": {
+      "name": "Repeal of the Corn Laws receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1846-06-26"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-crimea": {
+      "name": "British participation in the Crimean War",
+      "time": {
+        "type": "Period",
+        "start": "1854-03-28",
+        "end": "1856-03-30"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "russian-empire",
+        "ottoman-empire",
+        "french-second-empire"
+      ],
+      "notes": []
+    },
+    "uk-india1858": {
+      "name": "Government of India Act transfers company government to the Crown",
+      "time": {
+        "type": "Point",
+        "at": "1858-08-02"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "east-india-company"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-jewish-relief": {
+      "name": "Jews Relief Act enables Jewish members to sit in Parliament",
+      "time": {
+        "type": "Point",
+        "at": "1858-07-23"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-reform1867": {
+      "name": "Second Reform Act extends the parliamentary franchise",
+      "time": {
+        "type": "Point",
+        "at": "1867-08-15"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-irish-church": {
+      "name": "Irish Church Act disestablishes the Church of Ireland",
+      "time": {
+        "type": "Point",
+        "at": "1869-07-26"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-education1870": {
+      "name": "Elementary Education Act establishes school boards in England and Wales",
+      "time": {
+        "type": "Point",
+        "at": "1870-08-09"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-trade-union": {
+      "name": "Trade Union Act recognizes trade unions in law",
+      "time": {
+        "type": "Point",
+        "at": "1871-06-29"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-ballot": {
+      "name": "Ballot Act introduces secret voting",
+      "time": {
+        "type": "Point",
+        "at": "1872-07-18"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-public-health": {
+      "name": "Public Health Act consolidates sanitary responsibilities",
+      "time": {
+        "type": "Point",
+        "at": "1875-08-11"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-irish-land": {
+      "name": "Land Law (Ireland) Act establishes land courts and fair rents",
+      "time": {
+        "type": "Point",
+        "at": "1881-08-22"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-reform1884": {
+      "name": "Third Reform Act extends the county franchise",
+      "time": {
+        "type": "Point",
+        "at": "1884-12-06"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-home-rule1886": {
+      "name": "Commons rejects the first Irish Home Rule Bill",
+      "time": {
+        "type": "Point",
+        "at": "1886-06-08"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-labour": {
+      "name": "Labour Representation Committee is founded",
+      "time": {
+        "type": "Point",
+        "at": "1900-02-27"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-entente": {
+      "name": "Entente Cordiale agreements are signed",
+      "time": {
+        "type": "Point",
+        "at": "1904-04-08"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "french-third-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-pensions": {
+      "name": "Old Age Pensions Act establishes non-contributory pensions",
+      "time": {
+        "type": "Point",
+        "at": "1908-08-01"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-peoples-budget": {
+      "name": "Lloyd George introduces the People's Budget",
+      "time": {
+        "type": "Point",
+        "at": "1909-04-29"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-parliament1911": {
+      "name": "Parliament Act limits the House of Lords' veto",
+      "time": {
+        "type": "Point",
+        "at": "1911-08-18"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-insurance": {
+      "name": "National Insurance Act establishes health and unemployment insurance",
+      "time": {
+        "type": "Point",
+        "at": "1911-12-16"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-ww1": {
+      "name": "United Kingdom enters the First World War",
+      "time": {
+        "type": "Point",
+        "at": "1914-08-04"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "german-empire",
+        "kingdom-of-belgium"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-home-rule1914": {
+      "name": "Government of Ireland Act receives assent with implementation suspended",
+      "time": {
+        "type": "Point",
+        "at": "1914-09-18"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-easter": {
+      "name": "Easter Rising in Ireland",
+      "time": {
+        "type": "Period",
+        "start": "1916-04-24",
+        "end": "1916-04-30"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-republic-1916"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -6.2603,
+          53.3498
+        ]
+      }
+    },
+    "uk-lloyd-george": {
+      "name": "David Lloyd George becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1916-12-07"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-balfour": {
+      "name": "Balfour Declaration is issued",
+      "time": {
+        "type": "Point",
+        "at": "1917-11-02"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-franchise1918": {
+      "name": "Representation of the People Act enfranchises more men and some women",
+      "time": {
+        "type": "Point",
+        "at": "1918-02-06"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-armistice1918": {
+      "name": "Armistice ends fighting on the Western Front",
+      "time": {
+        "type": "Point",
+        "at": "1918-11-11"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "german-empire",
+        "french-third-republic",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "uk-women-mps": {
+      "name": "Parliament (Qualification of Women) Act permits women to stand for Parliament",
+      "time": {
+        "type": "Point",
+        "at": "1918-11-21"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-cologne-entry": {
+      "name": "British troops enter Cologne",
+      "time": {
+        "type": "Point",
+        "at": "1918-12-06"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "weimar-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          6.9603,
+          50.9375
+        ]
+      }
+    },
+    "uk-irish-independence-war": {
+      "name": "Irish War of Independence",
+      "time": {
+        "type": "Period",
+        "start": "1919-01-21",
+        "end": "1921-07-11"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-republic-1919"
+      ],
+      "notes": []
+    },
+    "uk-versailles": {
+      "name": "Treaty of Versailles is signed",
+      "time": {
+        "type": "Point",
+        "at": "1919-06-28"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "weimar-republic",
+        "french-third-republic",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "uk-bloody-sunday1920": {
+      "name": "Bloody Sunday in Dublin",
+      "time": {
+        "type": "Point",
+        "at": "1920-11-21"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-republic-1919"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -6.2603,
+          53.3498
+        ]
+      }
+    },
+    "uk-ireland-act": {
+      "name": "Government of Ireland Act establishes a partition framework",
+      "time": {
+        "type": "Point",
+        "at": "1920-12-23"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-partition": {
+      "name": "Government of Ireland Act's partition provisions take effect",
+      "time": {
+        "type": "Point",
+        "at": "1921-05-03"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-irish-truce": {
+      "name": "Truce begins in the Irish War of Independence",
+      "time": {
+        "type": "Point",
+        "at": "1921-07-11"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-republic-1919"
+      ],
+      "notes": []
+    },
+    "uk-anglo-irish-treaty": {
+      "name": "Anglo-Irish Treaty is signed",
+      "time": {
+        "type": "Point",
+        "at": "1921-12-06"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-republic-1919"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-dublin-castle": {
+      "name": "Dublin Castle is transferred to the Provisional Government",
+      "time": {
+        "type": "Point",
+        "at": "1922-01-16"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-provisional-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -6.2603,
+          53.3498
+        ]
+      }
+    },
+    "uk-free-state": {
+      "name": "Irish Free State is established",
+      "time": {
+        "type": "Point",
+        "at": "1922-12-06"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-free-state"
+      ],
+      "notes": []
+    },
+    "uk-ni-opt-out": {
+      "name": "Northern Ireland Parliament opts to remain in the United Kingdom",
+      "time": {
+        "type": "Point",
+        "at": "1922-12-07"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-free-state"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -5.9301,
+          54.5973
+        ]
+      }
+    },
+    "uk-macdonald": {
+      "name": "Ramsay MacDonald forms the first Labour government",
+      "time": {
+        "type": "Point",
+        "at": "1924-01-22"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-boundary1925": {
+      "name": "Tripartite agreement retains the existing Irish border",
+      "time": {
+        "type": "Point",
+        "at": "1925-12-03"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "irish-free-state"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-general-strike": {
+      "name": "General Strike in support of coal miners",
+      "time": {
+        "type": "Period",
+        "start": "1926-05-04",
+        "end": "1926-05-12"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-name1927": {
+      "name": "Royal and Parliamentary Titles Act updates the state's parliamentary title",
+      "time": {
+        "type": "Point",
+        "at": "1927-04-12"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-equal-franchise": {
+      "name": "Equal Franchise Act gives women voting rights on the same terms as men",
+      "time": {
+        "type": "Point",
+        "at": "1928-07-02"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-rhine-exit": {
+      "name": "Last British occupation troops leave the Rhineland",
+      "time": {
+        "type": "Point",
+        "at": "1929-12-12"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "weimar-republic"
+      ],
+      "notes": []
+    },
+    "uk-national-government": {
+      "name": "National Government is formed during the financial crisis",
+      "time": {
+        "type": "Point",
+        "at": "1931-08-24"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-gold": {
+      "name": "Britain suspends the gold standard",
+      "time": {
+        "type": "Point",
+        "at": "1931-09-21"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-westminster-statute": {
+      "name": "Statute of Westminster recognizes legislative autonomy of Dominions",
+      "time": {
+        "type": "Point",
+        "at": "1931-12-11"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "canada",
+        "australia"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-abdication": {
+      "name": "Edward VIII's abdication takes legal effect",
+      "time": {
+        "type": "Point",
+        "at": "1936-12-11"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-ports-agreement": {
+      "name": "Anglo-Irish agreements settle trade and defence disputes",
+      "time": {
+        "type": "Point",
+        "at": "1938-04-25"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-cobh-return": {
+      "name": "Cork Harbour defences are transferred to Ireland",
+      "time": {
+        "type": "Point",
+        "at": "1938-07-11"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -8.294,
+          51.85
+        ]
+      }
+    },
+    "uk-berehaven-return": {
+      "name": "Berehaven defences are transferred to Ireland",
+      "time": {
+        "type": "Point",
+        "at": "1938-09-29"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -9.91,
+          51.64
+        ]
+      }
+    },
+    "uk-swilly-return": {
+      "name": "Lough Swilly defences are transferred to Ireland",
+      "time": {
+        "type": "Point",
+        "at": "1938-10-03"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -7.53,
+          55.17
+        ]
+      }
+    },
+    "uk-faroe": {
+      "name": "British forces occupy the Faroe Islands",
+      "time": {
+        "type": "Point",
+        "at": "1940-04-13"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "kingdom-of-denmark"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -6.7716,
+          62.0079
+        ]
+      }
+    },
+    "uk-iceland": {
+      "name": "British forces land in Iceland",
+      "time": {
+        "type": "Point",
+        "at": "1940-05-10"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "kingdom-of-iceland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -21.9426,
+          64.1466
+        ]
+      }
+    },
+    "uk-churchill": {
+      "name": "Winston Churchill forms a wartime coalition government",
+      "time": {
+        "type": "Point",
+        "at": "1940-05-10"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-dunkirk": {
+      "name": "Dunkirk evacuation",
+      "time": {
+        "type": "Period",
+        "start": "1940-05-26",
+        "end": "1940-06-04"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "french-third-republic",
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "uk-blitz": {
+      "name": "The Blitz: German bombing campaign against British cities",
+      "time": {
+        "type": "Period",
+        "start": "1940-09-07",
+        "end": "1941-05-11"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "germany-nazi-government"
+      ],
+      "notes": []
+    },
+    "uk-atlantic-charter": {
+      "name": "Atlantic Charter is issued",
+      "time": {
+        "type": "Point",
+        "at": "1941-08-14"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "united-states"
+      ],
+      "notes": []
+    },
+    "uk-beveridge": {
+      "name": "Beveridge Report is published",
+      "time": {
+        "type": "Point",
+        "at": "1942-12-01"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-education1944": {
+      "name": "Education Act establishes a new framework for schooling",
+      "time": {
+        "type": "Point",
+        "at": "1944-08-03"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-ve": {
+      "name": "Victory in Europe Day",
+      "time": {
+        "type": "Point",
+        "at": "1945-05-08"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-attlee": {
+      "name": "Clement Attlee forms a Labour government",
+      "time": {
+        "type": "Point",
+        "at": "1945-07-26"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-boe-nationalized": {
+      "name": "Bank of England is nationalized",
+      "time": {
+        "type": "Point",
+        "at": "1946-03-01"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-india-independence": {
+      "name": "British rule in India ends with independence and partition",
+      "time": {
+        "type": "Point",
+        "at": "1947-08-15"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "dominion-of-india",
+        "dominion-of-pakistan"
+      ],
+      "notes": []
+    },
+    "uk-nhs": {
+      "name": "National Health Service begins operating",
+      "time": {
+        "type": "Point",
+        "at": "1948-07-05"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -2.2453,
+          53.4789
+        ]
+      }
+    },
+    "uk-nationality1948": {
+      "name": "British Nationality Act establishes citizenship of the UK and Colonies",
+      "time": {
+        "type": "Point",
+        "at": "1948-07-30"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-parliament1949": {
+      "name": "Parliament Act further reduces the Lords' delaying power",
+      "time": {
+        "type": "Point",
+        "at": "1949-12-16"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-elizabeth": {
+      "name": "Elizabeth II accedes to the throne",
+      "time": {
+        "type": "Point",
+        "at": "1952-02-06"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-nuclear": {
+      "name": "Britain conducts its first nuclear weapons test",
+      "time": {
+        "type": "Point",
+        "at": "1952-10-03"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "australia"
+      ],
+      "notes": []
+    },
+    "uk-trieste-exit": {
+      "name": "Anglo-American military government of Trieste ends",
+      "time": {
+        "type": "Point",
+        "at": "1954-10-26"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "italian-republic",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.77,
+          45.65
+        ]
+      }
+    },
+    "uk-occupation-germany-end": {
+      "name": "Occupation regime in West Germany ends",
+      "time": {
+        "type": "Point",
+        "at": "1955-05-05"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "federal-republic-of-germany",
+        "united-states",
+        "french-fourth-republic"
+      ],
+      "notes": []
+    },
+    "uk-suez-intervention": {
+      "name": "Britain and France begin air attacks on Egypt",
+      "time": {
+        "type": "Point",
+        "at": "1956-10-31"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "republic-of-egypt-1953",
+        "french-fourth-republic"
+      ],
+      "notes": []
+    },
+    "uk-life-peerages": {
+      "name": "Life Peerages Act permits life peerages for women and men",
+      "time": {
+        "type": "Point",
+        "at": "1958-04-30"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-commonwealth-immigration": {
+      "name": "Commonwealth Immigrants Act introduces immigration controls",
+      "time": {
+        "type": "Point",
+        "at": "1962-04-18"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-wilson": {
+      "name": "Harold Wilson forms a Labour government",
+      "time": {
+        "type": "Point",
+        "at": "1964-10-16"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-race-relations": {
+      "name": "First Race Relations Act prohibits specified racial discrimination",
+      "time": {
+        "type": "Point",
+        "at": "1965-11-08"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-sexual-offences": {
+      "name": "Sexual Offences Act partially decriminalizes sex between men in England and Wales",
+      "time": {
+        "type": "Point",
+        "at": "1967-07-27"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-abortion": {
+      "name": "Abortion Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1967-10-27"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-voting18": {
+      "name": "Representation of the People Act lowers the voting age to eighteen",
+      "time": {
+        "type": "Point",
+        "at": "1969-04-17"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-banner": {
+      "name": "Operation Banner: British Army deployment in Northern Ireland",
+      "time": {
+        "type": "Period",
+        "start": "1969-08-14",
+        "end": "2007-07-31"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-heath": {
+      "name": "Edward Heath forms a Conservative government",
+      "time": {
+        "type": "Point",
+        "at": "1970-06-19"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-bloody-sunday1972": {
+      "name": "British soldiers shoot civil rights demonstrators on Bloody Sunday",
+      "time": {
+        "type": "Point",
+        "at": "1972-01-30"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -7.3219,
+          54.9966
+        ]
+      }
+    },
+    "uk-direct-rule": {
+      "name": "Direct rule from Westminster begins in Northern Ireland",
+      "time": {
+        "type": "Point",
+        "at": "1972-03-30"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-eec": {
+      "name": "United Kingdom joins the European Communities",
+      "time": {
+        "type": "Point",
+        "at": "1973-01-01"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-sunningdale": {
+      "name": "Sunningdale Agreement is reached",
+      "time": {
+        "type": "Point",
+        "at": "1973-12-09"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "ireland"
+      ],
+      "notes": []
+    },
+    "uk-eec-vote": {
+      "name": "Referendum endorses continued European Community membership",
+      "time": {
+        "type": "Point",
+        "at": "1975-06-05"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-imf": {
+      "name": "Government submits its letter of intent for IMF financial assistance",
+      "time": {
+        "type": "Point",
+        "at": "1976-12-15"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-thatcher": {
+      "name": "Margaret Thatcher becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1979-05-04"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-falklands": {
+      "name": "Falklands War",
+      "time": {
+        "type": "Period",
+        "start": "1982-04-02",
+        "end": "1982-06-14"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "argentina-military-government"
+      ],
+      "notes": []
+    },
+    "uk-miners": {
+      "name": "Miners' strike",
+      "time": {
+        "type": "Period",
+        "start": "1984-03-06",
+        "end": "1985-03-03"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-anglo-irish1985": {
+      "name": "Anglo-Irish Agreement is signed",
+      "time": {
+        "type": "Point",
+        "at": "1985-11-15"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "ireland"
+      ],
+      "notes": []
+    },
+    "uk-major": {
+      "name": "John Major becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1990-11-28"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-black-wednesday": {
+      "name": "Sterling leaves the Exchange Rate Mechanism",
+      "time": {
+        "type": "Point",
+        "at": "1992-09-16"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-blair": {
+      "name": "Tony Blair forms a Labour government",
+      "time": {
+        "type": "Point",
+        "at": "1997-05-02"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-boe-independence": {
+      "name": "Government announces Bank of England operational independence",
+      "time": {
+        "type": "Point",
+        "at": "1997-05-06"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-scotland-vote": {
+      "name": "Scotland votes to establish a devolved parliament",
+      "time": {
+        "type": "Point",
+        "at": "1997-09-11"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-wales-vote": {
+      "name": "Wales votes to establish a devolved assembly",
+      "time": {
+        "type": "Point",
+        "at": "1997-09-18"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-good-friday": {
+      "name": "Belfast / Good Friday Agreement is signed",
+      "time": {
+        "type": "Point",
+        "at": "1998-04-10"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "ireland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -5.9301,
+          54.5973
+        ]
+      }
+    },
+    "uk-human-rights": {
+      "name": "Human Rights Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1998-11-09"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-scotland-devolution": {
+      "name": "Scottish Parliament assumes its devolved powers",
+      "time": {
+        "type": "Point",
+        "at": "1999-07-01"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -3.1883,
+          55.9533
+        ]
+      }
+    },
+    "uk-lords1999": {
+      "name": "House of Lords Act removes most hereditary seats",
+      "time": {
+        "type": "Point",
+        "at": "1999-11-11"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-ni-devolution": {
+      "name": "Devolved government takes office in Northern Ireland",
+      "time": {
+        "type": "Point",
+        "at": "1999-12-02"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -5.9301,
+          54.5973
+        ]
+      }
+    },
+    "uk-london-bombings": {
+      "name": "London bombings",
+      "time": {
+        "type": "Point",
+        "at": "2005-07-07"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-brown": {
+      "name": "Gordon Brown becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "2007-06-27"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-bank-rescue": {
+      "name": "Government announces a banking support package",
+      "time": {
+        "type": "Point",
+        "at": "2008-10-08"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-supreme-court": {
+      "name": "Supreme Court of the United Kingdom begins work",
+      "time": {
+        "type": "Point",
+        "at": "2009-10-01"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-cameron": {
+      "name": "David Cameron forms a Conservative-Liberal Democrat coalition",
+      "time": {
+        "type": "Point",
+        "at": "2010-05-11"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-scotland2014": {
+      "name": "Scotland votes against independence",
+      "time": {
+        "type": "Point",
+        "at": "2014-09-18"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": []
+    },
+    "uk-brexit-vote": {
+      "name": "Referendum votes for the United Kingdom to leave the European Union",
+      "time": {
+        "type": "Point",
+        "at": "2016-06-23"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "european-union"
+      ],
+      "notes": []
+    },
+    "uk-may": {
+      "name": "Theresa May becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "2016-07-13"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-article50": {
+      "name": "United Kingdom notifies withdrawal under Article 50",
+      "time": {
+        "type": "Point",
+        "at": "2017-03-29"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "european-union"
+      ],
+      "notes": []
+    },
+    "uk-johnson": {
+      "name": "Boris Johnson becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "2019-07-24"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-prorogation": {
+      "name": "Supreme Court rules the prorogation of Parliament unlawful",
+      "time": {
+        "type": "Point",
+        "at": "2019-09-24"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-brexit": {
+      "name": "United Kingdom leaves the European Union",
+      "time": {
+        "type": "Point",
+        "at": "2020-01-31"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "european-union"
+      ],
+      "notes": []
+    },
+    "uk-lockdown": {
+      "name": "Government announces the first COVID-19 stay-at-home restrictions",
+      "time": {
+        "type": "Point",
+        "at": "2020-03-23"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-trade-cooperation": {
+      "name": "UK-EU Trade and Cooperation Agreement is signed",
+      "time": {
+        "type": "Point",
+        "at": "2020-12-30"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "european-union"
+      ],
+      "notes": []
+    },
+    "uk-truss": {
+      "name": "Liz Truss becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "2022-09-06"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -3.231,
+          57.04
+        ]
+      }
+    },
+    "uk-charles": {
+      "name": "Charles III accedes to the throne",
+      "time": {
+        "type": "Point",
+        "at": "2022-09-08"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -3.231,
+          57.04
+        ]
+      }
+    },
+    "uk-mini-budget": {
+      "name": "Government announces the Growth Plan fiscal package",
+      "time": {
+        "type": "Point",
+        "at": "2022-09-23"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-sunak": {
+      "name": "Rishi Sunak becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "2022-10-25"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-windsor": {
+      "name": "Windsor Framework political agreement is announced",
+      "time": {
+        "type": "Point",
+        "at": "2023-02-27"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "european-union"
+      ],
+      "notes": []
+    },
+    "uk-ni-restored": {
+      "name": "Power-sharing government is restored in Northern Ireland",
+      "time": {
+        "type": "Point",
+        "at": "2024-02-03"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -5.9301,
+          54.5973
+        ]
+      }
+    },
+    "uk-starmer": {
+      "name": "Keir Starmer forms a Labour government",
+      "time": {
+        "type": "Point",
+        "at": "2024-07-05"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      }
+    },
+    "uk-lords2026": {
+      "name": "House of Lords (Hereditary Peers) Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "2026-03-18"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-hereditary-end": {
+      "name": "Remaining hereditary peers lose their automatic right to sit in the Lords",
+      "time": {
+        "type": "Point",
+        "at": "2026-04-29"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-churchill1951": {
+      "name": "Winston Churchill returns as prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1951-10-26"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1419,
+          51.5014
+        ]
+      }
+    },
+    "uk-eden": {
+      "name": "Anthony Eden becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1955-04-06"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1419,
+          51.5014
+        ]
+      }
+    },
+    "uk-macmillan": {
+      "name": "Harold Macmillan becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1957-01-10"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1419,
+          51.5014
+        ]
+      }
+    },
+    "uk-douglas-home": {
+      "name": "Alec Douglas-Home becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1963-10-19"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1419,
+          51.5014
+        ]
+      }
+    },
+    "uk-wilson1974": {
+      "name": "Harold Wilson returns as prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1974-03-04"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1419,
+          51.5014
+        ]
+      }
+    },
+    "uk-callaghan": {
+      "name": "James Callaghan becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "1976-04-05"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1419,
+          51.5014
+        ]
+      }
+    },
+    "uk-burnham": {
+      "name": "Andy Burnham becomes prime minister",
+      "time": {
+        "type": "Point",
+        "at": "2026-07-20"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1419,
+          51.5014
+        ]
+      }
+    },
+    "uk-peerage1963": {
+      "name": "Peerage Act permits disclaimer of hereditary peerages",
+      "time": {
+        "type": "Point",
+        "at": "1963-07-31"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-eec-act": {
+      "name": "European Communities Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "1972-10-17"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-equality": {
+      "name": "Equality Act consolidates anti-discrimination legislation",
+      "time": {
+        "type": "Point",
+        "at": "2010-04-08"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-fixed-term": {
+      "name": "Fixed-term Parliaments Act receives royal assent",
+      "time": {
+        "type": "Point",
+        "at": "2011-09-15"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-dissolution2022": {
+      "name": "Dissolution and Calling of Parliament Act restores dissolution prerogative powers",
+      "time": {
+        "type": "Point",
+        "at": "2022-03-24"
+      },
+      "polity_ids": [
+        "united-kingdom"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -0.1246,
+          51.4995
+        ]
+      }
+    },
+    "uk-iceland-command": {
+      "name": "United States assumes military command in Iceland",
+      "time": {
+        "type": "Point",
+        "at": "1942-04-22"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "united-states",
+        "kingdom-of-iceland"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -21.9426,
+          64.1466
+        ]
+      }
+    },
+    "uk-faroe-end": {
+      "name": "British occupation of the Faroe Islands ends",
+      "time": {
+        "type": "Point",
+        "at": "1945-05-13"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "kingdom-of-denmark"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          -6.7716,
+          62.0079
+        ]
+      }
+    },
+    "uk-iran-zone": {
+      "name": "Agreement defines British and Soviet troop disposition in Iran",
+      "time": {
+        "type": "Point",
+        "at": "1941-09-08"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "union-of-soviet-socialist-republics",
+        "imperial-iran"
+      ],
+      "notes": []
+    },
+    "uk-iran-withdrawal": {
+      "name": "British troop withdrawal from Iran is completed",
+      "time": {
+        "type": "Point",
+        "at": "1946-03-02"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "imperial-iran"
+      ],
+      "notes": []
+    },
+    "uk-styria-handover": {
+      "name": "British forces take over the Soviet-held part of Styria",
+      "time": {
+        "type": "Point",
+        "at": "1945-07-24"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "austria-second-republic",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          15.4395,
+          47.0707
+        ]
+      }
+    },
+    "uk-aussee-handover": {
+      "name": "Ausseerland is transferred from the American to the British occupation zone",
+      "time": {
+        "type": "Point",
+        "at": "1948-09-14"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "austria-second-republic",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.783,
+          47.609
+        ]
+      }
+    },
+    "uk-austria-treaty": {
+      "name": "Austrian State Treaty is signed",
+      "time": {
+        "type": "Point",
+        "at": "1955-05-15"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "austria-second-republic",
+        "united-states",
+        "french-fourth-republic",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          16.3809,
+          48.1916
+        ]
+      }
+    },
+    "uk-austria-control-end": {
+      "name": "Austrian State Treaty enters into force and Allied control machinery ends",
+      "time": {
+        "type": "Point",
+        "at": "1955-07-27"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "austria-second-republic",
+        "united-states",
+        "french-fourth-republic",
+        "union-of-soviet-socialist-republics"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          16.3738,
+          48.2082
+        ]
+      }
+    },
+    "uk-trieste-zone": {
+      "name": "Free Territory of Trieste is established with Anglo-American administration in Zone A",
+      "time": {
+        "type": "Point",
+        "at": "1947-09-15"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "united-states",
+        "italian-republic"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          13.77,
+          45.65
+        ]
+      }
+    },
+    "uk-iraq-zone": {
+      "name": "British-led Multi-National Division South East assumes responsibility for four Iraqi provinces",
+      "time": {
+        "type": "Point",
+        "at": "2003-07-12"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "united-states"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          47.7835,
+          30.5085
+        ]
+      }
+    },
+    "uk-iraq-sovereignty": {
+      "name": "Coalition Provisional Authority transfers governing authority to the Iraqi Interim Government",
+      "time": {
+        "type": "Point",
+        "at": "2004-06-28"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "united-states",
+        "iraqi-interim-government"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          44.3661,
+          33.3152
+        ]
+      }
+    },
+    "uk-suez-landings": {
+      "name": "Anglo-French amphibious landings at Port Said and Port Fuad",
+      "time": {
+        "type": "Point",
+        "at": "1956-11-06"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "french-fourth-republic",
+        "republic-of-egypt-1953"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          32.3019,
+          31.2653
+        ]
+      }
+    },
+    "uk-suez-withdrawal": {
+      "name": "British and French forces complete their withdrawal from Egypt",
+      "time": {
+        "type": "Point",
+        "at": "1956-12-22"
+      },
+      "polity_ids": [
+        "united-kingdom",
+        "french-fourth-republic",
+        "republic-of-egypt-1953"
+      ],
+      "notes": [],
+      "space": {
+        "type": "Point",
+        "coordinates": [
+          32.3019,
+          31.2653
+        ]
+      }
+    }
+  }
+}

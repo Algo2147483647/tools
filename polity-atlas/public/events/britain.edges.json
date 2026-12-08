@@ -1,0 +1,2681 @@
+{
+  "schemaVersion": 1,
+  "edges": {
+    "uk-landing-related-uk-declaration-right": {
+      "source": "uk-landing",
+      "target": "uk-declaration-right",
+      "kind": "reference",
+      "value": "Revolutionary settlement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-declaration-right-related-uk-bill-rights": {
+      "source": "uk-declaration-right",
+      "target": "uk-bill-rights",
+      "kind": "reference",
+      "value": "Declaration enacted in statute",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-settlement-related-uk-hanover": {
+      "source": "uk-settlement",
+      "target": "uk-hanover",
+      "kind": "reference",
+      "value": "Succession under the settlement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-rising1745-related-uk-culloden": {
+      "source": "uk-rising1745",
+      "target": "uk-culloden",
+      "kind": "reference",
+      "value": "Decisive battle of the rising",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-peoples-budget-related-uk-parliament1911": {
+      "source": "uk-peoples-budget",
+      "target": "uk-parliament1911",
+      "kind": "reference",
+      "value": "Budget dispute and constitutional reform",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-irish-independence-war-related-uk-irish-truce": {
+      "source": "uk-irish-independence-war",
+      "target": "uk-irish-truce",
+      "kind": "reference",
+      "value": "Cessation of hostilities",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-anglo-irish-treaty-related-uk-free-state": {
+      "source": "uk-anglo-irish-treaty",
+      "target": "uk-free-state",
+      "kind": "reference",
+      "value": "Treaty takes effect",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ports-agreement-related-uk-cobh-return": {
+      "source": "uk-ports-agreement",
+      "target": "uk-cobh-return",
+      "kind": "reference",
+      "value": "Implementation of the defence agreement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ports-agreement-related-uk-berehaven-return": {
+      "source": "uk-ports-agreement",
+      "target": "uk-berehaven-return",
+      "kind": "reference",
+      "value": "Implementation of the defence agreement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ports-agreement-related-uk-swilly-return": {
+      "source": "uk-ports-agreement",
+      "target": "uk-swilly-return",
+      "kind": "reference",
+      "value": "Implementation of the defence agreement",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-beveridge-related-uk-nhs": {
+      "source": "uk-beveridge",
+      "target": "uk-nhs",
+      "kind": "reference",
+      "value": "Wartime plans and postwar welfare reform",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-sunningdale-related-uk-good-friday": {
+      "source": "uk-sunningdale",
+      "target": "uk-good-friday",
+      "kind": "reference",
+      "value": "Earlier and later power-sharing settlements",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-brexit-vote-related-uk-article50": {
+      "source": "uk-brexit-vote",
+      "target": "uk-article50",
+      "kind": "reference",
+      "value": "Referendum followed by withdrawal notification",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-article50-related-uk-brexit": {
+      "source": "uk-article50",
+      "target": "uk-brexit",
+      "kind": "reference",
+      "value": "Withdrawal process completed",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-lords1999-related-uk-lords2026": {
+      "source": "uk-lords1999",
+      "target": "uk-lords2026",
+      "kind": "reference",
+      "value": "Further removal of hereditary membership",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-lords2026-related-uk-hereditary-end": {
+      "source": "uk-lords2026",
+      "target": "uk-hereditary-end",
+      "kind": "reference",
+      "value": "Act takes substantive effect",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-walpole-to-uk-labour": {
+      "source": "uk-walpole",
+      "target": "uk-labour",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-labour-to-uk-lloyd-george": {
+      "source": "uk-labour",
+      "target": "uk-lloyd-george",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-lloyd-george-to-uk-macdonald": {
+      "source": "uk-lloyd-george",
+      "target": "uk-macdonald",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-macdonald-to-uk-national-government": {
+      "source": "uk-macdonald",
+      "target": "uk-national-government",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-national-government-to-uk-churchill": {
+      "source": "uk-national-government",
+      "target": "uk-churchill",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-churchill-to-uk-attlee": {
+      "source": "uk-churchill",
+      "target": "uk-attlee",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-attlee-to-uk-churchill1951": {
+      "source": "uk-attlee",
+      "target": "uk-churchill1951",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-churchill1951-to-uk-elizabeth": {
+      "source": "uk-churchill1951",
+      "target": "uk-elizabeth",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-elizabeth-to-uk-eden": {
+      "source": "uk-elizabeth",
+      "target": "uk-eden",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-eden-to-uk-macmillan": {
+      "source": "uk-eden",
+      "target": "uk-macmillan",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-macmillan-to-uk-douglas-home": {
+      "source": "uk-macmillan",
+      "target": "uk-douglas-home",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-douglas-home-to-uk-wilson": {
+      "source": "uk-douglas-home",
+      "target": "uk-wilson",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-wilson-to-uk-heath": {
+      "source": "uk-wilson",
+      "target": "uk-heath",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-heath-to-uk-wilson1974": {
+      "source": "uk-heath",
+      "target": "uk-wilson1974",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-wilson1974-to-uk-callaghan": {
+      "source": "uk-wilson1974",
+      "target": "uk-callaghan",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-callaghan-to-uk-thatcher": {
+      "source": "uk-callaghan",
+      "target": "uk-thatcher",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-thatcher-to-uk-major": {
+      "source": "uk-thatcher",
+      "target": "uk-major",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-major-to-uk-blair": {
+      "source": "uk-major",
+      "target": "uk-blair",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-blair-to-uk-brown": {
+      "source": "uk-blair",
+      "target": "uk-brown",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-brown-to-uk-cameron": {
+      "source": "uk-brown",
+      "target": "uk-cameron",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-cameron-to-uk-may": {
+      "source": "uk-cameron",
+      "target": "uk-may",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-may-to-uk-johnson": {
+      "source": "uk-may",
+      "target": "uk-johnson",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-johnson-to-uk-truss": {
+      "source": "uk-johnson",
+      "target": "uk-truss",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-truss-to-uk-charles": {
+      "source": "uk-truss",
+      "target": "uk-charles",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-charles-to-uk-sunak": {
+      "source": "uk-charles",
+      "target": "uk-sunak",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-sunak-to-uk-starmer": {
+      "source": "uk-sunak",
+      "target": "uk-starmer",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-starmer-to-uk-burnham": {
+      "source": "uk-starmer",
+      "target": "uk-burnham",
+      "kind": "sequence",
+      "value": "Next recorded government milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-landing-to-uk-james-flight": {
+      "source": "uk-landing",
+      "target": "uk-james-flight",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-james-flight-to-uk-declaration-right": {
+      "source": "uk-james-flight",
+      "target": "uk-declaration-right",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-declaration-right-to-uk-mutiny-act": {
+      "source": "uk-declaration-right",
+      "target": "uk-mutiny-act",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-mutiny-act-to-uk-bill-rights": {
+      "source": "uk-mutiny-act",
+      "target": "uk-bill-rights",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-bill-rights-to-uk-triennial": {
+      "source": "uk-bill-rights",
+      "target": "uk-triennial",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-triennial-to-uk-settlement": {
+      "source": "uk-triennial",
+      "target": "uk-settlement",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-settlement-to-uk-hanover": {
+      "source": "uk-settlement",
+      "target": "uk-hanover",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-hanover-to-uk-septennial": {
+      "source": "uk-hanover",
+      "target": "uk-septennial",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-septennial-to-uk-heritable": {
+      "source": "uk-septennial",
+      "target": "uk-heritable",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-heritable-to-uk-calendar": {
+      "source": "uk-heritable",
+      "target": "uk-calendar",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-calendar-to-uk-reform1832": {
+      "source": "uk-calendar",
+      "target": "uk-reform1832",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-reform1832-to-uk-charter": {
+      "source": "uk-reform1832",
+      "target": "uk-charter",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-charter-to-uk-reform1867": {
+      "source": "uk-charter",
+      "target": "uk-reform1867",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-reform1867-to-uk-ballot": {
+      "source": "uk-reform1867",
+      "target": "uk-ballot",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ballot-to-uk-reform1884": {
+      "source": "uk-ballot",
+      "target": "uk-reform1884",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-reform1884-to-uk-parliament1911": {
+      "source": "uk-reform1884",
+      "target": "uk-parliament1911",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-parliament1911-to-uk-franchise1918": {
+      "source": "uk-parliament1911",
+      "target": "uk-franchise1918",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-franchise1918-to-uk-women-mps": {
+      "source": "uk-franchise1918",
+      "target": "uk-women-mps",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-women-mps-to-uk-name1927": {
+      "source": "uk-women-mps",
+      "target": "uk-name1927",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-name1927-to-uk-equal-franchise": {
+      "source": "uk-name1927",
+      "target": "uk-equal-franchise",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-equal-franchise-to-uk-abdication": {
+      "source": "uk-equal-franchise",
+      "target": "uk-abdication",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-abdication-to-uk-parliament1949": {
+      "source": "uk-abdication",
+      "target": "uk-parliament1949",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-parliament1949-to-uk-life-peerages": {
+      "source": "uk-parliament1949",
+      "target": "uk-life-peerages",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-life-peerages-to-uk-peerage1963": {
+      "source": "uk-life-peerages",
+      "target": "uk-peerage1963",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-peerage1963-to-uk-voting18": {
+      "source": "uk-peerage1963",
+      "target": "uk-voting18",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-voting18-to-uk-eec-act": {
+      "source": "uk-voting18",
+      "target": "uk-eec-act",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-eec-act-to-uk-lords1999": {
+      "source": "uk-eec-act",
+      "target": "uk-lords1999",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-lords1999-to-uk-supreme-court": {
+      "source": "uk-lords1999",
+      "target": "uk-supreme-court",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-supreme-court-to-uk-fixed-term": {
+      "source": "uk-supreme-court",
+      "target": "uk-fixed-term",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-fixed-term-to-uk-prorogation": {
+      "source": "uk-fixed-term",
+      "target": "uk-prorogation",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-prorogation-to-uk-dissolution2022": {
+      "source": "uk-prorogation",
+      "target": "uk-dissolution2022",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-dissolution2022-to-uk-lords2026": {
+      "source": "uk-dissolution2022",
+      "target": "uk-lords2026",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-lords2026-to-uk-hereditary-end": {
+      "source": "uk-lords2026",
+      "target": "uk-hereditary-end",
+      "kind": "sequence",
+      "value": "Next recorded constitution milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-toleration-to-uk-glencoe": {
+      "source": "uk-toleration",
+      "target": "uk-glencoe",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-glencoe-to-uk-gordon": {
+      "source": "uk-glencoe",
+      "target": "uk-gordon",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-gordon-to-uk-slave-trade": {
+      "source": "uk-gordon",
+      "target": "uk-slave-trade",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-slave-trade-to-uk-peterloo": {
+      "source": "uk-slave-trade",
+      "target": "uk-peterloo",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-peterloo-to-uk-catholic": {
+      "source": "uk-peterloo",
+      "target": "uk-catholic",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-catholic-to-uk-slavery-act": {
+      "source": "uk-catholic",
+      "target": "uk-slavery-act",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-slavery-act-to-uk-factory": {
+      "source": "uk-slavery-act",
+      "target": "uk-factory",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-factory-to-uk-jewish-relief": {
+      "source": "uk-factory",
+      "target": "uk-jewish-relief",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-jewish-relief-to-uk-irish-church": {
+      "source": "uk-jewish-relief",
+      "target": "uk-irish-church",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-irish-church-to-uk-education1870": {
+      "source": "uk-irish-church",
+      "target": "uk-education1870",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-education1870-to-uk-trade-union": {
+      "source": "uk-education1870",
+      "target": "uk-trade-union",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-trade-union-to-uk-public-health": {
+      "source": "uk-trade-union",
+      "target": "uk-public-health",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-public-health-to-uk-education1944": {
+      "source": "uk-public-health",
+      "target": "uk-education1944",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-education1944-to-uk-nhs": {
+      "source": "uk-education1944",
+      "target": "uk-nhs",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-nhs-to-uk-nationality1948": {
+      "source": "uk-nhs",
+      "target": "uk-nationality1948",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-nationality1948-to-uk-commonwealth-immigration": {
+      "source": "uk-nationality1948",
+      "target": "uk-commonwealth-immigration",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-commonwealth-immigration-to-uk-race-relations": {
+      "source": "uk-commonwealth-immigration",
+      "target": "uk-race-relations",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-race-relations-to-uk-sexual-offences": {
+      "source": "uk-race-relations",
+      "target": "uk-sexual-offences",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-sexual-offences-to-uk-abortion": {
+      "source": "uk-sexual-offences",
+      "target": "uk-abortion",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-abortion-to-uk-bloody-sunday1972": {
+      "source": "uk-abortion",
+      "target": "uk-bloody-sunday1972",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-bloody-sunday1972-to-uk-human-rights": {
+      "source": "uk-bloody-sunday1972",
+      "target": "uk-human-rights",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-human-rights-to-uk-equality": {
+      "source": "uk-human-rights",
+      "target": "uk-equality",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-equality-to-uk-lockdown": {
+      "source": "uk-equality",
+      "target": "uk-lockdown",
+      "kind": "sequence",
+      "value": "Next recorded rights milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-cologne-entry-to-uk-rhine-exit": {
+      "source": "uk-cologne-entry",
+      "target": "uk-rhine-exit",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-rhine-exit-to-uk-cobh-return": {
+      "source": "uk-rhine-exit",
+      "target": "uk-cobh-return",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-cobh-return-to-uk-berehaven-return": {
+      "source": "uk-cobh-return",
+      "target": "uk-berehaven-return",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-berehaven-return-to-uk-swilly-return": {
+      "source": "uk-berehaven-return",
+      "target": "uk-swilly-return",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-swilly-return-to-uk-faroe": {
+      "source": "uk-swilly-return",
+      "target": "uk-faroe",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-faroe-to-uk-iceland": {
+      "source": "uk-faroe",
+      "target": "uk-iceland",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-iceland-to-uk-iran-zone": {
+      "source": "uk-iceland",
+      "target": "uk-iran-zone",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-iran-zone-to-uk-iceland-command": {
+      "source": "uk-iran-zone",
+      "target": "uk-iceland-command",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-iceland-command-to-uk-faroe-end": {
+      "source": "uk-iceland-command",
+      "target": "uk-faroe-end",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-faroe-end-to-de-flensburg-arrests": {
+      "source": "uk-faroe-end",
+      "target": "de-flensburg-arrests",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "de-flensburg-arrests-to-uk-styria-handover": {
+      "source": "de-flensburg-arrests",
+      "target": "uk-styria-handover",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-styria-handover-to-uk-iran-withdrawal": {
+      "source": "uk-styria-handover",
+      "target": "uk-iran-withdrawal",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-iran-withdrawal-to-uk-trieste-zone": {
+      "source": "uk-iran-withdrawal",
+      "target": "uk-trieste-zone",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-trieste-zone-to-uk-aussee-handover": {
+      "source": "uk-trieste-zone",
+      "target": "uk-aussee-handover",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-aussee-handover-to-uk-trieste-exit": {
+      "source": "uk-aussee-handover",
+      "target": "uk-trieste-exit",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-trieste-exit-to-uk-occupation-germany-end": {
+      "source": "uk-trieste-exit",
+      "target": "uk-occupation-germany-end",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-occupation-germany-end-to-uk-austria-control-end": {
+      "source": "uk-occupation-germany-end",
+      "target": "uk-austria-control-end",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-austria-control-end-to-uk-suez-withdrawal": {
+      "source": "uk-austria-control-end",
+      "target": "uk-suez-withdrawal",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-suez-withdrawal-to-uk-iraq-zone": {
+      "source": "uk-suez-withdrawal",
+      "target": "uk-iraq-zone",
+      "kind": "sequence",
+      "value": "Next recorded occupation milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-iraq-zone-to-uk-iraq-sovereignty": {
+      "source": "uk-iraq-zone",
+      "target": "uk-iraq-sovereignty",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-paris1763-to-uk-stamp": {
+      "source": "uk-paris1763",
+      "target": "uk-stamp",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-stamp-to-us-declaration": {
+      "source": "uk-stamp",
+      "target": "us-declaration",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-declaration-to-us-paris1783": {
+      "source": "us-declaration",
+      "target": "us-paris1783",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-paris1783-to-uk-india-act": {
+      "source": "us-paris1783",
+      "target": "uk-india-act",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-india-act-to-us-ghent": {
+      "source": "uk-india-act",
+      "target": "us-ghent",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-ghent-to-uk-india1858": {
+      "source": "us-ghent",
+      "target": "uk-india1858",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-india1858-to-uk-entente": {
+      "source": "uk-india1858",
+      "target": "uk-entente",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-entente-to-uk-balfour": {
+      "source": "uk-entente",
+      "target": "uk-balfour",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-balfour-to-uk-versailles": {
+      "source": "uk-balfour",
+      "target": "uk-versailles",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-versailles-to-uk-westminster-statute": {
+      "source": "uk-versailles",
+      "target": "uk-westminster-statute",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-westminster-statute-to-uk-ports-agreement": {
+      "source": "uk-westminster-statute",
+      "target": "uk-ports-agreement",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ports-agreement-to-uk-atlantic-charter": {
+      "source": "uk-ports-agreement",
+      "target": "uk-atlantic-charter",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-atlantic-charter-to-uk-india-independence": {
+      "source": "uk-atlantic-charter",
+      "target": "uk-india-independence",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-india-independence-to-us-nato": {
+      "source": "uk-india-independence",
+      "target": "us-nato",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-nato-to-uk-austria-treaty": {
+      "source": "us-nato",
+      "target": "uk-austria-treaty",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-austria-treaty-to-uk-eec": {
+      "source": "uk-austria-treaty",
+      "target": "uk-eec",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-eec-to-uk-eec-vote": {
+      "source": "uk-eec",
+      "target": "uk-eec-vote",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-eec-vote-to-sino-british-declaration": {
+      "source": "uk-eec-vote",
+      "target": "sino-british-declaration",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "sino-british-declaration-to-hong-kong-handover": {
+      "source": "sino-british-declaration",
+      "target": "hong-kong-handover",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "hong-kong-handover-to-iran-jcpoa": {
+      "source": "hong-kong-handover",
+      "target": "iran-jcpoa",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "iran-jcpoa-to-uk-brexit-vote": {
+      "source": "iran-jcpoa",
+      "target": "uk-brexit-vote",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-brexit-vote-to-uk-article50": {
+      "source": "uk-brexit-vote",
+      "target": "uk-article50",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-article50-to-uk-brexit": {
+      "source": "uk-article50",
+      "target": "uk-brexit",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-brexit-to-uk-trade-cooperation": {
+      "source": "uk-brexit",
+      "target": "uk-trade-cooperation",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-trade-cooperation-to-uk-windsor": {
+      "source": "uk-trade-cooperation",
+      "target": "uk-windsor",
+      "kind": "sequence",
+      "value": "Next recorded foreign milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-boyne-to-uk-limerick": {
+      "source": "uk-boyne",
+      "target": "uk-limerick",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-limerick-to-uk-rising1715": {
+      "source": "uk-limerick",
+      "target": "uk-rising1715",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-rising1715-to-uk-preston1715": {
+      "source": "uk-rising1715",
+      "target": "uk-preston1715",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-preston1715-to-uk-rising1745": {
+      "source": "uk-preston1715",
+      "target": "uk-rising1745",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-rising1745-to-uk-edinburgh1745": {
+      "source": "uk-rising1745",
+      "target": "uk-edinburgh1745",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-edinburgh1745-to-uk-derby1745": {
+      "source": "uk-edinburgh1745",
+      "target": "uk-derby1745",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-derby1745-to-uk-culloden": {
+      "source": "uk-derby1745",
+      "target": "uk-culloden",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-culloden-to-uk-seven-years": {
+      "source": "uk-culloden",
+      "target": "uk-seven-years",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-seven-years-to-us-yorktown": {
+      "source": "uk-seven-years",
+      "target": "us-yorktown",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-yorktown-to-uk-french-war": {
+      "source": "us-yorktown",
+      "target": "uk-french-war",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-french-war-to-uk-ireland1798": {
+      "source": "uk-french-war",
+      "target": "uk-ireland1798",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ireland1798-to-us-war1812": {
+      "source": "uk-ireland1798",
+      "target": "us-war1812",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-war1812-to-uk-waterloo": {
+      "source": "us-war1812",
+      "target": "uk-waterloo",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-waterloo-to-uk-crimea": {
+      "source": "uk-waterloo",
+      "target": "uk-crimea",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-crimea-to-uk-ww1": {
+      "source": "uk-crimea",
+      "target": "uk-ww1",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ww1-to-uk-easter": {
+      "source": "uk-ww1",
+      "target": "uk-easter",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-easter-to-uk-armistice1918": {
+      "source": "uk-easter",
+      "target": "uk-armistice1918",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-armistice1918-to-uk-irish-independence-war": {
+      "source": "uk-armistice1918",
+      "target": "uk-irish-independence-war",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-irish-independence-war-to-uk-bloody-sunday1920": {
+      "source": "uk-irish-independence-war",
+      "target": "uk-bloody-sunday1920",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-bloody-sunday1920-to-uk-irish-truce": {
+      "source": "uk-bloody-sunday1920",
+      "target": "uk-irish-truce",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-irish-truce-to-de-britain-france-war": {
+      "source": "uk-irish-truce",
+      "target": "de-britain-france-war",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "de-britain-france-war-to-uk-dunkirk": {
+      "source": "de-britain-france-war",
+      "target": "uk-dunkirk",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-dunkirk-to-de-britain-battle": {
+      "source": "uk-dunkirk",
+      "target": "de-britain-battle",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "de-britain-battle-to-uk-blitz": {
+      "source": "de-britain-battle",
+      "target": "uk-blitz",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-blitz-to-de-normandy": {
+      "source": "uk-blitz",
+      "target": "de-normandy",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "de-normandy-to-uk-ve": {
+      "source": "de-normandy",
+      "target": "uk-ve",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ve-to-uk-nuclear": {
+      "source": "uk-ve",
+      "target": "uk-nuclear",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-nuclear-to-uk-suez-intervention": {
+      "source": "uk-nuclear",
+      "target": "uk-suez-intervention",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-suez-intervention-to-uk-suez-landings": {
+      "source": "uk-suez-intervention",
+      "target": "uk-suez-landings",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-suez-landings-to-uk-banner": {
+      "source": "uk-suez-landings",
+      "target": "uk-banner",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-banner-to-uk-falklands": {
+      "source": "uk-banner",
+      "target": "uk-falklands",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-falklands-to-us-afghanistan-strikes": {
+      "source": "uk-falklands",
+      "target": "us-afghanistan-strikes",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-afghanistan-strikes-to-us-iraq-invasion": {
+      "source": "us-afghanistan-strikes",
+      "target": "us-iraq-invasion",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "us-iraq-invasion-to-uk-london-bombings": {
+      "source": "us-iraq-invasion",
+      "target": "uk-london-bombings",
+      "kind": "sequence",
+      "value": "Next recorded war milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-scottish-claim-to-uk-union1707": {
+      "source": "uk-scottish-claim",
+      "target": "uk-union1707",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-union1707-to-uk-union1801": {
+      "source": "uk-union1707",
+      "target": "uk-union1801",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-union1801-to-uk-home-rule1886": {
+      "source": "uk-union1801",
+      "target": "uk-home-rule1886",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-home-rule1886-to-uk-home-rule1914": {
+      "source": "uk-home-rule1886",
+      "target": "uk-home-rule1914",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-home-rule1914-to-uk-ireland-act": {
+      "source": "uk-home-rule1914",
+      "target": "uk-ireland-act",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ireland-act-to-uk-partition": {
+      "source": "uk-ireland-act",
+      "target": "uk-partition",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-partition-to-uk-anglo-irish-treaty": {
+      "source": "uk-partition",
+      "target": "uk-anglo-irish-treaty",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-anglo-irish-treaty-to-uk-dublin-castle": {
+      "source": "uk-anglo-irish-treaty",
+      "target": "uk-dublin-castle",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-dublin-castle-to-uk-free-state": {
+      "source": "uk-dublin-castle",
+      "target": "uk-free-state",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-free-state-to-uk-ni-opt-out": {
+      "source": "uk-free-state",
+      "target": "uk-ni-opt-out",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ni-opt-out-to-uk-boundary1925": {
+      "source": "uk-ni-opt-out",
+      "target": "uk-boundary1925",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-boundary1925-to-uk-direct-rule": {
+      "source": "uk-boundary1925",
+      "target": "uk-direct-rule",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-direct-rule-to-uk-sunningdale": {
+      "source": "uk-direct-rule",
+      "target": "uk-sunningdale",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-sunningdale-to-uk-anglo-irish1985": {
+      "source": "uk-sunningdale",
+      "target": "uk-anglo-irish1985",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-anglo-irish1985-to-uk-scotland-vote": {
+      "source": "uk-anglo-irish1985",
+      "target": "uk-scotland-vote",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-scotland-vote-to-uk-wales-vote": {
+      "source": "uk-scotland-vote",
+      "target": "uk-wales-vote",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-wales-vote-to-uk-good-friday": {
+      "source": "uk-wales-vote",
+      "target": "uk-good-friday",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-good-friday-to-uk-scotland-devolution": {
+      "source": "uk-good-friday",
+      "target": "uk-scotland-devolution",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-scotland-devolution-to-uk-ni-devolution": {
+      "source": "uk-scotland-devolution",
+      "target": "uk-ni-devolution",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-ni-devolution-to-uk-scotland2014": {
+      "source": "uk-ni-devolution",
+      "target": "uk-scotland2014",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-scotland2014-to-uk-ni-restored": {
+      "source": "uk-scotland2014",
+      "target": "uk-ni-restored",
+      "kind": "sequence",
+      "value": "Next recorded union milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-bank-to-uk-south-sea": {
+      "source": "uk-bank",
+      "target": "uk-south-sea",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-south-sea-to-uk-poor-law": {
+      "source": "uk-south-sea",
+      "target": "uk-poor-law",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-poor-law-to-uk-famine": {
+      "source": "uk-poor-law",
+      "target": "uk-famine",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-famine-to-uk-corn-laws": {
+      "source": "uk-famine",
+      "target": "uk-corn-laws",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-corn-laws-to-uk-irish-land": {
+      "source": "uk-corn-laws",
+      "target": "uk-irish-land",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-irish-land-to-uk-pensions": {
+      "source": "uk-irish-land",
+      "target": "uk-pensions",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-pensions-to-uk-peoples-budget": {
+      "source": "uk-pensions",
+      "target": "uk-peoples-budget",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-peoples-budget-to-uk-insurance": {
+      "source": "uk-peoples-budget",
+      "target": "uk-insurance",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-insurance-to-uk-general-strike": {
+      "source": "uk-insurance",
+      "target": "uk-general-strike",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-general-strike-to-uk-gold": {
+      "source": "uk-general-strike",
+      "target": "uk-gold",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-gold-to-uk-beveridge": {
+      "source": "uk-gold",
+      "target": "uk-beveridge",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-beveridge-to-uk-boe-nationalized": {
+      "source": "uk-beveridge",
+      "target": "uk-boe-nationalized",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-boe-nationalized-to-uk-imf": {
+      "source": "uk-boe-nationalized",
+      "target": "uk-imf",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-imf-to-uk-miners": {
+      "source": "uk-imf",
+      "target": "uk-miners",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-miners-to-uk-black-wednesday": {
+      "source": "uk-miners",
+      "target": "uk-black-wednesday",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-black-wednesday-to-uk-boe-independence": {
+      "source": "uk-black-wednesday",
+      "target": "uk-boe-independence",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-boe-independence-to-uk-bank-rescue": {
+      "source": "uk-boe-independence",
+      "target": "uk-bank-rescue",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-bank-rescue-to-uk-mini-budget": {
+      "source": "uk-bank-rescue",
+      "target": "uk-mini-budget",
+      "kind": "sequence",
+      "value": "Next recorded economy milestone",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-scottish-claim-to-uk-glencoe": {
+      "source": "uk-scottish-claim",
+      "target": "uk-glencoe",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-iceland-to-uk-iceland-command": {
+      "source": "uk-iceland",
+      "target": "uk-iceland-command",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-austria-treaty-to-uk-austria-control-end": {
+      "source": "uk-austria-treaty",
+      "target": "uk-austria-control-end",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-iran-zone-to-uk-iran-withdrawal": {
+      "source": "uk-iran-zone",
+      "target": "uk-iran-withdrawal",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-trieste-zone-to-uk-trieste-exit": {
+      "source": "uk-trieste-zone",
+      "target": "uk-trieste-exit",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    },
+    "uk-suez-landings-to-uk-suez-withdrawal": {
+      "source": "uk-suez-landings",
+      "target": "uk-suez-withdrawal",
+      "kind": "reference",
+      "value": "Related historical milestones",
+      "metadata": {
+        "timeline": {
+          "sourceAnchor": "start",
+          "targetAnchor": "start"
+        }
+      }
+    }
+  }
+}

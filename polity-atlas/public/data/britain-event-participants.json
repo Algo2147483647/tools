@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "kingdom-of-scotland",
+      "name": "Kingdom of Scotland",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 843
+        },
+        "end": {
+          "year": 1707,
+          "month": 5,
+          "day": 12
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-ireland",
+      "name": "Kingdom of Ireland",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1542
+        },
+        "end": {
+          "year": 1801,
+          "month": 1,
+          "day": 1
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "dutch-republic",
+      "name": "Dutch Republic",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1588
+        },
+        "end": {
+          "year": 1795,
+          "month": 1,
+          "day": 19
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "electorate-of-hanover",
+      "name": "Electorate of Hanover",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1692
+        },
+        "end": {
+          "year": 1814,
+          "month": 10,
+          "day": 12
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-spain-bourbon",
+      "name": "Kingdom of Spain (Bourbon monarchy, 1700–1808)",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1700
+        },
+        "end": {
+          "year": 1808,
+          "month": 6,
+          "day": 6
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "east-india-company",
+      "name": "East India Company",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1600,
+          "month": 12,
+          "day": 31
+        },
+        "end": {
+          "year": 1874,
+          "month": 6,
+          "day": 1
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "french-first-empire",
+      "name": "First French Empire",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1804,
+          "month": 5,
+          "day": 18
+        },
+        "end": {
+          "year": 1815,
+          "month": 6,
+          "day": 22
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-prussia",
+      "name": "Kingdom of Prussia",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1701,
+          "month": 1,
+          "day": 18
+        },
+        "end": {
+          "year": 1918,
+          "month": 11,
+          "day": 9
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "french-second-empire",
+      "name": "Second French Empire",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1852,
+          "month": 12,
+          "day": 2
+        },
+        "end": {
+          "year": 1870,
+          "month": 9,
+          "day": 4
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "irish-republic-1916",
+      "name": "Irish Republic (1916 proclamation)",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1916,
+          "month": 4,
+          "day": 24
+        },
+        "end": {
+          "year": 1916,
+          "month": 4,
+          "day": 30
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "irish-republic-1919",
+      "name": "Irish Republic (revolutionary government)",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1919,
+          "month": 1,
+          "day": 21
+        },
+        "end": {
+          "year": 1922,
+          "month": 12,
+          "day": 6
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "irish-provisional-government",
+      "name": "Provisional Government of Ireland",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1922,
+          "month": 1,
+          "day": 14
+        },
+        "end": {
+          "year": 1922,
+          "month": 12,
+          "day": 6
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "irish-free-state",
+      "name": "Irish Free State",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1922,
+          "month": 12,
+          "day": 6
+        },
+        "end": {
+          "year": 1937,
+          "month": 12,
+          "day": 29
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1937,
+          "month": 12,
+          "day": 29
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "kingdom-of-iceland",
+      "name": "Kingdom of Iceland",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1918,
+          "month": 12,
+          "day": 1
+        },
+        "end": {
+          "year": 1944,
+          "month": 6,
+          "day": 17
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "dominion-of-india",
+      "name": "Dominion of India",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1947,
+          "month": 8,
+          "day": 15
+        },
+        "end": {
+          "year": 1950,
+          "month": 1,
+          "day": 26
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "dominion-of-pakistan",
+      "name": "Dominion of Pakistan",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1947,
+          "month": 8,
+          "day": 14
+        },
+        "end": {
+          "year": 1956,
+          "month": 3,
+          "day": 23
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "argentina-military-government",
+      "name": "Argentina (military government, 1976–1983)",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1976,
+          "month": 3,
+          "day": 24
+        },
+        "end": {
+          "year": 1983,
+          "month": 12,
+          "day": 10
+        },
+        "status": "ended"
+      },
+      "territories": []
+    },
+    {
+      "id": "european-union",
+      "name": "European Union",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1993,
+          "month": 11,
+          "day": 1
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "austria-second-republic",
+      "name": "Republic of Austria (Second Republic)",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 1945,
+          "month": 4,
+          "day": 27
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": []
+    },
+    {
+      "id": "iraqi-interim-government",
+      "name": "Iraqi Interim Government",
+      "color": "#778898",
+      "existence": {
+        "start": {
+          "year": 2004,
+          "month": 6,
+          "day": 28
+        },
+        "end": {
+          "year": 2005,
+          "month": 5,
+          "day": 3
+        },
+        "status": "ended"
+      },
+      "territories": []
+    }
+  ]
+}

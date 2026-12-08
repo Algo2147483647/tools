@@ -145,7 +145,7 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/israel-rebuilt-west-bank-d90000b45d15.json"
+          "geometry": "../geometries/israel-rebuilt-west-bank-eba99a8727fb.json"
         },
         {
           "id": "east-jerusalem-military",
@@ -469,7 +469,7 @@
             "end": null
           },
           "controlType": "military",
-          "geometry": "../geometries/israel-rebuilt-area-c-4b89e6e48b4c.json"
+          "geometry": "../geometries/israel-rebuilt-area-c-e8df1ebc77b4.json"
         },
         {
           "id": "west-bank-area-b-shared-jurisdiction",
@@ -482,7 +482,7 @@
             "end": null
           },
           "controlType": "contested",
-          "geometry": "../geometries/israel-rebuilt-area-b-1b719e628dcb.json"
+          "geometry": "../geometries/israel-rebuilt-area-b-ba9b51687be8.json"
         },
         {
           "id": "hebron-h2",
@@ -495,7 +495,7 @@
             "end": null
           },
           "controlType": "military",
-          "geometry": "../geometries/israel-rebuilt-hebron-h2-acedba286960.json"
+          "geometry": "../geometries/israel-rebuilt-hebron-h2-7951c861ddf3.json"
         },
         {
           "id": "gaza-october2025-military-presence",

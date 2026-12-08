@@ -47,13 +47,17 @@ target=ROOT/'public/data/israel.json';old=json.loads(target.read_text(encoding='
 converter=TerritoryConverter(ROOT/'public/basemap');print('Coast ready',flush=True)
 converted={};audit={};folder=ROOT/'public/geometries'
 for key in dict.fromkeys(r['sourceGeometry'] for r in records):
- rawtext=(CACHE/'prepared'/(key+'.geojson')).read_text();rawhash=hashlib.sha256(rawtext.encode()).hexdigest(); prior=list(folder.glob(f'israel-rebuilt-{key}-*.json')); stamp=CACHE/(key+'.input-sha256');
- if prior and stamp.exists() and stamp.read_text()==rawhash:
+ rawtext=(CACHE/'prepared'/(key+'.geojson')).read_text();rawhash=hashlib.sha256(rawtext.encode()).hexdigest(); stamp=CACHE/(key+'.input-sha256'); cached=stamp.read_text().split() if stamp.exists() else []; prior=[folder/cached[1]] if len(cached)==2 and Path(cached[1]).name==cached[1] and (folder/cached[1]).exists() else []; 
+ if prior and stamp.exists() and cached[0]==rawhash and json.loads(prior[0].read_text())['basemap']['version']==converter.index['version']:
   converted[key]='../geometries/'+prior[0].name;continue
- raw=shape(json.loads(rawtext));doc,stats,resolved=converter.convert(raw,.012)
+ raw=shape(json.loads(rawtext))
+ if key in ['area-c','area-b','hebron-h2']:
+  doc,stats=converter.encode(raw);doc=converter.validate_document(doc)
+ else:
+  doc,stats,resolved=converter.convert(raw,.012)
  doc=junction_document(doc,{k:v['length']-1 for k,v in converter.index['lines'].items()})
  encoded=json.dumps(doc,separators=(',',':'));digest=hashlib.sha256(encoded.encode()).hexdigest()[:12];name=f'israel-rebuilt-{key}-{digest}.json';(folder/name).write_text(encoded+'\n',encoding='utf8');converted[key]='../geometries/'+name;audit[key]=stats
- stamp.write_text(rawhash);print(key,name,flush=True)
+ stamp.write_text(rawhash+' '+name);print(key,name,flush=True)
 def dt(s):return dict(zip(['year','month','day'],map(int,s.split('-'))))
 territories=[{'id':r['id'],'period':{'start':dt(r['start']),'end':dt(r['end']) if r['end'] else None},'controlType':r['controlType'],'geometry':converted[r['sourceGeometry']]} for r in records]
 new={'schemaVersion':1,'polities':[{'id':'israel','name':'State of Israel','color':'#5383b8','existence':{'start':dt('1948-05-14'),'end':None,'status':'ongoing'},'territories':territories}]}

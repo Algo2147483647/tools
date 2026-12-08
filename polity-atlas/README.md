@@ -160,10 +160,11 @@ Hong Kong and Macao are separate territory records within the same polity, start
 
 ## American polities
 
-Israel is independently registered in `public/data/israel.json`, based on 14
-Cliopatria source geometries with conservative Sinai chronology corrections.
-Unresolved withdrawal stages remain geographic gaps. The correction and its
-historical cross-check are documented in [Israel data notes](docs/israel.md).
+Israel now uses an independent reconstruction: 31 regional time intervals and 28
+new geometries, plus 133 English events and 166 relationships. Historical fronts
+were traced from newly obtained maps; previous Israeli geometry is not an input.
+This is a partial, source-bounded reconstruction, not continuous daily coverage.
+See [Israel reconstruction, sources and gaps](docs/israel.md).
 
 美国数据已从外部临时版本整体替换为 176 条时段记录、93 份去重几何，分别记录本土、属地、军事占领及间接控制；本次只替换美国，其他政权数据及入口保持不变。部分战争仍缺连续实控边界，本版本不宣称历史全覆盖。详见[美国数据与缺口说明](docs/american-polities.md)。
 
@@ -172,6 +173,13 @@ historical cross-check are documented in [Israel data notes](docs/israel.md).
 `public/data/union-of-soviet-socialist-republics.json` 保留 `union-of-soviet-socialist-republics` 事件关联 ID，将苏维埃俄国与苏联作为连续展示实例，存在区间为 1917-11-07—1991-12-26。主体、境外军事占领与部分从属政权的间接控制分别记录；来源不明的早期记录保留 `unknown`。本数据以年度概略轮廓为基础，**不是全部战争的逐日实控地图**：1917 年、部分内战与战役阶段、撤军阶段和解体最后五天有明确缺口。范围、逐条依据、许可及重建命令见[苏维埃政权数据说明](docs/soviet-polity.md)。
 
 ## Territory geometry and cache
+
+British history since the Glorious Revolution now has 194 English events and
+223 relationships. An independent reconstruction adds 33 regional time intervals
+and 25 geometry assets across England, Great Britain and the United Kingdom,
+including overseas military administration but excluding colonies. Some war
+fronts and occupation phases remain gaps; this is not continuous daily coverage.
+See [British history, sources and coverage](docs/britain.md).
 
 Every territory references a `TerritoryGeometry` JSON document through a path relative to its dataset. Filenames combine a meaningful name with a six-character random suffix; identical documents can be shared across periods. Embedded geometry and runtime GeoJSON input are no longer supported. Internal rendering still uses assembled GeoJSON polygons.
 

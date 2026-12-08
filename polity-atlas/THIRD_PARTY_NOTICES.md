@@ -101,3 +101,38 @@ GEOS-WASM 3.1.1 (GEOS 3.13.0), LGPL-3.0-or-later. The unmodified package is bund
 ## Shared coastline normalization
 
 All shipped territories now use TerritoryGeometry documents. Coast-aligned source edges are replaced with references to the independent Natural Earth coastline, and polygons are clipped to its land coverage. Inland boundaries and record dates retain their source semantics. Ambiguous nearby control edges remain local. Small components absent from the baseline may have no displayed polygon. This adaptation does not establish survey-grade accuracy or historical shoreline reconstruction. Source licenses above continue to apply to derived territory documents; Natural Earth remains public domain.
+
+
+## Independent Israel reconstruction (2026-12-08)
+
+New Israeli geometry uses Natural Earth (public domain), OCHA/Palestinian Ministry
+of Planning COD-AB (CC BY 3.0 IGO), GeoMOLG jurisdiction geometry (Palestinian
+Ministry of Local Government; service does not specify a redistribution license),
+and independently georeferenced historical maps from the US Department of State,
+West Point, UN treaty/peacekeeping publications, Sandia and Hicham el-Achkar's
+cartography presented at JHU SAIS. Gaza military-presence geometry is derived from
+OCHA's October 2025 PDF map. These sources are not all covered by Natural Earth's
+public-domain designation. Source images/PDFs are not bundled. Full links, methods
+and limitations: [Israel reconstruction](docs/israel.md).
+
+## Independent British reconstruction (2026-12-08)
+
+`britain-rebuilt-*` geometries use newly obtained Natural Earth geography (public
+domain), Statistik Austria municipality data adapted by Florian Perlot (CC BY
+4.0), City of Vienna OGD (CC BY 4.0), BEV Austrian cadastral data via geoBoundaries
+(source metadata: CC BY-SA 2.0), Geoportal Berlin district and historical wall
+data, and BKG/GeoRef Germany via Opendatasoft. Vienna adaptations containing
+share-alike cadastral material are distributed under CC BY-SA 4.0.
+
+Fort geometry and town coordinates used in the German annexation map registration
+are © OpenStreetMap contributors, available under the Open Database License 1.0:
+https://www.openstreetmap.org/copyright . OSM-derived facility geometry retains
+ODbL attribution and share-alike terms; it is not public-domain Natural Earth data.
+
+Historical control lines were independently digitized from maps published by
+the University of Manchester, SIstory, IEG-MAPS/German Historical Institute,
+Università della Terza Età di Trieste, Netherlands Ministry of Defence, and the
+Elten border-history walking guide. Source scans are not bundled. Source-specific
+rights remain applicable; these materials are not collectively relabeled as
+public domain. Attribution, URLs, checksums, methods and limits are recorded in
+[British sources](docs/britain-sources.json) and [British history](docs/britain.md).

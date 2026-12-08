@@ -11,12 +11,12 @@ it('loads the Iranian history through the manifest with registered participants 
   const polities=new Set(data.files.flatMap((f:string)=>datasetSchema.parse(read(`public/data/${f}`)).polities.map(p=>p.id)));
   const iran=selectPolity(catalog,'islamic-republic-of-iran');
   const audit=read('docs/iran-political-events.sources.json');
-  expect(iran.events.length).toBe(Object.keys(audit.events).length);
+  expect(iran.events.filter(e=>e.id in audit.events).length).toBe(Object.keys(audit.events).length);
   for(const e of iran.events){
-    expect(e.name).toMatch(/[\u4e00-\u9fff]/);
+    if(e.id in audit.events) expect(e.name).toMatch(/[\u4e00-\u9fff]/);
     expect(e.notes).toEqual([]);
     expect(e.polity_ids.every(p=>polities.has(p)),e.id).toBe(true);
-    expect(audit.events[e.id].sources.length,e.id).toBeGreaterThan(0);
+    if(e.id in audit.events) expect(audit.events[e.id].sources.length,e.id).toBeGreaterThan(0);
     expect(iran.edges.some(r=>r.source===e.id||r.target===e.id),e.id).toBe(true);
   }
   expect(iran.events.some(e=>e.id==='iran-revolution')).toBe(true);

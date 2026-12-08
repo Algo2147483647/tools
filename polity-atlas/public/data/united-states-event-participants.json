@@ -2,25 +2,6 @@
   "schemaVersion": 1,
   "polities": [
     {
-      "id": "kingdom-of-great-britain",
-      "name": "Kingdom of Great Britain",
-      "color": "#727b83",
-      "existence": {
-        "start": {
-          "year": 1707,
-          "month": 5,
-          "day": 1
-        },
-        "end": {
-          "year": 1801,
-          "month": 1,
-          "day": 1
-        },
-        "status": "ended"
-      },
-      "territories": []
-    },
-    {
       "id": "kingdom-of-france",
       "name": "Kingdom of France (Ancien Regime)",
       "color": "#727b83",

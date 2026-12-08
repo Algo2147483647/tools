@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "polities": [
+    {
+      "id": "kingdom-of-england",
+      "name": "Kingdom of England",
+      "color": "#b35c67",
+      "existence": {
+        "start": {
+          "year": 927
+        },
+        "end": {
+          "year": 1707,
+          "month": 5,
+          "day": 12
+        },
+        "status": "ended"
+      },
+      "territories": [
+        {
+          "id": "england-wales-after-glorious-revolution",
+          "period": {
+            "start": {
+              "year": 1688,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1707,
+              "month": 5,
+              "day": 12
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-england-wales-18d5f9a74826.json"
+        },
+        {
+          "id": "ireland-after-limerick",
+          "period": {
+            "start": {
+              "year": 1691,
+              "month": 10,
+              "day": 13
+            },
+            "end": {
+              "year": 1707,
+              "month": 5,
+              "day": 12
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/britain-rebuilt-ireland-d52cb55e87ee.json"
+        }
+      ]
+    },
+    {
+      "id": "kingdom-of-great-britain",
+      "name": "Kingdom of Great Britain",
+      "color": "#b35c67",
+      "existence": {
+        "start": {
+          "year": 1707,
+          "month": 5,
+          "day": 12
+        },
+        "end": {
+          "year": 1801,
+          "month": 1,
+          "day": 1
+        },
+        "status": "ended"
+      },
+      "territories": [
+        {
+          "id": "england-wales",
+          "period": {
+            "start": {
+              "year": 1707,
+              "month": 5,
+              "day": 12
+            },
+            "end": {
+              "year": 1801,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-england-wales-18d5f9a74826.json"
+        },
+        {
+          "id": "scotland-before-1715",
+          "period": {
+            "start": {
+              "year": 1707,
+              "month": 5,
+              "day": 12
+            },
+            "end": {
+              "year": 1715,
+              "month": 9,
+              "day": 17
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-scotland-3fe738a99cd6.json"
+        },
+        {
+          "id": "scotland-between-risings",
+          "period": {
+            "start": {
+              "year": 1716,
+              "month": 3,
+              "day": 1
+            },
+            "end": {
+              "year": 1745,
+              "month": 8,
+              "day": 30
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-scotland-3fe738a99cd6.json"
+        },
+        {
+          "id": "scotland-after-culloden",
+          "period": {
+            "start": {
+              "year": 1746,
+              "month": 5,
+              "day": 1
+            },
+            "end": {
+              "year": 1801,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-scotland-3fe738a99cd6.json"
+        },
+        {
+          "id": "ireland-before-1798-rebellion",
+          "period": {
+            "start": {
+              "year": 1707,
+              "month": 5,
+              "day": 12
+            },
+            "end": {
+              "year": 1798,
+              "month": 5,
+              "day": 23
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/britain-rebuilt-ireland-d52cb55e87ee.json"
+        },
+        {
+          "id": "ireland-after-1798-rebellion",
+          "period": {
+            "start": {
+              "year": 1798,
+              "month": 10,
+              "day": 1
+            },
+            "end": {
+              "year": 1801,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/britain-rebuilt-ireland-d52cb55e87ee.json"
+        }
+      ]
+    },
+    {
+      "id": "united-kingdom",
+      "name": "United Kingdom",
+      "color": "#b35c67",
+      "existence": {
+        "start": {
+          "year": 1801,
+          "month": 1,
+          "day": 1
+        },
+        "end": null,
+        "status": "ongoing"
+      },
+      "territories": [
+        {
+          "id": "great-britain",
+          "period": {
+            "start": {
+              "year": 1801,
+              "month": 1,
+              "day": 1
+            },
+            "end": null
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-great-britain-69e56abcd4ab.json"
+        },
+        {
+          "id": "ireland-before-easter-rising",
+          "period": {
+            "start": {
+              "year": 1801,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1916,
+              "month": 4,
+              "day": 24
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-ireland-d52cb55e87ee.json"
+        },
+        {
+          "id": "ireland-after-easter-rising",
+          "period": {
+            "start": {
+              "year": 1916,
+              "month": 5,
+              "day": 1
+            },
+            "end": {
+              "year": 1919,
+              "month": 1,
+              "day": 21
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-ireland-d52cb55e87ee.json"
+        },
+        {
+          "id": "northern-ireland",
+          "period": {
+            "start": {
+              "year": 1921,
+              "month": 5,
+              "day": 3
+            },
+            "end": null
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/britain-rebuilt-northern-ireland-797254ce88bd.json"
+        },
+        {
+          "id": "cork-harbour-retained-fortifications",
+          "period": {
+            "start": {
+              "year": 1919,
+              "month": 1,
+              "day": 21
+            },
+            "end": {
+              "year": 1938,
+              "month": 7,
+              "day": 11
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-cork-treaty-forts-24687f53a464.json"
+        },
+        {
+          "id": "berehaven-retained-lonehort-fort",
+          "period": {
+            "start": {
+              "year": 1919,
+              "month": 1,
+              "day": 21
+            },
+            "end": {
+              "year": 1938,
+              "month": 9,
+              "day": 29
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-berehaven-lonehort-fort-eecda523e459.json"
+        },
+        {
+          "id": "lough-swilly-retained-fortifications",
+          "period": {
+            "start": {
+              "year": 1919,
+              "month": 1,
+              "day": 21
+            },
+            "end": {
+              "year": 1938,
+              "month": 10,
+              "day": 3
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-swilly-fortifications-5a70505bc66e.json"
+        },
+        {
+          "id": "cologne-zone-1923-snapshot",
+          "period": {
+            "start": {
+              "year": 1923,
+              "month": 12,
+              "day": 31
+            },
+            "end": {
+              "year": 1926,
+              "month": 1,
+              "day": 31
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-cologne1923-9e0f696ffad4.json"
+        },
+        {
+          "id": "faroe-islands-occupation",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 4,
+              "day": 13
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 13
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-faroes-42c49433abe4.json"
+        },
+        {
+          "id": "iceland-before-us-command",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 5,
+              "day": 10
+            },
+            "end": {
+              "year": 1942,
+              "month": 4,
+              "day": 22
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-iceland-e57f7da31fc4.json"
+        },
+        {
+          "id": "iran-southwestern-occupation-zone",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 9,
+              "day": 8
+            },
+            "end": {
+              "year": 1946,
+              "month": 3,
+              "day": 2
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-iran-southwest1941-f8864d8aea58.json"
+        },
+        {
+          "id": "carinthia-after-yugoslav-withdrawal",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 22
+            },
+            "end": {
+              "year": 1955,
+              "month": 7,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-carinthia-1c2d2a2f8b12.json"
+        },
+        {
+          "id": "east-tyrol",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 22
+            },
+            "end": {
+              "year": 1955,
+              "month": 7,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-east-tyrol-3b53d7093007.json"
+        },
+        {
+          "id": "styria-initial-british-sector",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            },
+            "end": {
+              "year": 1945,
+              "month": 7,
+              "day": 2
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-styria-may1945-b1dd128e9174.json"
+        },
+        {
+          "id": "styria-after-soviet-handover",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 7,
+              "day": 24
+            },
+            "end": {
+              "year": 1955,
+              "month": 7,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-styria-excluding-ausseerland-f6774c1d4fc4.json"
+        },
+        {
+          "id": "ausseerland-after-us-handover",
+          "period": {
+            "start": {
+              "year": 1948,
+              "month": 9,
+              "day": 14
+            },
+            "end": {
+              "year": 1955,
+              "month": 7,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-ausseerland-b4fd0ea995e6.json"
+        },
+        {
+          "id": "vienna-british-sector",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 1
+            },
+            "end": {
+              "year": 1955,
+              "month": 7,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-vienna-british-6d06b2dd00d2.json"
+        },
+        {
+          "id": "vienna-joint-four-power-centre",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 1
+            },
+            "end": {
+              "year": 1955,
+              "month": 7,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-vienna-joint-centre-fb1703286c7f.json"
+        },
+        {
+          "id": "germany-british-zone-after-bremen-settlement",
+          "period": {
+            "start": {
+              "year": 1947,
+              "month": 4,
+              "day": 1
+            },
+            "end": {
+              "year": 1949,
+              "month": 4,
+              "day": 23
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-germany-post1947-a5795e475e92.json"
+        },
+        {
+          "id": "germany-after-dutch-border-transfers",
+          "period": {
+            "start": {
+              "year": 1949,
+              "month": 4,
+              "day": 23
+            },
+            "end": {
+              "year": 1949,
+              "month": 9,
+              "day": 21
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-germany-after-dutch-transfers-27d463ae44af.json"
+        },
+        {
+          "id": "germany-reserved-occupation-powers",
+          "period": {
+            "start": {
+              "year": 1949,
+              "month": 9,
+              "day": 21
+            },
+            "end": {
+              "year": 1955,
+              "month": 5,
+              "day": 5
+            }
+          },
+          "controlType": "indirect",
+          "geometry": "../geometries/britain-rebuilt-germany-after-dutch-transfers-27d463ae44af.json"
+        },
+        {
+          "id": "trieste-zone-a-anglo-american-administration",
+          "period": {
+            "start": {
+              "year": 1947,
+              "month": 9,
+              "day": 15
+            },
+            "end": {
+              "year": 1954,
+              "month": 10,
+              "day": 26
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-trieste-zone-a-45d6d95623d0.json"
+        },
+        {
+          "id": "berlin-british-sector-historical-outline",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 9,
+              "day": 1
+            },
+            "end": {
+              "year": 1989,
+              "month": 4,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-berlin-british1945-90a9caef095a.json"
+        },
+        {
+          "id": "berlin-british-sector-1989-snapshot",
+          "period": {
+            "start": {
+              "year": 1989,
+              "month": 4,
+              "day": 1
+            },
+            "end": {
+              "year": 1990,
+              "month": 10,
+              "day": 3
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-berlin-british-1989-fbac9b000e74.json"
+        },
+        {
+          "id": "iraq-british-led-multinational-south-east",
+          "period": {
+            "start": {
+              "year": 2003,
+              "month": 7,
+              "day": 12
+            },
+            "end": {
+              "year": 2004,
+              "month": 6,
+              "day": 28
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/britain-rebuilt-iraq-mnd-se-398f26eb943a.json"
+        }
+      ]
+    }
+  ]
+}

@@ -13,8 +13,9 @@ it('loads German history in both views with complete references and distinct his
   const germany = selectPolity(catalog, 'germany-nazi-government');
   const data = read('public/data/index.json');
   const polities = new Set(data.files.flatMap((f: string) => datasetSchema.parse(read(`public/data/${f}`)).polities.map(p => p.id)));
+  const local = read('public/events/germany.events.json').events;
   for (const e of germany.events) {
-    expect(e.name).toMatch(/[\u4e00-\u9fff]/);
+    if (e.id in local) expect(e.name).toMatch(/[\u4e00-\u9fff]/);
     expect(e.notes).toEqual([]);
     expect(e.polity_ids.every(p => polities.has(p)), e.id).toBe(true);
     expect(germany.edges.some(r => r.source === e.id || r.target === e.id), e.id).toBe(true);

@@ -19,21 +19,6 @@
       "territories": []
     },
     {
-      "id": "united-kingdom",
-      "name": "United Kingdom",
-      "color": "#727b83",
-      "existence": {
-        "start": {
-          "year": 1801,
-          "month": 1,
-          "day": 1
-        },
-        "end": null,
-        "status": "ongoing"
-      },
-      "territories": []
-    },
-    {
       "id": "poland-pre-exile-government",
       "name": "Polish Republic (pre-exile government)",
       "color": "#727b83",
