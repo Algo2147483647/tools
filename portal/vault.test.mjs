@@ -13,3 +13,11 @@ test('password unlocks entry; incorrect password and modified ciphertext fail', 
   const invalid = JSON.parse(text); invalid.kdf.iterations = 1;
   await assert.rejects(openEntry(JSON.stringify(invalid), password), /Invalid encrypted/);
 });
+test('encrypted entries support independently published repositories and reject executable URLs', async () => {
+  const password = 'test-only-password-123';
+  const target = { project: 'notes-example', path: 'https://example.github.io/notes/project/' };
+  assert.deepEqual(await openEntry(await sealEntry(password, target), password), target);
+  for (const path of ['javascript:alert(1)', '//example.com/', 'https://user:password@example.com/']) {
+    await assert.rejects(sealEntry(password, { project: 'invalid', path }), /Invalid project/);
+  }
+});

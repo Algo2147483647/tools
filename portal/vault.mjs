@@ -35,15 +35,19 @@ async function derive(password, salt) {
 }
 const parameters = h => ({ name: 'AES-GCM', iv: bytes(h.cipher.iv, 12), tagLength: 128, additionalData: encoder.encode(JSON.stringify(h)) });
 function entry(value) {
-  // Only the independent local project may be opened; no external redirects.
-  if (!exact(value, ['project', 'path']) || value.project !== 'polity-atlas' || value.path !== './polity-atlas/') throw Error('Invalid project entry.');
+  if (!exact(value, ['project', 'path']) || typeof value.project !== 'string' || !value.project.trim() || value.project.length > 100 ||
+      typeof value.path !== 'string' || value.path.length > 1024 || /[\s\\]/.test(value.path)) throw Error('Invalid project entry.');
+  // Authenticated entry files may target another published project or repository.
+  if (!value.path.startsWith('./') && !value.path.startsWith('https://')) throw Error('Invalid project entry.');
+  const url = new URL(value.path, 'https://entry.invalid/');
+  if (url.protocol !== 'https:' || url.username || url.password) throw Error('Invalid project entry.');
   return value;
 }
-export async function sealEntry(password) {
+export async function sealEntry(password, target = { project: 'polity-atlas', path: './polity-atlas/' }) {
   if (Array.from(password).length < 12 || !password.trim()) throw Error('Use at least 12 characters.');
   const h = header(base64(crypto.getRandomValues(new Uint8Array(16))), base64(crypto.getRandomValues(new Uint8Array(12))));
   const key = await derive(password, h.kdf.salt);
-  const plain = encoder.encode(JSON.stringify({ project: 'polity-atlas', path: './polity-atlas/' }));
+  const plain = encoder.encode(JSON.stringify(entry(target)));
   try {
     const ciphertext = await crypto.subtle.encrypt(parameters(h), key, plain);
     return JSON.stringify({ ...h, ciphertext: base64(new Uint8Array(ciphertext)) }, null, 2);
