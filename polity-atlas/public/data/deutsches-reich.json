@@ -20,300 +20,28 @@
       },
       "territories": [
         {
-          "id": "cliopatria-1932-europe",
+          "id": "dodecanese-after-campaign",
           "period": {
             "start": {
-              "year": 1933,
-              "month": 1,
-              "day": 30
-            },
-            "end": {
-              "year": 1936,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "direct",
-          "geometry": "../geometries/deutsches-reich-europe-1933-01-30-to-1935-12-31-f67s5k.json"
-        },
-        {
-          "id": "cliopatria-1936-europe",
-          "period": {
-            "start": {
-              "year": 1936,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1938,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1936-01-01-to-1937-12-31-k5bfwy.json"
-        },
-        {
-          "id": "cliopatria-1938-europe",
-          "period": {
-            "start": {
-              "year": 1938,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1939,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1938-01-01-to-1938-12-31-qb4e87.json"
-        },
-        {
-          "id": "cliopatria-1939-europe",
-          "period": {
-            "start": {
-              "year": 1939,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1940,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1939-01-01-to-1939-12-31-p9ze6m.json"
-        },
-        {
-          "id": "cliopatria-1940-europe",
-          "period": {
-            "start": {
-              "year": 1940,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1941,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1940-01-01-to-1940-12-31-wwpk7f.json"
-        },
-        {
-          "id": "vichy-indirect-1940",
-          "period": {
-            "start": {
-              "year": 1940,
-              "month": 7,
-              "day": 11
-            },
-            "end": {
-              "year": 1941,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "indirect",
-          "geometry": "../geometries/deutsches-reich-vichy-indirect-shared-d4c3tl.json"
-        },
-        {
-          "id": "cliopatria-1941-europe",
-          "period": {
-            "start": {
-              "year": 1941,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1942,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1941-01-01-to-1941-12-31-tdwsvq.json"
-        },
-        {
-          "id": "vichy-indirect-1941",
-          "period": {
-            "start": {
-              "year": 1941,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1942,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "indirect",
-          "geometry": "../geometries/deutsches-reich-vichy-indirect-shared-d4c3tl.json"
-        },
-        {
-          "id": "cliopatria-1941-africa",
-          "period": {
-            "start": {
-              "year": 1941,
-              "month": 2,
-              "day": 12
-            },
-            "end": {
-              "year": 1942,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-africa-1941-02-12-to-1941-12-31-zzi9c2.json"
-        },
-        {
-          "id": "cliopatria-1941-libya",
-          "period": {
-            "start": {
-              "year": 1941,
-              "month": 2,
-              "day": 12
-            },
-            "end": {
-              "year": 1942,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-libya-1941-02-12-to-1941-12-31-0r2h8f.json"
-        },
-        {
-          "id": "cliopatria-1942-europe",
-          "period": {
-            "start": {
-              "year": 1942,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
               "year": 1943,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1942-01-01-to-1942-12-31-aooyht.json"
-        },
-        {
-          "id": "cliopatria-1942-libya",
-          "period": {
-            "start": {
-              "year": 1942,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1943,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-libya-1942-01-01-to-1942-12-31-iud244.json"
-        },
-        {
-          "id": "vichy-indirect-1942",
-          "period": {
-            "start": {
-              "year": 1942,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1942,
               "month": 11,
-              "day": 11
-            }
-          },
-          "controlType": "indirect",
-          "geometry": "../geometries/deutsches-reich-vichy-indirect-1942-01-01-to-1942-11-10-zn7q5n.json"
-        },
-        {
-          "id": "cliopatria-1943-africa",
-          "period": {
-            "start": {
-              "year": 1943,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1943,
-              "month": 5,
-              "day": 13
-            }
-          },
-          "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-africa-1943-01-01-to-1943-05-12-sbakhy.json"
-        },
-        {
-          "id": "cliopatria-1943-europe",
-          "period": {
-            "start": {
-              "year": 1943,
-              "month": 1,
-              "day": 1
+              "day": 22
             },
             "end": {
               "year": 1944,
-              "month": 1,
+              "month": 9,
               "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1943-01-01-to-1943-12-31-o3jhv4.json"
-        },
-        {
-          "id": "cliopatria-1943-libya",
-          "period": {
-            "start": {
-              "year": 1943,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1943,
-              "month": 1,
-              "day": 23
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-libya-1943-01-01-to-1943-01-22-t91tg4.json"
+          "geometry": "../geometries/germany-rebuilt-092ec319b660ca5e.json"
         },
         {
-          "id": "cliopatria-1944-europe",
+          "id": "dodecanese-retained-garrisons",
           "period": {
             "start": {
               "year": 1944,
-              "month": 1,
-              "day": 1
-            },
-            "end": {
-              "year": 1945,
-              "month": 1,
-              "day": 1
-            }
-          },
-          "controlType": "unknown",
-          "geometry": "../geometries/deutsches-reich-europe-1944-01-01-to-1944-12-31-rf2902.json"
-        },
-        {
-          "id": "bornholm-occupied",
-          "period": {
-            "start": {
-              "year": 1945,
-              "month": 1,
+              "month": 9,
               "day": 1
             },
             "end": {
@@ -323,15 +51,15 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-bornholm-occupied-1945-01-01-to-1945-05-08-3yqe2y.json"
+          "geometry": "../geometries/germany-rebuilt-2f0708a2010a304c.json"
         },
         {
-          "id": "denmark-occupied",
+          "id": "denmark-main-occupation",
           "period": {
             "start": {
-              "year": 1945,
-              "month": 1,
-              "day": 1
+              "year": 1940,
+              "month": 4,
+              "day": 9
             },
             "end": {
               "year": 1945,
@@ -340,10 +68,2373 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-denmark-occupied-1945-01-01-to-1945-05-04-smls5w.json"
+          "geometry": "../geometries/germany-rebuilt-568aafd9472a9603.json"
         },
         {
-          "id": "front-1945-03-01",
+          "id": "bornholm-occupation",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 4,
+              "day": 10
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-21327df165ca1a02.json"
+        },
+        {
+          "id": "norway-consolidated-occupation",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 10
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 7
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-36cdfe825fd4cb6a.json"
+        },
+        {
+          "id": "norway-south-of-unmapped-arctic-retreat",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 7
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 8
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-1617999231afc034.json"
+        },
+        {
+          "id": "channel-island-jersey",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 7,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-6fa19d15e9b50c6f.json"
+        },
+        {
+          "id": "channel-island-guernsey",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 30
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 9
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-80e47078ad935292.json"
+        },
+        {
+          "id": "channel-island-alderney",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 7,
+              "day": 2
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 16
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-9e56a96d24b1771f.json"
+        },
+        {
+          "id": "channel-island-sark",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 7,
+              "day": 4
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 10
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-7ecc3c75dcb7b8ff.json"
+        },
+        {
+          "id": "continental-direct-1933-01-30",
+          "period": {
+            "start": {
+              "year": 1933,
+              "month": 1,
+              "day": 30
+            },
+            "end": {
+              "year": 1935,
+              "month": 3,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-24678b0b7d0b66bf.json"
+        },
+        {
+          "id": "continental-direct-1935-03-01",
+          "period": {
+            "start": {
+              "year": 1935,
+              "month": 3,
+              "day": 1
+            },
+            "end": {
+              "year": 1938,
+              "month": 3,
+              "day": 13
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-adbb86ffc8e94ed6.json"
+        },
+        {
+          "id": "continental-direct-1938-03-13",
+          "period": {
+            "start": {
+              "year": 1938,
+              "month": 3,
+              "day": 13
+            },
+            "end": {
+              "year": 1938,
+              "month": 10,
+              "day": 10
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-7c8ffc08543de48f.json"
+        },
+        {
+          "id": "continental-direct-1938-10-10",
+          "period": {
+            "start": {
+              "year": 1938,
+              "month": 10,
+              "day": 10
+            },
+            "end": {
+              "year": 1939,
+              "month": 3,
+              "day": 16
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-270d5937e33a024a.json"
+        },
+        {
+          "id": "continental-direct-1939-03-16",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 3,
+              "day": 16
+            },
+            "end": {
+              "year": 1939,
+              "month": 3,
+              "day": 23
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-270d5937e33a024a.json"
+        },
+        {
+          "id": "continental-military-1939-03-16",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 3,
+              "day": 16
+            },
+            "end": {
+              "year": 1939,
+              "month": 3,
+              "day": 23
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-5b0dbd922758a855.json"
+        },
+        {
+          "id": "continental-direct-1939-03-23",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 3,
+              "day": 23
+            },
+            "end": {
+              "year": 1939,
+              "month": 10,
+              "day": 6
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-b51393ae4c19937d.json"
+        },
+        {
+          "id": "continental-military-1939-03-23",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 3,
+              "day": 23
+            },
+            "end": {
+              "year": 1939,
+              "month": 10,
+              "day": 6
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-5b0dbd922758a855.json"
+        },
+        {
+          "id": "continental-direct-1939-10-06",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 10,
+              "day": 6
+            },
+            "end": {
+              "year": 1939,
+              "month": 10,
+              "day": 26
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-b51393ae4c19937d.json"
+        },
+        {
+          "id": "continental-military-1939-10-06",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 10,
+              "day": 6
+            },
+            "end": {
+              "year": 1939,
+              "month": 10,
+              "day": 26
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-026f4eb230673587.json"
+        },
+        {
+          "id": "continental-direct-1939-10-26",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 10,
+              "day": 26
+            },
+            "end": {
+              "year": 1940,
+              "month": 5,
+              "day": 10
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-25ee11a4c2a752dc.json"
+        },
+        {
+          "id": "continental-military-1939-10-26",
+          "period": {
+            "start": {
+              "year": 1939,
+              "month": 10,
+              "day": 26
+            },
+            "end": {
+              "year": 1940,
+              "month": 5,
+              "day": 10
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-bb6f414c5b4116b6.json"
+        },
+        {
+          "id": "continental-direct-1940-05-10",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 5,
+              "day": 10
+            },
+            "end": {
+              "year": 1940,
+              "month": 5,
+              "day": 28
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-25ee11a4c2a752dc.json"
+        },
+        {
+          "id": "continental-military-1940-05-10",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 5,
+              "day": 10
+            },
+            "end": {
+              "year": 1940,
+              "month": 5,
+              "day": 28
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-b1904a2bab33534b.json"
+        },
+        {
+          "id": "continental-direct-1940-05-28",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 5,
+              "day": 28
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 4
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-25ee11a4c2a752dc.json"
+        },
+        {
+          "id": "continental-military-1940-05-28",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 5,
+              "day": 28
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 4
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-e3b12f2edfdf5def.json"
+        },
+        {
+          "id": "continental-direct-1940-06-04",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 4
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 12
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-25ee11a4c2a752dc.json"
+        },
+        {
+          "id": "continental-military-1940-06-04",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 4
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 12
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-746855037afe9485.json"
+        },
+        {
+          "id": "continental-direct-1940-06-12",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 12
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 25
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-25ee11a4c2a752dc.json"
+        },
+        {
+          "id": "continental-military-1940-06-12",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 12
+            },
+            "end": {
+              "year": 1940,
+              "month": 6,
+              "day": 25
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-3dc52f2274317258.json"
+        },
+        {
+          "id": "continental-direct-1940-06-25",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 25
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 2
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-25ee11a4c2a752dc.json"
+        },
+        {
+          "id": "continental-military-1940-06-25",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 6,
+              "day": 25
+            },
+            "end": {
+              "year": 1940,
+              "month": 8,
+              "day": 2
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-1d8095562800c477.json"
+        },
+        {
+          "id": "continental-direct-1940-08-02",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 2
+            },
+            "end": {
+              "year": 1941,
+              "month": 4,
+              "day": 30
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-cf882998fffa76b5.json"
+        },
+        {
+          "id": "continental-military-1940-08-02",
+          "period": {
+            "start": {
+              "year": 1940,
+              "month": 8,
+              "day": 2
+            },
+            "end": {
+              "year": 1941,
+              "month": 4,
+              "day": 30
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-1c4747cea763d8ad.json"
+        },
+        {
+          "id": "continental-direct-1941-04-30",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 4,
+              "day": 30
+            },
+            "end": {
+              "year": 1941,
+              "month": 6,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1941-04-30",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 4,
+              "day": 30
+            },
+            "end": {
+              "year": 1941,
+              "month": 6,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-057af1c977fd407a.json"
+        },
+        {
+          "id": "continental-direct-1941-06-01",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 6,
+              "day": 1
+            },
+            "end": {
+              "year": 1941,
+              "month": 8,
+              "day": 25
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1941-06-01",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 6,
+              "day": 1
+            },
+            "end": {
+              "year": 1941,
+              "month": 8,
+              "day": 25
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-926113cdaddd5edb.json"
+        },
+        {
+          "id": "continental-direct-1941-08-25",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 8,
+              "day": 25
+            },
+            "end": {
+              "year": 1941,
+              "month": 12,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1941-08-25",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 8,
+              "day": 25
+            },
+            "end": {
+              "year": 1941,
+              "month": 12,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-1553eec357d3fd14.json"
+        },
+        {
+          "id": "continental-direct-1941-12-01",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 12,
+              "day": 1
+            },
+            "end": {
+              "year": 1942,
+              "month": 5,
+              "day": 7
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1941-12-01",
+          "period": {
+            "start": {
+              "year": 1941,
+              "month": 12,
+              "day": 1
+            },
+            "end": {
+              "year": 1942,
+              "month": 5,
+              "day": 7
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-597048299265b227.json"
+        },
+        {
+          "id": "continental-direct-1942-05-07",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 5,
+              "day": 7
+            },
+            "end": {
+              "year": 1942,
+              "month": 7,
+              "day": 4
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1942-05-07",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 5,
+              "day": 7
+            },
+            "end": {
+              "year": 1942,
+              "month": 7,
+              "day": 4
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-9115aebeb5d5c5cc.json"
+        },
+        {
+          "id": "continental-direct-1942-07-04",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 7,
+              "day": 4
+            },
+            "end": {
+              "year": 1942,
+              "month": 11,
+              "day": 18
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1942-07-04",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 7,
+              "day": 4
+            },
+            "end": {
+              "year": 1942,
+              "month": 11,
+              "day": 18
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-f6a4ff22e5d4512e.json"
+        },
+        {
+          "id": "continental-direct-1942-11-18",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 11,
+              "day": 18
+            },
+            "end": {
+              "year": 1942,
+              "month": 11,
+              "day": 27
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1942-11-18",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 11,
+              "day": 18
+            },
+            "end": {
+              "year": 1942,
+              "month": 11,
+              "day": 27
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-a0a1d7bb3a6fc24e.json"
+        },
+        {
+          "id": "continental-direct-1942-11-27",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 11,
+              "day": 27
+            },
+            "end": {
+              "year": 1943,
+              "month": 3,
+              "day": 18
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1942-11-27",
+          "period": {
+            "start": {
+              "year": 1942,
+              "month": 11,
+              "day": 27
+            },
+            "end": {
+              "year": 1943,
+              "month": 3,
+              "day": 18
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-8d506498ba84e3e0.json"
+        },
+        {
+          "id": "continental-direct-1943-03-18",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 3,
+              "day": 18
+            },
+            "end": {
+              "year": 1943,
+              "month": 7,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-966f922462b3dbef.json"
+        },
+        {
+          "id": "continental-military-1943-03-18",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 3,
+              "day": 18
+            },
+            "end": {
+              "year": 1943,
+              "month": 7,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-b67cd2a7c7448ae7.json"
+        },
+        {
+          "id": "continental-direct-1943-07-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 7,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 7,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-37b94cc10d486553.json"
+        },
+        {
+          "id": "continental-military-1943-07-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 7,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 7,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-4e43b18506e2f17e.json"
+        },
+        {
+          "id": "continental-direct-1943-07-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 7,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 8,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-37b94cc10d486553.json"
+        },
+        {
+          "id": "continental-military-1943-07-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 7,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 8,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-e9619bbcf2f8fdde.json"
+        },
+        {
+          "id": "continental-direct-1943-08-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 8,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 8,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-37b94cc10d486553.json"
+        },
+        {
+          "id": "continental-military-1943-08-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 8,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 8,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-aaaec8ab430cda32.json"
+        },
+        {
+          "id": "continental-direct-1943-08-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 8,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-37b94cc10d486553.json"
+        },
+        {
+          "id": "continental-military-1943-08-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 8,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-1c8d677ad9b07b87.json"
+        },
+        {
+          "id": "continental-direct-1943-09-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 9
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-37b94cc10d486553.json"
+        },
+        {
+          "id": "continental-military-1943-09-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 9
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-01293b6ef180840b.json"
+        },
+        {
+          "id": "continental-direct-1943-09-09",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 9
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-48842655811c278e.json"
+        },
+        {
+          "id": "continental-military-1943-09-09",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 9
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-bd941d4f93944ea5.json"
+        },
+        {
+          "id": "continental-direct-1943-09-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 30
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-4a62fcc131dc2c2d.json"
+        },
+        {
+          "id": "continental-military-1943-09-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 9,
+              "day": 30
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-0a37bc884ea047fb.json"
+        },
+        {
+          "id": "continental-direct-1943-09-30",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 30
+            },
+            "end": {
+              "year": 1943,
+              "month": 10,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1943-09-30",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 9,
+              "day": 30
+            },
+            "end": {
+              "year": 1943,
+              "month": 10,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-cd81505e435d6fe4.json"
+        },
+        {
+          "id": "continental-direct-1943-10-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 10,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 10,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1943-10-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 10,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 10,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-1974603da7edbcec.json"
+        },
+        {
+          "id": "continental-direct-1943-10-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 10,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 11,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-38be9687f9c66b31.json"
+        },
+        {
+          "id": "continental-military-1943-10-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 10,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 11,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-d52ecf3f8cb92f92.json"
+        },
+        {
+          "id": "continental-direct-1943-11-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 11,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 11,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-8a4c6e36aaeb12af.json"
+        },
+        {
+          "id": "continental-military-1943-11-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 11,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 11,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-80bfc8abcf76592e.json"
+        },
+        {
+          "id": "continental-direct-1943-11-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 12,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1943-11-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1943,
+              "month": 12,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-17703fe1872b1763.json"
+        },
+        {
+          "id": "continental-direct-1943-12-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 12,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 12,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-0268f54f4f13facb.json"
+        },
+        {
+          "id": "continental-military-1943-12-01",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 12,
+              "day": 1
+            },
+            "end": {
+              "year": 1943,
+              "month": 12,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-d655b9e5c082a1a2.json"
+        },
+        {
+          "id": "continental-direct-1943-12-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 12,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-38be9687f9c66b31.json"
+        },
+        {
+          "id": "continental-military-1943-12-15",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 12,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-578f0d8c563bdac9.json"
+        },
+        {
+          "id": "continental-direct-1944-01-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 1,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1944-01-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 1,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-4b20ba4c8a1ec58b.json"
+        },
+        {
+          "id": "continental-direct-1944-01-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 1,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 2,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1944-01-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 1,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 2,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-bac2d22a1f4eed68.json"
+        },
+        {
+          "id": "continental-direct-1944-02-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 2,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 2,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-0268f54f4f13facb.json"
+        },
+        {
+          "id": "continental-military-1944-02-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 2,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 2,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-612247a4fb31358d.json"
+        },
+        {
+          "id": "continental-direct-1944-02-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 2,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 3,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1944-02-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 2,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 3,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-bc1739c4a4b0f9f5.json"
+        },
+        {
+          "id": "continental-direct-1944-03-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 3,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 3,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1944-03-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 3,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 3,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-0c9c68b74742b811.json"
+        },
+        {
+          "id": "continental-direct-1944-03-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 3,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 3,
+              "day": 19
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-41fa7a109a988156.json"
+        },
+        {
+          "id": "continental-military-1944-03-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 3,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 3,
+              "day": 19
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-94da81372f6dcfa5.json"
+        },
+        {
+          "id": "continental-direct-1944-03-19",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 3,
+              "day": 19
+            },
+            "end": {
+              "year": 1944,
+              "month": 4,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-dc99c0591d9b1d22.json"
+        },
+        {
+          "id": "continental-military-1944-03-19",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 3,
+              "day": 19
+            },
+            "end": {
+              "year": 1944,
+              "month": 4,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-91c6c47710d18225.json"
+        },
+        {
+          "id": "continental-direct-1944-04-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 4,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 4,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-dc99c0591d9b1d22.json"
+        },
+        {
+          "id": "continental-military-1944-04-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 4,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 4,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-5a1d1ac723ba00ee.json"
+        },
+        {
+          "id": "continental-direct-1944-04-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 4,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 5,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-4c151e3ce6c03a2d.json"
+        },
+        {
+          "id": "continental-military-1944-04-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 4,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 5,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-b258c965fba15387.json"
+        },
+        {
+          "id": "continental-direct-1944-05-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 5,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 5,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-dc99c0591d9b1d22.json"
+        },
+        {
+          "id": "continental-military-1944-05-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 5,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 5,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-5e8816ab717e6849.json"
+        },
+        {
+          "id": "continental-direct-1944-05-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 5,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 6,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-4c151e3ce6c03a2d.json"
+        },
+        {
+          "id": "continental-military-1944-05-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 5,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 6,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-b9b3b64e6f3cd516.json"
+        },
+        {
+          "id": "continental-direct-1944-06-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 6,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 6,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-8256fcf812da1089.json"
+        },
+        {
+          "id": "continental-military-1944-06-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 6,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 6,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-6fa82e7f083e900e.json"
+        },
+        {
+          "id": "continental-direct-1944-06-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 6,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 7,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-4c151e3ce6c03a2d.json"
+        },
+        {
+          "id": "continental-military-1944-06-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 6,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 7,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-adde8785238e4df8.json"
+        },
+        {
+          "id": "continental-direct-1944-07-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 7,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 7,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-dc99c0591d9b1d22.json"
+        },
+        {
+          "id": "continental-military-1944-07-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 7,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 7,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-761d6bea521f2c66.json"
+        },
+        {
+          "id": "continental-direct-1944-07-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 7,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 8,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-dc99c0591d9b1d22.json"
+        },
+        {
+          "id": "continental-military-1944-07-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 7,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 8,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-90e7ce9fa0ed3711.json"
+        },
+        {
+          "id": "continental-direct-1944-08-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 8,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 8,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-a7e5c1e449879c62.json"
+        },
+        {
+          "id": "continental-military-1944-08-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 8,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 8,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-4f58c44831da3860.json"
+        },
+        {
+          "id": "continental-direct-1944-08-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 8,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 8,
+              "day": 29
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-81c0910a27132733.json"
+        },
+        {
+          "id": "continental-military-1944-08-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 8,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 8,
+              "day": 29
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-7a9c4d6f9d651f3f.json"
+        },
+        {
+          "id": "continental-direct-1944-08-29",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 8,
+              "day": 29
+            },
+            "end": {
+              "year": 1944,
+              "month": 9,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-81c0910a27132733.json"
+        },
+        {
+          "id": "continental-military-1944-08-29",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 8,
+              "day": 29
+            },
+            "end": {
+              "year": 1944,
+              "month": 9,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-7a9c4d6f9d651f3f.json"
+        },
+        {
+          "id": "continental-direct-1944-09-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 9,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 9,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-081b03695cacddbf.json"
+        },
+        {
+          "id": "continental-military-1944-09-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 9,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 9,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-25d64676c1e8a4f3.json"
+        },
+        {
+          "id": "continental-direct-1944-09-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 9,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-7d11757a1da16826.json"
+        },
+        {
+          "id": "continental-military-1944-09-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 9,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-e1e0894760d2729b.json"
+        },
+        {
+          "id": "continental-direct-1944-10-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-fcf445b70b712922.json"
+        },
+        {
+          "id": "continental-military-1944-10-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-3a09139884834cf5.json"
+        },
+        {
+          "id": "continental-direct-1944-10-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 28
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-63a3ee6c2b8a6c74.json"
+        },
+        {
+          "id": "continental-military-1944-10-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 10,
+              "day": 28
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-f001016719ab3d51.json"
+        },
+        {
+          "id": "continental-direct-1944-10-28",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 28
+            },
+            "end": {
+              "year": 1944,
+              "month": 11,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-477011e125a515f2.json"
+        },
+        {
+          "id": "continental-military-1944-10-28",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 10,
+              "day": 28
+            },
+            "end": {
+              "year": 1944,
+              "month": 11,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-cdfc4f390644784e.json"
+        },
+        {
+          "id": "continental-direct-1944-11-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 11,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 11,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-753b04729fa9b7b0.json"
+        },
+        {
+          "id": "continental-military-1944-11-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 11,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 11,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-e28f85bed47d591a.json"
+        },
+        {
+          "id": "continental-direct-1944-11-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 12,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-a5d3c1f141bfbc59.json"
+        },
+        {
+          "id": "continental-military-1944-11-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 11,
+              "day": 15
+            },
+            "end": {
+              "year": 1944,
+              "month": 12,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-5950657aa798a3b9.json"
+        },
+        {
+          "id": "continental-direct-1944-12-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 12,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 12,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-aa34e132c8e5217d.json"
+        },
+        {
+          "id": "continental-military-1944-12-01",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 12,
+              "day": 1
+            },
+            "end": {
+              "year": 1944,
+              "month": 12,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-d69c6004968ceadd.json"
+        },
+        {
+          "id": "continental-direct-1944-12-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 12,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-8eeda73fcc8f1866.json"
+        },
+        {
+          "id": "continental-military-1944-12-15",
+          "period": {
+            "start": {
+              "year": 1944,
+              "month": 12,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-7359fa322a9992ce.json"
+        },
+        {
+          "id": "continental-direct-1945-01-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-b28934f94fe1592f.json"
+        },
+        {
+          "id": "continental-military-1945-01-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 1,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-6d92aea8f8e559d9.json"
+        },
+        {
+          "id": "continental-direct-1945-01-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 2,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-bf2fabd78da37960.json"
+        },
+        {
+          "id": "continental-military-1945-01-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 1,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 2,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-1d8192a9559d5bad.json"
+        },
+        {
+          "id": "continental-direct-1945-02-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 2,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 2,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-53185e0c6366de59.json"
+        },
+        {
+          "id": "continental-military-1945-02-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 2,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 2,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-100a02e44e14de0e.json"
+        },
+        {
+          "id": "continental-direct-1945-02-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 2,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 3,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-4e2143a3101dc58f.json"
+        },
+        {
+          "id": "continental-military-1945-02-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 2,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 3,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-3a5d72266bc464b9.json"
+        },
+        {
+          "id": "continental-direct-1945-03-01",
           "period": {
             "start": {
               "year": 1945,
@@ -353,14 +2444,150 @@
             "end": {
               "year": 1945,
               "month": 3,
-              "day": 2
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-a9ec22116c032bde.json"
+        },
+        {
+          "id": "continental-military-1945-03-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 3,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 3,
+              "day": 15
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-front-1945-03-01-pltdqk.json"
+          "geometry": "../geometries/germany-rebuilt-a8cbe6d02894d13f.json"
         },
         {
-          "id": "front-1945-05-01",
+          "id": "continental-direct-1945-03-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 3,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 4,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-7d3488058c84bbb3.json"
+        },
+        {
+          "id": "continental-military-1945-03-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 3,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 4,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-85876f5bc9b2d7a5.json"
+        },
+        {
+          "id": "continental-direct-1945-04-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 4,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 4,
+              "day": 15
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-c00e861ed644f218.json"
+        },
+        {
+          "id": "continental-military-1945-04-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 4,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 4,
+              "day": 15
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-89cd0be61e251bd8.json"
+        },
+        {
+          "id": "continental-direct-1945-04-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 4,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 1
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-b5b35c08cc55e084.json"
+        },
+        {
+          "id": "continental-military-1945-04-15",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 4,
+              "day": 15
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 1
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-fe599f47d3631de6.json"
+        },
+        {
+          "id": "continental-direct-1945-05-01",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 1
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 2
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-2fee5362bbcb7820.json"
+        },
+        {
+          "id": "continental-military-1945-05-01",
           "period": {
             "start": {
               "year": 1945,
@@ -374,7 +2601,92 @@
             }
           },
           "controlType": "military",
-          "geometry": "../geometries/deutsches-reich-front-1945-05-01-mdor4u.json"
+          "geometry": "../geometries/germany-rebuilt-1f25191a77df21cd.json"
+        },
+        {
+          "id": "continental-direct-1945-05-02",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 2
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 5
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-379dc1bfcd71244b.json"
+        },
+        {
+          "id": "continental-military-1945-05-02",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 2
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 5
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-85352623c5619692.json"
+        },
+        {
+          "id": "continental-direct-1945-05-05",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 5
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 8
+            }
+          },
+          "controlType": "direct",
+          "geometry": "../geometries/germany-rebuilt-152f60befa4d9719.json"
+        },
+        {
+          "id": "continental-military-1945-05-05",
+          "period": {
+            "start": {
+              "year": 1945,
+              "month": 5,
+              "day": 5
+            },
+            "end": {
+              "year": 1945,
+              "month": 5,
+              "day": 8
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-671ffc2a690ad3d7.json"
+        },
+        {
+          "id": "tunisia-german-italian-perimeter-1943-04-22",
+          "period": {
+            "start": {
+              "year": 1943,
+              "month": 4,
+              "day": 22
+            },
+            "end": {
+              "year": 1943,
+              "month": 4,
+              "day": 23
+            }
+          },
+          "controlType": "military",
+          "geometry": "../geometries/germany-rebuilt-35d8edfc6d003649.json"
         }
       ]
     }

@@ -69,11 +69,15 @@ React, React DOM, Three.js, React Three Fiber, D3 Geo, Zod, TypeScript, Vite and
 
 ## Deutsches Reich geometry
 
-Primary imported features (`cliopatria-*`, `vichy-indirect-*`): Cliopatria / Seshat Global History Databank, CC BY 4.0, https://github.com/Seshat-Global-History-Databank/cliopatria . Changes: selection, geographic partitioning, overlap subtraction, temporal caps and independent polity metadata. Natural Earth country masks are public domain.
+The replacement German reconstruction does not derive from Cliopatria or CShapes. The former German-specific imports have been superseded; licenses applying to other datasets are unchanged.
 
-Retained 1945 features (`denmark-occupied`, `bornholm-occupied`, `front-1945-*`): CShapes 2.0 / ETH Zurich, Schvitz et al. (2022), CC BY-NC-SA 4.0, https://icr.ethz.ch/data/cshapes/ . Military observations derive from the US Army's 1945 Atlas of the World Battle Fronts (public domain), intersected with CShapes. These four features retain CC BY-NC-SA 4.0 separately; the primary Cliopatria features are not relicensed. The prior French SVG-derived features have been removed.
+- German History in Documents and Images, German Historical Institute: expansion and December 1941 cartography (credited Military History Research Institute, revisions Gabriel Moss); 1939 German–Soviet map image credited bpk. Copyright remains with the respective rightsholders; no blanket open-data license is asserted for the historical map-derived outlines.
+- US War Department, *Atlas of the World Battle Fronts*, 1945, and US Military Academy campaign maps: US federal cartographic sources. Independent registration, boundary traces, colour extraction, temporal attribution and land clipping are new transformations.
+- Greek Ministry of Reconstruction / Office of Town and Country Planning, 1946 atlas, plate 15. Image credit: David Rumsey Map Collection, David Rumsey Map Center, Stanford University Libraries. See https://www.davidrumsey.com/about/copyright-and-permissions ; do not assume the collection grants a general Creative Commons license.
+- French occupation-zone map reproduced in the University of Lorraine thesis, annex 9, citing Bouton, Ferguson and Faure, *Vercors*, 1994. Original cartographic rights remain with their holders.
+- Natural Earth, public domain, supplies freshly retrieved generic geographic masks, not historical polity outlines. geoBoundaries gbOpen GRC ADM3 is CC BY 4.0 and supplies Greek municipality/island masks.
 
-See docs/deutsches-reich.md and scripts/germany-cliopatria.json for selection and limitations.
+Original scans are not redistributed in this repository. Detailed sources, changes and limitations: `docs/deutsches-reich.md` and `docs/germany-sources.json`.
 
 ## Soviet polity control atlas
 

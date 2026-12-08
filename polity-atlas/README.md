@@ -154,7 +154,7 @@ Run `npm run build:basemap` to regenerate all derived levels and statistics. Opt
 
 单元测试覆盖端点交接、空档、BCE/CE 与闰年、隐藏和控制筛选、多文件 ID 冲突、数据格式、洞、跨日期变更线、极区、坐标往返、重叠点选及实例覆盖边界。浏览器检查使用本地 Chrome，验证拖动、缩放、年份切换、JSON 导入和窄屏布局。
 
-Deutsches Reich（本轮范围为 1933–1945 年政权）的独立数据与已知空档见 [docs/deutsches-reich.md](docs/deutsches-reich.md)。主体采用 Cliopatria（CC BY 4.0）；保留的四条 1945 年记录采用 CShapes 衍生许可 CC BY-NC-SA 4.0。年度几何不代表逐日战线。
+Deutsches Reich（1933–1945）的疆域按原始历史地图独立重绘，包含扩张、占领、战役与 1943–1945 年半月战线；不使用旧政权轮廓、Cliopatria 或 CShapes。来源、时间精度及尚未覆盖的战区见 [docs/deutsches-reich.md](docs/deutsches-reich.md)。
 
 Hong Kong and Macao are separate territory records within the same polity, starting on 1997-07-01 and 1999-12-20 respectively. Their footprints are removed from the other records to prevent overlap. See [SAR data sources](docs/sar-data.md).
 
