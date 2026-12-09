@@ -36,13 +36,11 @@
   },
   "edges": [
     {
-      "id": "supply-process",
       "source": "supply",
       "target": "process",
       "value": 100
     },
     {
-      "id": "process-product",
       "source": "process",
       "target": "product",
       "value": 90,
@@ -51,13 +49,11 @@
       }
     },
     {
-      "id": "process-recycle",
       "source": "process",
       "target": "recycle",
       "value": 20
     },
     {
-      "id": "recycle-process",
       "source": "recycle",
       "target": "process",
       "value": 20,
@@ -67,7 +63,6 @@
       }
     },
     {
-      "id": "process-loss",
       "source": "process",
       "target": "loss",
       "value": 10

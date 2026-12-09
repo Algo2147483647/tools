@@ -1,3 +1,4 @@
+import { getEdgeKey } from "../../graph/edgeKeys";
 import type { SpatialModel } from "./model";
 import { rotatePoint } from "../../viewport/camera/quaternion";
 import { getNodeTitle, getNodeType } from "../../graph/accessors";
@@ -205,7 +206,7 @@ export function projectSpatialModel(
     }
     return [
       {
-        id: edge.id,
+        id: getEdgeKey(edge),
         source: a.key,
         target: b.key,
         weight: edge.value,

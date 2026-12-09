@@ -15,14 +15,14 @@
     "transport": { "title": "Transport", "type": "Use", "color": "#b594bd" }
   },
   "edges": [
-    { "id": "solar-electricity", "source": "solar", "target": "electricity", "value": 45 },
-    { "id": "wind-electricity", "source": "wind", "target": "electricity", "value": 65 },
-    { "id": "gas-electricity", "source": "gas", "target": "electricity", "value": 30 },
-    { "id": "gas-heat", "source": "gas", "target": "heat", "value": 50 },
-    { "id": "electricity-homes", "source": "electricity", "target": "homes", "value": 55 },
-    { "id": "electricity-industry", "source": "electricity", "target": "industry", "value": 60 },
-    { "id": "electricity-transport", "source": "electricity", "target": "transport", "value": 25 },
-    { "id": "heat-homes", "source": "heat", "target": "homes", "value": 35 },
-    { "id": "heat-industry", "source": "heat", "target": "industry", "value": 15 }
+    { "source": "solar", "target": "electricity", "value": 45 },
+    { "source": "wind", "target": "electricity", "value": 65 },
+    { "source": "gas", "target": "electricity", "value": 30 },
+    { "source": "gas", "target": "heat", "value": 50 },
+    { "source": "electricity", "target": "homes", "value": 55 },
+    { "source": "electricity", "target": "industry", "value": 60 },
+    { "source": "electricity", "target": "transport", "value": 25 },
+    { "source": "heat", "target": "homes", "value": 35 },
+    { "source": "heat", "target": "industry", "value": 15 }
   ]
 }

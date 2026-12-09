@@ -2,6 +2,7 @@ import { parseLayoutConfigFile, type LayoutConfigFile } from "./layoutConfig";
 import { resolveTimeline } from "./appearance/contract";
 import { isRecord } from "../shared/json";
 import { emptyLayoutData, parseCompoundLayout, type CompoundLayoutData } from "../graph/compound/layoutData";
+import { edgePairKey } from "../graph/edgeKeys";
 import type { GraphDocument, GraphLayoutMode, GraphChartType } from "../graph/types";
 
 /** Internal session state. Persist only createLayoutConfigFile(). */
@@ -57,7 +58,7 @@ export function repairLayoutSession(
 ) {
   const data = structuredClone(layout);
   const remap = (id: string) => renames.reduce((key, r) => (key === r.from ? r.to : key), id);
-  const edges = new Set(graph.edges.map((e) => e.id));
+  const edges = new Set(graph.edges.map(edgePairKey));
   const parent = new Map((graph.hierarchy_edges ?? []).map((e) => [e.target, e.source]));
   data.charts.compound.constraints = data.charts.compound.constraints.flatMap<
     CompoundLayoutData["constraints"][number]
@@ -72,7 +73,8 @@ export function repairLayoutSession(
       }
       return scopeId === null || Object.prototype.hasOwnProperty.call(graph.nodes, scopeId) ? [{ ...c, scopeId }] : [];
     }
-    return edges.has(c.edgeId) ? [c] : [];
+    const edge = { ...c, source: remap(c.source), target: remap(c.target) };
+    return edges.has(edgePairKey(edge)) ? [edge] : [];
   });
   return JSON.stringify(data) === JSON.stringify(layout) ? layout : data;
 }

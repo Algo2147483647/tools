@@ -25,7 +25,6 @@
   },
   "edges": [
     {
-      "id": "request-validate",
       "source": "request",
       "target": "validate",
       "value": "submit",
@@ -34,13 +33,11 @@
       }
     },
     {
-      "id": "validate-result",
       "source": "validate",
       "target": "result",
       "value": "accept"
     },
     {
-      "id": "validate-request",
       "source": "validate",
       "target": "request",
       "value": "retry"

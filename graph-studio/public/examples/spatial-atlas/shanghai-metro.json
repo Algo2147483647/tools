@@ -62,34 +62,34 @@
           "station:富锦路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:1:1",
-          "rail:1:2",
-          "rail:1:3",
-          "rail:1:4",
-          "rail:1:5",
-          "rail:1:6",
-          "rail:1:7",
-          "rail:1:8",
-          "rail:1:9",
-          "rail:1:10",
-          "rail:1:11",
-          "rail:1:12",
-          "rail:1:13",
-          "rail:1:14",
-          "rail:1:15",
-          "rail:1:16",
-          "rail:1:17",
-          "rail:1:18",
-          "rail:1:19",
-          "rail:1:20",
-          "rail:1:21",
-          "rail:1:22",
-          "rail:1:23",
-          "rail:1:24",
-          "rail:1:25",
-          "rail:1:26",
-          "rail:1:27"
+        "edges": [
+          {"source":"station:莘庄", "target":"station:外环路"},
+          {"source":"station:外环路", "target":"station:莲花路"},
+          {"source":"station:莲花路", "target":"station:锦江乐园"},
+          {"source":"station:锦江乐园", "target":"station:上海南站"},
+          {"source":"station:上海南站", "target":"station:漕宝路"},
+          {"source":"station:漕宝路", "target":"station:上海体育馆"},
+          {"source":"station:上海体育馆", "target":"station:徐家汇"},
+          {"source":"station:徐家汇", "target":"station:衡山路"},
+          {"source":"station:衡山路", "target":"station:常熟路"},
+          {"source":"station:常熟路", "target":"station:陕西南路"},
+          {"source":"station:陕西南路", "target":"station:一大会址·黄陂南路"},
+          {"source":"station:一大会址·黄陂南路", "target":"station:人民广场"},
+          {"source":"station:人民广场", "target":"station:新闸路"},
+          {"source":"station:新闸路", "target":"station:汉中路"},
+          {"source":"station:汉中路", "target":"station:上海火车站"},
+          {"source":"station:上海火车站", "target":"station:中山北路"},
+          {"source":"station:中山北路", "target":"station:延长路"},
+          {"source":"station:延长路", "target":"station:上海马戏城"},
+          {"source":"station:上海马戏城", "target":"station:汶水路"},
+          {"source":"station:汶水路", "target":"station:彭浦新村"},
+          {"source":"station:彭浦新村", "target":"station:共康路"},
+          {"source":"station:共康路", "target":"station:通河新村"},
+          {"source":"station:通河新村", "target":"station:呼兰路"},
+          {"source":"station:呼兰路", "target":"station:共富新村"},
+          {"source":"station:共富新村", "target":"station:宝安公路"},
+          {"source":"station:宝安公路", "target":"station:友谊西路"},
+          {"source":"station:友谊西路", "target":"station:富锦路"}
         ],
         "paths": [
           {
@@ -165,37 +165,37 @@
           "station:蟠祥路·国家会计学院"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:2:1",
-          "rail:2:2",
-          "rail:2:3",
-          "rail:2:4",
-          "rail:2:5",
-          "rail:2:6",
-          "rail:2:7",
-          "rail:2:8",
-          "rail:2:9",
-          "rail:2:10",
-          "rail:2:11",
-          "rail:2:12",
-          "rail:2:13",
-          "rail:2:14",
-          "rail:2:15",
-          "rail:2:16",
-          "rail:2:17",
-          "rail:2:18",
-          "rail:2:19",
-          "rail:2:20",
-          "rail:2:21",
-          "rail:2:22",
-          "rail:2:23",
-          "rail:2:24",
-          "rail:2:25",
-          "rail:2:26",
-          "rail:2:27",
-          "rail:2:28",
-          "rail:2:29",
-          "rail:2:30"
+        "edges": [
+          {"source":"station:浦东1号2号航站楼", "target":"station:海天三路"},
+          {"source":"station:海天三路", "target":"station:远东大道"},
+          {"source":"station:远东大道", "target":"station:凌空路"},
+          {"source":"station:凌空路", "target":"station:川沙"},
+          {"source":"station:川沙", "target":"station:华夏东路"},
+          {"source":"station:华夏东路", "target":"station:创新中路"},
+          {"source":"station:创新中路", "target":"station:唐镇"},
+          {"source":"station:唐镇", "target":"station:广兰路"},
+          {"source":"station:广兰路", "target":"station:金科路"},
+          {"source":"station:金科路", "target":"station:张江高科"},
+          {"source":"station:张江高科", "target":"station:龙阳路"},
+          {"source":"station:龙阳路", "target":"station:世纪公园"},
+          {"source":"station:世纪公园", "target":"station:上海科技馆"},
+          {"source":"station:上海科技馆", "target":"station:世纪大道"},
+          {"source":"station:世纪大道", "target":"station:浦东南路(2号线)"},
+          {"source":"station:浦东南路(2号线)", "target":"station:陆家嘴"},
+          {"source":"station:陆家嘴", "target":"station:南京东路"},
+          {"source":"station:南京东路", "target":"station:人民广场"},
+          {"source":"station:人民广场", "target":"station:南京西路"},
+          {"source":"station:南京西路", "target":"station:静安寺"},
+          {"source":"station:静安寺", "target":"station:江苏路"},
+          {"source":"station:江苏路", "target":"station:中山公园"},
+          {"source":"station:中山公园", "target":"station:娄山关路"},
+          {"source":"station:娄山关路", "target":"station:威宁路"},
+          {"source":"station:威宁路", "target":"station:北新泾"},
+          {"source":"station:北新泾", "target":"station:淞虹路"},
+          {"source":"station:淞虹路", "target":"station:虹桥2号航站楼"},
+          {"source":"station:虹桥2号航站楼", "target":"station:虹桥火车站"},
+          {"source":"station:虹桥火车站", "target":"station:国家会展中心(2号线)"},
+          {"source":"station:国家会展中心(2号线)", "target":"station:蟠祥路·国家会计学院"}
         ],
         "paths": [
           {
@@ -272,35 +272,35 @@
           "station:上海南站"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:3:1",
-          "rail:3:2",
-          "rail:3:3",
-          "rail:3:4",
-          "rail:3:5",
-          "rail:3:6",
-          "rail:3:7",
-          "rail:3:8",
-          "rail:3:9",
-          "rail:3:10",
-          "rail:3:11",
-          "rail:3:12",
-          "rail:3:13",
-          "rail:3:14",
-          "rail:3:15",
-          "rail:3:16",
-          "rail:3:17",
-          "rail:3:18",
-          "rail:3:19",
-          "rail:3:20",
-          "rail:3:21",
-          "rail:3:22",
-          "rail:3:23",
-          "rail:3:24",
-          "rail:3:25",
-          "rail:3:26",
-          "rail:3:27",
-          "rail:3:28"
+        "edges": [
+          {"source":"station:江杨北路", "target":"station:铁力路"},
+          {"source":"station:铁力路", "target":"station:友谊路"},
+          {"source":"station:友谊路", "target":"station:宝杨路"},
+          {"source":"station:宝杨路", "target":"station:水产路"},
+          {"source":"station:水产路", "target":"station:淞滨路"},
+          {"source":"station:淞滨路", "target":"station:张华浜"},
+          {"source":"station:张华浜", "target":"station:淞发路"},
+          {"source":"station:淞发路", "target":"station:长江南路"},
+          {"source":"station:长江南路", "target":"station:殷高西路"},
+          {"source":"station:殷高西路", "target":"station:江湾镇"},
+          {"source":"station:江湾镇", "target":"station:大柏树"},
+          {"source":"station:大柏树", "target":"station:赤峰路"},
+          {"source":"station:赤峰路", "target":"station:虹口足球场"},
+          {"source":"station:虹口足球场", "target":"station:东宝兴路"},
+          {"source":"station:东宝兴路", "target":"station:宝山路"},
+          {"source":"station:宝山路", "target":"station:上海火车站"},
+          {"source":"station:上海火车站", "target":"station:中潭路"},
+          {"source":"station:中潭路", "target":"station:镇坪路"},
+          {"source":"station:镇坪路", "target":"station:曹杨路"},
+          {"source":"station:曹杨路", "target":"station:金沙江路"},
+          {"source":"station:金沙江路", "target":"station:中山公园"},
+          {"source":"station:中山公园", "target":"station:延安西路"},
+          {"source":"station:延安西路", "target":"station:虹桥路"},
+          {"source":"station:虹桥路", "target":"station:宜山路"},
+          {"source":"station:宜山路", "target":"station:漕溪路"},
+          {"source":"station:漕溪路", "target":"station:龙漕路"},
+          {"source":"station:龙漕路", "target":"station:石龙路"},
+          {"source":"station:石龙路", "target":"station:上海南站"}
         ],
         "paths": [
           {
@@ -372,33 +372,33 @@
           "station:上海体育馆"
         ],
         "ring": true,
-        "edgeIds": [
-          "rail:4:1",
-          "rail:4:2",
-          "rail:4:3",
-          "rail:4:4",
-          "rail:4:5",
-          "rail:4:6",
-          "rail:4:7",
-          "rail:4:8",
-          "rail:4:9",
-          "rail:4:10",
-          "rail:4:11",
-          "rail:4:12",
-          "rail:4:13",
-          "rail:4:14",
-          "rail:4:15",
-          "rail:4:16",
-          "rail:4:17",
-          "rail:4:18",
-          "rail:4:19",
-          "rail:4:20",
-          "rail:4:21",
-          "rail:4:22",
-          "rail:4:23",
-          "rail:4:24",
-          "rail:4:25",
-          "rail:4:26"
+        "edges": [
+          {"source":"station:宜山路", "target":"station:虹桥路"},
+          {"source":"station:虹桥路", "target":"station:延安西路"},
+          {"source":"station:延安西路", "target":"station:中山公园"},
+          {"source":"station:中山公园", "target":"station:金沙江路"},
+          {"source":"station:金沙江路", "target":"station:曹杨路"},
+          {"source":"station:曹杨路", "target":"station:镇坪路"},
+          {"source":"station:镇坪路", "target":"station:中潭路"},
+          {"source":"station:中潭路", "target":"station:上海火车站"},
+          {"source":"station:上海火车站", "target":"station:宝山路"},
+          {"source":"station:宝山路", "target":"station:海伦路"},
+          {"source":"station:海伦路", "target":"station:临平路"},
+          {"source":"station:临平路", "target":"station:大连路"},
+          {"source":"station:大连路", "target":"station:杨树浦路"},
+          {"source":"station:杨树浦路", "target":"station:浦东大道"},
+          {"source":"station:浦东大道", "target":"station:世纪大道"},
+          {"source":"station:世纪大道", "target":"station:向城路"},
+          {"source":"station:向城路", "target":"station:蓝村路"},
+          {"source":"station:蓝村路", "target":"station:塘桥"},
+          {"source":"station:塘桥", "target":"station:南浦大桥"},
+          {"source":"station:南浦大桥", "target":"station:西藏南路"},
+          {"source":"station:西藏南路", "target":"station:鲁班路"},
+          {"source":"station:鲁班路", "target":"station:大木桥路"},
+          {"source":"station:大木桥路", "target":"station:东安路"},
+          {"source":"station:东安路", "target":"station:上海体育场"},
+          {"source":"station:上海体育场", "target":"station:上海体育馆"},
+          {"source":"station:上海体育馆", "target":"station:宜山路"}
         ],
         "paths": [
           {
@@ -460,25 +460,25 @@
           "station:奉贤新城"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:5:1",
-          "rail:5:2",
-          "rail:5:3",
-          "rail:5:4",
-          "rail:5:5",
-          "rail:5:6",
-          "rail:5:7",
-          "rail:5:8",
-          "rail:5:9",
-          "rail:5:10",
-          "rail:5:11",
-          "rail:5:12",
-          "rail:5:13",
-          "rail:5:14",
-          "rail:5:15",
-          "rail:5:16",
-          "rail:5:17",
-          "rail:5:18"
+        "edges": [
+          {"source":"station:莘庄", "target":"station:春申路"},
+          {"source":"station:春申路", "target":"station:银都路"},
+          {"source":"station:银都路", "target":"station:颛桥"},
+          {"source":"station:颛桥", "target":"station:北桥"},
+          {"source":"station:北桥", "target":"station:剑川路"},
+          {"source":"station:剑川路", "target":"station:东川路"},
+          {"source":"station:东川路", "target":"station:金平路"},
+          {"source":"station:金平路", "target":"station:华宁路"},
+          {"source":"station:华宁路", "target":"station:文井路"},
+          {"source":"station:文井路", "target":"station:闵行开发区"},
+          {"source":"station:东川路", "target":"station:江川路"},
+          {"source":"station:江川路", "target":"station:西渡"},
+          {"source":"station:西渡", "target":"station:萧塘"},
+          {"source":"station:萧塘", "target":"station:奉浦大道"},
+          {"source":"station:奉浦大道", "target":"station:环城东路"},
+          {"source":"station:环城东路", "target":"station:望园路"},
+          {"source":"station:望园路", "target":"station:金海湖"},
+          {"source":"station:金海湖", "target":"station:奉贤新城"}
         ],
         "paths": [
           {
@@ -554,34 +554,34 @@
           "station:港城路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:6:1",
-          "rail:6:2",
-          "rail:6:3",
-          "rail:6:4",
-          "rail:6:5",
-          "rail:6:6",
-          "rail:6:7",
-          "rail:6:8",
-          "rail:6:9",
-          "rail:6:10",
-          "rail:6:11",
-          "rail:6:12",
-          "rail:6:13",
-          "rail:6:14",
-          "rail:6:15",
-          "rail:6:16",
-          "rail:6:17",
-          "rail:6:18",
-          "rail:6:19",
-          "rail:6:20",
-          "rail:6:21",
-          "rail:6:22",
-          "rail:6:23",
-          "rail:6:24",
-          "rail:6:25",
-          "rail:6:26",
-          "rail:6:27"
+        "edges": [
+          {"source":"station:东方体育中心", "target":"station:灵岩南路"},
+          {"source":"station:灵岩南路", "target":"station:上南路"},
+          {"source":"station:上南路", "target":"station:华夏西路"},
+          {"source":"station:华夏西路", "target":"station:高青路"},
+          {"source":"station:高青路", "target":"station:东明路"},
+          {"source":"station:东明路", "target":"station:高科西路"},
+          {"source":"station:高科西路", "target":"station:临沂新村"},
+          {"source":"station:临沂新村", "target":"station:上海儿童医学中心"},
+          {"source":"station:上海儿童医学中心", "target":"station:蓝村路"},
+          {"source":"station:蓝村路", "target":"station:浦电路"},
+          {"source":"station:浦电路", "target":"station:世纪大道"},
+          {"source":"station:世纪大道", "target":"station:源深体育中心"},
+          {"source":"station:源深体育中心", "target":"station:民生路"},
+          {"source":"station:民生路", "target":"station:北洋泾路"},
+          {"source":"station:北洋泾路", "target":"station:德平路"},
+          {"source":"station:德平路", "target":"station:云山路"},
+          {"source":"station:云山路", "target":"station:金桥路"},
+          {"source":"station:金桥路", "target":"station:博兴路"},
+          {"source":"station:博兴路", "target":"station:五莲路"},
+          {"source":"station:五莲路", "target":"station:巨峰路"},
+          {"source":"station:巨峰路", "target":"station:东靖路"},
+          {"source":"station:东靖路", "target":"station:五洲大道"},
+          {"source":"station:五洲大道", "target":"station:洲海路"},
+          {"source":"station:洲海路", "target":"station:外高桥保税区南"},
+          {"source":"station:外高桥保税区南", "target":"station:航津路"},
+          {"source":"station:航津路", "target":"station:外高桥保税区北"},
+          {"source":"station:外高桥保税区北", "target":"station:港城路"}
         ],
         "paths": [
           {
@@ -659,39 +659,39 @@
           "station:美兰湖"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:7:1",
-          "rail:7:2",
-          "rail:7:3",
-          "rail:7:4",
-          "rail:7:5",
-          "rail:7:6",
-          "rail:7:7",
-          "rail:7:8",
-          "rail:7:9",
-          "rail:7:10",
-          "rail:7:11",
-          "rail:7:12",
-          "rail:7:13",
-          "rail:7:14",
-          "rail:7:15",
-          "rail:7:16",
-          "rail:7:17",
-          "rail:7:18",
-          "rail:7:19",
-          "rail:7:20",
-          "rail:7:21",
-          "rail:7:22",
-          "rail:7:23",
-          "rail:7:24",
-          "rail:7:25",
-          "rail:7:26",
-          "rail:7:27",
-          "rail:7:28",
-          "rail:7:29",
-          "rail:7:30",
-          "rail:7:31",
-          "rail:7:32"
+        "edges": [
+          {"source":"station:花木路", "target":"station:龙阳路"},
+          {"source":"station:龙阳路", "target":"station:芳华路"},
+          {"source":"station:芳华路", "target":"station:锦绣路"},
+          {"source":"station:锦绣路", "target":"station:杨高南路"},
+          {"source":"station:杨高南路", "target":"station:高科西路"},
+          {"source":"station:高科西路", "target":"station:云台路"},
+          {"source":"station:云台路", "target":"station:耀华路"},
+          {"source":"station:耀华路", "target":"station:长清路"},
+          {"source":"station:长清路", "target":"station:后滩"},
+          {"source":"station:后滩", "target":"station:龙华中路"},
+          {"source":"station:龙华中路", "target":"station:东安路"},
+          {"source":"station:东安路", "target":"station:肇嘉浜路"},
+          {"source":"station:肇嘉浜路", "target":"station:常熟路"},
+          {"source":"station:常熟路", "target":"station:静安寺"},
+          {"source":"station:静安寺", "target":"station:昌平路"},
+          {"source":"station:昌平路", "target":"station:长寿路"},
+          {"source":"station:长寿路", "target":"station:镇坪路"},
+          {"source":"station:镇坪路", "target":"station:岚皋路"},
+          {"source":"station:岚皋路", "target":"station:新村路"},
+          {"source":"station:新村路", "target":"station:大华三路"},
+          {"source":"station:大华三路", "target":"station:行知路"},
+          {"source":"station:行知路", "target":"station:大场镇"},
+          {"source":"station:大场镇", "target":"station:场中路"},
+          {"source":"station:场中路", "target":"station:上大路"},
+          {"source":"station:上大路", "target":"station:南陈路"},
+          {"source":"station:南陈路", "target":"station:上海大学"},
+          {"source":"station:上海大学", "target":"station:祁华路"},
+          {"source":"station:祁华路", "target":"station:顾村公园"},
+          {"source":"station:顾村公园", "target":"station:刘行"},
+          {"source":"station:刘行", "target":"station:潘广路"},
+          {"source":"station:潘广路", "target":"station:罗南新村"},
+          {"source":"station:罗南新村", "target":"station:美兰湖"}
         ],
         "paths": [
           {
@@ -771,36 +771,36 @@
           "station:市光路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:8:1",
-          "rail:8:2",
-          "rail:8:3",
-          "rail:8:4",
-          "rail:8:5",
-          "rail:8:6",
-          "rail:8:7",
-          "rail:8:8",
-          "rail:8:9",
-          "rail:8:10",
-          "rail:8:11",
-          "rail:8:12",
-          "rail:8:13",
-          "rail:8:14",
-          "rail:8:15",
-          "rail:8:16",
-          "rail:8:17",
-          "rail:8:18",
-          "rail:8:19",
-          "rail:8:20",
-          "rail:8:21",
-          "rail:8:22",
-          "rail:8:23",
-          "rail:8:24",
-          "rail:8:25",
-          "rail:8:26",
-          "rail:8:27",
-          "rail:8:28",
-          "rail:8:29"
+        "edges": [
+          {"source":"station:沈杜公路", "target":"station:联航路"},
+          {"source":"station:联航路", "target":"station:江月路"},
+          {"source":"station:江月路", "target":"station:浦江镇"},
+          {"source":"station:浦江镇", "target":"station:芦恒路"},
+          {"source":"station:芦恒路", "target":"station:凌兆新村"},
+          {"source":"station:凌兆新村", "target":"station:东方体育中心"},
+          {"source":"station:东方体育中心", "target":"station:杨思"},
+          {"source":"station:杨思", "target":"station:成山路"},
+          {"source":"station:成山路", "target":"station:耀华路"},
+          {"source":"station:耀华路", "target":"station:中华艺术宫"},
+          {"source":"station:中华艺术宫", "target":"station:西藏南路"},
+          {"source":"station:西藏南路", "target":"station:陆家浜路"},
+          {"source":"station:陆家浜路", "target":"station:老西门"},
+          {"source":"station:老西门", "target":"station:大世界"},
+          {"source":"station:大世界", "target":"station:人民广场"},
+          {"source":"station:人民广场", "target":"station:曲阜路"},
+          {"source":"station:曲阜路", "target":"station:中兴路"},
+          {"source":"station:中兴路", "target":"station:西藏北路"},
+          {"source":"station:西藏北路", "target":"station:虹口足球场"},
+          {"source":"station:虹口足球场", "target":"station:曲阳路"},
+          {"source":"station:曲阳路", "target":"station:四平路"},
+          {"source":"station:四平路", "target":"station:鞍山新村"},
+          {"source":"station:鞍山新村", "target":"station:江浦路"},
+          {"source":"station:江浦路", "target":"station:黄兴路"},
+          {"source":"station:黄兴路", "target":"station:延吉中路"},
+          {"source":"station:延吉中路", "target":"station:黄兴公园"},
+          {"source":"station:黄兴公园", "target":"station:翔殷路"},
+          {"source":"station:翔殷路", "target":"station:嫩江路"},
+          {"source":"station:嫩江路", "target":"station:市光路"}
         ],
         "paths": [
           {
@@ -882,41 +882,41 @@
           "station:上海松江站"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:9:1",
-          "rail:9:2",
-          "rail:9:3",
-          "rail:9:4",
-          "rail:9:5",
-          "rail:9:6",
-          "rail:9:7",
-          "rail:9:8",
-          "rail:9:9",
-          "rail:9:10",
-          "rail:9:11",
-          "rail:9:12",
-          "rail:9:13",
-          "rail:9:14",
-          "rail:9:15",
-          "rail:9:16",
-          "rail:9:17",
-          "rail:9:18",
-          "rail:9:19",
-          "rail:9:20",
-          "rail:9:21",
-          "rail:9:22",
-          "rail:9:23",
-          "rail:9:24",
-          "rail:9:25",
-          "rail:9:26",
-          "rail:9:27",
-          "rail:9:28",
-          "rail:9:29",
-          "rail:9:30",
-          "rail:9:31",
-          "rail:9:32",
-          "rail:9:33",
-          "rail:9:34"
+        "edges": [
+          {"source":"station:曹路", "target":"station:民雷路"},
+          {"source":"station:民雷路", "target":"station:顾唐路"},
+          {"source":"station:顾唐路", "target":"station:金海路"},
+          {"source":"station:金海路", "target":"station:金吉路"},
+          {"source":"station:金吉路", "target":"station:金桥"},
+          {"source":"station:金桥", "target":"station:台儿庄路"},
+          {"source":"station:台儿庄路", "target":"station:蓝天路"},
+          {"source":"station:蓝天路", "target":"station:芳甸路"},
+          {"source":"station:芳甸路", "target":"station:杨高中路"},
+          {"source":"station:杨高中路", "target":"station:世纪大道"},
+          {"source":"station:世纪大道", "target":"station:商城路"},
+          {"source":"station:商城路", "target":"station:小南门"},
+          {"source":"station:小南门", "target":"station:陆家浜路"},
+          {"source":"station:陆家浜路", "target":"station:马当路"},
+          {"source":"station:马当路", "target":"station:打浦桥"},
+          {"source":"station:打浦桥", "target":"station:嘉善路"},
+          {"source":"station:嘉善路", "target":"station:肇嘉浜路"},
+          {"source":"station:肇嘉浜路", "target":"station:徐家汇"},
+          {"source":"station:徐家汇", "target":"station:宜山路"},
+          {"source":"station:宜山路", "target":"station:桂林路"},
+          {"source":"station:桂林路", "target":"station:漕河泾开发区"},
+          {"source":"station:漕河泾开发区", "target":"station:合川路"},
+          {"source":"station:合川路", "target":"station:星中路"},
+          {"source":"station:星中路", "target":"station:七宝"},
+          {"source":"station:七宝", "target":"station:中春路"},
+          {"source":"station:中春路", "target":"station:九亭"},
+          {"source":"station:九亭", "target":"station:泗泾"},
+          {"source":"station:泗泾", "target":"station:佘山"},
+          {"source":"station:佘山", "target":"station:洞泾"},
+          {"source":"station:洞泾", "target":"station:松江大学城"},
+          {"source":"station:松江大学城", "target":"station:松江新城"},
+          {"source":"station:松江新城", "target":"station:松江体育中心"},
+          {"source":"station:松江体育中心", "target":"station:醉白池"},
+          {"source":"station:醉白池", "target":"station:上海松江站"}
         ],
         "paths": [
           {
@@ -1005,43 +1005,43 @@
           "station:虹桥火车站"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:10:1",
-          "rail:10:2",
-          "rail:10:3",
-          "rail:10:4",
-          "rail:10:5",
-          "rail:10:6",
-          "rail:10:7",
-          "rail:10:8",
-          "rail:10:9",
-          "rail:10:10",
-          "rail:10:11",
-          "rail:10:12",
-          "rail:10:13",
-          "rail:10:14",
-          "rail:10:15",
-          "rail:10:16",
-          "rail:10:17",
-          "rail:10:18",
-          "rail:10:19",
-          "rail:10:20",
-          "rail:10:21",
-          "rail:10:22",
-          "rail:10:23",
-          "rail:10:24",
-          "rail:10:25",
-          "rail:10:26",
-          "rail:10:27",
-          "rail:10:28",
-          "rail:10:29",
-          "rail:10:30",
-          "rail:10:31",
-          "rail:10:32",
-          "rail:10:33",
-          "rail:10:34",
-          "rail:10:35",
-          "rail:10:36"
+        "edges": [
+          {"source":"station:基隆路", "target":"station:港城路"},
+          {"source":"station:港城路", "target":"station:高桥"},
+          {"source":"station:高桥", "target":"station:高桥西"},
+          {"source":"station:高桥西", "target":"station:双江路"},
+          {"source":"station:双江路", "target":"station:国帆路"},
+          {"source":"station:国帆路", "target":"station:新江湾城"},
+          {"source":"station:新江湾城", "target":"station:殷高东路"},
+          {"source":"station:殷高东路", "target":"station:三门路"},
+          {"source":"station:三门路", "target":"station:江湾体育场"},
+          {"source":"station:江湾体育场", "target":"station:五角场"},
+          {"source":"station:五角场", "target":"station:国权路"},
+          {"source":"station:国权路", "target":"station:同济大学"},
+          {"source":"station:同济大学", "target":"station:四平路"},
+          {"source":"station:四平路", "target":"station:邮电新村"},
+          {"source":"station:邮电新村", "target":"station:海伦路"},
+          {"source":"station:海伦路", "target":"station:四川北路"},
+          {"source":"station:四川北路", "target":"station:天潼路"},
+          {"source":"station:天潼路", "target":"station:南京东路"},
+          {"source":"station:南京东路", "target":"station:豫园"},
+          {"source":"station:豫园", "target":"station:老西门"},
+          {"source":"station:老西门", "target":"station:一大会址·新天地"},
+          {"source":"station:一大会址·新天地", "target":"station:陕西南路"},
+          {"source":"station:陕西南路", "target":"station:上海图书馆"},
+          {"source":"station:上海图书馆", "target":"station:交通大学"},
+          {"source":"station:交通大学", "target":"station:虹桥路"},
+          {"source":"station:虹桥路", "target":"station:宋园路"},
+          {"source":"station:宋园路", "target":"station:伊犁路"},
+          {"source":"station:伊犁路", "target":"station:水城路"},
+          {"source":"station:水城路", "target":"station:龙溪路"},
+          {"source":"station:龙溪路", "target":"station:龙柏新村"},
+          {"source":"station:龙柏新村", "target":"station:紫藤路"},
+          {"source":"station:紫藤路", "target":"station:航中路"},
+          {"source":"station:龙溪路", "target":"station:上海动物园"},
+          {"source":"station:上海动物园", "target":"station:虹桥1号航站楼"},
+          {"source":"station:虹桥1号航站楼", "target":"station:虹桥2号航站楼"},
+          {"source":"station:虹桥火车站", "target":"station:虹桥2号航站楼"}
         ],
         "paths": [
           {
@@ -1170,46 +1170,46 @@
           "station:花桥"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:11:1",
-          "rail:11:2",
-          "rail:11:3",
-          "rail:11:4",
-          "rail:11:5",
-          "rail:11:6",
-          "rail:11:7",
-          "rail:11:8",
-          "rail:11:9",
-          "rail:11:10",
-          "rail:11:11",
-          "rail:11:12",
-          "rail:11:13",
-          "rail:11:14",
-          "rail:11:15",
-          "rail:11:16",
-          "rail:11:17",
-          "rail:11:18",
-          "rail:11:19",
-          "rail:11:20",
-          "rail:11:21",
-          "rail:11:22",
-          "rail:11:23",
-          "rail:11:24",
-          "rail:11:25",
-          "rail:11:26",
-          "rail:11:27",
-          "rail:11:28",
-          "rail:11:29",
-          "rail:11:30",
-          "rail:11:31",
-          "rail:11:32",
-          "rail:11:33",
-          "rail:11:34",
-          "rail:11:35",
-          "rail:11:36",
-          "rail:11:37",
-          "rail:11:38",
-          "rail:11:39"
+        "edges": [
+          {"source":"station:嘉定北", "target":"station:嘉定西"},
+          {"source":"station:嘉定西", "target":"station:白银路"},
+          {"source":"station:白银路", "target":"station:嘉定新城"},
+          {"source":"station:嘉定新城", "target":"station:马陆"},
+          {"source":"station:马陆", "target":"station:陈翔公路"},
+          {"source":"station:陈翔公路", "target":"station:南翔"},
+          {"source":"station:南翔", "target":"station:桃浦新村"},
+          {"source":"station:桃浦新村", "target":"station:武威路"},
+          {"source":"station:武威路", "target":"station:祁连山路"},
+          {"source":"station:祁连山路", "target":"station:李子园"},
+          {"source":"station:李子园", "target":"station:上海西站"},
+          {"source":"station:上海西站", "target":"station:真如"},
+          {"source":"station:真如", "target":"station:枫桥路"},
+          {"source":"station:枫桥路", "target":"station:曹杨路"},
+          {"source":"station:曹杨路", "target":"station:隆德路"},
+          {"source":"station:隆德路", "target":"station:江苏路"},
+          {"source":"station:江苏路", "target":"station:交通大学"},
+          {"source":"station:交通大学", "target":"station:徐家汇"},
+          {"source":"station:徐家汇", "target":"station:上海游泳馆"},
+          {"source":"station:上海游泳馆", "target":"station:龙华"},
+          {"source":"station:龙华", "target":"station:云锦路"},
+          {"source":"station:云锦路", "target":"station:龙耀路"},
+          {"source":"station:龙耀路", "target":"station:东方体育中心"},
+          {"source":"station:东方体育中心", "target":"station:三林"},
+          {"source":"station:三林", "target":"station:三林东"},
+          {"source":"station:三林东", "target":"station:浦三路"},
+          {"source":"station:浦三路", "target":"station:康恒路"},
+          {"source":"station:康恒路", "target":"station:御桥"},
+          {"source":"station:御桥", "target":"station:罗山路"},
+          {"source":"station:罗山路", "target":"station:秀沿路"},
+          {"source":"station:秀沿路", "target":"station:康新公路"},
+          {"source":"station:康新公路", "target":"station:迪士尼"},
+          {"source":"station:嘉定新城", "target":"station:上海赛车场"},
+          {"source":"station:上海赛车场", "target":"station:昌吉东路"},
+          {"source":"station:昌吉东路", "target":"station:上海汽车城"},
+          {"source":"station:上海汽车城", "target":"station:安亭"},
+          {"source":"station:安亭", "target":"station:兆丰路"},
+          {"source":"station:兆丰路", "target":"station:光明路"},
+          {"source":"station:光明路", "target":"station:花桥"}
         ],
         "paths": [
           {
@@ -1333,38 +1333,38 @@
           "station:金海路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:12:1",
-          "rail:12:2",
-          "rail:12:3",
-          "rail:12:4",
-          "rail:12:5",
-          "rail:12:6",
-          "rail:12:7",
-          "rail:12:8",
-          "rail:12:9",
-          "rail:12:10",
-          "rail:12:11",
-          "rail:12:12",
-          "rail:12:13",
-          "rail:12:14",
-          "rail:12:15",
-          "rail:12:16",
-          "rail:12:17",
-          "rail:12:18",
-          "rail:12:19",
-          "rail:12:20",
-          "rail:12:21",
-          "rail:12:22",
-          "rail:12:23",
-          "rail:12:24",
-          "rail:12:25",
-          "rail:12:26",
-          "rail:12:27",
-          "rail:12:28",
-          "rail:12:29",
-          "rail:12:30",
-          "rail:12:31"
+        "edges": [
+          {"source":"station:七莘路", "target":"station:虹莘路"},
+          {"source":"station:虹莘路", "target":"station:顾戴路"},
+          {"source":"station:顾戴路", "target":"station:东兰路"},
+          {"source":"station:东兰路", "target":"station:虹梅路"},
+          {"source":"station:虹梅路", "target":"station:虹漕路"},
+          {"source":"station:虹漕路", "target":"station:桂林公园"},
+          {"source":"station:桂林公园", "target":"station:漕宝路"},
+          {"source":"station:漕宝路", "target":"station:龙漕路"},
+          {"source":"station:龙漕路", "target":"station:龙华"},
+          {"source":"station:龙华", "target":"station:龙华中路"},
+          {"source":"station:龙华中路", "target":"station:大木桥路"},
+          {"source":"station:大木桥路", "target":"station:嘉善路"},
+          {"source":"station:嘉善路", "target":"station:陕西南路"},
+          {"source":"station:陕西南路", "target":"station:南京西路"},
+          {"source":"station:南京西路", "target":"station:汉中路"},
+          {"source":"station:汉中路", "target":"station:曲阜路"},
+          {"source":"station:曲阜路", "target":"station:天潼路"},
+          {"source":"station:天潼路", "target":"station:国际客运中心"},
+          {"source":"station:国际客运中心", "target":"station:提篮桥"},
+          {"source":"station:提篮桥", "target":"station:大连路"},
+          {"source":"station:大连路", "target":"station:江浦公园"},
+          {"source":"station:江浦公园", "target":"station:宁国路"},
+          {"source":"station:宁国路", "target":"station:隆昌路"},
+          {"source":"station:隆昌路", "target":"station:爱国路"},
+          {"source":"station:爱国路", "target":"station:复兴岛"},
+          {"source":"station:复兴岛", "target":"station:东陆路"},
+          {"source":"station:东陆路", "target":"station:巨峰路"},
+          {"source":"station:巨峰路", "target":"station:杨高北路"},
+          {"source":"station:杨高北路", "target":"station:金京路"},
+          {"source":"station:金京路", "target":"station:申江路"},
+          {"source":"station:申江路", "target":"station:金海路"}
         ],
         "paths": [
           {
@@ -1444,37 +1444,37 @@
           "station:张江路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:13:1",
-          "rail:13:2",
-          "rail:13:3",
-          "rail:13:4",
-          "rail:13:5",
-          "rail:13:6",
-          "rail:13:7",
-          "rail:13:8",
-          "rail:13:9",
-          "rail:13:10",
-          "rail:13:11",
-          "rail:13:12",
-          "rail:13:13",
-          "rail:13:14",
-          "rail:13:15",
-          "rail:13:16",
-          "rail:13:17",
-          "rail:13:18",
-          "rail:13:19",
-          "rail:13:20",
-          "rail:13:21",
-          "rail:13:22",
-          "rail:13:23",
-          "rail:13:24",
-          "rail:13:25",
-          "rail:13:26",
-          "rail:13:27",
-          "rail:13:28",
-          "rail:13:29",
-          "rail:13:30"
+        "edges": [
+          {"source":"station:金运路", "target":"station:金沙江西路"},
+          {"source":"station:金沙江西路", "target":"station:丰庄"},
+          {"source":"station:丰庄", "target":"station:祁连山南路"},
+          {"source":"station:祁连山南路", "target":"station:真北路"},
+          {"source":"station:真北路", "target":"station:大渡河路"},
+          {"source":"station:大渡河路", "target":"station:金沙江路"},
+          {"source":"station:金沙江路", "target":"station:隆德路"},
+          {"source":"station:隆德路", "target":"station:武宁路"},
+          {"source":"station:武宁路", "target":"station:长寿路"},
+          {"source":"station:长寿路", "target":"station:江宁路"},
+          {"source":"station:江宁路", "target":"station:汉中路"},
+          {"source":"station:汉中路", "target":"station:自然博物馆"},
+          {"source":"station:自然博物馆", "target":"station:南京西路"},
+          {"source":"station:南京西路", "target":"station:淮海中路"},
+          {"source":"station:淮海中路", "target":"station:一大会址·新天地"},
+          {"source":"station:一大会址·新天地", "target":"station:马当路"},
+          {"source":"station:马当路", "target":"station:世博会博物馆"},
+          {"source":"station:世博会博物馆", "target":"station:世博大道"},
+          {"source":"station:世博大道", "target":"station:长清路"},
+          {"source":"station:长清路", "target":"station:成山路"},
+          {"source":"station:成山路", "target":"station:东明路"},
+          {"source":"station:东明路", "target":"station:华鹏路"},
+          {"source":"station:华鹏路", "target":"station:下南路"},
+          {"source":"station:下南路", "target":"station:北蔡"},
+          {"source":"station:北蔡", "target":"station:陈春路"},
+          {"source":"station:陈春路", "target":"station:莲溪路"},
+          {"source":"station:莲溪路", "target":"station:华夏中路"},
+          {"source":"station:华夏中路", "target":"station:中科路"},
+          {"source":"station:中科路", "target":"station:学林路"},
+          {"source":"station:学林路", "target":"station:张江路"}
         ],
         "paths": [
           {
@@ -1552,36 +1552,36 @@
           "station:桂桥路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:14:1",
-          "rail:14:2",
-          "rail:14:3",
-          "rail:14:4",
-          "rail:14:5",
-          "rail:14:6",
-          "rail:14:7",
-          "rail:14:8",
-          "rail:14:9",
-          "rail:14:10",
-          "rail:14:11",
-          "rail:14:12",
-          "rail:14:13",
-          "rail:14:14",
-          "rail:14:15",
-          "rail:14:16",
-          "rail:14:17",
-          "rail:14:18",
-          "rail:14:19",
-          "rail:14:20",
-          "rail:14:21",
-          "rail:14:22",
-          "rail:14:23",
-          "rail:14:24",
-          "rail:14:25",
-          "rail:14:26",
-          "rail:14:27",
-          "rail:14:28",
-          "rail:14:29"
+        "edges": [
+          {"source":"station:封浜", "target":"station:乐秀路"},
+          {"source":"station:乐秀路", "target":"station:临洮路"},
+          {"source":"station:临洮路", "target":"station:嘉怡路"},
+          {"source":"station:嘉怡路", "target":"station:定边路"},
+          {"source":"station:定边路", "target":"station:真新新村"},
+          {"source":"station:真新新村", "target":"station:真光路"},
+          {"source":"station:真光路", "target":"station:铜川路"},
+          {"source":"station:铜川路", "target":"station:真如"},
+          {"source":"station:真如", "target":"station:中宁路"},
+          {"source":"station:中宁路", "target":"station:曹杨路"},
+          {"source":"station:曹杨路", "target":"station:武宁路"},
+          {"source":"station:武宁路", "target":"station:武定路"},
+          {"source":"station:武定路", "target":"station:静安寺"},
+          {"source":"station:静安寺", "target":"station:一大会址·黄陂南路"},
+          {"source":"station:一大会址·黄陂南路", "target":"station:大世界"},
+          {"source":"station:大世界", "target":"station:豫园"},
+          {"source":"station:豫园", "target":"station:陆家嘴"},
+          {"source":"station:陆家嘴", "target":"station:浦东南路(14号线)"},
+          {"source":"station:浦东南路(14号线)", "target":"station:浦东大道"},
+          {"source":"station:浦东大道", "target":"station:源深路"},
+          {"source":"station:源深路", "target":"station:昌邑路"},
+          {"source":"station:昌邑路", "target":"station:歇浦路"},
+          {"source":"station:歇浦路", "target":"station:云山路"},
+          {"source":"station:云山路", "target":"station:蓝天路"},
+          {"source":"station:蓝天路", "target":"station:黄杨路"},
+          {"source":"station:黄杨路", "target":"station:云顺路"},
+          {"source":"station:云顺路", "target":"station:浦东足球场"},
+          {"source":"station:浦东足球场", "target":"station:金粤路"},
+          {"source":"station:金粤路", "target":"station:桂桥路"}
         ],
         "paths": [
           {
@@ -1658,36 +1658,36 @@
           "station:紫竹高新区"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:15:1",
-          "rail:15:2",
-          "rail:15:3",
-          "rail:15:4",
-          "rail:15:5",
-          "rail:15:6",
-          "rail:15:7",
-          "rail:15:8",
-          "rail:15:9",
-          "rail:15:10",
-          "rail:15:11",
-          "rail:15:12",
-          "rail:15:13",
-          "rail:15:14",
-          "rail:15:15",
-          "rail:15:16",
-          "rail:15:17",
-          "rail:15:18",
-          "rail:15:19",
-          "rail:15:20",
-          "rail:15:21",
-          "rail:15:22",
-          "rail:15:23",
-          "rail:15:24",
-          "rail:15:25",
-          "rail:15:26",
-          "rail:15:27",
-          "rail:15:28",
-          "rail:15:29"
+        "edges": [
+          {"source":"station:顾村公园", "target":"station:锦秋路"},
+          {"source":"station:锦秋路", "target":"station:丰翔路"},
+          {"source":"station:丰翔路", "target":"station:南大路"},
+          {"source":"station:南大路", "target":"station:祁安路"},
+          {"source":"station:祁安路", "target":"station:古浪路"},
+          {"source":"station:古浪路", "target":"station:武威东路"},
+          {"source":"station:武威东路", "target":"station:上海西站"},
+          {"source":"station:上海西站", "target":"station:铜川路"},
+          {"source":"station:铜川路", "target":"station:梅岭北路"},
+          {"source":"station:梅岭北路", "target":"station:大渡河路"},
+          {"source":"station:大渡河路", "target":"station:长风公园"},
+          {"source":"station:长风公园", "target":"station:娄山关路"},
+          {"source":"station:娄山关路", "target":"station:红宝石路"},
+          {"source":"station:红宝石路", "target":"station:姚虹路"},
+          {"source":"station:姚虹路", "target":"station:吴中路"},
+          {"source":"station:吴中路", "target":"station:桂林路"},
+          {"source":"station:桂林路", "target":"station:桂林公园"},
+          {"source":"station:桂林公园", "target":"station:上海南站"},
+          {"source":"station:上海南站", "target":"station:华东理工大学"},
+          {"source":"station:华东理工大学", "target":"station:罗秀路"},
+          {"source":"station:罗秀路", "target":"station:朱梅路"},
+          {"source":"station:朱梅路", "target":"station:景洪路"},
+          {"source":"station:景洪路", "target":"station:虹梅南路"},
+          {"source":"station:虹梅南路", "target":"station:景西路"},
+          {"source":"station:景西路", "target":"station:曙建路"},
+          {"source":"station:曙建路", "target":"station:双柏路"},
+          {"source":"station:双柏路", "target":"station:元江路"},
+          {"source":"station:元江路", "target":"station:永德路"},
+          {"source":"station:永德路", "target":"station:紫竹高新区"}
         ],
         "paths": [
           {
@@ -1747,19 +1747,19 @@
           "station:滴水湖"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:16:1",
-          "rail:16:2",
-          "rail:16:3",
-          "rail:16:4",
-          "rail:16:5",
-          "rail:16:6",
-          "rail:16:7",
-          "rail:16:8",
-          "rail:16:9",
-          "rail:16:10",
-          "rail:16:11",
-          "rail:16:12"
+        "edges": [
+          {"source":"station:龙阳路", "target":"station:华夏中路"},
+          {"source":"station:华夏中路", "target":"station:罗山路"},
+          {"source":"station:罗山路", "target":"station:周浦东"},
+          {"source":"station:周浦东", "target":"station:鹤沙航城"},
+          {"source":"station:鹤沙航城", "target":"station:航头东"},
+          {"source":"station:航头东", "target":"station:新场"},
+          {"source":"station:新场", "target":"station:野生动物园"},
+          {"source":"station:野生动物园", "target":"station:惠南"},
+          {"source":"station:惠南", "target":"station:惠南东"},
+          {"source":"station:惠南东", "target":"station:书院"},
+          {"source":"station:书院", "target":"station:临港大道"},
+          {"source":"station:临港大道", "target":"station:滴水湖"}
         ],
         "paths": [
           {
@@ -1803,20 +1803,20 @@
           "station:西岑"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:17:1",
-          "rail:17:2",
-          "rail:17:3",
-          "rail:17:4",
-          "rail:17:5",
-          "rail:17:6",
-          "rail:17:7",
-          "rail:17:8",
-          "rail:17:9",
-          "rail:17:10",
-          "rail:17:11",
-          "rail:17:12",
-          "rail:17:13"
+        "edges": [
+          {"source":"station:虹桥火车站", "target":"station:国家会展中心(17号线)"},
+          {"source":"station:国家会展中心(17号线)", "target":"station:蟠龙路"},
+          {"source":"station:蟠龙路", "target":"station:徐盈路"},
+          {"source":"station:徐盈路", "target":"station:徐泾北城"},
+          {"source":"station:徐泾北城", "target":"station:嘉松中路"},
+          {"source":"station:嘉松中路", "target":"station:赵巷"},
+          {"source":"station:赵巷", "target":"station:汇金路"},
+          {"source":"station:汇金路", "target":"station:青浦新城"},
+          {"source":"station:青浦新城", "target":"station:漕盈路"},
+          {"source":"station:漕盈路", "target":"station:淀山湖大道"},
+          {"source":"station:淀山湖大道", "target":"station:朱家角"},
+          {"source":"station:朱家角", "target":"station:东方绿舟"},
+          {"source":"station:东方绿舟", "target":"station:西岑"}
         ],
         "paths": [
           {
@@ -1878,37 +1878,37 @@
           "station:航头"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:18:1",
-          "rail:18:2",
-          "rail:18:3",
-          "rail:18:4",
-          "rail:18:5",
-          "rail:18:6",
-          "rail:18:7",
-          "rail:18:8",
-          "rail:18:9",
-          "rail:18:10",
-          "rail:18:11",
-          "rail:18:12",
-          "rail:18:13",
-          "rail:18:14",
-          "rail:18:15",
-          "rail:18:16",
-          "rail:18:17",
-          "rail:18:18",
-          "rail:18:19",
-          "rail:18:20",
-          "rail:18:21",
-          "rail:18:22",
-          "rail:18:23",
-          "rail:18:24",
-          "rail:18:25",
-          "rail:18:26",
-          "rail:18:27",
-          "rail:18:28",
-          "rail:18:29",
-          "rail:18:30"
+        "edges": [
+          {"source":"station:康文路", "target":"station:呼兰路"},
+          {"source":"station:呼兰路", "target":"station:爱辉路"},
+          {"source":"station:爱辉路", "target":"station:长江西路"},
+          {"source":"station:长江西路", "target":"station:通南路"},
+          {"source":"station:通南路", "target":"station:长江南路"},
+          {"source":"station:长江南路", "target":"station:殷高路"},
+          {"source":"station:殷高路", "target":"station:上海财经大学"},
+          {"source":"station:上海财经大学", "target":"station:复旦大学"},
+          {"source":"station:复旦大学", "target":"station:国权路"},
+          {"source":"station:国权路", "target":"station:抚顺路"},
+          {"source":"station:抚顺路", "target":"station:江浦路"},
+          {"source":"station:江浦路", "target":"station:江浦公园"},
+          {"source":"station:江浦公园", "target":"station:平凉路"},
+          {"source":"station:平凉路", "target":"station:丹阳路"},
+          {"source":"station:丹阳路", "target":"station:昌邑路"},
+          {"source":"station:昌邑路", "target":"station:民生路"},
+          {"source":"station:民生路", "target":"station:杨高中路"},
+          {"source":"station:杨高中路", "target":"station:迎春路"},
+          {"source":"station:迎春路", "target":"station:龙阳路"},
+          {"source":"station:龙阳路", "target":"station:芳芯路"},
+          {"source":"station:芳芯路", "target":"station:北中路"},
+          {"source":"station:北中路", "target":"station:莲溪路"},
+          {"source":"station:莲溪路", "target":"station:御桥"},
+          {"source":"station:御桥", "target":"station:康桥"},
+          {"source":"station:康桥", "target":"station:周浦"},
+          {"source":"station:周浦", "target":"station:繁荣路"},
+          {"source":"station:繁荣路", "target":"station:沈梅路"},
+          {"source":"station:沈梅路", "target":"station:鹤涛路"},
+          {"source":"station:鹤涛路", "target":"station:下沙"},
+          {"source":"station:下沙", "target":"station:航头"}
         ],
         "paths": [
           {
@@ -1958,8 +1958,8 @@
           "station:龙阳路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:19:1"
+        "edges": [
+          {"source":"station:浦东1号2号航站楼", "target":"station:龙阳路"}
         ],
         "paths": [
           {
@@ -1984,12 +1984,12 @@
           "station:汇臻路"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:20:1",
-          "rail:20:2",
-          "rail:20:3",
-          "rail:20:4",
-          "rail:20:5"
+        "edges": [
+          {"source":"station:沈杜公路", "target":"station:三鲁公路"},
+          {"source":"station:三鲁公路", "target":"station:闵瑞路"},
+          {"source":"station:闵瑞路", "target":"station:浦航路"},
+          {"source":"station:浦航路", "target":"station:东城一路"},
+          {"source":"station:东城一路", "target":"station:汇臻路"}
         ],
         "paths": [
           {
@@ -2019,13 +2019,13 @@
           "station:浦东1号2号航站楼"
         ],
         "ring": false,
-        "edgeIds": [
-          "rail:21:1",
-          "rail:21:2",
-          "rail:21:3",
-          "rail:21:4",
-          "rail:21:5",
-          "rail:21:6"
+        "edges": [
+          {"source":"station:虹桥2号航站楼", "target":"station:中春路"},
+          {"source":"station:中春路", "target":"station:景洪路"},
+          {"source":"station:景洪路", "target":"station:三林南"},
+          {"source":"station:三林南", "target":"station:康桥东"},
+          {"source":"station:康桥东", "target":"station:上海国际旅游度假区"},
+          {"source":"station:上海国际旅游度假区", "target":"station:浦东1号2号航站楼"}
         ],
         "paths": [
           {
@@ -13922,7 +13922,6 @@
   },
   "edges": [
     {
-      "id": "rail:1:1",
       "source": "station:莘庄",
       "target": "station:外环路",
       "value": "1号线",
@@ -13937,7 +13936,6 @@
       }
     },
     {
-      "id": "rail:1:2",
       "source": "station:外环路",
       "target": "station:莲花路",
       "value": "1号线",
@@ -13952,7 +13950,6 @@
       }
     },
     {
-      "id": "rail:1:3",
       "source": "station:莲花路",
       "target": "station:锦江乐园",
       "value": "1号线",
@@ -13967,7 +13964,6 @@
       }
     },
     {
-      "id": "rail:1:4",
       "source": "station:锦江乐园",
       "target": "station:上海南站",
       "value": "1号线",
@@ -13982,7 +13978,6 @@
       }
     },
     {
-      "id": "rail:1:5",
       "source": "station:上海南站",
       "target": "station:漕宝路",
       "value": "1号线",
@@ -13997,7 +13992,6 @@
       }
     },
     {
-      "id": "rail:1:6",
       "source": "station:漕宝路",
       "target": "station:上海体育馆",
       "value": "1号线",
@@ -14012,7 +14006,6 @@
       }
     },
     {
-      "id": "rail:1:7",
       "source": "station:上海体育馆",
       "target": "station:徐家汇",
       "value": "1号线",
@@ -14027,7 +14020,6 @@
       }
     },
     {
-      "id": "rail:1:8",
       "source": "station:徐家汇",
       "target": "station:衡山路",
       "value": "1号线",
@@ -14042,7 +14034,6 @@
       }
     },
     {
-      "id": "rail:1:9",
       "source": "station:衡山路",
       "target": "station:常熟路",
       "value": "1号线",
@@ -14057,7 +14048,6 @@
       }
     },
     {
-      "id": "rail:1:10",
       "source": "station:常熟路",
       "target": "station:陕西南路",
       "value": "1号线",
@@ -14072,7 +14062,6 @@
       }
     },
     {
-      "id": "rail:1:11",
       "source": "station:陕西南路",
       "target": "station:一大会址·黄陂南路",
       "value": "1号线",
@@ -14087,7 +14076,6 @@
       }
     },
     {
-      "id": "rail:1:12",
       "source": "station:一大会址·黄陂南路",
       "target": "station:人民广场",
       "value": "1号线",
@@ -14102,7 +14090,6 @@
       }
     },
     {
-      "id": "rail:1:13",
       "source": "station:人民广场",
       "target": "station:新闸路",
       "value": "1号线",
@@ -14117,7 +14104,6 @@
       }
     },
     {
-      "id": "rail:1:14",
       "source": "station:新闸路",
       "target": "station:汉中路",
       "value": "1号线",
@@ -14132,7 +14118,6 @@
       }
     },
     {
-      "id": "rail:1:15",
       "source": "station:汉中路",
       "target": "station:上海火车站",
       "value": "1号线",
@@ -14147,7 +14132,6 @@
       }
     },
     {
-      "id": "rail:1:16",
       "source": "station:上海火车站",
       "target": "station:中山北路",
       "value": "1号线",
@@ -14162,7 +14146,6 @@
       }
     },
     {
-      "id": "rail:1:17",
       "source": "station:中山北路",
       "target": "station:延长路",
       "value": "1号线",
@@ -14177,7 +14160,6 @@
       }
     },
     {
-      "id": "rail:1:18",
       "source": "station:延长路",
       "target": "station:上海马戏城",
       "value": "1号线",
@@ -14192,7 +14174,6 @@
       }
     },
     {
-      "id": "rail:1:19",
       "source": "station:上海马戏城",
       "target": "station:汶水路",
       "value": "1号线",
@@ -14207,7 +14188,6 @@
       }
     },
     {
-      "id": "rail:1:20",
       "source": "station:汶水路",
       "target": "station:彭浦新村",
       "value": "1号线",
@@ -14222,7 +14202,6 @@
       }
     },
     {
-      "id": "rail:1:21",
       "source": "station:彭浦新村",
       "target": "station:共康路",
       "value": "1号线",
@@ -14237,7 +14216,6 @@
       }
     },
     {
-      "id": "rail:1:22",
       "source": "station:共康路",
       "target": "station:通河新村",
       "value": "1号线",
@@ -14252,7 +14230,6 @@
       }
     },
     {
-      "id": "rail:1:23",
       "source": "station:通河新村",
       "target": "station:呼兰路",
       "value": "1号线",
@@ -14267,7 +14244,6 @@
       }
     },
     {
-      "id": "rail:1:24",
       "source": "station:呼兰路",
       "target": "station:共富新村",
       "value": "1号线",
@@ -14282,7 +14258,6 @@
       }
     },
     {
-      "id": "rail:1:25",
       "source": "station:共富新村",
       "target": "station:宝安公路",
       "value": "1号线",
@@ -14297,7 +14272,6 @@
       }
     },
     {
-      "id": "rail:1:26",
       "source": "station:宝安公路",
       "target": "station:友谊西路",
       "value": "1号线",
@@ -14312,7 +14286,6 @@
       }
     },
     {
-      "id": "rail:1:27",
       "source": "station:友谊西路",
       "target": "station:富锦路",
       "value": "1号线",
@@ -14327,7 +14300,6 @@
       }
     },
     {
-      "id": "rail:2:1",
       "source": "station:浦东1号2号航站楼",
       "target": "station:海天三路",
       "value": "2号线",
@@ -14342,7 +14314,6 @@
       }
     },
     {
-      "id": "rail:2:2",
       "source": "station:海天三路",
       "target": "station:远东大道",
       "value": "2号线",
@@ -14357,7 +14328,6 @@
       }
     },
     {
-      "id": "rail:2:3",
       "source": "station:远东大道",
       "target": "station:凌空路",
       "value": "2号线",
@@ -14372,7 +14342,6 @@
       }
     },
     {
-      "id": "rail:2:4",
       "source": "station:凌空路",
       "target": "station:川沙",
       "value": "2号线",
@@ -14387,7 +14356,6 @@
       }
     },
     {
-      "id": "rail:2:5",
       "source": "station:川沙",
       "target": "station:华夏东路",
       "value": "2号线",
@@ -14402,7 +14370,6 @@
       }
     },
     {
-      "id": "rail:2:6",
       "source": "station:华夏东路",
       "target": "station:创新中路",
       "value": "2号线",
@@ -14417,7 +14384,6 @@
       }
     },
     {
-      "id": "rail:2:7",
       "source": "station:创新中路",
       "target": "station:唐镇",
       "value": "2号线",
@@ -14432,7 +14398,6 @@
       }
     },
     {
-      "id": "rail:2:8",
       "source": "station:唐镇",
       "target": "station:广兰路",
       "value": "2号线",
@@ -14447,7 +14412,6 @@
       }
     },
     {
-      "id": "rail:2:9",
       "source": "station:广兰路",
       "target": "station:金科路",
       "value": "2号线",
@@ -14462,7 +14426,6 @@
       }
     },
     {
-      "id": "rail:2:10",
       "source": "station:金科路",
       "target": "station:张江高科",
       "value": "2号线",
@@ -14477,7 +14440,6 @@
       }
     },
     {
-      "id": "rail:2:11",
       "source": "station:张江高科",
       "target": "station:龙阳路",
       "value": "2号线",
@@ -14492,7 +14454,6 @@
       }
     },
     {
-      "id": "rail:2:12",
       "source": "station:龙阳路",
       "target": "station:世纪公园",
       "value": "2号线",
@@ -14507,7 +14468,6 @@
       }
     },
     {
-      "id": "rail:2:13",
       "source": "station:世纪公园",
       "target": "station:上海科技馆",
       "value": "2号线",
@@ -14522,7 +14482,6 @@
       }
     },
     {
-      "id": "rail:2:14",
       "source": "station:上海科技馆",
       "target": "station:世纪大道",
       "value": "2号线",
@@ -14537,7 +14496,6 @@
       }
     },
     {
-      "id": "rail:2:15",
       "source": "station:世纪大道",
       "target": "station:浦东南路(2号线)",
       "value": "2号线",
@@ -14552,7 +14510,6 @@
       }
     },
     {
-      "id": "rail:2:16",
       "source": "station:浦东南路(2号线)",
       "target": "station:陆家嘴",
       "value": "2号线",
@@ -14567,7 +14524,6 @@
       }
     },
     {
-      "id": "rail:2:17",
       "source": "station:陆家嘴",
       "target": "station:南京东路",
       "value": "2号线",
@@ -14582,7 +14538,6 @@
       }
     },
     {
-      "id": "rail:2:18",
       "source": "station:南京东路",
       "target": "station:人民广场",
       "value": "2号线",
@@ -14597,7 +14552,6 @@
       }
     },
     {
-      "id": "rail:2:19",
       "source": "station:人民广场",
       "target": "station:南京西路",
       "value": "2号线",
@@ -14612,7 +14566,6 @@
       }
     },
     {
-      "id": "rail:2:20",
       "source": "station:南京西路",
       "target": "station:静安寺",
       "value": "2号线",
@@ -14627,7 +14580,6 @@
       }
     },
     {
-      "id": "rail:2:21",
       "source": "station:静安寺",
       "target": "station:江苏路",
       "value": "2号线",
@@ -14642,7 +14594,6 @@
       }
     },
     {
-      "id": "rail:2:22",
       "source": "station:江苏路",
       "target": "station:中山公园",
       "value": "2号线",
@@ -14657,7 +14608,6 @@
       }
     },
     {
-      "id": "rail:2:23",
       "source": "station:中山公园",
       "target": "station:娄山关路",
       "value": "2号线",
@@ -14672,7 +14622,6 @@
       }
     },
     {
-      "id": "rail:2:24",
       "source": "station:娄山关路",
       "target": "station:威宁路",
       "value": "2号线",
@@ -14687,7 +14636,6 @@
       }
     },
     {
-      "id": "rail:2:25",
       "source": "station:威宁路",
       "target": "station:北新泾",
       "value": "2号线",
@@ -14702,7 +14650,6 @@
       }
     },
     {
-      "id": "rail:2:26",
       "source": "station:北新泾",
       "target": "station:淞虹路",
       "value": "2号线",
@@ -14717,7 +14664,6 @@
       }
     },
     {
-      "id": "rail:2:27",
       "source": "station:淞虹路",
       "target": "station:虹桥2号航站楼",
       "value": "2号线",
@@ -14732,7 +14678,6 @@
       }
     },
     {
-      "id": "rail:2:28",
       "source": "station:虹桥2号航站楼",
       "target": "station:虹桥火车站",
       "value": "2号线",
@@ -14747,7 +14692,6 @@
       }
     },
     {
-      "id": "rail:2:29",
       "source": "station:虹桥火车站",
       "target": "station:国家会展中心(2号线)",
       "value": "2号线",
@@ -14762,7 +14706,6 @@
       }
     },
     {
-      "id": "rail:2:30",
       "source": "station:国家会展中心(2号线)",
       "target": "station:蟠祥路·国家会计学院",
       "value": "2号线",
@@ -14777,7 +14720,6 @@
       }
     },
     {
-      "id": "rail:3:1",
       "source": "station:江杨北路",
       "target": "station:铁力路",
       "value": "3号线",
@@ -14792,7 +14734,6 @@
       }
     },
     {
-      "id": "rail:3:2",
       "source": "station:铁力路",
       "target": "station:友谊路",
       "value": "3号线",
@@ -14807,7 +14748,6 @@
       }
     },
     {
-      "id": "rail:3:3",
       "source": "station:友谊路",
       "target": "station:宝杨路",
       "value": "3号线",
@@ -14822,7 +14762,6 @@
       }
     },
     {
-      "id": "rail:3:4",
       "source": "station:宝杨路",
       "target": "station:水产路",
       "value": "3号线",
@@ -14837,7 +14776,6 @@
       }
     },
     {
-      "id": "rail:3:5",
       "source": "station:水产路",
       "target": "station:淞滨路",
       "value": "3号线",
@@ -14852,7 +14790,6 @@
       }
     },
     {
-      "id": "rail:3:6",
       "source": "station:淞滨路",
       "target": "station:张华浜",
       "value": "3号线",
@@ -14867,7 +14804,6 @@
       }
     },
     {
-      "id": "rail:3:7",
       "source": "station:张华浜",
       "target": "station:淞发路",
       "value": "3号线",
@@ -14882,7 +14818,6 @@
       }
     },
     {
-      "id": "rail:3:8",
       "source": "station:淞发路",
       "target": "station:长江南路",
       "value": "3号线",
@@ -14897,7 +14832,6 @@
       }
     },
     {
-      "id": "rail:3:9",
       "source": "station:长江南路",
       "target": "station:殷高西路",
       "value": "3号线",
@@ -14912,7 +14846,6 @@
       }
     },
     {
-      "id": "rail:3:10",
       "source": "station:殷高西路",
       "target": "station:江湾镇",
       "value": "3号线",
@@ -14927,7 +14860,6 @@
       }
     },
     {
-      "id": "rail:3:11",
       "source": "station:江湾镇",
       "target": "station:大柏树",
       "value": "3号线",
@@ -14942,7 +14874,6 @@
       }
     },
     {
-      "id": "rail:3:12",
       "source": "station:大柏树",
       "target": "station:赤峰路",
       "value": "3号线",
@@ -14957,7 +14888,6 @@
       }
     },
     {
-      "id": "rail:3:13",
       "source": "station:赤峰路",
       "target": "station:虹口足球场",
       "value": "3号线",
@@ -14972,7 +14902,6 @@
       }
     },
     {
-      "id": "rail:3:14",
       "source": "station:虹口足球场",
       "target": "station:东宝兴路",
       "value": "3号线",
@@ -14987,7 +14916,6 @@
       }
     },
     {
-      "id": "rail:3:15",
       "source": "station:东宝兴路",
       "target": "station:宝山路",
       "value": "3号线",
@@ -15002,7 +14930,6 @@
       }
     },
     {
-      "id": "rail:3:16",
       "source": "station:宝山路",
       "target": "station:上海火车站",
       "value": "3号线",
@@ -15017,7 +14944,6 @@
       }
     },
     {
-      "id": "rail:3:17",
       "source": "station:上海火车站",
       "target": "station:中潭路",
       "value": "3号线",
@@ -15032,7 +14958,6 @@
       }
     },
     {
-      "id": "rail:3:18",
       "source": "station:中潭路",
       "target": "station:镇坪路",
       "value": "3号线",
@@ -15047,7 +14972,6 @@
       }
     },
     {
-      "id": "rail:3:19",
       "source": "station:镇坪路",
       "target": "station:曹杨路",
       "value": "3号线",
@@ -15062,7 +14986,6 @@
       }
     },
     {
-      "id": "rail:3:20",
       "source": "station:曹杨路",
       "target": "station:金沙江路",
       "value": "3号线",
@@ -15077,7 +15000,6 @@
       }
     },
     {
-      "id": "rail:3:21",
       "source": "station:金沙江路",
       "target": "station:中山公园",
       "value": "3号线",
@@ -15092,7 +15014,6 @@
       }
     },
     {
-      "id": "rail:3:22",
       "source": "station:中山公园",
       "target": "station:延安西路",
       "value": "3号线",
@@ -15107,7 +15028,6 @@
       }
     },
     {
-      "id": "rail:3:23",
       "source": "station:延安西路",
       "target": "station:虹桥路",
       "value": "3号线",
@@ -15122,7 +15042,6 @@
       }
     },
     {
-      "id": "rail:3:24",
       "source": "station:虹桥路",
       "target": "station:宜山路",
       "value": "3号线",
@@ -15137,7 +15056,6 @@
       }
     },
     {
-      "id": "rail:3:25",
       "source": "station:宜山路",
       "target": "station:漕溪路",
       "value": "3号线",
@@ -15152,7 +15070,6 @@
       }
     },
     {
-      "id": "rail:3:26",
       "source": "station:漕溪路",
       "target": "station:龙漕路",
       "value": "3号线",
@@ -15167,7 +15084,6 @@
       }
     },
     {
-      "id": "rail:3:27",
       "source": "station:龙漕路",
       "target": "station:石龙路",
       "value": "3号线",
@@ -15182,7 +15098,6 @@
       }
     },
     {
-      "id": "rail:3:28",
       "source": "station:石龙路",
       "target": "station:上海南站",
       "value": "3号线",
@@ -15197,7 +15112,6 @@
       }
     },
     {
-      "id": "rail:4:1",
       "source": "station:宜山路",
       "target": "station:虹桥路",
       "value": "4号线",
@@ -15212,7 +15126,6 @@
       }
     },
     {
-      "id": "rail:4:2",
       "source": "station:虹桥路",
       "target": "station:延安西路",
       "value": "4号线",
@@ -15227,7 +15140,6 @@
       }
     },
     {
-      "id": "rail:4:3",
       "source": "station:延安西路",
       "target": "station:中山公园",
       "value": "4号线",
@@ -15242,7 +15154,6 @@
       }
     },
     {
-      "id": "rail:4:4",
       "source": "station:中山公园",
       "target": "station:金沙江路",
       "value": "4号线",
@@ -15257,7 +15168,6 @@
       }
     },
     {
-      "id": "rail:4:5",
       "source": "station:金沙江路",
       "target": "station:曹杨路",
       "value": "4号线",
@@ -15272,7 +15182,6 @@
       }
     },
     {
-      "id": "rail:4:6",
       "source": "station:曹杨路",
       "target": "station:镇坪路",
       "value": "4号线",
@@ -15287,7 +15196,6 @@
       }
     },
     {
-      "id": "rail:4:7",
       "source": "station:镇坪路",
       "target": "station:中潭路",
       "value": "4号线",
@@ -15302,7 +15210,6 @@
       }
     },
     {
-      "id": "rail:4:8",
       "source": "station:中潭路",
       "target": "station:上海火车站",
       "value": "4号线",
@@ -15317,7 +15224,6 @@
       }
     },
     {
-      "id": "rail:4:9",
       "source": "station:上海火车站",
       "target": "station:宝山路",
       "value": "4号线",
@@ -15332,7 +15238,6 @@
       }
     },
     {
-      "id": "rail:4:10",
       "source": "station:宝山路",
       "target": "station:海伦路",
       "value": "4号线",
@@ -15347,7 +15252,6 @@
       }
     },
     {
-      "id": "rail:4:11",
       "source": "station:海伦路",
       "target": "station:临平路",
       "value": "4号线",
@@ -15362,7 +15266,6 @@
       }
     },
     {
-      "id": "rail:4:12",
       "source": "station:临平路",
       "target": "station:大连路",
       "value": "4号线",
@@ -15377,7 +15280,6 @@
       }
     },
     {
-      "id": "rail:4:13",
       "source": "station:大连路",
       "target": "station:杨树浦路",
       "value": "4号线",
@@ -15392,7 +15294,6 @@
       }
     },
     {
-      "id": "rail:4:14",
       "source": "station:杨树浦路",
       "target": "station:浦东大道",
       "value": "4号线",
@@ -15407,7 +15308,6 @@
       }
     },
     {
-      "id": "rail:4:15",
       "source": "station:浦东大道",
       "target": "station:世纪大道",
       "value": "4号线",
@@ -15422,7 +15322,6 @@
       }
     },
     {
-      "id": "rail:4:16",
       "source": "station:世纪大道",
       "target": "station:向城路",
       "value": "4号线",
@@ -15437,7 +15336,6 @@
       }
     },
     {
-      "id": "rail:4:17",
       "source": "station:向城路",
       "target": "station:蓝村路",
       "value": "4号线",
@@ -15452,7 +15350,6 @@
       }
     },
     {
-      "id": "rail:4:18",
       "source": "station:蓝村路",
       "target": "station:塘桥",
       "value": "4号线",
@@ -15467,7 +15364,6 @@
       }
     },
     {
-      "id": "rail:4:19",
       "source": "station:塘桥",
       "target": "station:南浦大桥",
       "value": "4号线",
@@ -15482,7 +15378,6 @@
       }
     },
     {
-      "id": "rail:4:20",
       "source": "station:南浦大桥",
       "target": "station:西藏南路",
       "value": "4号线",
@@ -15497,7 +15392,6 @@
       }
     },
     {
-      "id": "rail:4:21",
       "source": "station:西藏南路",
       "target": "station:鲁班路",
       "value": "4号线",
@@ -15512,7 +15406,6 @@
       }
     },
     {
-      "id": "rail:4:22",
       "source": "station:鲁班路",
       "target": "station:大木桥路",
       "value": "4号线",
@@ -15527,7 +15420,6 @@
       }
     },
     {
-      "id": "rail:4:23",
       "source": "station:大木桥路",
       "target": "station:东安路",
       "value": "4号线",
@@ -15542,7 +15434,6 @@
       }
     },
     {
-      "id": "rail:4:24",
       "source": "station:东安路",
       "target": "station:上海体育场",
       "value": "4号线",
@@ -15557,7 +15448,6 @@
       }
     },
     {
-      "id": "rail:4:25",
       "source": "station:上海体育场",
       "target": "station:上海体育馆",
       "value": "4号线",
@@ -15572,7 +15462,6 @@
       }
     },
     {
-      "id": "rail:4:26",
       "source": "station:上海体育馆",
       "target": "station:宜山路",
       "value": "4号线",
@@ -15587,7 +15476,6 @@
       }
     },
     {
-      "id": "rail:5:1",
       "source": "station:莘庄",
       "target": "station:春申路",
       "value": "5号线",
@@ -15602,7 +15490,6 @@
       }
     },
     {
-      "id": "rail:5:2",
       "source": "station:春申路",
       "target": "station:银都路",
       "value": "5号线",
@@ -15617,7 +15504,6 @@
       }
     },
     {
-      "id": "rail:5:3",
       "source": "station:银都路",
       "target": "station:颛桥",
       "value": "5号线",
@@ -15632,7 +15518,6 @@
       }
     },
     {
-      "id": "rail:5:4",
       "source": "station:颛桥",
       "target": "station:北桥",
       "value": "5号线",
@@ -15647,7 +15532,6 @@
       }
     },
     {
-      "id": "rail:5:5",
       "source": "station:北桥",
       "target": "station:剑川路",
       "value": "5号线",
@@ -15662,7 +15546,6 @@
       }
     },
     {
-      "id": "rail:5:6",
       "source": "station:剑川路",
       "target": "station:东川路",
       "value": "5号线",
@@ -15677,7 +15560,6 @@
       }
     },
     {
-      "id": "rail:5:7",
       "source": "station:东川路",
       "target": "station:金平路",
       "value": "5号线",
@@ -15692,7 +15574,6 @@
       }
     },
     {
-      "id": "rail:5:8",
       "source": "station:金平路",
       "target": "station:华宁路",
       "value": "5号线",
@@ -15707,7 +15588,6 @@
       }
     },
     {
-      "id": "rail:5:9",
       "source": "station:华宁路",
       "target": "station:文井路",
       "value": "5号线",
@@ -15722,7 +15602,6 @@
       }
     },
     {
-      "id": "rail:5:10",
       "source": "station:文井路",
       "target": "station:闵行开发区",
       "value": "5号线",
@@ -15737,7 +15616,6 @@
       }
     },
     {
-      "id": "rail:5:11",
       "source": "station:东川路",
       "target": "station:江川路",
       "value": "5号线",
@@ -15752,7 +15630,6 @@
       }
     },
     {
-      "id": "rail:5:12",
       "source": "station:江川路",
       "target": "station:西渡",
       "value": "5号线",
@@ -15767,7 +15644,6 @@
       }
     },
     {
-      "id": "rail:5:13",
       "source": "station:西渡",
       "target": "station:萧塘",
       "value": "5号线",
@@ -15782,7 +15658,6 @@
       }
     },
     {
-      "id": "rail:5:14",
       "source": "station:萧塘",
       "target": "station:奉浦大道",
       "value": "5号线",
@@ -15797,7 +15672,6 @@
       }
     },
     {
-      "id": "rail:5:15",
       "source": "station:奉浦大道",
       "target": "station:环城东路",
       "value": "5号线",
@@ -15812,7 +15686,6 @@
       }
     },
     {
-      "id": "rail:5:16",
       "source": "station:环城东路",
       "target": "station:望园路",
       "value": "5号线",
@@ -15827,7 +15700,6 @@
       }
     },
     {
-      "id": "rail:5:17",
       "source": "station:望园路",
       "target": "station:金海湖",
       "value": "5号线",
@@ -15842,7 +15714,6 @@
       }
     },
     {
-      "id": "rail:5:18",
       "source": "station:金海湖",
       "target": "station:奉贤新城",
       "value": "5号线",
@@ -15857,7 +15728,6 @@
       }
     },
     {
-      "id": "rail:6:1",
       "source": "station:东方体育中心",
       "target": "station:灵岩南路",
       "value": "6号线",
@@ -15872,7 +15742,6 @@
       }
     },
     {
-      "id": "rail:6:2",
       "source": "station:灵岩南路",
       "target": "station:上南路",
       "value": "6号线",
@@ -15887,7 +15756,6 @@
       }
     },
     {
-      "id": "rail:6:3",
       "source": "station:上南路",
       "target": "station:华夏西路",
       "value": "6号线",
@@ -15902,7 +15770,6 @@
       }
     },
     {
-      "id": "rail:6:4",
       "source": "station:华夏西路",
       "target": "station:高青路",
       "value": "6号线",
@@ -15917,7 +15784,6 @@
       }
     },
     {
-      "id": "rail:6:5",
       "source": "station:高青路",
       "target": "station:东明路",
       "value": "6号线",
@@ -15932,7 +15798,6 @@
       }
     },
     {
-      "id": "rail:6:6",
       "source": "station:东明路",
       "target": "station:高科西路",
       "value": "6号线",
@@ -15947,7 +15812,6 @@
       }
     },
     {
-      "id": "rail:6:7",
       "source": "station:高科西路",
       "target": "station:临沂新村",
       "value": "6号线",
@@ -15962,7 +15826,6 @@
       }
     },
     {
-      "id": "rail:6:8",
       "source": "station:临沂新村",
       "target": "station:上海儿童医学中心",
       "value": "6号线",
@@ -15977,7 +15840,6 @@
       }
     },
     {
-      "id": "rail:6:9",
       "source": "station:上海儿童医学中心",
       "target": "station:蓝村路",
       "value": "6号线",
@@ -15992,7 +15854,6 @@
       }
     },
     {
-      "id": "rail:6:10",
       "source": "station:蓝村路",
       "target": "station:浦电路",
       "value": "6号线",
@@ -16007,7 +15868,6 @@
       }
     },
     {
-      "id": "rail:6:11",
       "source": "station:浦电路",
       "target": "station:世纪大道",
       "value": "6号线",
@@ -16022,7 +15882,6 @@
       }
     },
     {
-      "id": "rail:6:12",
       "source": "station:世纪大道",
       "target": "station:源深体育中心",
       "value": "6号线",
@@ -16037,7 +15896,6 @@
       }
     },
     {
-      "id": "rail:6:13",
       "source": "station:源深体育中心",
       "target": "station:民生路",
       "value": "6号线",
@@ -16052,7 +15910,6 @@
       }
     },
     {
-      "id": "rail:6:14",
       "source": "station:民生路",
       "target": "station:北洋泾路",
       "value": "6号线",
@@ -16067,7 +15924,6 @@
       }
     },
     {
-      "id": "rail:6:15",
       "source": "station:北洋泾路",
       "target": "station:德平路",
       "value": "6号线",
@@ -16082,7 +15938,6 @@
       }
     },
     {
-      "id": "rail:6:16",
       "source": "station:德平路",
       "target": "station:云山路",
       "value": "6号线",
@@ -16097,7 +15952,6 @@
       }
     },
     {
-      "id": "rail:6:17",
       "source": "station:云山路",
       "target": "station:金桥路",
       "value": "6号线",
@@ -16112,7 +15966,6 @@
       }
     },
     {
-      "id": "rail:6:18",
       "source": "station:金桥路",
       "target": "station:博兴路",
       "value": "6号线",
@@ -16127,7 +15980,6 @@
       }
     },
     {
-      "id": "rail:6:19",
       "source": "station:博兴路",
       "target": "station:五莲路",
       "value": "6号线",
@@ -16142,7 +15994,6 @@
       }
     },
     {
-      "id": "rail:6:20",
       "source": "station:五莲路",
       "target": "station:巨峰路",
       "value": "6号线",
@@ -16157,7 +16008,6 @@
       }
     },
     {
-      "id": "rail:6:21",
       "source": "station:巨峰路",
       "target": "station:东靖路",
       "value": "6号线",
@@ -16172,7 +16022,6 @@
       }
     },
     {
-      "id": "rail:6:22",
       "source": "station:东靖路",
       "target": "station:五洲大道",
       "value": "6号线",
@@ -16187,7 +16036,6 @@
       }
     },
     {
-      "id": "rail:6:23",
       "source": "station:五洲大道",
       "target": "station:洲海路",
       "value": "6号线",
@@ -16202,7 +16050,6 @@
       }
     },
     {
-      "id": "rail:6:24",
       "source": "station:洲海路",
       "target": "station:外高桥保税区南",
       "value": "6号线",
@@ -16217,7 +16064,6 @@
       }
     },
     {
-      "id": "rail:6:25",
       "source": "station:外高桥保税区南",
       "target": "station:航津路",
       "value": "6号线",
@@ -16232,7 +16078,6 @@
       }
     },
     {
-      "id": "rail:6:26",
       "source": "station:航津路",
       "target": "station:外高桥保税区北",
       "value": "6号线",
@@ -16247,7 +16092,6 @@
       }
     },
     {
-      "id": "rail:6:27",
       "source": "station:外高桥保税区北",
       "target": "station:港城路",
       "value": "6号线",
@@ -16262,7 +16106,6 @@
       }
     },
     {
-      "id": "rail:7:1",
       "source": "station:花木路",
       "target": "station:龙阳路",
       "value": "7号线",
@@ -16277,7 +16120,6 @@
       }
     },
     {
-      "id": "rail:7:2",
       "source": "station:龙阳路",
       "target": "station:芳华路",
       "value": "7号线",
@@ -16292,7 +16134,6 @@
       }
     },
     {
-      "id": "rail:7:3",
       "source": "station:芳华路",
       "target": "station:锦绣路",
       "value": "7号线",
@@ -16307,7 +16148,6 @@
       }
     },
     {
-      "id": "rail:7:4",
       "source": "station:锦绣路",
       "target": "station:杨高南路",
       "value": "7号线",
@@ -16322,7 +16162,6 @@
       }
     },
     {
-      "id": "rail:7:5",
       "source": "station:杨高南路",
       "target": "station:高科西路",
       "value": "7号线",
@@ -16337,7 +16176,6 @@
       }
     },
     {
-      "id": "rail:7:6",
       "source": "station:高科西路",
       "target": "station:云台路",
       "value": "7号线",
@@ -16352,7 +16190,6 @@
       }
     },
     {
-      "id": "rail:7:7",
       "source": "station:云台路",
       "target": "station:耀华路",
       "value": "7号线",
@@ -16367,7 +16204,6 @@
       }
     },
     {
-      "id": "rail:7:8",
       "source": "station:耀华路",
       "target": "station:长清路",
       "value": "7号线",
@@ -16382,7 +16218,6 @@
       }
     },
     {
-      "id": "rail:7:9",
       "source": "station:长清路",
       "target": "station:后滩",
       "value": "7号线",
@@ -16397,7 +16232,6 @@
       }
     },
     {
-      "id": "rail:7:10",
       "source": "station:后滩",
       "target": "station:龙华中路",
       "value": "7号线",
@@ -16412,7 +16246,6 @@
       }
     },
     {
-      "id": "rail:7:11",
       "source": "station:龙华中路",
       "target": "station:东安路",
       "value": "7号线",
@@ -16427,7 +16260,6 @@
       }
     },
     {
-      "id": "rail:7:12",
       "source": "station:东安路",
       "target": "station:肇嘉浜路",
       "value": "7号线",
@@ -16442,7 +16274,6 @@
       }
     },
     {
-      "id": "rail:7:13",
       "source": "station:肇嘉浜路",
       "target": "station:常熟路",
       "value": "7号线",
@@ -16457,7 +16288,6 @@
       }
     },
     {
-      "id": "rail:7:14",
       "source": "station:常熟路",
       "target": "station:静安寺",
       "value": "7号线",
@@ -16472,7 +16302,6 @@
       }
     },
     {
-      "id": "rail:7:15",
       "source": "station:静安寺",
       "target": "station:昌平路",
       "value": "7号线",
@@ -16487,7 +16316,6 @@
       }
     },
     {
-      "id": "rail:7:16",
       "source": "station:昌平路",
       "target": "station:长寿路",
       "value": "7号线",
@@ -16502,7 +16330,6 @@
       }
     },
     {
-      "id": "rail:7:17",
       "source": "station:长寿路",
       "target": "station:镇坪路",
       "value": "7号线",
@@ -16517,7 +16344,6 @@
       }
     },
     {
-      "id": "rail:7:18",
       "source": "station:镇坪路",
       "target": "station:岚皋路",
       "value": "7号线",
@@ -16532,7 +16358,6 @@
       }
     },
     {
-      "id": "rail:7:19",
       "source": "station:岚皋路",
       "target": "station:新村路",
       "value": "7号线",
@@ -16547,7 +16372,6 @@
       }
     },
     {
-      "id": "rail:7:20",
       "source": "station:新村路",
       "target": "station:大华三路",
       "value": "7号线",
@@ -16562,7 +16386,6 @@
       }
     },
     {
-      "id": "rail:7:21",
       "source": "station:大华三路",
       "target": "station:行知路",
       "value": "7号线",
@@ -16577,7 +16400,6 @@
       }
     },
     {
-      "id": "rail:7:22",
       "source": "station:行知路",
       "target": "station:大场镇",
       "value": "7号线",
@@ -16592,7 +16414,6 @@
       }
     },
     {
-      "id": "rail:7:23",
       "source": "station:大场镇",
       "target": "station:场中路",
       "value": "7号线",
@@ -16607,7 +16428,6 @@
       }
     },
     {
-      "id": "rail:7:24",
       "source": "station:场中路",
       "target": "station:上大路",
       "value": "7号线",
@@ -16622,7 +16442,6 @@
       }
     },
     {
-      "id": "rail:7:25",
       "source": "station:上大路",
       "target": "station:南陈路",
       "value": "7号线",
@@ -16637,7 +16456,6 @@
       }
     },
     {
-      "id": "rail:7:26",
       "source": "station:南陈路",
       "target": "station:上海大学",
       "value": "7号线",
@@ -16652,7 +16470,6 @@
       }
     },
     {
-      "id": "rail:7:27",
       "source": "station:上海大学",
       "target": "station:祁华路",
       "value": "7号线",
@@ -16667,7 +16484,6 @@
       }
     },
     {
-      "id": "rail:7:28",
       "source": "station:祁华路",
       "target": "station:顾村公园",
       "value": "7号线",
@@ -16682,7 +16498,6 @@
       }
     },
     {
-      "id": "rail:7:29",
       "source": "station:顾村公园",
       "target": "station:刘行",
       "value": "7号线",
@@ -16697,7 +16512,6 @@
       }
     },
     {
-      "id": "rail:7:30",
       "source": "station:刘行",
       "target": "station:潘广路",
       "value": "7号线",
@@ -16712,7 +16526,6 @@
       }
     },
     {
-      "id": "rail:7:31",
       "source": "station:潘广路",
       "target": "station:罗南新村",
       "value": "7号线",
@@ -16727,7 +16540,6 @@
       }
     },
     {
-      "id": "rail:7:32",
       "source": "station:罗南新村",
       "target": "station:美兰湖",
       "value": "7号线",
@@ -16742,7 +16554,6 @@
       }
     },
     {
-      "id": "rail:8:1",
       "source": "station:沈杜公路",
       "target": "station:联航路",
       "value": "8号线",
@@ -16757,7 +16568,6 @@
       }
     },
     {
-      "id": "rail:8:2",
       "source": "station:联航路",
       "target": "station:江月路",
       "value": "8号线",
@@ -16772,7 +16582,6 @@
       }
     },
     {
-      "id": "rail:8:3",
       "source": "station:江月路",
       "target": "station:浦江镇",
       "value": "8号线",
@@ -16787,7 +16596,6 @@
       }
     },
     {
-      "id": "rail:8:4",
       "source": "station:浦江镇",
       "target": "station:芦恒路",
       "value": "8号线",
@@ -16802,7 +16610,6 @@
       }
     },
     {
-      "id": "rail:8:5",
       "source": "station:芦恒路",
       "target": "station:凌兆新村",
       "value": "8号线",
@@ -16817,7 +16624,6 @@
       }
     },
     {
-      "id": "rail:8:6",
       "source": "station:凌兆新村",
       "target": "station:东方体育中心",
       "value": "8号线",
@@ -16832,7 +16638,6 @@
       }
     },
     {
-      "id": "rail:8:7",
       "source": "station:东方体育中心",
       "target": "station:杨思",
       "value": "8号线",
@@ -16847,7 +16652,6 @@
       }
     },
     {
-      "id": "rail:8:8",
       "source": "station:杨思",
       "target": "station:成山路",
       "value": "8号线",
@@ -16862,7 +16666,6 @@
       }
     },
     {
-      "id": "rail:8:9",
       "source": "station:成山路",
       "target": "station:耀华路",
       "value": "8号线",
@@ -16877,7 +16680,6 @@
       }
     },
     {
-      "id": "rail:8:10",
       "source": "station:耀华路",
       "target": "station:中华艺术宫",
       "value": "8号线",
@@ -16892,7 +16694,6 @@
       }
     },
     {
-      "id": "rail:8:11",
       "source": "station:中华艺术宫",
       "target": "station:西藏南路",
       "value": "8号线",
@@ -16907,7 +16708,6 @@
       }
     },
     {
-      "id": "rail:8:12",
       "source": "station:西藏南路",
       "target": "station:陆家浜路",
       "value": "8号线",
@@ -16922,7 +16722,6 @@
       }
     },
     {
-      "id": "rail:8:13",
       "source": "station:陆家浜路",
       "target": "station:老西门",
       "value": "8号线",
@@ -16937,7 +16736,6 @@
       }
     },
     {
-      "id": "rail:8:14",
       "source": "station:老西门",
       "target": "station:大世界",
       "value": "8号线",
@@ -16952,7 +16750,6 @@
       }
     },
     {
-      "id": "rail:8:15",
       "source": "station:大世界",
       "target": "station:人民广场",
       "value": "8号线",
@@ -16967,7 +16764,6 @@
       }
     },
     {
-      "id": "rail:8:16",
       "source": "station:人民广场",
       "target": "station:曲阜路",
       "value": "8号线",
@@ -16982,7 +16778,6 @@
       }
     },
     {
-      "id": "rail:8:17",
       "source": "station:曲阜路",
       "target": "station:中兴路",
       "value": "8号线",
@@ -16997,7 +16792,6 @@
       }
     },
     {
-      "id": "rail:8:18",
       "source": "station:中兴路",
       "target": "station:西藏北路",
       "value": "8号线",
@@ -17012,7 +16806,6 @@
       }
     },
     {
-      "id": "rail:8:19",
       "source": "station:西藏北路",
       "target": "station:虹口足球场",
       "value": "8号线",
@@ -17027,7 +16820,6 @@
       }
     },
     {
-      "id": "rail:8:20",
       "source": "station:虹口足球场",
       "target": "station:曲阳路",
       "value": "8号线",
@@ -17042,7 +16834,6 @@
       }
     },
     {
-      "id": "rail:8:21",
       "source": "station:曲阳路",
       "target": "station:四平路",
       "value": "8号线",
@@ -17057,7 +16848,6 @@
       }
     },
     {
-      "id": "rail:8:22",
       "source": "station:四平路",
       "target": "station:鞍山新村",
       "value": "8号线",
@@ -17072,7 +16862,6 @@
       }
     },
     {
-      "id": "rail:8:23",
       "source": "station:鞍山新村",
       "target": "station:江浦路",
       "value": "8号线",
@@ -17087,7 +16876,6 @@
       }
     },
     {
-      "id": "rail:8:24",
       "source": "station:江浦路",
       "target": "station:黄兴路",
       "value": "8号线",
@@ -17102,7 +16890,6 @@
       }
     },
     {
-      "id": "rail:8:25",
       "source": "station:黄兴路",
       "target": "station:延吉中路",
       "value": "8号线",
@@ -17117,7 +16904,6 @@
       }
     },
     {
-      "id": "rail:8:26",
       "source": "station:延吉中路",
       "target": "station:黄兴公园",
       "value": "8号线",
@@ -17132,7 +16918,6 @@
       }
     },
     {
-      "id": "rail:8:27",
       "source": "station:黄兴公园",
       "target": "station:翔殷路",
       "value": "8号线",
@@ -17147,7 +16932,6 @@
       }
     },
     {
-      "id": "rail:8:28",
       "source": "station:翔殷路",
       "target": "station:嫩江路",
       "value": "8号线",
@@ -17162,7 +16946,6 @@
       }
     },
     {
-      "id": "rail:8:29",
       "source": "station:嫩江路",
       "target": "station:市光路",
       "value": "8号线",
@@ -17177,7 +16960,6 @@
       }
     },
     {
-      "id": "rail:9:1",
       "source": "station:曹路",
       "target": "station:民雷路",
       "value": "9号线",
@@ -17192,7 +16974,6 @@
       }
     },
     {
-      "id": "rail:9:2",
       "source": "station:民雷路",
       "target": "station:顾唐路",
       "value": "9号线",
@@ -17207,7 +16988,6 @@
       }
     },
     {
-      "id": "rail:9:3",
       "source": "station:顾唐路",
       "target": "station:金海路",
       "value": "9号线",
@@ -17222,7 +17002,6 @@
       }
     },
     {
-      "id": "rail:9:4",
       "source": "station:金海路",
       "target": "station:金吉路",
       "value": "9号线",
@@ -17237,7 +17016,6 @@
       }
     },
     {
-      "id": "rail:9:5",
       "source": "station:金吉路",
       "target": "station:金桥",
       "value": "9号线",
@@ -17252,7 +17030,6 @@
       }
     },
     {
-      "id": "rail:9:6",
       "source": "station:金桥",
       "target": "station:台儿庄路",
       "value": "9号线",
@@ -17267,7 +17044,6 @@
       }
     },
     {
-      "id": "rail:9:7",
       "source": "station:台儿庄路",
       "target": "station:蓝天路",
       "value": "9号线",
@@ -17282,7 +17058,6 @@
       }
     },
     {
-      "id": "rail:9:8",
       "source": "station:蓝天路",
       "target": "station:芳甸路",
       "value": "9号线",
@@ -17297,7 +17072,6 @@
       }
     },
     {
-      "id": "rail:9:9",
       "source": "station:芳甸路",
       "target": "station:杨高中路",
       "value": "9号线",
@@ -17312,7 +17086,6 @@
       }
     },
     {
-      "id": "rail:9:10",
       "source": "station:杨高中路",
       "target": "station:世纪大道",
       "value": "9号线",
@@ -17327,7 +17100,6 @@
       }
     },
     {
-      "id": "rail:9:11",
       "source": "station:世纪大道",
       "target": "station:商城路",
       "value": "9号线",
@@ -17342,7 +17114,6 @@
       }
     },
     {
-      "id": "rail:9:12",
       "source": "station:商城路",
       "target": "station:小南门",
       "value": "9号线",
@@ -17357,7 +17128,6 @@
       }
     },
     {
-      "id": "rail:9:13",
       "source": "station:小南门",
       "target": "station:陆家浜路",
       "value": "9号线",
@@ -17372,7 +17142,6 @@
       }
     },
     {
-      "id": "rail:9:14",
       "source": "station:陆家浜路",
       "target": "station:马当路",
       "value": "9号线",
@@ -17387,7 +17156,6 @@
       }
     },
     {
-      "id": "rail:9:15",
       "source": "station:马当路",
       "target": "station:打浦桥",
       "value": "9号线",
@@ -17402,7 +17170,6 @@
       }
     },
     {
-      "id": "rail:9:16",
       "source": "station:打浦桥",
       "target": "station:嘉善路",
       "value": "9号线",
@@ -17417,7 +17184,6 @@
       }
     },
     {
-      "id": "rail:9:17",
       "source": "station:嘉善路",
       "target": "station:肇嘉浜路",
       "value": "9号线",
@@ -17432,7 +17198,6 @@
       }
     },
     {
-      "id": "rail:9:18",
       "source": "station:肇嘉浜路",
       "target": "station:徐家汇",
       "value": "9号线",
@@ -17447,7 +17212,6 @@
       }
     },
     {
-      "id": "rail:9:19",
       "source": "station:徐家汇",
       "target": "station:宜山路",
       "value": "9号线",
@@ -17462,7 +17226,6 @@
       }
     },
     {
-      "id": "rail:9:20",
       "source": "station:宜山路",
       "target": "station:桂林路",
       "value": "9号线",
@@ -17477,7 +17240,6 @@
       }
     },
     {
-      "id": "rail:9:21",
       "source": "station:桂林路",
       "target": "station:漕河泾开发区",
       "value": "9号线",
@@ -17492,7 +17254,6 @@
       }
     },
     {
-      "id": "rail:9:22",
       "source": "station:漕河泾开发区",
       "target": "station:合川路",
       "value": "9号线",
@@ -17507,7 +17268,6 @@
       }
     },
     {
-      "id": "rail:9:23",
       "source": "station:合川路",
       "target": "station:星中路",
       "value": "9号线",
@@ -17522,7 +17282,6 @@
       }
     },
     {
-      "id": "rail:9:24",
       "source": "station:星中路",
       "target": "station:七宝",
       "value": "9号线",
@@ -17537,7 +17296,6 @@
       }
     },
     {
-      "id": "rail:9:25",
       "source": "station:七宝",
       "target": "station:中春路",
       "value": "9号线",
@@ -17552,7 +17310,6 @@
       }
     },
     {
-      "id": "rail:9:26",
       "source": "station:中春路",
       "target": "station:九亭",
       "value": "9号线",
@@ -17567,7 +17324,6 @@
       }
     },
     {
-      "id": "rail:9:27",
       "source": "station:九亭",
       "target": "station:泗泾",
       "value": "9号线",
@@ -17582,7 +17338,6 @@
       }
     },
     {
-      "id": "rail:9:28",
       "source": "station:泗泾",
       "target": "station:佘山",
       "value": "9号线",
@@ -17597,7 +17352,6 @@
       }
     },
     {
-      "id": "rail:9:29",
       "source": "station:佘山",
       "target": "station:洞泾",
       "value": "9号线",
@@ -17612,7 +17366,6 @@
       }
     },
     {
-      "id": "rail:9:30",
       "source": "station:洞泾",
       "target": "station:松江大学城",
       "value": "9号线",
@@ -17627,7 +17380,6 @@
       }
     },
     {
-      "id": "rail:9:31",
       "source": "station:松江大学城",
       "target": "station:松江新城",
       "value": "9号线",
@@ -17642,7 +17394,6 @@
       }
     },
     {
-      "id": "rail:9:32",
       "source": "station:松江新城",
       "target": "station:松江体育中心",
       "value": "9号线",
@@ -17657,7 +17408,6 @@
       }
     },
     {
-      "id": "rail:9:33",
       "source": "station:松江体育中心",
       "target": "station:醉白池",
       "value": "9号线",
@@ -17672,7 +17422,6 @@
       }
     },
     {
-      "id": "rail:9:34",
       "source": "station:醉白池",
       "target": "station:上海松江站",
       "value": "9号线",
@@ -17687,7 +17436,6 @@
       }
     },
     {
-      "id": "rail:10:1",
       "source": "station:基隆路",
       "target": "station:港城路",
       "value": "10号线",
@@ -17702,7 +17450,6 @@
       }
     },
     {
-      "id": "rail:10:2",
       "source": "station:港城路",
       "target": "station:高桥",
       "value": "10号线",
@@ -17717,7 +17464,6 @@
       }
     },
     {
-      "id": "rail:10:3",
       "source": "station:高桥",
       "target": "station:高桥西",
       "value": "10号线",
@@ -17732,7 +17478,6 @@
       }
     },
     {
-      "id": "rail:10:4",
       "source": "station:高桥西",
       "target": "station:双江路",
       "value": "10号线",
@@ -17747,7 +17492,6 @@
       }
     },
     {
-      "id": "rail:10:5",
       "source": "station:双江路",
       "target": "station:国帆路",
       "value": "10号线",
@@ -17762,7 +17506,6 @@
       }
     },
     {
-      "id": "rail:10:6",
       "source": "station:国帆路",
       "target": "station:新江湾城",
       "value": "10号线",
@@ -17777,7 +17520,6 @@
       }
     },
     {
-      "id": "rail:10:7",
       "source": "station:新江湾城",
       "target": "station:殷高东路",
       "value": "10号线",
@@ -17792,7 +17534,6 @@
       }
     },
     {
-      "id": "rail:10:8",
       "source": "station:殷高东路",
       "target": "station:三门路",
       "value": "10号线",
@@ -17807,7 +17548,6 @@
       }
     },
     {
-      "id": "rail:10:9",
       "source": "station:三门路",
       "target": "station:江湾体育场",
       "value": "10号线",
@@ -17822,7 +17562,6 @@
       }
     },
     {
-      "id": "rail:10:10",
       "source": "station:江湾体育场",
       "target": "station:五角场",
       "value": "10号线",
@@ -17837,7 +17576,6 @@
       }
     },
     {
-      "id": "rail:10:11",
       "source": "station:五角场",
       "target": "station:国权路",
       "value": "10号线",
@@ -17852,7 +17590,6 @@
       }
     },
     {
-      "id": "rail:10:12",
       "source": "station:国权路",
       "target": "station:同济大学",
       "value": "10号线",
@@ -17867,7 +17604,6 @@
       }
     },
     {
-      "id": "rail:10:13",
       "source": "station:同济大学",
       "target": "station:四平路",
       "value": "10号线",
@@ -17882,7 +17618,6 @@
       }
     },
     {
-      "id": "rail:10:14",
       "source": "station:四平路",
       "target": "station:邮电新村",
       "value": "10号线",
@@ -17897,7 +17632,6 @@
       }
     },
     {
-      "id": "rail:10:15",
       "source": "station:邮电新村",
       "target": "station:海伦路",
       "value": "10号线",
@@ -17912,7 +17646,6 @@
       }
     },
     {
-      "id": "rail:10:16",
       "source": "station:海伦路",
       "target": "station:四川北路",
       "value": "10号线",
@@ -17927,7 +17660,6 @@
       }
     },
     {
-      "id": "rail:10:17",
       "source": "station:四川北路",
       "target": "station:天潼路",
       "value": "10号线",
@@ -17942,7 +17674,6 @@
       }
     },
     {
-      "id": "rail:10:18",
       "source": "station:天潼路",
       "target": "station:南京东路",
       "value": "10号线",
@@ -17957,7 +17688,6 @@
       }
     },
     {
-      "id": "rail:10:19",
       "source": "station:南京东路",
       "target": "station:豫园",
       "value": "10号线",
@@ -17972,7 +17702,6 @@
       }
     },
     {
-      "id": "rail:10:20",
       "source": "station:豫园",
       "target": "station:老西门",
       "value": "10号线",
@@ -17987,7 +17716,6 @@
       }
     },
     {
-      "id": "rail:10:21",
       "source": "station:老西门",
       "target": "station:一大会址·新天地",
       "value": "10号线",
@@ -18002,7 +17730,6 @@
       }
     },
     {
-      "id": "rail:10:22",
       "source": "station:一大会址·新天地",
       "target": "station:陕西南路",
       "value": "10号线",
@@ -18017,7 +17744,6 @@
       }
     },
     {
-      "id": "rail:10:23",
       "source": "station:陕西南路",
       "target": "station:上海图书馆",
       "value": "10号线",
@@ -18032,7 +17758,6 @@
       }
     },
     {
-      "id": "rail:10:24",
       "source": "station:上海图书馆",
       "target": "station:交通大学",
       "value": "10号线",
@@ -18047,7 +17772,6 @@
       }
     },
     {
-      "id": "rail:10:25",
       "source": "station:交通大学",
       "target": "station:虹桥路",
       "value": "10号线",
@@ -18062,7 +17786,6 @@
       }
     },
     {
-      "id": "rail:10:26",
       "source": "station:虹桥路",
       "target": "station:宋园路",
       "value": "10号线",
@@ -18077,7 +17800,6 @@
       }
     },
     {
-      "id": "rail:10:27",
       "source": "station:宋园路",
       "target": "station:伊犁路",
       "value": "10号线",
@@ -18092,7 +17814,6 @@
       }
     },
     {
-      "id": "rail:10:28",
       "source": "station:伊犁路",
       "target": "station:水城路",
       "value": "10号线",
@@ -18107,7 +17828,6 @@
       }
     },
     {
-      "id": "rail:10:29",
       "source": "station:水城路",
       "target": "station:龙溪路",
       "value": "10号线",
@@ -18122,7 +17842,6 @@
       }
     },
     {
-      "id": "rail:10:30",
       "source": "station:龙溪路",
       "target": "station:龙柏新村",
       "value": "10号线",
@@ -18137,7 +17856,6 @@
       }
     },
     {
-      "id": "rail:10:31",
       "source": "station:龙柏新村",
       "target": "station:紫藤路",
       "value": "10号线",
@@ -18152,7 +17870,6 @@
       }
     },
     {
-      "id": "rail:10:32",
       "source": "station:紫藤路",
       "target": "station:航中路",
       "value": "10号线",
@@ -18167,7 +17884,6 @@
       }
     },
     {
-      "id": "rail:10:33",
       "source": "station:龙溪路",
       "target": "station:上海动物园",
       "value": "10号线",
@@ -18182,7 +17898,6 @@
       }
     },
     {
-      "id": "rail:10:34",
       "source": "station:上海动物园",
       "target": "station:虹桥1号航站楼",
       "value": "10号线",
@@ -18197,7 +17912,6 @@
       }
     },
     {
-      "id": "rail:10:35",
       "source": "station:虹桥1号航站楼",
       "target": "station:虹桥2号航站楼",
       "value": "10号线",
@@ -18212,7 +17926,6 @@
       }
     },
     {
-      "id": "rail:10:36",
       "source": "station:虹桥火车站",
       "target": "station:虹桥2号航站楼",
       "value": "10号线",
@@ -18227,7 +17940,6 @@
       }
     },
     {
-      "id": "rail:11:1",
       "source": "station:嘉定北",
       "target": "station:嘉定西",
       "value": "11号线",
@@ -18242,7 +17954,6 @@
       }
     },
     {
-      "id": "rail:11:2",
       "source": "station:嘉定西",
       "target": "station:白银路",
       "value": "11号线",
@@ -18257,7 +17968,6 @@
       }
     },
     {
-      "id": "rail:11:3",
       "source": "station:白银路",
       "target": "station:嘉定新城",
       "value": "11号线",
@@ -18272,7 +17982,6 @@
       }
     },
     {
-      "id": "rail:11:4",
       "source": "station:嘉定新城",
       "target": "station:马陆",
       "value": "11号线",
@@ -18287,7 +17996,6 @@
       }
     },
     {
-      "id": "rail:11:5",
       "source": "station:马陆",
       "target": "station:陈翔公路",
       "value": "11号线",
@@ -18302,7 +18010,6 @@
       }
     },
     {
-      "id": "rail:11:6",
       "source": "station:陈翔公路",
       "target": "station:南翔",
       "value": "11号线",
@@ -18317,7 +18024,6 @@
       }
     },
     {
-      "id": "rail:11:7",
       "source": "station:南翔",
       "target": "station:桃浦新村",
       "value": "11号线",
@@ -18332,7 +18038,6 @@
       }
     },
     {
-      "id": "rail:11:8",
       "source": "station:桃浦新村",
       "target": "station:武威路",
       "value": "11号线",
@@ -18347,7 +18052,6 @@
       }
     },
     {
-      "id": "rail:11:9",
       "source": "station:武威路",
       "target": "station:祁连山路",
       "value": "11号线",
@@ -18362,7 +18066,6 @@
       }
     },
     {
-      "id": "rail:11:10",
       "source": "station:祁连山路",
       "target": "station:李子园",
       "value": "11号线",
@@ -18377,7 +18080,6 @@
       }
     },
     {
-      "id": "rail:11:11",
       "source": "station:李子园",
       "target": "station:上海西站",
       "value": "11号线",
@@ -18392,7 +18094,6 @@
       }
     },
     {
-      "id": "rail:11:12",
       "source": "station:上海西站",
       "target": "station:真如",
       "value": "11号线",
@@ -18407,7 +18108,6 @@
       }
     },
     {
-      "id": "rail:11:13",
       "source": "station:真如",
       "target": "station:枫桥路",
       "value": "11号线",
@@ -18422,7 +18122,6 @@
       }
     },
     {
-      "id": "rail:11:14",
       "source": "station:枫桥路",
       "target": "station:曹杨路",
       "value": "11号线",
@@ -18437,7 +18136,6 @@
       }
     },
     {
-      "id": "rail:11:15",
       "source": "station:曹杨路",
       "target": "station:隆德路",
       "value": "11号线",
@@ -18452,7 +18150,6 @@
       }
     },
     {
-      "id": "rail:11:16",
       "source": "station:隆德路",
       "target": "station:江苏路",
       "value": "11号线",
@@ -18467,7 +18164,6 @@
       }
     },
     {
-      "id": "rail:11:17",
       "source": "station:江苏路",
       "target": "station:交通大学",
       "value": "11号线",
@@ -18482,7 +18178,6 @@
       }
     },
     {
-      "id": "rail:11:18",
       "source": "station:交通大学",
       "target": "station:徐家汇",
       "value": "11号线",
@@ -18497,7 +18192,6 @@
       }
     },
     {
-      "id": "rail:11:19",
       "source": "station:徐家汇",
       "target": "station:上海游泳馆",
       "value": "11号线",
@@ -18512,7 +18206,6 @@
       }
     },
     {
-      "id": "rail:11:20",
       "source": "station:上海游泳馆",
       "target": "station:龙华",
       "value": "11号线",
@@ -18527,7 +18220,6 @@
       }
     },
     {
-      "id": "rail:11:21",
       "source": "station:龙华",
       "target": "station:云锦路",
       "value": "11号线",
@@ -18542,7 +18234,6 @@
       }
     },
     {
-      "id": "rail:11:22",
       "source": "station:云锦路",
       "target": "station:龙耀路",
       "value": "11号线",
@@ -18557,7 +18248,6 @@
       }
     },
     {
-      "id": "rail:11:23",
       "source": "station:龙耀路",
       "target": "station:东方体育中心",
       "value": "11号线",
@@ -18572,7 +18262,6 @@
       }
     },
     {
-      "id": "rail:11:24",
       "source": "station:东方体育中心",
       "target": "station:三林",
       "value": "11号线",
@@ -18587,7 +18276,6 @@
       }
     },
     {
-      "id": "rail:11:25",
       "source": "station:三林",
       "target": "station:三林东",
       "value": "11号线",
@@ -18602,7 +18290,6 @@
       }
     },
     {
-      "id": "rail:11:26",
       "source": "station:三林东",
       "target": "station:浦三路",
       "value": "11号线",
@@ -18617,7 +18304,6 @@
       }
     },
     {
-      "id": "rail:11:27",
       "source": "station:浦三路",
       "target": "station:康恒路",
       "value": "11号线",
@@ -18632,7 +18318,6 @@
       }
     },
     {
-      "id": "rail:11:28",
       "source": "station:康恒路",
       "target": "station:御桥",
       "value": "11号线",
@@ -18647,7 +18332,6 @@
       }
     },
     {
-      "id": "rail:11:29",
       "source": "station:御桥",
       "target": "station:罗山路",
       "value": "11号线",
@@ -18662,7 +18346,6 @@
       }
     },
     {
-      "id": "rail:11:30",
       "source": "station:罗山路",
       "target": "station:秀沿路",
       "value": "11号线",
@@ -18677,7 +18360,6 @@
       }
     },
     {
-      "id": "rail:11:31",
       "source": "station:秀沿路",
       "target": "station:康新公路",
       "value": "11号线",
@@ -18692,7 +18374,6 @@
       }
     },
     {
-      "id": "rail:11:32",
       "source": "station:康新公路",
       "target": "station:迪士尼",
       "value": "11号线",
@@ -18707,7 +18388,6 @@
       }
     },
     {
-      "id": "rail:11:33",
       "source": "station:嘉定新城",
       "target": "station:上海赛车场",
       "value": "11号线",
@@ -18722,7 +18402,6 @@
       }
     },
     {
-      "id": "rail:11:34",
       "source": "station:上海赛车场",
       "target": "station:昌吉东路",
       "value": "11号线",
@@ -18737,7 +18416,6 @@
       }
     },
     {
-      "id": "rail:11:35",
       "source": "station:昌吉东路",
       "target": "station:上海汽车城",
       "value": "11号线",
@@ -18752,7 +18430,6 @@
       }
     },
     {
-      "id": "rail:11:36",
       "source": "station:上海汽车城",
       "target": "station:安亭",
       "value": "11号线",
@@ -18767,7 +18444,6 @@
       }
     },
     {
-      "id": "rail:11:37",
       "source": "station:安亭",
       "target": "station:兆丰路",
       "value": "11号线",
@@ -18782,7 +18458,6 @@
       }
     },
     {
-      "id": "rail:11:38",
       "source": "station:兆丰路",
       "target": "station:光明路",
       "value": "11号线",
@@ -18797,7 +18472,6 @@
       }
     },
     {
-      "id": "rail:11:39",
       "source": "station:光明路",
       "target": "station:花桥",
       "value": "11号线",
@@ -18812,7 +18486,6 @@
       }
     },
     {
-      "id": "rail:12:1",
       "source": "station:七莘路",
       "target": "station:虹莘路",
       "value": "12号线",
@@ -18827,7 +18500,6 @@
       }
     },
     {
-      "id": "rail:12:2",
       "source": "station:虹莘路",
       "target": "station:顾戴路",
       "value": "12号线",
@@ -18842,7 +18514,6 @@
       }
     },
     {
-      "id": "rail:12:3",
       "source": "station:顾戴路",
       "target": "station:东兰路",
       "value": "12号线",
@@ -18857,7 +18528,6 @@
       }
     },
     {
-      "id": "rail:12:4",
       "source": "station:东兰路",
       "target": "station:虹梅路",
       "value": "12号线",
@@ -18872,7 +18542,6 @@
       }
     },
     {
-      "id": "rail:12:5",
       "source": "station:虹梅路",
       "target": "station:虹漕路",
       "value": "12号线",
@@ -18887,7 +18556,6 @@
       }
     },
     {
-      "id": "rail:12:6",
       "source": "station:虹漕路",
       "target": "station:桂林公园",
       "value": "12号线",
@@ -18902,7 +18570,6 @@
       }
     },
     {
-      "id": "rail:12:7",
       "source": "station:桂林公园",
       "target": "station:漕宝路",
       "value": "12号线",
@@ -18917,7 +18584,6 @@
       }
     },
     {
-      "id": "rail:12:8",
       "source": "station:漕宝路",
       "target": "station:龙漕路",
       "value": "12号线",
@@ -18932,7 +18598,6 @@
       }
     },
     {
-      "id": "rail:12:9",
       "source": "station:龙漕路",
       "target": "station:龙华",
       "value": "12号线",
@@ -18947,7 +18612,6 @@
       }
     },
     {
-      "id": "rail:12:10",
       "source": "station:龙华",
       "target": "station:龙华中路",
       "value": "12号线",
@@ -18962,7 +18626,6 @@
       }
     },
     {
-      "id": "rail:12:11",
       "source": "station:龙华中路",
       "target": "station:大木桥路",
       "value": "12号线",
@@ -18977,7 +18640,6 @@
       }
     },
     {
-      "id": "rail:12:12",
       "source": "station:大木桥路",
       "target": "station:嘉善路",
       "value": "12号线",
@@ -18992,7 +18654,6 @@
       }
     },
     {
-      "id": "rail:12:13",
       "source": "station:嘉善路",
       "target": "station:陕西南路",
       "value": "12号线",
@@ -19007,7 +18668,6 @@
       }
     },
     {
-      "id": "rail:12:14",
       "source": "station:陕西南路",
       "target": "station:南京西路",
       "value": "12号线",
@@ -19022,7 +18682,6 @@
       }
     },
     {
-      "id": "rail:12:15",
       "source": "station:南京西路",
       "target": "station:汉中路",
       "value": "12号线",
@@ -19037,7 +18696,6 @@
       }
     },
     {
-      "id": "rail:12:16",
       "source": "station:汉中路",
       "target": "station:曲阜路",
       "value": "12号线",
@@ -19052,7 +18710,6 @@
       }
     },
     {
-      "id": "rail:12:17",
       "source": "station:曲阜路",
       "target": "station:天潼路",
       "value": "12号线",
@@ -19067,7 +18724,6 @@
       }
     },
     {
-      "id": "rail:12:18",
       "source": "station:天潼路",
       "target": "station:国际客运中心",
       "value": "12号线",
@@ -19082,7 +18738,6 @@
       }
     },
     {
-      "id": "rail:12:19",
       "source": "station:国际客运中心",
       "target": "station:提篮桥",
       "value": "12号线",
@@ -19097,7 +18752,6 @@
       }
     },
     {
-      "id": "rail:12:20",
       "source": "station:提篮桥",
       "target": "station:大连路",
       "value": "12号线",
@@ -19112,7 +18766,6 @@
       }
     },
     {
-      "id": "rail:12:21",
       "source": "station:大连路",
       "target": "station:江浦公园",
       "value": "12号线",
@@ -19127,7 +18780,6 @@
       }
     },
     {
-      "id": "rail:12:22",
       "source": "station:江浦公园",
       "target": "station:宁国路",
       "value": "12号线",
@@ -19142,7 +18794,6 @@
       }
     },
     {
-      "id": "rail:12:23",
       "source": "station:宁国路",
       "target": "station:隆昌路",
       "value": "12号线",
@@ -19157,7 +18808,6 @@
       }
     },
     {
-      "id": "rail:12:24",
       "source": "station:隆昌路",
       "target": "station:爱国路",
       "value": "12号线",
@@ -19172,7 +18822,6 @@
       }
     },
     {
-      "id": "rail:12:25",
       "source": "station:爱国路",
       "target": "station:复兴岛",
       "value": "12号线",
@@ -19187,7 +18836,6 @@
       }
     },
     {
-      "id": "rail:12:26",
       "source": "station:复兴岛",
       "target": "station:东陆路",
       "value": "12号线",
@@ -19202,7 +18850,6 @@
       }
     },
     {
-      "id": "rail:12:27",
       "source": "station:东陆路",
       "target": "station:巨峰路",
       "value": "12号线",
@@ -19217,7 +18864,6 @@
       }
     },
     {
-      "id": "rail:12:28",
       "source": "station:巨峰路",
       "target": "station:杨高北路",
       "value": "12号线",
@@ -19232,7 +18878,6 @@
       }
     },
     {
-      "id": "rail:12:29",
       "source": "station:杨高北路",
       "target": "station:金京路",
       "value": "12号线",
@@ -19247,7 +18892,6 @@
       }
     },
     {
-      "id": "rail:12:30",
       "source": "station:金京路",
       "target": "station:申江路",
       "value": "12号线",
@@ -19262,7 +18906,6 @@
       }
     },
     {
-      "id": "rail:12:31",
       "source": "station:申江路",
       "target": "station:金海路",
       "value": "12号线",
@@ -19277,7 +18920,6 @@
       }
     },
     {
-      "id": "rail:13:1",
       "source": "station:金运路",
       "target": "station:金沙江西路",
       "value": "13号线",
@@ -19292,7 +18934,6 @@
       }
     },
     {
-      "id": "rail:13:2",
       "source": "station:金沙江西路",
       "target": "station:丰庄",
       "value": "13号线",
@@ -19307,7 +18948,6 @@
       }
     },
     {
-      "id": "rail:13:3",
       "source": "station:丰庄",
       "target": "station:祁连山南路",
       "value": "13号线",
@@ -19322,7 +18962,6 @@
       }
     },
     {
-      "id": "rail:13:4",
       "source": "station:祁连山南路",
       "target": "station:真北路",
       "value": "13号线",
@@ -19337,7 +18976,6 @@
       }
     },
     {
-      "id": "rail:13:5",
       "source": "station:真北路",
       "target": "station:大渡河路",
       "value": "13号线",
@@ -19352,7 +18990,6 @@
       }
     },
     {
-      "id": "rail:13:6",
       "source": "station:大渡河路",
       "target": "station:金沙江路",
       "value": "13号线",
@@ -19367,7 +19004,6 @@
       }
     },
     {
-      "id": "rail:13:7",
       "source": "station:金沙江路",
       "target": "station:隆德路",
       "value": "13号线",
@@ -19382,7 +19018,6 @@
       }
     },
     {
-      "id": "rail:13:8",
       "source": "station:隆德路",
       "target": "station:武宁路",
       "value": "13号线",
@@ -19397,7 +19032,6 @@
       }
     },
     {
-      "id": "rail:13:9",
       "source": "station:武宁路",
       "target": "station:长寿路",
       "value": "13号线",
@@ -19412,7 +19046,6 @@
       }
     },
     {
-      "id": "rail:13:10",
       "source": "station:长寿路",
       "target": "station:江宁路",
       "value": "13号线",
@@ -19427,7 +19060,6 @@
       }
     },
     {
-      "id": "rail:13:11",
       "source": "station:江宁路",
       "target": "station:汉中路",
       "value": "13号线",
@@ -19442,7 +19074,6 @@
       }
     },
     {
-      "id": "rail:13:12",
       "source": "station:汉中路",
       "target": "station:自然博物馆",
       "value": "13号线",
@@ -19457,7 +19088,6 @@
       }
     },
     {
-      "id": "rail:13:13",
       "source": "station:自然博物馆",
       "target": "station:南京西路",
       "value": "13号线",
@@ -19472,7 +19102,6 @@
       }
     },
     {
-      "id": "rail:13:14",
       "source": "station:南京西路",
       "target": "station:淮海中路",
       "value": "13号线",
@@ -19487,7 +19116,6 @@
       }
     },
     {
-      "id": "rail:13:15",
       "source": "station:淮海中路",
       "target": "station:一大会址·新天地",
       "value": "13号线",
@@ -19502,7 +19130,6 @@
       }
     },
     {
-      "id": "rail:13:16",
       "source": "station:一大会址·新天地",
       "target": "station:马当路",
       "value": "13号线",
@@ -19517,7 +19144,6 @@
       }
     },
     {
-      "id": "rail:13:17",
       "source": "station:马当路",
       "target": "station:世博会博物馆",
       "value": "13号线",
@@ -19532,7 +19158,6 @@
       }
     },
     {
-      "id": "rail:13:18",
       "source": "station:世博会博物馆",
       "target": "station:世博大道",
       "value": "13号线",
@@ -19547,7 +19172,6 @@
       }
     },
     {
-      "id": "rail:13:19",
       "source": "station:世博大道",
       "target": "station:长清路",
       "value": "13号线",
@@ -19562,7 +19186,6 @@
       }
     },
     {
-      "id": "rail:13:20",
       "source": "station:长清路",
       "target": "station:成山路",
       "value": "13号线",
@@ -19577,7 +19200,6 @@
       }
     },
     {
-      "id": "rail:13:21",
       "source": "station:成山路",
       "target": "station:东明路",
       "value": "13号线",
@@ -19592,7 +19214,6 @@
       }
     },
     {
-      "id": "rail:13:22",
       "source": "station:东明路",
       "target": "station:华鹏路",
       "value": "13号线",
@@ -19607,7 +19228,6 @@
       }
     },
     {
-      "id": "rail:13:23",
       "source": "station:华鹏路",
       "target": "station:下南路",
       "value": "13号线",
@@ -19622,7 +19242,6 @@
       }
     },
     {
-      "id": "rail:13:24",
       "source": "station:下南路",
       "target": "station:北蔡",
       "value": "13号线",
@@ -19637,7 +19256,6 @@
       }
     },
     {
-      "id": "rail:13:25",
       "source": "station:北蔡",
       "target": "station:陈春路",
       "value": "13号线",
@@ -19652,7 +19270,6 @@
       }
     },
     {
-      "id": "rail:13:26",
       "source": "station:陈春路",
       "target": "station:莲溪路",
       "value": "13号线",
@@ -19667,7 +19284,6 @@
       }
     },
     {
-      "id": "rail:13:27",
       "source": "station:莲溪路",
       "target": "station:华夏中路",
       "value": "13号线",
@@ -19682,7 +19298,6 @@
       }
     },
     {
-      "id": "rail:13:28",
       "source": "station:华夏中路",
       "target": "station:中科路",
       "value": "13号线",
@@ -19697,7 +19312,6 @@
       }
     },
     {
-      "id": "rail:13:29",
       "source": "station:中科路",
       "target": "station:学林路",
       "value": "13号线",
@@ -19712,7 +19326,6 @@
       }
     },
     {
-      "id": "rail:13:30",
       "source": "station:学林路",
       "target": "station:张江路",
       "value": "13号线",
@@ -19727,7 +19340,6 @@
       }
     },
     {
-      "id": "rail:14:1",
       "source": "station:封浜",
       "target": "station:乐秀路",
       "value": "14号线",
@@ -19742,7 +19354,6 @@
       }
     },
     {
-      "id": "rail:14:2",
       "source": "station:乐秀路",
       "target": "station:临洮路",
       "value": "14号线",
@@ -19757,7 +19368,6 @@
       }
     },
     {
-      "id": "rail:14:3",
       "source": "station:临洮路",
       "target": "station:嘉怡路",
       "value": "14号线",
@@ -19772,7 +19382,6 @@
       }
     },
     {
-      "id": "rail:14:4",
       "source": "station:嘉怡路",
       "target": "station:定边路",
       "value": "14号线",
@@ -19787,7 +19396,6 @@
       }
     },
     {
-      "id": "rail:14:5",
       "source": "station:定边路",
       "target": "station:真新新村",
       "value": "14号线",
@@ -19802,7 +19410,6 @@
       }
     },
     {
-      "id": "rail:14:6",
       "source": "station:真新新村",
       "target": "station:真光路",
       "value": "14号线",
@@ -19817,7 +19424,6 @@
       }
     },
     {
-      "id": "rail:14:7",
       "source": "station:真光路",
       "target": "station:铜川路",
       "value": "14号线",
@@ -19832,7 +19438,6 @@
       }
     },
     {
-      "id": "rail:14:8",
       "source": "station:铜川路",
       "target": "station:真如",
       "value": "14号线",
@@ -19847,7 +19452,6 @@
       }
     },
     {
-      "id": "rail:14:9",
       "source": "station:真如",
       "target": "station:中宁路",
       "value": "14号线",
@@ -19862,7 +19466,6 @@
       }
     },
     {
-      "id": "rail:14:10",
       "source": "station:中宁路",
       "target": "station:曹杨路",
       "value": "14号线",
@@ -19877,7 +19480,6 @@
       }
     },
     {
-      "id": "rail:14:11",
       "source": "station:曹杨路",
       "target": "station:武宁路",
       "value": "14号线",
@@ -19892,7 +19494,6 @@
       }
     },
     {
-      "id": "rail:14:12",
       "source": "station:武宁路",
       "target": "station:武定路",
       "value": "14号线",
@@ -19907,7 +19508,6 @@
       }
     },
     {
-      "id": "rail:14:13",
       "source": "station:武定路",
       "target": "station:静安寺",
       "value": "14号线",
@@ -19922,7 +19522,6 @@
       }
     },
     {
-      "id": "rail:14:14",
       "source": "station:静安寺",
       "target": "station:一大会址·黄陂南路",
       "value": "14号线",
@@ -19937,7 +19536,6 @@
       }
     },
     {
-      "id": "rail:14:15",
       "source": "station:一大会址·黄陂南路",
       "target": "station:大世界",
       "value": "14号线",
@@ -19952,7 +19550,6 @@
       }
     },
     {
-      "id": "rail:14:16",
       "source": "station:大世界",
       "target": "station:豫园",
       "value": "14号线",
@@ -19967,7 +19564,6 @@
       }
     },
     {
-      "id": "rail:14:17",
       "source": "station:豫园",
       "target": "station:陆家嘴",
       "value": "14号线",
@@ -19982,7 +19578,6 @@
       }
     },
     {
-      "id": "rail:14:18",
       "source": "station:陆家嘴",
       "target": "station:浦东南路(14号线)",
       "value": "14号线",
@@ -19997,7 +19592,6 @@
       }
     },
     {
-      "id": "rail:14:19",
       "source": "station:浦东南路(14号线)",
       "target": "station:浦东大道",
       "value": "14号线",
@@ -20012,7 +19606,6 @@
       }
     },
     {
-      "id": "rail:14:20",
       "source": "station:浦东大道",
       "target": "station:源深路",
       "value": "14号线",
@@ -20027,7 +19620,6 @@
       }
     },
     {
-      "id": "rail:14:21",
       "source": "station:源深路",
       "target": "station:昌邑路",
       "value": "14号线",
@@ -20042,7 +19634,6 @@
       }
     },
     {
-      "id": "rail:14:22",
       "source": "station:昌邑路",
       "target": "station:歇浦路",
       "value": "14号线",
@@ -20057,7 +19648,6 @@
       }
     },
     {
-      "id": "rail:14:23",
       "source": "station:歇浦路",
       "target": "station:云山路",
       "value": "14号线",
@@ -20072,7 +19662,6 @@
       }
     },
     {
-      "id": "rail:14:24",
       "source": "station:云山路",
       "target": "station:蓝天路",
       "value": "14号线",
@@ -20087,7 +19676,6 @@
       }
     },
     {
-      "id": "rail:14:25",
       "source": "station:蓝天路",
       "target": "station:黄杨路",
       "value": "14号线",
@@ -20102,7 +19690,6 @@
       }
     },
     {
-      "id": "rail:14:26",
       "source": "station:黄杨路",
       "target": "station:云顺路",
       "value": "14号线",
@@ -20117,7 +19704,6 @@
       }
     },
     {
-      "id": "rail:14:27",
       "source": "station:云顺路",
       "target": "station:浦东足球场",
       "value": "14号线",
@@ -20132,7 +19718,6 @@
       }
     },
     {
-      "id": "rail:14:28",
       "source": "station:浦东足球场",
       "target": "station:金粤路",
       "value": "14号线",
@@ -20147,7 +19732,6 @@
       }
     },
     {
-      "id": "rail:14:29",
       "source": "station:金粤路",
       "target": "station:桂桥路",
       "value": "14号线",
@@ -20162,7 +19746,6 @@
       }
     },
     {
-      "id": "rail:15:1",
       "source": "station:顾村公园",
       "target": "station:锦秋路",
       "value": "15号线",
@@ -20177,7 +19760,6 @@
       }
     },
     {
-      "id": "rail:15:2",
       "source": "station:锦秋路",
       "target": "station:丰翔路",
       "value": "15号线",
@@ -20192,7 +19774,6 @@
       }
     },
     {
-      "id": "rail:15:3",
       "source": "station:丰翔路",
       "target": "station:南大路",
       "value": "15号线",
@@ -20207,7 +19788,6 @@
       }
     },
     {
-      "id": "rail:15:4",
       "source": "station:南大路",
       "target": "station:祁安路",
       "value": "15号线",
@@ -20222,7 +19802,6 @@
       }
     },
     {
-      "id": "rail:15:5",
       "source": "station:祁安路",
       "target": "station:古浪路",
       "value": "15号线",
@@ -20237,7 +19816,6 @@
       }
     },
     {
-      "id": "rail:15:6",
       "source": "station:古浪路",
       "target": "station:武威东路",
       "value": "15号线",
@@ -20252,7 +19830,6 @@
       }
     },
     {
-      "id": "rail:15:7",
       "source": "station:武威东路",
       "target": "station:上海西站",
       "value": "15号线",
@@ -20267,7 +19844,6 @@
       }
     },
     {
-      "id": "rail:15:8",
       "source": "station:上海西站",
       "target": "station:铜川路",
       "value": "15号线",
@@ -20282,7 +19858,6 @@
       }
     },
     {
-      "id": "rail:15:9",
       "source": "station:铜川路",
       "target": "station:梅岭北路",
       "value": "15号线",
@@ -20297,7 +19872,6 @@
       }
     },
     {
-      "id": "rail:15:10",
       "source": "station:梅岭北路",
       "target": "station:大渡河路",
       "value": "15号线",
@@ -20312,7 +19886,6 @@
       }
     },
     {
-      "id": "rail:15:11",
       "source": "station:大渡河路",
       "target": "station:长风公园",
       "value": "15号线",
@@ -20327,7 +19900,6 @@
       }
     },
     {
-      "id": "rail:15:12",
       "source": "station:长风公园",
       "target": "station:娄山关路",
       "value": "15号线",
@@ -20342,7 +19914,6 @@
       }
     },
     {
-      "id": "rail:15:13",
       "source": "station:娄山关路",
       "target": "station:红宝石路",
       "value": "15号线",
@@ -20357,7 +19928,6 @@
       }
     },
     {
-      "id": "rail:15:14",
       "source": "station:红宝石路",
       "target": "station:姚虹路",
       "value": "15号线",
@@ -20372,7 +19942,6 @@
       }
     },
     {
-      "id": "rail:15:15",
       "source": "station:姚虹路",
       "target": "station:吴中路",
       "value": "15号线",
@@ -20387,7 +19956,6 @@
       }
     },
     {
-      "id": "rail:15:16",
       "source": "station:吴中路",
       "target": "station:桂林路",
       "value": "15号线",
@@ -20402,7 +19970,6 @@
       }
     },
     {
-      "id": "rail:15:17",
       "source": "station:桂林路",
       "target": "station:桂林公园",
       "value": "15号线",
@@ -20417,7 +19984,6 @@
       }
     },
     {
-      "id": "rail:15:18",
       "source": "station:桂林公园",
       "target": "station:上海南站",
       "value": "15号线",
@@ -20432,7 +19998,6 @@
       }
     },
     {
-      "id": "rail:15:19",
       "source": "station:上海南站",
       "target": "station:华东理工大学",
       "value": "15号线",
@@ -20447,7 +20012,6 @@
       }
     },
     {
-      "id": "rail:15:20",
       "source": "station:华东理工大学",
       "target": "station:罗秀路",
       "value": "15号线",
@@ -20462,7 +20026,6 @@
       }
     },
     {
-      "id": "rail:15:21",
       "source": "station:罗秀路",
       "target": "station:朱梅路",
       "value": "15号线",
@@ -20477,7 +20040,6 @@
       }
     },
     {
-      "id": "rail:15:22",
       "source": "station:朱梅路",
       "target": "station:景洪路",
       "value": "15号线",
@@ -20492,7 +20054,6 @@
       }
     },
     {
-      "id": "rail:15:23",
       "source": "station:景洪路",
       "target": "station:虹梅南路",
       "value": "15号线",
@@ -20507,7 +20068,6 @@
       }
     },
     {
-      "id": "rail:15:24",
       "source": "station:虹梅南路",
       "target": "station:景西路",
       "value": "15号线",
@@ -20522,7 +20082,6 @@
       }
     },
     {
-      "id": "rail:15:25",
       "source": "station:景西路",
       "target": "station:曙建路",
       "value": "15号线",
@@ -20537,7 +20096,6 @@
       }
     },
     {
-      "id": "rail:15:26",
       "source": "station:曙建路",
       "target": "station:双柏路",
       "value": "15号线",
@@ -20552,7 +20110,6 @@
       }
     },
     {
-      "id": "rail:15:27",
       "source": "station:双柏路",
       "target": "station:元江路",
       "value": "15号线",
@@ -20567,7 +20124,6 @@
       }
     },
     {
-      "id": "rail:15:28",
       "source": "station:元江路",
       "target": "station:永德路",
       "value": "15号线",
@@ -20582,7 +20138,6 @@
       }
     },
     {
-      "id": "rail:15:29",
       "source": "station:永德路",
       "target": "station:紫竹高新区",
       "value": "15号线",
@@ -20597,7 +20152,6 @@
       }
     },
     {
-      "id": "rail:16:1",
       "source": "station:龙阳路",
       "target": "station:华夏中路",
       "value": "16号线",
@@ -20612,7 +20166,6 @@
       }
     },
     {
-      "id": "rail:16:2",
       "source": "station:华夏中路",
       "target": "station:罗山路",
       "value": "16号线",
@@ -20627,7 +20180,6 @@
       }
     },
     {
-      "id": "rail:16:3",
       "source": "station:罗山路",
       "target": "station:周浦东",
       "value": "16号线",
@@ -20642,7 +20194,6 @@
       }
     },
     {
-      "id": "rail:16:4",
       "source": "station:周浦东",
       "target": "station:鹤沙航城",
       "value": "16号线",
@@ -20657,7 +20208,6 @@
       }
     },
     {
-      "id": "rail:16:5",
       "source": "station:鹤沙航城",
       "target": "station:航头东",
       "value": "16号线",
@@ -20672,7 +20222,6 @@
       }
     },
     {
-      "id": "rail:16:6",
       "source": "station:航头东",
       "target": "station:新场",
       "value": "16号线",
@@ -20687,7 +20236,6 @@
       }
     },
     {
-      "id": "rail:16:7",
       "source": "station:新场",
       "target": "station:野生动物园",
       "value": "16号线",
@@ -20702,7 +20250,6 @@
       }
     },
     {
-      "id": "rail:16:8",
       "source": "station:野生动物园",
       "target": "station:惠南",
       "value": "16号线",
@@ -20717,7 +20264,6 @@
       }
     },
     {
-      "id": "rail:16:9",
       "source": "station:惠南",
       "target": "station:惠南东",
       "value": "16号线",
@@ -20732,7 +20278,6 @@
       }
     },
     {
-      "id": "rail:16:10",
       "source": "station:惠南东",
       "target": "station:书院",
       "value": "16号线",
@@ -20747,7 +20292,6 @@
       }
     },
     {
-      "id": "rail:16:11",
       "source": "station:书院",
       "target": "station:临港大道",
       "value": "16号线",
@@ -20762,7 +20306,6 @@
       }
     },
     {
-      "id": "rail:16:12",
       "source": "station:临港大道",
       "target": "station:滴水湖",
       "value": "16号线",
@@ -20777,7 +20320,6 @@
       }
     },
     {
-      "id": "rail:17:1",
       "source": "station:虹桥火车站",
       "target": "station:国家会展中心(17号线)",
       "value": "17号线",
@@ -20792,7 +20334,6 @@
       }
     },
     {
-      "id": "rail:17:2",
       "source": "station:国家会展中心(17号线)",
       "target": "station:蟠龙路",
       "value": "17号线",
@@ -20807,7 +20348,6 @@
       }
     },
     {
-      "id": "rail:17:3",
       "source": "station:蟠龙路",
       "target": "station:徐盈路",
       "value": "17号线",
@@ -20822,7 +20362,6 @@
       }
     },
     {
-      "id": "rail:17:4",
       "source": "station:徐盈路",
       "target": "station:徐泾北城",
       "value": "17号线",
@@ -20837,7 +20376,6 @@
       }
     },
     {
-      "id": "rail:17:5",
       "source": "station:徐泾北城",
       "target": "station:嘉松中路",
       "value": "17号线",
@@ -20852,7 +20390,6 @@
       }
     },
     {
-      "id": "rail:17:6",
       "source": "station:嘉松中路",
       "target": "station:赵巷",
       "value": "17号线",
@@ -20867,7 +20404,6 @@
       }
     },
     {
-      "id": "rail:17:7",
       "source": "station:赵巷",
       "target": "station:汇金路",
       "value": "17号线",
@@ -20882,7 +20418,6 @@
       }
     },
     {
-      "id": "rail:17:8",
       "source": "station:汇金路",
       "target": "station:青浦新城",
       "value": "17号线",
@@ -20897,7 +20432,6 @@
       }
     },
     {
-      "id": "rail:17:9",
       "source": "station:青浦新城",
       "target": "station:漕盈路",
       "value": "17号线",
@@ -20912,7 +20446,6 @@
       }
     },
     {
-      "id": "rail:17:10",
       "source": "station:漕盈路",
       "target": "station:淀山湖大道",
       "value": "17号线",
@@ -20927,7 +20460,6 @@
       }
     },
     {
-      "id": "rail:17:11",
       "source": "station:淀山湖大道",
       "target": "station:朱家角",
       "value": "17号线",
@@ -20942,7 +20474,6 @@
       }
     },
     {
-      "id": "rail:17:12",
       "source": "station:朱家角",
       "target": "station:东方绿舟",
       "value": "17号线",
@@ -20957,7 +20488,6 @@
       }
     },
     {
-      "id": "rail:17:13",
       "source": "station:东方绿舟",
       "target": "station:西岑",
       "value": "17号线",
@@ -20972,7 +20502,6 @@
       }
     },
     {
-      "id": "rail:18:1",
       "source": "station:康文路",
       "target": "station:呼兰路",
       "value": "18号线",
@@ -20987,7 +20516,6 @@
       }
     },
     {
-      "id": "rail:18:2",
       "source": "station:呼兰路",
       "target": "station:爱辉路",
       "value": "18号线",
@@ -21002,7 +20530,6 @@
       }
     },
     {
-      "id": "rail:18:3",
       "source": "station:爱辉路",
       "target": "station:长江西路",
       "value": "18号线",
@@ -21017,7 +20544,6 @@
       }
     },
     {
-      "id": "rail:18:4",
       "source": "station:长江西路",
       "target": "station:通南路",
       "value": "18号线",
@@ -21032,7 +20558,6 @@
       }
     },
     {
-      "id": "rail:18:5",
       "source": "station:通南路",
       "target": "station:长江南路",
       "value": "18号线",
@@ -21047,7 +20572,6 @@
       }
     },
     {
-      "id": "rail:18:6",
       "source": "station:长江南路",
       "target": "station:殷高路",
       "value": "18号线",
@@ -21062,7 +20586,6 @@
       }
     },
     {
-      "id": "rail:18:7",
       "source": "station:殷高路",
       "target": "station:上海财经大学",
       "value": "18号线",
@@ -21077,7 +20600,6 @@
       }
     },
     {
-      "id": "rail:18:8",
       "source": "station:上海财经大学",
       "target": "station:复旦大学",
       "value": "18号线",
@@ -21092,7 +20614,6 @@
       }
     },
     {
-      "id": "rail:18:9",
       "source": "station:复旦大学",
       "target": "station:国权路",
       "value": "18号线",
@@ -21107,7 +20628,6 @@
       }
     },
     {
-      "id": "rail:18:10",
       "source": "station:国权路",
       "target": "station:抚顺路",
       "value": "18号线",
@@ -21122,7 +20642,6 @@
       }
     },
     {
-      "id": "rail:18:11",
       "source": "station:抚顺路",
       "target": "station:江浦路",
       "value": "18号线",
@@ -21137,7 +20656,6 @@
       }
     },
     {
-      "id": "rail:18:12",
       "source": "station:江浦路",
       "target": "station:江浦公园",
       "value": "18号线",
@@ -21152,7 +20670,6 @@
       }
     },
     {
-      "id": "rail:18:13",
       "source": "station:江浦公园",
       "target": "station:平凉路",
       "value": "18号线",
@@ -21167,7 +20684,6 @@
       }
     },
     {
-      "id": "rail:18:14",
       "source": "station:平凉路",
       "target": "station:丹阳路",
       "value": "18号线",
@@ -21182,7 +20698,6 @@
       }
     },
     {
-      "id": "rail:18:15",
       "source": "station:丹阳路",
       "target": "station:昌邑路",
       "value": "18号线",
@@ -21197,7 +20712,6 @@
       }
     },
     {
-      "id": "rail:18:16",
       "source": "station:昌邑路",
       "target": "station:民生路",
       "value": "18号线",
@@ -21212,7 +20726,6 @@
       }
     },
     {
-      "id": "rail:18:17",
       "source": "station:民生路",
       "target": "station:杨高中路",
       "value": "18号线",
@@ -21227,7 +20740,6 @@
       }
     },
     {
-      "id": "rail:18:18",
       "source": "station:杨高中路",
       "target": "station:迎春路",
       "value": "18号线",
@@ -21242,7 +20754,6 @@
       }
     },
     {
-      "id": "rail:18:19",
       "source": "station:迎春路",
       "target": "station:龙阳路",
       "value": "18号线",
@@ -21257,7 +20768,6 @@
       }
     },
     {
-      "id": "rail:18:20",
       "source": "station:龙阳路",
       "target": "station:芳芯路",
       "value": "18号线",
@@ -21272,7 +20782,6 @@
       }
     },
     {
-      "id": "rail:18:21",
       "source": "station:芳芯路",
       "target": "station:北中路",
       "value": "18号线",
@@ -21287,7 +20796,6 @@
       }
     },
     {
-      "id": "rail:18:22",
       "source": "station:北中路",
       "target": "station:莲溪路",
       "value": "18号线",
@@ -21302,7 +20810,6 @@
       }
     },
     {
-      "id": "rail:18:23",
       "source": "station:莲溪路",
       "target": "station:御桥",
       "value": "18号线",
@@ -21317,7 +20824,6 @@
       }
     },
     {
-      "id": "rail:18:24",
       "source": "station:御桥",
       "target": "station:康桥",
       "value": "18号线",
@@ -21332,7 +20838,6 @@
       }
     },
     {
-      "id": "rail:18:25",
       "source": "station:康桥",
       "target": "station:周浦",
       "value": "18号线",
@@ -21347,7 +20852,6 @@
       }
     },
     {
-      "id": "rail:18:26",
       "source": "station:周浦",
       "target": "station:繁荣路",
       "value": "18号线",
@@ -21362,7 +20866,6 @@
       }
     },
     {
-      "id": "rail:18:27",
       "source": "station:繁荣路",
       "target": "station:沈梅路",
       "value": "18号线",
@@ -21377,7 +20880,6 @@
       }
     },
     {
-      "id": "rail:18:28",
       "source": "station:沈梅路",
       "target": "station:鹤涛路",
       "value": "18号线",
@@ -21392,7 +20894,6 @@
       }
     },
     {
-      "id": "rail:18:29",
       "source": "station:鹤涛路",
       "target": "station:下沙",
       "value": "18号线",
@@ -21407,7 +20908,6 @@
       }
     },
     {
-      "id": "rail:18:30",
       "source": "station:下沙",
       "target": "station:航头",
       "value": "18号线",
@@ -21422,7 +20922,6 @@
       }
     },
     {
-      "id": "rail:19:1",
       "source": "station:浦东1号2号航站楼",
       "target": "station:龙阳路",
       "value": "磁浮线",
@@ -21437,7 +20936,6 @@
       }
     },
     {
-      "id": "rail:20:1",
       "source": "station:沈杜公路",
       "target": "station:三鲁公路",
       "value": "浦江线",
@@ -21452,7 +20950,6 @@
       }
     },
     {
-      "id": "rail:20:2",
       "source": "station:三鲁公路",
       "target": "station:闵瑞路",
       "value": "浦江线",
@@ -21467,7 +20964,6 @@
       }
     },
     {
-      "id": "rail:20:3",
       "source": "station:闵瑞路",
       "target": "station:浦航路",
       "value": "浦江线",
@@ -21482,7 +20978,6 @@
       }
     },
     {
-      "id": "rail:20:4",
       "source": "station:浦航路",
       "target": "station:东城一路",
       "value": "浦江线",
@@ -21497,7 +20992,6 @@
       }
     },
     {
-      "id": "rail:20:5",
       "source": "station:东城一路",
       "target": "station:汇臻路",
       "value": "浦江线",
@@ -21512,7 +21006,6 @@
       }
     },
     {
-      "id": "rail:21:1",
       "source": "station:虹桥2号航站楼",
       "target": "station:中春路",
       "value": "市域机场线",
@@ -21527,7 +21020,6 @@
       }
     },
     {
-      "id": "rail:21:2",
       "source": "station:中春路",
       "target": "station:景洪路",
       "value": "市域机场线",
@@ -21542,7 +21034,6 @@
       }
     },
     {
-      "id": "rail:21:3",
       "source": "station:景洪路",
       "target": "station:三林南",
       "value": "市域机场线",
@@ -21557,7 +21048,6 @@
       }
     },
     {
-      "id": "rail:21:4",
       "source": "station:三林南",
       "target": "station:康桥东",
       "value": "市域机场线",
@@ -21572,7 +21062,6 @@
       }
     },
     {
-      "id": "rail:21:5",
       "source": "station:康桥东",
       "target": "station:上海国际旅游度假区",
       "value": "市域机场线",
@@ -21587,7 +21076,6 @@
       }
     },
     {
-      "id": "rail:21:6",
       "source": "station:上海国际旅游度假区",
       "target": "station:浦东1号2号航站楼",
       "value": "市域机场线",

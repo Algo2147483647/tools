@@ -328,7 +328,6 @@
   },
   "edges": [
     {
-      "id": "subject.probability-theory--pr.space",
       "source": "subject.probability-theory",
       "target": "pr.space",
       "value": "contains",
@@ -338,7 +337,6 @@
       }
     },
     {
-      "id": "pr.space--pr.independence",
       "source": "pr.space",
       "target": "pr.independence",
       "value": "prerequisite",
@@ -348,7 +346,6 @@
       }
     },
     {
-      "id": "pr.space--pr.convergence",
       "source": "pr.space",
       "target": "pr.convergence",
       "value": "prerequisite",
@@ -358,7 +355,6 @@
       }
     },
     {
-      "id": "pr.independence--pr.borel-cantelli",
       "source": "pr.independence",
       "target": "pr.borel-cantelli",
       "value": "prerequisite",
@@ -368,7 +364,6 @@
       }
     },
     {
-      "id": "pr.borel-cantelli--pr.slln",
       "source": "pr.borel-cantelli",
       "target": "pr.slln",
       "value": "prerequisite",
@@ -378,7 +373,6 @@
       }
     },
     {
-      "id": "pr.independence--pr.characteristic",
       "source": "pr.independence",
       "target": "pr.characteristic",
       "value": "prerequisite",
@@ -388,7 +382,6 @@
       }
     },
     {
-      "id": "pr.convergence--pr.weak",
       "source": "pr.convergence",
       "target": "pr.weak",
       "value": "prerequisite",
@@ -398,7 +391,6 @@
       }
     },
     {
-      "id": "pr.characteristic--pr.clt",
       "source": "pr.characteristic",
       "target": "pr.clt",
       "value": "prerequisite",
@@ -408,7 +400,6 @@
       }
     },
     {
-      "id": "pr.weak--pr.clt",
       "source": "pr.weak",
       "target": "pr.clt",
       "value": "prerequisite",
@@ -418,7 +409,6 @@
       }
     },
     {
-      "id": "pr.space--pr.conditional",
       "source": "pr.space",
       "target": "pr.conditional",
       "value": "prerequisite",
@@ -428,7 +418,6 @@
       }
     },
     {
-      "id": "pr.conditional--pr.regular",
       "source": "pr.conditional",
       "target": "pr.regular",
       "value": "prerequisite",
@@ -438,7 +427,6 @@
       }
     },
     {
-      "id": "pr.convergence--pr.ui",
       "source": "pr.convergence",
       "target": "pr.ui",
       "value": "prerequisite",
@@ -448,7 +436,6 @@
       }
     },
     {
-      "id": "pr.conditional--pr.martingale",
       "source": "pr.conditional",
       "target": "pr.martingale",
       "value": "prerequisite",
@@ -458,7 +445,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.doob",
       "source": "pr.martingale",
       "target": "pr.doob",
       "value": "prerequisite",
@@ -468,7 +454,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.stopping",
       "source": "pr.martingale",
       "target": "pr.stopping",
       "value": "prerequisite",
@@ -478,7 +463,6 @@
       }
     },
     {
-      "id": "pr.ui--pr.stopping",
       "source": "pr.ui",
       "target": "pr.stopping",
       "value": "prerequisite",
@@ -488,7 +472,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.martingale-limit",
       "source": "pr.martingale",
       "target": "pr.martingale-limit",
       "value": "prerequisite",
@@ -498,7 +481,6 @@
       }
     },
     {
-      "id": "pr.ui--pr.martingale-limit",
       "source": "pr.ui",
       "target": "pr.martingale-limit",
       "value": "prerequisite",
@@ -508,7 +490,6 @@
       }
     },
     {
-      "id": "pr.conditional--pr.markov",
       "source": "pr.conditional",
       "target": "pr.markov",
       "value": "prerequisite",
@@ -518,7 +499,6 @@
       }
     },
     {
-      "id": "pr.space--pr.extension",
       "source": "pr.space",
       "target": "pr.extension",
       "value": "prerequisite",
@@ -528,7 +508,6 @@
       }
     },
     {
-      "id": "pr.extension--pr.brownian",
       "source": "pr.extension",
       "target": "pr.brownian",
       "value": "prerequisite",
@@ -538,7 +517,6 @@
       }
     },
     {
-      "id": "pr.independence--pr.brownian",
       "source": "pr.independence",
       "target": "pr.brownian",
       "value": "prerequisite",
@@ -548,7 +526,6 @@
       }
     },
     {
-      "id": "pr.brownian--pr.ito-integral",
       "source": "pr.brownian",
       "target": "pr.ito-integral",
       "value": "prerequisite",
@@ -558,7 +535,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.ito-integral",
       "source": "pr.martingale",
       "target": "pr.ito-integral",
       "value": "prerequisite",
@@ -568,7 +544,6 @@
       }
     },
     {
-      "id": "pr.ito-integral--pr.ito-formula",
       "source": "pr.ito-integral",
       "target": "pr.ito-formula",
       "value": "prerequisite",

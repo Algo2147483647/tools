@@ -1,4 +1,5 @@
 import { applyGraphCommand, type CommandResult } from "../graph/commands";
+import { edgePairKey, getEdgeKey } from "../graph/edgeKeys";
 import { indexHierarchy } from "../graph/compound/hierarchy";
 import { normalizeDagInput } from "../graph/normalize";
 import { serializeDag } from "../graph/serialize";
@@ -7,7 +8,7 @@ import { getSpaceMetadata, validateSpaceCoordinates } from "../graph/space";
 import { getTimelineClock } from "../graph/timeline/clock";
 import { getTimelineReferenceTime } from "../graph/timeline/editing";
 import { parseNodeTimeline, parseTimelineDate } from "../graph/timeline/time";
-import type { GraphChartType, NormalizedDag } from "../graph/types";
+import type { EdgeEndpoints, GraphChartType, NormalizedDag } from "../graph/types";
 import { isRecord } from "../shared/json";
 import type { DomainInstruction } from "./domainRegistry";
 
@@ -29,6 +30,11 @@ function idsArg(value: unknown, field: string): string[] {
   if (!Array.isArray(value) || !value.length) throw new Error(`${field} must be a non-empty array.`);
   return [...new Set(value.map((id) => textArg(id, field)))];
 }
+function edgeEndpoints(value: unknown): EdgeEndpoints {
+  if (!isRecord(value)) throw new Error("Expected an edge with source and target.");
+  return { source: textArg(value.source, "source"), target: textArg(value.target, "target") };
+}
+
 function vectorArg(value: unknown, dimensions: number): number[] {
   if (!Array.isArray(value) || value.length !== dimensions) throw new Error(`Expected ${dimensions} coordinates.`);
   return value.map((v) => numberArg(v, "coordinate"));
@@ -55,7 +61,7 @@ export function inspectDomain(dag: NormalizedDag, instruction: DomainInstruction
       : Object.prototype.hasOwnProperty.call(dag.nodes, textArg(args.id, "id"))
         ? dag.nodes[String(args.id)]
         : undefined;
-  if (args.id !== undefined && family !== "edge-data" && !node) throw new Error(`Unknown node ${args.id}.`);
+  if (args.id !== undefined && !node) throw new Error(`Unknown node ${args.id}.`);
   const keys = args.id === undefined ? Object.keys(dag.nodes).sort() : [String(args.id)];
   if (family === "group") {
     const index = indexHierarchy(dag);
@@ -128,7 +134,7 @@ export function inspectDomain(dag: NormalizedDag, instruction: DomainInstruction
       command,
       dag.edges
         .filter((e) => args.id === undefined || e.source === args.id || e.target === args.id)
-        .map((e) => ({ ...e, feedback: feedback.has(e.id) })),
+        .map((e) => ({ ...e, feedback: feedback.has(getEdgeKey(e)) })),
       args,
     );
     return { ...page, data: { nodes: page.data, edges: edgePage } };
@@ -146,8 +152,13 @@ export function inspectDomain(dag: NormalizedDag, instruction: DomainInstruction
     return { ...page, data: { metadata, bounds, nodes: page.data } };
   }
   if (family === "edge-data") {
-    const edges = args.id === undefined ? dag.edges : dag.edges.filter((e) => e.id === textArg(args.id, "id"));
-    if (args.id !== undefined && !edges.length) throw new Error(`Unknown edge ${args.id}.`);
+    const source = args.source === undefined ? undefined : textArg(args.source, "source");
+    const target = args.target === undefined ? undefined : textArg(args.target, "target");
+    const edges = dag.edges.filter(
+      (edge) => (source === undefined || edge.source === source) && (target === undefined || edge.target === target),
+    );
+    if (source !== undefined && target !== undefined && !edges.length)
+      throw new Error(`Unknown edge ${source} → ${target}.`);
     return queryPage(command, edges, args);
   }
   throw new Error(`No query handler for ${command}.`);
@@ -265,13 +276,17 @@ export function mutateDomain(
     }
     return { dag: working, changedKeys: ids, message: `Updated ${ids.length} ${family} node(s).` };
   } else if (family === "flow" || family === "edge-data") {
-    const ids =
-      family === "flow" && action === "scale"
-        ? idsArg(args.edges, "edges")
-        : [textArg(family === "flow" ? args.edge : args.id, "edge ID")];
-    for (const id of ids) {
-      const edge = document.edges.find((e) => e.id === id);
-      if (!edge) throw new Error(`Unknown edge ${id}.`);
+    let endpoints: EdgeEndpoints[];
+    if (family === "flow" && action === "scale") {
+      if (!Array.isArray(args.edges) || !args.edges.length) throw new Error("edges must be a non-empty array.");
+      endpoints = args.edges.map(edgeEndpoints);
+    } else endpoints = [edgeEndpoints(args)];
+
+    const edges = new Map(document.edges.map((edge) => [edgePairKey(edge), edge]));
+    const requested = new Map(endpoints.map((edge) => [edgePairKey(edge), edge]));
+    for (const [key, { source, target }] of requested) {
+      const edge = edges.get(key);
+      if (!edge) throw new Error(`Unknown edge ${source} → ${target}.`);
       if (family === "flow") {
         const value =
           action === "scale"

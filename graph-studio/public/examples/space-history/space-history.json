@@ -5504,7 +5504,6 @@
   },
   "edges": [
     {
-      "id": "part-of:sputnik-1.phase:sputnik-1.launch",
       "source": "sputnik-1.phase",
       "target": "sputnik-1.launch",
       "value": "Contains milestone",
@@ -5517,7 +5516,6 @@
       }
     },
     {
-      "id": "part-of:sputnik-1.phase:sputnik-1.reentry",
       "source": "sputnik-1.phase",
       "target": "sputnik-1.reentry",
       "value": "Contains milestone",
@@ -5530,7 +5528,6 @@
       }
     },
     {
-      "id": "sequence:sputnik-1.launch:sputnik-1.reentry",
       "source": "sputnik-1.launch",
       "target": "sputnik-1.reentry",
       "value": "Next recorded mission milestone",
@@ -5543,7 +5540,6 @@
       }
     },
     {
-      "id": "part-of:sputnik-2.phase:sputnik-2.launch",
       "source": "sputnik-2.phase",
       "target": "sputnik-2.launch",
       "value": "Contains milestone",
@@ -5556,7 +5552,6 @@
       }
     },
     {
-      "id": "part-of:sputnik-2.phase:sputnik-2.reentry",
       "source": "sputnik-2.phase",
       "target": "sputnik-2.reentry",
       "value": "Contains milestone",
@@ -5569,7 +5564,6 @@
       }
     },
     {
-      "id": "sequence:sputnik-2.launch:sputnik-2.reentry",
       "source": "sputnik-2.launch",
       "target": "sputnik-2.reentry",
       "value": "Next recorded mission milestone",
@@ -5582,7 +5576,6 @@
       }
     },
     {
-      "id": "part-of:explorer-1.phase:explorer-1.launch",
       "source": "explorer-1.phase",
       "target": "explorer-1.launch",
       "value": "Contains milestone",
@@ -5595,7 +5588,6 @@
       }
     },
     {
-      "id": "part-of:explorer-1.phase:explorer-1.reentry",
       "source": "explorer-1.phase",
       "target": "explorer-1.reentry",
       "value": "Contains milestone",
@@ -5608,7 +5600,6 @@
       }
     },
     {
-      "id": "sequence:explorer-1.launch:explorer-1.reentry",
       "source": "explorer-1.launch",
       "target": "explorer-1.reentry",
       "value": "Next recorded mission milestone",
@@ -5621,7 +5612,6 @@
       }
     },
     {
-      "id": "part-of:vostok-6.phase:vostok-6.launch",
       "source": "vostok-6.phase",
       "target": "vostok-6.launch",
       "value": "Contains milestone",
@@ -5634,7 +5624,6 @@
       }
     },
     {
-      "id": "part-of:vostok-6.phase:vostok-6.return",
       "source": "vostok-6.phase",
       "target": "vostok-6.return",
       "value": "Contains milestone",
@@ -5647,7 +5636,6 @@
       }
     },
     {
-      "id": "sequence:vostok-6.launch:vostok-6.return",
       "source": "vostok-6.launch",
       "target": "vostok-6.return",
       "value": "Next recorded mission milestone",
@@ -5660,7 +5648,6 @@
       }
     },
     {
-      "id": "part-of:voskhod-2.phase:voskhod-2.launch",
       "source": "voskhod-2.phase",
       "target": "voskhod-2.launch",
       "value": "Contains milestone",
@@ -5673,7 +5660,6 @@
       }
     },
     {
-      "id": "part-of:voskhod-2.phase:voskhod-2.eva",
       "source": "voskhod-2.phase",
       "target": "voskhod-2.eva",
       "value": "Contains milestone",
@@ -5686,7 +5672,6 @@
       }
     },
     {
-      "id": "part-of:voskhod-2.phase:voskhod-2.return",
       "source": "voskhod-2.phase",
       "target": "voskhod-2.return",
       "value": "Contains milestone",
@@ -5699,7 +5684,6 @@
       }
     },
     {
-      "id": "sequence:voskhod-2.launch:voskhod-2.eva",
       "source": "voskhod-2.launch",
       "target": "voskhod-2.eva",
       "value": "Next recorded mission milestone",
@@ -5712,7 +5696,6 @@
       }
     },
     {
-      "id": "sequence:voskhod-2.eva:voskhod-2.return",
       "source": "voskhod-2.eva",
       "target": "voskhod-2.return",
       "value": "Next recorded mission milestone",
@@ -5725,7 +5708,6 @@
       }
     },
     {
-      "id": "part-of:gemini-4.phase:gemini-4.launch",
       "source": "gemini-4.phase",
       "target": "gemini-4.launch",
       "value": "Contains milestone",
@@ -5738,7 +5720,6 @@
       }
     },
     {
-      "id": "part-of:gemini-4.phase:gemini-4.eva",
       "source": "gemini-4.phase",
       "target": "gemini-4.eva",
       "value": "Contains milestone",
@@ -5751,7 +5732,6 @@
       }
     },
     {
-      "id": "part-of:gemini-4.phase:gemini-4.return",
       "source": "gemini-4.phase",
       "target": "gemini-4.return",
       "value": "Contains milestone",
@@ -5764,7 +5744,6 @@
       }
     },
     {
-      "id": "sequence:gemini-4.launch:gemini-4.eva",
       "source": "gemini-4.launch",
       "target": "gemini-4.eva",
       "value": "Next recorded mission milestone",
@@ -5777,7 +5756,6 @@
       }
     },
     {
-      "id": "sequence:gemini-4.eva:gemini-4.return",
       "source": "gemini-4.eva",
       "target": "gemini-4.return",
       "value": "Next recorded mission milestone",
@@ -5790,7 +5768,6 @@
       }
     },
     {
-      "id": "part-of:gemini-7.phase:gemini-7.launch",
       "source": "gemini-7.phase",
       "target": "gemini-7.launch",
       "value": "Contains milestone",
@@ -5803,7 +5780,6 @@
       }
     },
     {
-      "id": "part-of:gemini-7.phase:gemini-7.rendezvous",
       "source": "gemini-7.phase",
       "target": "gemini-7.rendezvous",
       "value": "Contains milestone",
@@ -5816,7 +5792,6 @@
       }
     },
     {
-      "id": "part-of:gemini-7.phase:gemini-7.return",
       "source": "gemini-7.phase",
       "target": "gemini-7.return",
       "value": "Contains milestone",
@@ -5829,7 +5804,6 @@
       }
     },
     {
-      "id": "sequence:gemini-7.launch:gemini-7.rendezvous",
       "source": "gemini-7.launch",
       "target": "gemini-7.rendezvous",
       "value": "Next recorded mission milestone",
@@ -5842,7 +5816,6 @@
       }
     },
     {
-      "id": "sequence:gemini-7.rendezvous:gemini-7.return",
       "source": "gemini-7.rendezvous",
       "target": "gemini-7.return",
       "value": "Next recorded mission milestone",
@@ -5855,7 +5828,6 @@
       }
     },
     {
-      "id": "part-of:gemini-8.phase:gemini-8.launch",
       "source": "gemini-8.phase",
       "target": "gemini-8.launch",
       "value": "Contains milestone",
@@ -5868,7 +5840,6 @@
       }
     },
     {
-      "id": "part-of:gemini-8.phase:gemini-8.dock",
       "source": "gemini-8.phase",
       "target": "gemini-8.dock",
       "value": "Contains milestone",
@@ -5881,7 +5852,6 @@
       }
     },
     {
-      "id": "part-of:gemini-8.phase:gemini-8.return",
       "source": "gemini-8.phase",
       "target": "gemini-8.return",
       "value": "Contains milestone",
@@ -5894,7 +5864,6 @@
       }
     },
     {
-      "id": "sequence:gemini-8.launch:gemini-8.dock",
       "source": "gemini-8.launch",
       "target": "gemini-8.dock",
       "value": "Next recorded mission milestone",
@@ -5907,7 +5876,6 @@
       }
     },
     {
-      "id": "sequence:gemini-8.dock:gemini-8.return",
       "source": "gemini-8.dock",
       "target": "gemini-8.return",
       "value": "Next recorded mission milestone",
@@ -5920,7 +5888,6 @@
       }
     },
     {
-      "id": "part-of:apollo-8.phase:apollo-8.launch",
       "source": "apollo-8.phase",
       "target": "apollo-8.launch",
       "value": "Contains milestone",
@@ -5933,7 +5900,6 @@
       }
     },
     {
-      "id": "part-of:apollo-8.phase:apollo-8.milestone",
       "source": "apollo-8.phase",
       "target": "apollo-8.milestone",
       "value": "Contains milestone",
@@ -5946,7 +5912,6 @@
       }
     },
     {
-      "id": "part-of:apollo-8.phase:apollo-8.return",
       "source": "apollo-8.phase",
       "target": "apollo-8.return",
       "value": "Contains milestone",
@@ -5959,7 +5924,6 @@
       }
     },
     {
-      "id": "sequence:apollo-8.launch:apollo-8.milestone",
       "source": "apollo-8.launch",
       "target": "apollo-8.milestone",
       "value": "Next recorded mission milestone",
@@ -5972,7 +5936,6 @@
       }
     },
     {
-      "id": "sequence:apollo-8.milestone:apollo-8.return",
       "source": "apollo-8.milestone",
       "target": "apollo-8.return",
       "value": "Next recorded mission milestone",
@@ -5985,7 +5948,6 @@
       }
     },
     {
-      "id": "part-of:apollo-10.phase:apollo-10.launch",
       "source": "apollo-10.phase",
       "target": "apollo-10.launch",
       "value": "Contains milestone",
@@ -5998,7 +5960,6 @@
       }
     },
     {
-      "id": "part-of:apollo-10.phase:apollo-10.milestone",
       "source": "apollo-10.phase",
       "target": "apollo-10.milestone",
       "value": "Contains milestone",
@@ -6011,7 +5972,6 @@
       }
     },
     {
-      "id": "part-of:apollo-10.phase:apollo-10.return",
       "source": "apollo-10.phase",
       "target": "apollo-10.return",
       "value": "Contains milestone",
@@ -6024,7 +5984,6 @@
       }
     },
     {
-      "id": "sequence:apollo-10.launch:apollo-10.milestone",
       "source": "apollo-10.launch",
       "target": "apollo-10.milestone",
       "value": "Next recorded mission milestone",
@@ -6037,7 +5996,6 @@
       }
     },
     {
-      "id": "sequence:apollo-10.milestone:apollo-10.return",
       "source": "apollo-10.milestone",
       "target": "apollo-10.return",
       "value": "Next recorded mission milestone",
@@ -6050,7 +6008,6 @@
       }
     },
     {
-      "id": "part-of:apollo-12.phase:apollo-12.launch",
       "source": "apollo-12.phase",
       "target": "apollo-12.launch",
       "value": "Contains milestone",
@@ -6063,7 +6020,6 @@
       }
     },
     {
-      "id": "part-of:apollo-12.phase:apollo-12.milestone",
       "source": "apollo-12.phase",
       "target": "apollo-12.milestone",
       "value": "Contains milestone",
@@ -6076,7 +6032,6 @@
       }
     },
     {
-      "id": "part-of:apollo-12.phase:apollo-12.return",
       "source": "apollo-12.phase",
       "target": "apollo-12.return",
       "value": "Contains milestone",
@@ -6089,7 +6044,6 @@
       }
     },
     {
-      "id": "sequence:apollo-12.launch:apollo-12.milestone",
       "source": "apollo-12.launch",
       "target": "apollo-12.milestone",
       "value": "Next recorded mission milestone",
@@ -6102,7 +6056,6 @@
       }
     },
     {
-      "id": "sequence:apollo-12.milestone:apollo-12.return",
       "source": "apollo-12.milestone",
       "target": "apollo-12.return",
       "value": "Next recorded mission milestone",
@@ -6115,7 +6068,6 @@
       }
     },
     {
-      "id": "part-of:apollo-13.phase:apollo-13.launch",
       "source": "apollo-13.phase",
       "target": "apollo-13.launch",
       "value": "Contains milestone",
@@ -6128,7 +6080,6 @@
       }
     },
     {
-      "id": "part-of:apollo-13.phase:apollo-13.milestone",
       "source": "apollo-13.phase",
       "target": "apollo-13.milestone",
       "value": "Contains milestone",
@@ -6141,7 +6092,6 @@
       }
     },
     {
-      "id": "part-of:apollo-13.phase:apollo-13.return",
       "source": "apollo-13.phase",
       "target": "apollo-13.return",
       "value": "Contains milestone",
@@ -6154,7 +6104,6 @@
       }
     },
     {
-      "id": "sequence:apollo-13.launch:apollo-13.milestone",
       "source": "apollo-13.launch",
       "target": "apollo-13.milestone",
       "value": "Next recorded mission milestone",
@@ -6167,7 +6116,6 @@
       }
     },
     {
-      "id": "sequence:apollo-13.milestone:apollo-13.return",
       "source": "apollo-13.milestone",
       "target": "apollo-13.return",
       "value": "Next recorded mission milestone",
@@ -6180,7 +6128,6 @@
       }
     },
     {
-      "id": "part-of:apollo-14.phase:apollo-14.launch",
       "source": "apollo-14.phase",
       "target": "apollo-14.launch",
       "value": "Contains milestone",
@@ -6193,7 +6140,6 @@
       }
     },
     {
-      "id": "part-of:apollo-14.phase:apollo-14.milestone",
       "source": "apollo-14.phase",
       "target": "apollo-14.milestone",
       "value": "Contains milestone",
@@ -6206,7 +6152,6 @@
       }
     },
     {
-      "id": "part-of:apollo-14.phase:apollo-14.return",
       "source": "apollo-14.phase",
       "target": "apollo-14.return",
       "value": "Contains milestone",
@@ -6219,7 +6164,6 @@
       }
     },
     {
-      "id": "sequence:apollo-14.launch:apollo-14.milestone",
       "source": "apollo-14.launch",
       "target": "apollo-14.milestone",
       "value": "Next recorded mission milestone",
@@ -6232,7 +6176,6 @@
       }
     },
     {
-      "id": "sequence:apollo-14.milestone:apollo-14.return",
       "source": "apollo-14.milestone",
       "target": "apollo-14.return",
       "value": "Next recorded mission milestone",
@@ -6245,7 +6188,6 @@
       }
     },
     {
-      "id": "part-of:apollo-15.phase:apollo-15.launch",
       "source": "apollo-15.phase",
       "target": "apollo-15.launch",
       "value": "Contains milestone",
@@ -6258,7 +6200,6 @@
       }
     },
     {
-      "id": "part-of:apollo-15.phase:apollo-15.milestone",
       "source": "apollo-15.phase",
       "target": "apollo-15.milestone",
       "value": "Contains milestone",
@@ -6271,7 +6212,6 @@
       }
     },
     {
-      "id": "part-of:apollo-15.phase:apollo-15.return",
       "source": "apollo-15.phase",
       "target": "apollo-15.return",
       "value": "Contains milestone",
@@ -6284,7 +6224,6 @@
       }
     },
     {
-      "id": "sequence:apollo-15.launch:apollo-15.milestone",
       "source": "apollo-15.launch",
       "target": "apollo-15.milestone",
       "value": "Next recorded mission milestone",
@@ -6297,7 +6236,6 @@
       }
     },
     {
-      "id": "sequence:apollo-15.milestone:apollo-15.return",
       "source": "apollo-15.milestone",
       "target": "apollo-15.return",
       "value": "Next recorded mission milestone",
@@ -6310,7 +6248,6 @@
       }
     },
     {
-      "id": "part-of:apollo-16.phase:apollo-16.launch",
       "source": "apollo-16.phase",
       "target": "apollo-16.launch",
       "value": "Contains milestone",
@@ -6323,7 +6260,6 @@
       }
     },
     {
-      "id": "part-of:apollo-16.phase:apollo-16.milestone",
       "source": "apollo-16.phase",
       "target": "apollo-16.milestone",
       "value": "Contains milestone",
@@ -6336,7 +6272,6 @@
       }
     },
     {
-      "id": "part-of:apollo-16.phase:apollo-16.return",
       "source": "apollo-16.phase",
       "target": "apollo-16.return",
       "value": "Contains milestone",
@@ -6349,7 +6284,6 @@
       }
     },
     {
-      "id": "sequence:apollo-16.launch:apollo-16.milestone",
       "source": "apollo-16.launch",
       "target": "apollo-16.milestone",
       "value": "Next recorded mission milestone",
@@ -6362,7 +6296,6 @@
       }
     },
     {
-      "id": "sequence:apollo-16.milestone:apollo-16.return",
       "source": "apollo-16.milestone",
       "target": "apollo-16.return",
       "value": "Next recorded mission milestone",
@@ -6375,7 +6308,6 @@
       }
     },
     {
-      "id": "part-of:apollo-17.phase:apollo-17.launch",
       "source": "apollo-17.phase",
       "target": "apollo-17.launch",
       "value": "Contains milestone",
@@ -6388,7 +6320,6 @@
       }
     },
     {
-      "id": "part-of:apollo-17.phase:apollo-17.milestone",
       "source": "apollo-17.phase",
       "target": "apollo-17.milestone",
       "value": "Contains milestone",
@@ -6401,7 +6332,6 @@
       }
     },
     {
-      "id": "part-of:apollo-17.phase:apollo-17.return",
       "source": "apollo-17.phase",
       "target": "apollo-17.return",
       "value": "Contains milestone",
@@ -6414,7 +6344,6 @@
       }
     },
     {
-      "id": "sequence:apollo-17.launch:apollo-17.milestone",
       "source": "apollo-17.launch",
       "target": "apollo-17.milestone",
       "value": "Next recorded mission milestone",
@@ -6427,7 +6356,6 @@
       }
     },
     {
-      "id": "sequence:apollo-17.milestone:apollo-17.return",
       "source": "apollo-17.milestone",
       "target": "apollo-17.return",
       "value": "Next recorded mission milestone",
@@ -6440,7 +6368,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.launch",
       "source": "apollo-11.phase",
       "target": "apollo-11.launch",
       "value": "Contains milestone",
@@ -6453,7 +6380,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.lunar-orbit",
       "source": "apollo-11.phase",
       "target": "apollo-11.lunar-orbit",
       "value": "Contains milestone",
@@ -6466,7 +6392,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.separate",
       "source": "apollo-11.phase",
       "target": "apollo-11.separate",
       "value": "Contains milestone",
@@ -6479,7 +6404,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.landing",
       "source": "apollo-11.phase",
       "target": "apollo-11.landing",
       "value": "Contains milestone",
@@ -6492,7 +6416,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.first-step",
       "source": "apollo-11.phase",
       "target": "apollo-11.first-step",
       "value": "Contains milestone",
@@ -6505,7 +6428,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.liftoff",
       "source": "apollo-11.phase",
       "target": "apollo-11.liftoff",
       "value": "Contains milestone",
@@ -6518,7 +6440,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.dock",
       "source": "apollo-11.phase",
       "target": "apollo-11.dock",
       "value": "Contains milestone",
@@ -6531,7 +6452,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.depart",
       "source": "apollo-11.phase",
       "target": "apollo-11.depart",
       "value": "Contains milestone",
@@ -6544,7 +6464,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.phase:apollo-11.return",
       "source": "apollo-11.phase",
       "target": "apollo-11.return",
       "value": "Contains milestone",
@@ -6557,7 +6476,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.launch:apollo-11.lunar-orbit",
       "source": "apollo-11.launch",
       "target": "apollo-11.lunar-orbit",
       "value": "Next recorded mission milestone",
@@ -6570,7 +6488,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.lunar-orbit:apollo-11.separate",
       "source": "apollo-11.lunar-orbit",
       "target": "apollo-11.separate",
       "value": "Next recorded mission milestone",
@@ -6583,7 +6500,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.separate:apollo-11.landing",
       "source": "apollo-11.separate",
       "target": "apollo-11.landing",
       "value": "Next recorded mission milestone",
@@ -6596,7 +6512,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.landing:apollo-11.first-step",
       "source": "apollo-11.landing",
       "target": "apollo-11.first-step",
       "value": "Next recorded mission milestone",
@@ -6609,7 +6524,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.first-step:apollo-11.liftoff",
       "source": "apollo-11.first-step",
       "target": "apollo-11.liftoff",
       "value": "Next recorded mission milestone",
@@ -6622,7 +6536,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.liftoff:apollo-11.dock",
       "source": "apollo-11.liftoff",
       "target": "apollo-11.dock",
       "value": "Next recorded mission milestone",
@@ -6635,7 +6548,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.dock:apollo-11.depart",
       "source": "apollo-11.dock",
       "target": "apollo-11.depart",
       "value": "Next recorded mission milestone",
@@ -6648,7 +6560,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.depart:apollo-11.return",
       "source": "apollo-11.depart",
       "target": "apollo-11.return",
       "value": "Next recorded mission milestone",
@@ -6661,7 +6572,6 @@
       }
     },
     {
-      "id": "part-of:salyut-1.phase:salyut-1.launch",
       "source": "salyut-1.phase",
       "target": "salyut-1.launch",
       "value": "Contains milestone",
@@ -6674,7 +6584,6 @@
       }
     },
     {
-      "id": "part-of:salyut-1.phase:salyut-1.crew",
       "source": "salyut-1.phase",
       "target": "salyut-1.crew",
       "value": "Contains milestone",
@@ -6687,7 +6596,6 @@
       }
     },
     {
-      "id": "part-of:salyut-1.phase:salyut-1.reentry",
       "source": "salyut-1.phase",
       "target": "salyut-1.reentry",
       "value": "Contains milestone",
@@ -6700,7 +6608,6 @@
       }
     },
     {
-      "id": "sequence:salyut-1.launch:salyut-1.crew",
       "source": "salyut-1.launch",
       "target": "salyut-1.crew",
       "value": "Next recorded mission milestone",
@@ -6713,7 +6620,6 @@
       }
     },
     {
-      "id": "sequence:salyut-1.crew:salyut-1.reentry",
       "source": "salyut-1.crew",
       "target": "salyut-1.reentry",
       "value": "Next recorded mission milestone",
@@ -6726,7 +6632,6 @@
       }
     },
     {
-      "id": "part-of:skylab.phase:skylab.launch",
       "source": "skylab.phase",
       "target": "skylab.launch",
       "value": "Contains milestone",
@@ -6739,7 +6644,6 @@
       }
     },
     {
-      "id": "part-of:skylab.phase:skylab.reentry",
       "source": "skylab.phase",
       "target": "skylab.reentry",
       "value": "Contains milestone",
@@ -6752,7 +6656,6 @@
       }
     },
     {
-      "id": "sequence:skylab.launch:skylab.reentry",
       "source": "skylab.launch",
       "target": "skylab.reentry",
       "value": "Next recorded mission milestone",
@@ -6765,7 +6668,6 @@
       }
     },
     {
-      "id": "part-of:skylab-2.phase:skylab-2.launch",
       "source": "skylab-2.phase",
       "target": "skylab-2.launch",
       "value": "Contains milestone",
@@ -6778,7 +6680,6 @@
       }
     },
     {
-      "id": "part-of:skylab-2.phase:skylab-2.return",
       "source": "skylab-2.phase",
       "target": "skylab-2.return",
       "value": "Contains milestone",
@@ -6791,7 +6692,6 @@
       }
     },
     {
-      "id": "sequence:skylab-2.launch:skylab-2.return",
       "source": "skylab-2.launch",
       "target": "skylab-2.return",
       "value": "Next recorded mission milestone",
@@ -6804,7 +6704,6 @@
       }
     },
     {
-      "id": "part-of:skylab-3.phase:skylab-3.launch",
       "source": "skylab-3.phase",
       "target": "skylab-3.launch",
       "value": "Contains milestone",
@@ -6817,7 +6716,6 @@
       }
     },
     {
-      "id": "part-of:skylab-3.phase:skylab-3.return",
       "source": "skylab-3.phase",
       "target": "skylab-3.return",
       "value": "Contains milestone",
@@ -6830,7 +6728,6 @@
       }
     },
     {
-      "id": "sequence:skylab-3.launch:skylab-3.return",
       "source": "skylab-3.launch",
       "target": "skylab-3.return",
       "value": "Next recorded mission milestone",
@@ -6843,7 +6740,6 @@
       }
     },
     {
-      "id": "part-of:skylab-4.phase:skylab-4.launch",
       "source": "skylab-4.phase",
       "target": "skylab-4.launch",
       "value": "Contains milestone",
@@ -6856,7 +6752,6 @@
       }
     },
     {
-      "id": "part-of:skylab-4.phase:skylab-4.return",
       "source": "skylab-4.phase",
       "target": "skylab-4.return",
       "value": "Contains milestone",
@@ -6869,7 +6764,6 @@
       }
     },
     {
-      "id": "sequence:skylab-4.launch:skylab-4.return",
       "source": "skylab-4.launch",
       "target": "skylab-4.return",
       "value": "Next recorded mission milestone",
@@ -6882,7 +6776,6 @@
       }
     },
     {
-      "id": "part-of:mir.phase:mir.launch",
       "source": "mir.phase",
       "target": "mir.launch",
       "value": "Contains milestone",
@@ -6895,7 +6788,6 @@
       }
     },
     {
-      "id": "part-of:mir.phase:mir.reentry",
       "source": "mir.phase",
       "target": "mir.reentry",
       "value": "Contains milestone",
@@ -6908,7 +6800,6 @@
       }
     },
     {
-      "id": "sequence:mir.launch:mir.reentry",
       "source": "mir.launch",
       "target": "mir.reentry",
       "value": "Next recorded mission milestone",
@@ -6921,7 +6812,6 @@
       }
     },
     {
-      "id": "part-of:sts-71.phase:sts-71.launch",
       "source": "sts-71.phase",
       "target": "sts-71.launch",
       "value": "Contains milestone",
@@ -6934,7 +6824,6 @@
       }
     },
     {
-      "id": "part-of:sts-71.phase:sts-71.dock",
       "source": "sts-71.phase",
       "target": "sts-71.dock",
       "value": "Contains milestone",
@@ -6947,7 +6836,6 @@
       }
     },
     {
-      "id": "part-of:sts-71.phase:sts-71.return",
       "source": "sts-71.phase",
       "target": "sts-71.return",
       "value": "Contains milestone",
@@ -6960,7 +6848,6 @@
       }
     },
     {
-      "id": "sequence:sts-71.launch:sts-71.dock",
       "source": "sts-71.launch",
       "target": "sts-71.dock",
       "value": "Next recorded mission milestone",
@@ -6973,7 +6860,6 @@
       }
     },
     {
-      "id": "sequence:sts-71.dock:sts-71.return",
       "source": "sts-71.dock",
       "target": "sts-71.return",
       "value": "Next recorded mission milestone",
@@ -6986,7 +6872,6 @@
       }
     },
     {
-      "id": "part-of:sts-88.phase:sts-88.launch",
       "source": "sts-88.phase",
       "target": "sts-88.launch",
       "value": "Contains milestone",
@@ -6999,7 +6884,6 @@
       }
     },
     {
-      "id": "part-of:sts-88.phase:sts-88.join",
       "source": "sts-88.phase",
       "target": "sts-88.join",
       "value": "Contains milestone",
@@ -7012,7 +6896,6 @@
       }
     },
     {
-      "id": "part-of:sts-88.phase:sts-88.return",
       "source": "sts-88.phase",
       "target": "sts-88.return",
       "value": "Contains milestone",
@@ -7025,7 +6908,6 @@
       }
     },
     {
-      "id": "sequence:sts-88.launch:sts-88.join",
       "source": "sts-88.launch",
       "target": "sts-88.join",
       "value": "Next recorded mission milestone",
@@ -7038,7 +6920,6 @@
       }
     },
     {
-      "id": "sequence:sts-88.join:sts-88.return",
       "source": "sts-88.join",
       "target": "sts-88.return",
       "value": "Next recorded mission milestone",
@@ -7051,7 +6932,6 @@
       }
     },
     {
-      "id": "part-of:iss-expedition-1.phase:iss-expedition-1.arrive",
       "source": "iss-expedition-1.phase",
       "target": "iss-expedition-1.arrive",
       "value": "Contains milestone",
@@ -7064,7 +6944,6 @@
       }
     },
     {
-      "id": "part-of:iss-expedition-1.phase:iss-expedition-1.depart",
       "source": "iss-expedition-1.phase",
       "target": "iss-expedition-1.depart",
       "value": "Contains milestone",
@@ -7077,7 +6956,6 @@
       }
     },
     {
-      "id": "sequence:iss-expedition-1.arrive:iss-expedition-1.depart",
       "source": "iss-expedition-1.arrive",
       "target": "iss-expedition-1.depart",
       "value": "Next recorded mission milestone",
@@ -7090,7 +6968,6 @@
       }
     },
     {
-      "id": "part-of:luna-1.phase:luna-1.launch",
       "source": "luna-1.phase",
       "target": "luna-1.launch",
       "value": "Contains milestone",
@@ -7103,7 +6980,6 @@
       }
     },
     {
-      "id": "part-of:luna-1.phase:luna-1.arrival",
       "source": "luna-1.phase",
       "target": "luna-1.arrival",
       "value": "Contains milestone",
@@ -7116,7 +6992,6 @@
       }
     },
     {
-      "id": "sequence:luna-1.launch:luna-1.arrival",
       "source": "luna-1.launch",
       "target": "luna-1.arrival",
       "value": "Next recorded mission milestone",
@@ -7129,7 +7004,6 @@
       }
     },
     {
-      "id": "part-of:luna-2.phase:luna-2.launch",
       "source": "luna-2.phase",
       "target": "luna-2.launch",
       "value": "Contains milestone",
@@ -7142,7 +7016,6 @@
       }
     },
     {
-      "id": "part-of:luna-2.phase:luna-2.arrival",
       "source": "luna-2.phase",
       "target": "luna-2.arrival",
       "value": "Contains milestone",
@@ -7155,7 +7028,6 @@
       }
     },
     {
-      "id": "sequence:luna-2.launch:luna-2.arrival",
       "source": "luna-2.launch",
       "target": "luna-2.arrival",
       "value": "Next recorded mission milestone",
@@ -7168,7 +7040,6 @@
       }
     },
     {
-      "id": "part-of:luna-3.phase:luna-3.launch",
       "source": "luna-3.phase",
       "target": "luna-3.launch",
       "value": "Contains milestone",
@@ -7181,7 +7052,6 @@
       }
     },
     {
-      "id": "part-of:luna-3.phase:luna-3.arrival",
       "source": "luna-3.phase",
       "target": "luna-3.arrival",
       "value": "Contains milestone",
@@ -7194,7 +7064,6 @@
       }
     },
     {
-      "id": "sequence:luna-3.launch:luna-3.arrival",
       "source": "luna-3.launch",
       "target": "luna-3.arrival",
       "value": "Next recorded mission milestone",
@@ -7207,7 +7076,6 @@
       }
     },
     {
-      "id": "part-of:luna-9.phase:luna-9.launch",
       "source": "luna-9.phase",
       "target": "luna-9.launch",
       "value": "Contains milestone",
@@ -7220,7 +7088,6 @@
       }
     },
     {
-      "id": "part-of:luna-9.phase:luna-9.arrival",
       "source": "luna-9.phase",
       "target": "luna-9.arrival",
       "value": "Contains milestone",
@@ -7233,7 +7100,6 @@
       }
     },
     {
-      "id": "sequence:luna-9.launch:luna-9.arrival",
       "source": "luna-9.launch",
       "target": "luna-9.arrival",
       "value": "Next recorded mission milestone",
@@ -7246,7 +7112,6 @@
       }
     },
     {
-      "id": "part-of:luna-10.phase:luna-10.launch",
       "source": "luna-10.phase",
       "target": "luna-10.launch",
       "value": "Contains milestone",
@@ -7259,7 +7124,6 @@
       }
     },
     {
-      "id": "part-of:luna-10.phase:luna-10.arrival",
       "source": "luna-10.phase",
       "target": "luna-10.arrival",
       "value": "Contains milestone",
@@ -7272,7 +7136,6 @@
       }
     },
     {
-      "id": "sequence:luna-10.launch:luna-10.arrival",
       "source": "luna-10.launch",
       "target": "luna-10.arrival",
       "value": "Next recorded mission milestone",
@@ -7285,7 +7148,6 @@
       }
     },
     {
-      "id": "part-of:surveyor-1.phase:surveyor-1.launch",
       "source": "surveyor-1.phase",
       "target": "surveyor-1.launch",
       "value": "Contains milestone",
@@ -7298,7 +7160,6 @@
       }
     },
     {
-      "id": "part-of:surveyor-1.phase:surveyor-1.arrival",
       "source": "surveyor-1.phase",
       "target": "surveyor-1.arrival",
       "value": "Contains milestone",
@@ -7311,7 +7172,6 @@
       }
     },
     {
-      "id": "sequence:surveyor-1.launch:surveyor-1.arrival",
       "source": "surveyor-1.launch",
       "target": "surveyor-1.arrival",
       "value": "Next recorded mission milestone",
@@ -7324,7 +7184,6 @@
       }
     },
     {
-      "id": "part-of:surveyor-3.phase:surveyor-3.launch",
       "source": "surveyor-3.phase",
       "target": "surveyor-3.launch",
       "value": "Contains milestone",
@@ -7337,7 +7196,6 @@
       }
     },
     {
-      "id": "part-of:surveyor-3.phase:surveyor-3.arrival",
       "source": "surveyor-3.phase",
       "target": "surveyor-3.arrival",
       "value": "Contains milestone",
@@ -7350,7 +7208,6 @@
       }
     },
     {
-      "id": "sequence:surveyor-3.launch:surveyor-3.arrival",
       "source": "surveyor-3.launch",
       "target": "surveyor-3.arrival",
       "value": "Next recorded mission milestone",
@@ -7363,7 +7220,6 @@
       }
     },
     {
-      "id": "part-of:luna-16.phase:luna-16.launch",
       "source": "luna-16.phase",
       "target": "luna-16.launch",
       "value": "Contains milestone",
@@ -7376,7 +7232,6 @@
       }
     },
     {
-      "id": "part-of:luna-16.phase:luna-16.arrival",
       "source": "luna-16.phase",
       "target": "luna-16.arrival",
       "value": "Contains milestone",
@@ -7389,7 +7244,6 @@
       }
     },
     {
-      "id": "sequence:luna-16.launch:luna-16.arrival",
       "source": "luna-16.launch",
       "target": "luna-16.arrival",
       "value": "Next recorded mission milestone",
@@ -7402,7 +7256,6 @@
       }
     },
     {
-      "id": "part-of:kaguya.phase:kaguya.launch",
       "source": "kaguya.phase",
       "target": "kaguya.launch",
       "value": "Contains milestone",
@@ -7415,7 +7268,6 @@
       }
     },
     {
-      "id": "part-of:kaguya.phase:kaguya.arrival",
       "source": "kaguya.phase",
       "target": "kaguya.arrival",
       "value": "Contains milestone",
@@ -7428,7 +7280,6 @@
       }
     },
     {
-      "id": "sequence:kaguya.launch:kaguya.arrival",
       "source": "kaguya.launch",
       "target": "kaguya.arrival",
       "value": "Next recorded mission milestone",
@@ -7441,7 +7292,6 @@
       }
     },
     {
-      "id": "part-of:change-1.phase:change-1.launch",
       "source": "change-1.phase",
       "target": "change-1.launch",
       "value": "Contains milestone",
@@ -7454,7 +7304,6 @@
       }
     },
     {
-      "id": "part-of:change-1.phase:change-1.arrival",
       "source": "change-1.phase",
       "target": "change-1.arrival",
       "value": "Contains milestone",
@@ -7467,7 +7316,6 @@
       }
     },
     {
-      "id": "sequence:change-1.launch:change-1.arrival",
       "source": "change-1.launch",
       "target": "change-1.arrival",
       "value": "Next recorded mission milestone",
@@ -7480,7 +7328,6 @@
       }
     },
     {
-      "id": "part-of:change-3.phase:change-3.launch",
       "source": "change-3.phase",
       "target": "change-3.launch",
       "value": "Contains milestone",
@@ -7493,7 +7340,6 @@
       }
     },
     {
-      "id": "part-of:change-3.phase:change-3.arrival",
       "source": "change-3.phase",
       "target": "change-3.arrival",
       "value": "Contains milestone",
@@ -7506,7 +7352,6 @@
       }
     },
     {
-      "id": "sequence:change-3.launch:change-3.arrival",
       "source": "change-3.launch",
       "target": "change-3.arrival",
       "value": "Next recorded mission milestone",
@@ -7519,7 +7364,6 @@
       }
     },
     {
-      "id": "part-of:change-4.phase:change-4.launch",
       "source": "change-4.phase",
       "target": "change-4.launch",
       "value": "Contains milestone",
@@ -7532,7 +7376,6 @@
       }
     },
     {
-      "id": "part-of:change-4.phase:change-4.arrival",
       "source": "change-4.phase",
       "target": "change-4.arrival",
       "value": "Contains milestone",
@@ -7545,7 +7388,6 @@
       }
     },
     {
-      "id": "sequence:change-4.launch:change-4.arrival",
       "source": "change-4.launch",
       "target": "change-4.arrival",
       "value": "Next recorded mission milestone",
@@ -7558,7 +7400,6 @@
       }
     },
     {
-      "id": "part-of:chandrayaan-3.phase:chandrayaan-3.launch",
       "source": "chandrayaan-3.phase",
       "target": "chandrayaan-3.launch",
       "value": "Contains milestone",
@@ -7571,7 +7412,6 @@
       }
     },
     {
-      "id": "part-of:chandrayaan-3.phase:chandrayaan-3.orbit",
       "source": "chandrayaan-3.phase",
       "target": "chandrayaan-3.orbit",
       "value": "Contains milestone",
@@ -7584,7 +7424,6 @@
       }
     },
     {
-      "id": "part-of:chandrayaan-3.phase:chandrayaan-3.separate",
       "source": "chandrayaan-3.phase",
       "target": "chandrayaan-3.separate",
       "value": "Contains milestone",
@@ -7597,7 +7436,6 @@
       }
     },
     {
-      "id": "part-of:chandrayaan-3.phase:chandrayaan-3.arrival",
       "source": "chandrayaan-3.phase",
       "target": "chandrayaan-3.arrival",
       "value": "Contains milestone",
@@ -7610,7 +7448,6 @@
       }
     },
     {
-      "id": "sequence:chandrayaan-3.launch:chandrayaan-3.orbit",
       "source": "chandrayaan-3.launch",
       "target": "chandrayaan-3.orbit",
       "value": "Next recorded mission milestone",
@@ -7623,7 +7460,6 @@
       }
     },
     {
-      "id": "sequence:chandrayaan-3.orbit:chandrayaan-3.separate",
       "source": "chandrayaan-3.orbit",
       "target": "chandrayaan-3.separate",
       "value": "Next recorded mission milestone",
@@ -7636,7 +7472,6 @@
       }
     },
     {
-      "id": "sequence:chandrayaan-3.separate:chandrayaan-3.arrival",
       "source": "chandrayaan-3.separate",
       "target": "chandrayaan-3.arrival",
       "value": "Next recorded mission milestone",
@@ -7649,7 +7484,6 @@
       }
     },
     {
-      "id": "part-of:change-6.phase:change-6.launch",
       "source": "change-6.phase",
       "target": "change-6.launch",
       "value": "Contains milestone",
@@ -7662,7 +7496,6 @@
       }
     },
     {
-      "id": "part-of:change-6.phase:change-6.arrival",
       "source": "change-6.phase",
       "target": "change-6.arrival",
       "value": "Contains milestone",
@@ -7675,7 +7508,6 @@
       }
     },
     {
-      "id": "part-of:change-6.phase:change-6.return",
       "source": "change-6.phase",
       "target": "change-6.return",
       "value": "Contains milestone",
@@ -7688,7 +7520,6 @@
       }
     },
     {
-      "id": "sequence:change-6.launch:change-6.arrival",
       "source": "change-6.launch",
       "target": "change-6.arrival",
       "value": "Next recorded mission milestone",
@@ -7701,7 +7532,6 @@
       }
     },
     {
-      "id": "sequence:change-6.arrival:change-6.return",
       "source": "change-6.arrival",
       "target": "change-6.return",
       "value": "Next recorded mission milestone",
@@ -7714,7 +7544,6 @@
       }
     },
     {
-      "id": "part-of:mariner-4.phase:mariner-4.launch",
       "source": "mariner-4.phase",
       "target": "mariner-4.launch",
       "value": "Contains milestone",
@@ -7727,7 +7556,6 @@
       }
     },
     {
-      "id": "part-of:mariner-4.phase:mariner-4.arrival",
       "source": "mariner-4.phase",
       "target": "mariner-4.arrival",
       "value": "Contains milestone",
@@ -7740,7 +7568,6 @@
       }
     },
     {
-      "id": "sequence:mariner-4.launch:mariner-4.arrival",
       "source": "mariner-4.launch",
       "target": "mariner-4.arrival",
       "value": "Next recorded mission milestone",
@@ -7753,7 +7580,6 @@
       }
     },
     {
-      "id": "part-of:mariner-9.phase:mariner-9.launch",
       "source": "mariner-9.phase",
       "target": "mariner-9.launch",
       "value": "Contains milestone",
@@ -7766,7 +7592,6 @@
       }
     },
     {
-      "id": "part-of:mariner-9.phase:mariner-9.arrival",
       "source": "mariner-9.phase",
       "target": "mariner-9.arrival",
       "value": "Contains milestone",
@@ -7779,7 +7604,6 @@
       }
     },
     {
-      "id": "sequence:mariner-9.launch:mariner-9.arrival",
       "source": "mariner-9.launch",
       "target": "mariner-9.arrival",
       "value": "Next recorded mission milestone",
@@ -7792,7 +7616,6 @@
       }
     },
     {
-      "id": "part-of:pathfinder.phase:pathfinder.launch",
       "source": "pathfinder.phase",
       "target": "pathfinder.launch",
       "value": "Contains milestone",
@@ -7805,7 +7628,6 @@
       }
     },
     {
-      "id": "part-of:pathfinder.phase:pathfinder.arrival",
       "source": "pathfinder.phase",
       "target": "pathfinder.arrival",
       "value": "Contains milestone",
@@ -7818,7 +7640,6 @@
       }
     },
     {
-      "id": "sequence:pathfinder.launch:pathfinder.arrival",
       "source": "pathfinder.launch",
       "target": "pathfinder.arrival",
       "value": "Next recorded mission milestone",
@@ -7831,7 +7652,6 @@
       }
     },
     {
-      "id": "part-of:mars-express.phase:mars-express.launch",
       "source": "mars-express.phase",
       "target": "mars-express.launch",
       "value": "Contains milestone",
@@ -7844,7 +7664,6 @@
       }
     },
     {
-      "id": "part-of:mars-express.phase:mars-express.arrival",
       "source": "mars-express.phase",
       "target": "mars-express.arrival",
       "value": "Contains milestone",
@@ -7857,7 +7676,6 @@
       }
     },
     {
-      "id": "sequence:mars-express.launch:mars-express.arrival",
       "source": "mars-express.launch",
       "target": "mars-express.arrival",
       "value": "Next recorded mission milestone",
@@ -7870,7 +7688,6 @@
       }
     },
     {
-      "id": "part-of:spirit.phase:spirit.launch",
       "source": "spirit.phase",
       "target": "spirit.launch",
       "value": "Contains milestone",
@@ -7883,7 +7700,6 @@
       }
     },
     {
-      "id": "part-of:spirit.phase:spirit.arrival",
       "source": "spirit.phase",
       "target": "spirit.arrival",
       "value": "Contains milestone",
@@ -7896,7 +7712,6 @@
       }
     },
     {
-      "id": "sequence:spirit.launch:spirit.arrival",
       "source": "spirit.launch",
       "target": "spirit.arrival",
       "value": "Next recorded mission milestone",
@@ -7909,7 +7724,6 @@
       }
     },
     {
-      "id": "part-of:opportunity.phase:opportunity.launch",
       "source": "opportunity.phase",
       "target": "opportunity.launch",
       "value": "Contains milestone",
@@ -7922,7 +7736,6 @@
       }
     },
     {
-      "id": "part-of:opportunity.phase:opportunity.arrival",
       "source": "opportunity.phase",
       "target": "opportunity.arrival",
       "value": "Contains milestone",
@@ -7935,7 +7748,6 @@
       }
     },
     {
-      "id": "sequence:opportunity.launch:opportunity.arrival",
       "source": "opportunity.launch",
       "target": "opportunity.arrival",
       "value": "Next recorded mission milestone",
@@ -7948,7 +7760,6 @@
       }
     },
     {
-      "id": "part-of:mro.phase:mro.launch",
       "source": "mro.phase",
       "target": "mro.launch",
       "value": "Contains milestone",
@@ -7961,7 +7772,6 @@
       }
     },
     {
-      "id": "part-of:mro.phase:mro.arrival",
       "source": "mro.phase",
       "target": "mro.arrival",
       "value": "Contains milestone",
@@ -7974,7 +7784,6 @@
       }
     },
     {
-      "id": "sequence:mro.launch:mro.arrival",
       "source": "mro.launch",
       "target": "mro.arrival",
       "value": "Next recorded mission milestone",
@@ -7987,7 +7796,6 @@
       }
     },
     {
-      "id": "part-of:curiosity.phase:curiosity.launch",
       "source": "curiosity.phase",
       "target": "curiosity.launch",
       "value": "Contains milestone",
@@ -8000,7 +7808,6 @@
       }
     },
     {
-      "id": "part-of:curiosity.phase:curiosity.arrival",
       "source": "curiosity.phase",
       "target": "curiosity.arrival",
       "value": "Contains milestone",
@@ -8013,7 +7820,6 @@
       }
     },
     {
-      "id": "sequence:curiosity.launch:curiosity.arrival",
       "source": "curiosity.launch",
       "target": "curiosity.arrival",
       "value": "Next recorded mission milestone",
@@ -8026,7 +7832,6 @@
       }
     },
     {
-      "id": "part-of:mom.phase:mom.launch",
       "source": "mom.phase",
       "target": "mom.launch",
       "value": "Contains milestone",
@@ -8039,7 +7844,6 @@
       }
     },
     {
-      "id": "part-of:mom.phase:mom.arrival",
       "source": "mom.phase",
       "target": "mom.arrival",
       "value": "Contains milestone",
@@ -8052,7 +7856,6 @@
       }
     },
     {
-      "id": "sequence:mom.launch:mom.arrival",
       "source": "mom.launch",
       "target": "mom.arrival",
       "value": "Next recorded mission milestone",
@@ -8065,7 +7868,6 @@
       }
     },
     {
-      "id": "part-of:perseverance.phase:perseverance.launch",
       "source": "perseverance.phase",
       "target": "perseverance.launch",
       "value": "Contains milestone",
@@ -8078,7 +7880,6 @@
       }
     },
     {
-      "id": "part-of:perseverance.phase:perseverance.arrival",
       "source": "perseverance.phase",
       "target": "perseverance.arrival",
       "value": "Contains milestone",
@@ -8091,7 +7892,6 @@
       }
     },
     {
-      "id": "sequence:perseverance.launch:perseverance.arrival",
       "source": "perseverance.launch",
       "target": "perseverance.arrival",
       "value": "Next recorded mission milestone",
@@ -8104,7 +7904,6 @@
       }
     },
     {
-      "id": "part-of:viking-1.phase:viking-1.launch",
       "source": "viking-1.phase",
       "target": "viking-1.launch",
       "value": "Contains milestone",
@@ -8117,7 +7916,6 @@
       }
     },
     {
-      "id": "part-of:viking-1.phase:viking-1.orbit",
       "source": "viking-1.phase",
       "target": "viking-1.orbit",
       "value": "Contains milestone",
@@ -8130,7 +7928,6 @@
       }
     },
     {
-      "id": "part-of:viking-1.phase:viking-1.arrival",
       "source": "viking-1.phase",
       "target": "viking-1.arrival",
       "value": "Contains milestone",
@@ -8143,7 +7940,6 @@
       }
     },
     {
-      "id": "sequence:viking-1.launch:viking-1.orbit",
       "source": "viking-1.launch",
       "target": "viking-1.orbit",
       "value": "Next recorded mission milestone",
@@ -8156,7 +7952,6 @@
       }
     },
     {
-      "id": "sequence:viking-1.orbit:viking-1.arrival",
       "source": "viking-1.orbit",
       "target": "viking-1.arrival",
       "value": "Next recorded mission milestone",
@@ -8169,7 +7964,6 @@
       }
     },
     {
-      "id": "part-of:viking-2.phase:viking-2.launch",
       "source": "viking-2.phase",
       "target": "viking-2.launch",
       "value": "Contains milestone",
@@ -8182,7 +7976,6 @@
       }
     },
     {
-      "id": "part-of:viking-2.phase:viking-2.orbit",
       "source": "viking-2.phase",
       "target": "viking-2.orbit",
       "value": "Contains milestone",
@@ -8195,7 +7988,6 @@
       }
     },
     {
-      "id": "part-of:viking-2.phase:viking-2.arrival",
       "source": "viking-2.phase",
       "target": "viking-2.arrival",
       "value": "Contains milestone",
@@ -8208,7 +8000,6 @@
       }
     },
     {
-      "id": "sequence:viking-2.launch:viking-2.orbit",
       "source": "viking-2.launch",
       "target": "viking-2.orbit",
       "value": "Next recorded mission milestone",
@@ -8221,7 +8012,6 @@
       }
     },
     {
-      "id": "sequence:viking-2.orbit:viking-2.arrival",
       "source": "viking-2.orbit",
       "target": "viking-2.arrival",
       "value": "Next recorded mission milestone",
@@ -8234,7 +8024,6 @@
       }
     },
     {
-      "id": "part-of:mariner-2.phase:mariner-2.launch",
       "source": "mariner-2.phase",
       "target": "mariner-2.launch",
       "value": "Contains milestone",
@@ -8247,7 +8036,6 @@
       }
     },
     {
-      "id": "part-of:mariner-2.phase:mariner-2.venus",
       "source": "mariner-2.phase",
       "target": "mariner-2.venus",
       "value": "Contains milestone",
@@ -8260,7 +8048,6 @@
       }
     },
     {
-      "id": "part-of:mariner-2.phase:mariner-2.last-contact",
       "source": "mariner-2.phase",
       "target": "mariner-2.last-contact",
       "value": "Contains milestone",
@@ -8273,7 +8060,6 @@
       }
     },
     {
-      "id": "sequence:mariner-2.launch:mariner-2.venus",
       "source": "mariner-2.launch",
       "target": "mariner-2.venus",
       "value": "Next recorded mission milestone",
@@ -8286,7 +8072,6 @@
       }
     },
     {
-      "id": "sequence:mariner-2.venus:mariner-2.last-contact",
       "source": "mariner-2.venus",
       "target": "mariner-2.last-contact",
       "value": "Next recorded mission milestone",
@@ -8299,7 +8084,6 @@
       }
     },
     {
-      "id": "part-of:mariner-10.phase:mariner-10.launch",
       "source": "mariner-10.phase",
       "target": "mariner-10.launch",
       "value": "Contains milestone",
@@ -8312,7 +8096,6 @@
       }
     },
     {
-      "id": "part-of:mariner-10.phase:mariner-10.venus",
       "source": "mariner-10.phase",
       "target": "mariner-10.venus",
       "value": "Contains milestone",
@@ -8325,7 +8108,6 @@
       }
     },
     {
-      "id": "part-of:mariner-10.phase:mariner-10.mercury-1",
       "source": "mariner-10.phase",
       "target": "mariner-10.mercury-1",
       "value": "Contains milestone",
@@ -8338,7 +8120,6 @@
       }
     },
     {
-      "id": "part-of:mariner-10.phase:mariner-10.mercury-2",
       "source": "mariner-10.phase",
       "target": "mariner-10.mercury-2",
       "value": "Contains milestone",
@@ -8351,7 +8132,6 @@
       }
     },
     {
-      "id": "part-of:mariner-10.phase:mariner-10.mercury-3",
       "source": "mariner-10.phase",
       "target": "mariner-10.mercury-3",
       "value": "Contains milestone",
@@ -8364,7 +8144,6 @@
       }
     },
     {
-      "id": "sequence:mariner-10.launch:mariner-10.venus",
       "source": "mariner-10.launch",
       "target": "mariner-10.venus",
       "value": "Next recorded mission milestone",
@@ -8377,7 +8156,6 @@
       }
     },
     {
-      "id": "sequence:mariner-10.venus:mariner-10.mercury-1",
       "source": "mariner-10.venus",
       "target": "mariner-10.mercury-1",
       "value": "Next recorded mission milestone",
@@ -8390,7 +8168,6 @@
       }
     },
     {
-      "id": "sequence:mariner-10.mercury-1:mariner-10.mercury-2",
       "source": "mariner-10.mercury-1",
       "target": "mariner-10.mercury-2",
       "value": "Next recorded mission milestone",
@@ -8403,7 +8180,6 @@
       }
     },
     {
-      "id": "sequence:mariner-10.mercury-2:mariner-10.mercury-3",
       "source": "mariner-10.mercury-2",
       "target": "mariner-10.mercury-3",
       "value": "Next recorded mission milestone",
@@ -8416,7 +8192,6 @@
       }
     },
     {
-      "id": "part-of:pioneer-10.phase:pioneer-10.launch",
       "source": "pioneer-10.phase",
       "target": "pioneer-10.launch",
       "value": "Contains milestone",
@@ -8429,7 +8204,6 @@
       }
     },
     {
-      "id": "part-of:pioneer-10.phase:pioneer-10.asteroids",
       "source": "pioneer-10.phase",
       "target": "pioneer-10.asteroids",
       "value": "Contains milestone",
@@ -8442,7 +8216,6 @@
       }
     },
     {
-      "id": "part-of:pioneer-10.phase:pioneer-10.jupiter",
       "source": "pioneer-10.phase",
       "target": "pioneer-10.jupiter",
       "value": "Contains milestone",
@@ -8455,7 +8228,6 @@
       }
     },
     {
-      "id": "sequence:pioneer-10.launch:pioneer-10.asteroids",
       "source": "pioneer-10.launch",
       "target": "pioneer-10.asteroids",
       "value": "Next recorded mission milestone",
@@ -8468,7 +8240,6 @@
       }
     },
     {
-      "id": "sequence:pioneer-10.asteroids:pioneer-10.jupiter",
       "source": "pioneer-10.asteroids",
       "target": "pioneer-10.jupiter",
       "value": "Next recorded mission milestone",
@@ -8481,7 +8252,6 @@
       }
     },
     {
-      "id": "part-of:pioneer-11.phase:pioneer-11.launch",
       "source": "pioneer-11.phase",
       "target": "pioneer-11.launch",
       "value": "Contains milestone",
@@ -8494,7 +8264,6 @@
       }
     },
     {
-      "id": "part-of:pioneer-11.phase:pioneer-11.jupiter",
       "source": "pioneer-11.phase",
       "target": "pioneer-11.jupiter",
       "value": "Contains milestone",
@@ -8507,7 +8276,6 @@
       }
     },
     {
-      "id": "part-of:pioneer-11.phase:pioneer-11.saturn",
       "source": "pioneer-11.phase",
       "target": "pioneer-11.saturn",
       "value": "Contains milestone",
@@ -8520,7 +8288,6 @@
       }
     },
     {
-      "id": "sequence:pioneer-11.launch:pioneer-11.jupiter",
       "source": "pioneer-11.launch",
       "target": "pioneer-11.jupiter",
       "value": "Next recorded mission milestone",
@@ -8533,7 +8300,6 @@
       }
     },
     {
-      "id": "sequence:pioneer-11.jupiter:pioneer-11.saturn",
       "source": "pioneer-11.jupiter",
       "target": "pioneer-11.saturn",
       "value": "Next recorded mission milestone",
@@ -8546,7 +8312,6 @@
       }
     },
     {
-      "id": "part-of:voyager-1.phase:voyager-1.launch",
       "source": "voyager-1.phase",
       "target": "voyager-1.launch",
       "value": "Contains milestone",
@@ -8559,7 +8324,6 @@
       }
     },
     {
-      "id": "part-of:voyager-1.phase:voyager-1.jupiter",
       "source": "voyager-1.phase",
       "target": "voyager-1.jupiter",
       "value": "Contains milestone",
@@ -8572,7 +8336,6 @@
       }
     },
     {
-      "id": "part-of:voyager-1.phase:voyager-1.saturn",
       "source": "voyager-1.phase",
       "target": "voyager-1.saturn",
       "value": "Contains milestone",
@@ -8585,7 +8348,6 @@
       }
     },
     {
-      "id": "sequence:voyager-1.launch:voyager-1.jupiter",
       "source": "voyager-1.launch",
       "target": "voyager-1.jupiter",
       "value": "Next recorded mission milestone",
@@ -8598,7 +8360,6 @@
       }
     },
     {
-      "id": "sequence:voyager-1.jupiter:voyager-1.saturn",
       "source": "voyager-1.jupiter",
       "target": "voyager-1.saturn",
       "value": "Next recorded mission milestone",
@@ -8611,7 +8372,6 @@
       }
     },
     {
-      "id": "part-of:voyager-2.phase:voyager-2.launch",
       "source": "voyager-2.phase",
       "target": "voyager-2.launch",
       "value": "Contains milestone",
@@ -8624,7 +8384,6 @@
       }
     },
     {
-      "id": "part-of:voyager-2.phase:voyager-2.jupiter",
       "source": "voyager-2.phase",
       "target": "voyager-2.jupiter",
       "value": "Contains milestone",
@@ -8637,7 +8396,6 @@
       }
     },
     {
-      "id": "part-of:voyager-2.phase:voyager-2.saturn",
       "source": "voyager-2.phase",
       "target": "voyager-2.saturn",
       "value": "Contains milestone",
@@ -8650,7 +8408,6 @@
       }
     },
     {
-      "id": "part-of:voyager-2.phase:voyager-2.uranus",
       "source": "voyager-2.phase",
       "target": "voyager-2.uranus",
       "value": "Contains milestone",
@@ -8663,7 +8420,6 @@
       }
     },
     {
-      "id": "part-of:voyager-2.phase:voyager-2.neptune",
       "source": "voyager-2.phase",
       "target": "voyager-2.neptune",
       "value": "Contains milestone",
@@ -8676,7 +8432,6 @@
       }
     },
     {
-      "id": "sequence:voyager-2.launch:voyager-2.jupiter",
       "source": "voyager-2.launch",
       "target": "voyager-2.jupiter",
       "value": "Next recorded mission milestone",
@@ -8689,7 +8444,6 @@
       }
     },
     {
-      "id": "sequence:voyager-2.jupiter:voyager-2.saturn",
       "source": "voyager-2.jupiter",
       "target": "voyager-2.saturn",
       "value": "Next recorded mission milestone",
@@ -8702,7 +8456,6 @@
       }
     },
     {
-      "id": "sequence:voyager-2.saturn:voyager-2.uranus",
       "source": "voyager-2.saturn",
       "target": "voyager-2.uranus",
       "value": "Next recorded mission milestone",
@@ -8715,7 +8468,6 @@
       }
     },
     {
-      "id": "sequence:voyager-2.uranus:voyager-2.neptune",
       "source": "voyager-2.uranus",
       "target": "voyager-2.neptune",
       "value": "Next recorded mission milestone",
@@ -8728,7 +8480,6 @@
       }
     },
     {
-      "id": "part-of:galileo.phase:galileo.launch",
       "source": "galileo.phase",
       "target": "galileo.launch",
       "value": "Contains milestone",
@@ -8741,7 +8492,6 @@
       }
     },
     {
-      "id": "part-of:galileo.phase:galileo.gaspra",
       "source": "galileo.phase",
       "target": "galileo.gaspra",
       "value": "Contains milestone",
@@ -8754,7 +8504,6 @@
       }
     },
     {
-      "id": "part-of:galileo.phase:galileo.ida",
       "source": "galileo.phase",
       "target": "galileo.ida",
       "value": "Contains milestone",
@@ -8767,7 +8516,6 @@
       }
     },
     {
-      "id": "part-of:galileo.phase:galileo.jupiter",
       "source": "galileo.phase",
       "target": "galileo.jupiter",
       "value": "Contains milestone",
@@ -8780,7 +8528,6 @@
       }
     },
     {
-      "id": "part-of:galileo.phase:galileo.end",
       "source": "galileo.phase",
       "target": "galileo.end",
       "value": "Contains milestone",
@@ -8793,7 +8540,6 @@
       }
     },
     {
-      "id": "sequence:galileo.launch:galileo.gaspra",
       "source": "galileo.launch",
       "target": "galileo.gaspra",
       "value": "Next recorded mission milestone",
@@ -8806,7 +8552,6 @@
       }
     },
     {
-      "id": "sequence:galileo.gaspra:galileo.ida",
       "source": "galileo.gaspra",
       "target": "galileo.ida",
       "value": "Next recorded mission milestone",
@@ -8819,7 +8564,6 @@
       }
     },
     {
-      "id": "sequence:galileo.ida:galileo.jupiter",
       "source": "galileo.ida",
       "target": "galileo.jupiter",
       "value": "Next recorded mission milestone",
@@ -8832,7 +8576,6 @@
       }
     },
     {
-      "id": "sequence:galileo.jupiter:galileo.end",
       "source": "galileo.jupiter",
       "target": "galileo.end",
       "value": "Next recorded mission milestone",
@@ -8845,7 +8588,6 @@
       }
     },
     {
-      "id": "part-of:cassini.phase:cassini.launch",
       "source": "cassini.phase",
       "target": "cassini.launch",
       "value": "Contains milestone",
@@ -8858,7 +8600,6 @@
       }
     },
     {
-      "id": "part-of:cassini.phase:cassini.saturn",
       "source": "cassini.phase",
       "target": "cassini.saturn",
       "value": "Contains milestone",
@@ -8871,7 +8612,6 @@
       }
     },
     {
-      "id": "part-of:cassini.phase:cassini.release",
       "source": "cassini.phase",
       "target": "cassini.release",
       "value": "Contains milestone",
@@ -8884,7 +8624,6 @@
       }
     },
     {
-      "id": "part-of:cassini.phase:cassini.titan",
       "source": "cassini.phase",
       "target": "cassini.titan",
       "value": "Contains milestone",
@@ -8897,7 +8636,6 @@
       }
     },
     {
-      "id": "part-of:cassini.phase:cassini.end",
       "source": "cassini.phase",
       "target": "cassini.end",
       "value": "Contains milestone",
@@ -8910,7 +8648,6 @@
       }
     },
     {
-      "id": "sequence:cassini.launch:cassini.saturn",
       "source": "cassini.launch",
       "target": "cassini.saturn",
       "value": "Next recorded mission milestone",
@@ -8923,7 +8660,6 @@
       }
     },
     {
-      "id": "sequence:cassini.saturn:cassini.release",
       "source": "cassini.saturn",
       "target": "cassini.release",
       "value": "Next recorded mission milestone",
@@ -8936,7 +8672,6 @@
       }
     },
     {
-      "id": "sequence:cassini.release:cassini.titan",
       "source": "cassini.release",
       "target": "cassini.titan",
       "value": "Next recorded mission milestone",
@@ -8949,7 +8684,6 @@
       }
     },
     {
-      "id": "sequence:cassini.titan:cassini.end",
       "source": "cassini.titan",
       "target": "cassini.end",
       "value": "Next recorded mission milestone",
@@ -8962,7 +8696,6 @@
       }
     },
     {
-      "id": "part-of:rosetta.phase:rosetta.launch",
       "source": "rosetta.phase",
       "target": "rosetta.launch",
       "value": "Contains milestone",
@@ -8975,7 +8708,6 @@
       }
     },
     {
-      "id": "part-of:rosetta.phase:rosetta.arrival",
       "source": "rosetta.phase",
       "target": "rosetta.arrival",
       "value": "Contains milestone",
@@ -8988,7 +8720,6 @@
       }
     },
     {
-      "id": "part-of:rosetta.phase:rosetta.philae",
       "source": "rosetta.phase",
       "target": "rosetta.philae",
       "value": "Contains milestone",
@@ -9001,7 +8732,6 @@
       }
     },
     {
-      "id": "part-of:rosetta.phase:rosetta.end",
       "source": "rosetta.phase",
       "target": "rosetta.end",
       "value": "Contains milestone",
@@ -9014,7 +8744,6 @@
       }
     },
     {
-      "id": "sequence:rosetta.launch:rosetta.arrival",
       "source": "rosetta.launch",
       "target": "rosetta.arrival",
       "value": "Next recorded mission milestone",
@@ -9027,7 +8756,6 @@
       }
     },
     {
-      "id": "sequence:rosetta.arrival:rosetta.philae",
       "source": "rosetta.arrival",
       "target": "rosetta.philae",
       "value": "Next recorded mission milestone",
@@ -9040,7 +8768,6 @@
       }
     },
     {
-      "id": "sequence:rosetta.philae:rosetta.end",
       "source": "rosetta.philae",
       "target": "rosetta.end",
       "value": "Next recorded mission milestone",
@@ -9053,7 +8780,6 @@
       }
     },
     {
-      "id": "part-of:new-horizons.phase:new-horizons.launch",
       "source": "new-horizons.phase",
       "target": "new-horizons.launch",
       "value": "Contains milestone",
@@ -9066,7 +8792,6 @@
       }
     },
     {
-      "id": "part-of:new-horizons.phase:new-horizons.jupiter",
       "source": "new-horizons.phase",
       "target": "new-horizons.jupiter",
       "value": "Contains milestone",
@@ -9079,7 +8804,6 @@
       }
     },
     {
-      "id": "part-of:new-horizons.phase:new-horizons.pluto",
       "source": "new-horizons.phase",
       "target": "new-horizons.pluto",
       "value": "Contains milestone",
@@ -9092,7 +8816,6 @@
       }
     },
     {
-      "id": "part-of:new-horizons.phase:new-horizons.arrokoth",
       "source": "new-horizons.phase",
       "target": "new-horizons.arrokoth",
       "value": "Contains milestone",
@@ -9105,7 +8828,6 @@
       }
     },
     {
-      "id": "sequence:new-horizons.launch:new-horizons.jupiter",
       "source": "new-horizons.launch",
       "target": "new-horizons.jupiter",
       "value": "Next recorded mission milestone",
@@ -9118,7 +8840,6 @@
       }
     },
     {
-      "id": "sequence:new-horizons.jupiter:new-horizons.pluto",
       "source": "new-horizons.jupiter",
       "target": "new-horizons.pluto",
       "value": "Next recorded mission milestone",
@@ -9131,7 +8852,6 @@
       }
     },
     {
-      "id": "sequence:new-horizons.pluto:new-horizons.arrokoth",
       "source": "new-horizons.pluto",
       "target": "new-horizons.arrokoth",
       "value": "Next recorded mission milestone",
@@ -9144,7 +8864,6 @@
       }
     },
     {
-      "id": "part-of:hayabusa2.phase:hayabusa2.launch",
       "source": "hayabusa2.phase",
       "target": "hayabusa2.launch",
       "value": "Contains milestone",
@@ -9157,7 +8876,6 @@
       }
     },
     {
-      "id": "part-of:hayabusa2.phase:hayabusa2.arrival",
       "source": "hayabusa2.phase",
       "target": "hayabusa2.arrival",
       "value": "Contains milestone",
@@ -9170,7 +8888,6 @@
       }
     },
     {
-      "id": "part-of:hayabusa2.phase:hayabusa2.return",
       "source": "hayabusa2.phase",
       "target": "hayabusa2.return",
       "value": "Contains milestone",
@@ -9183,7 +8900,6 @@
       }
     },
     {
-      "id": "sequence:hayabusa2.launch:hayabusa2.arrival",
       "source": "hayabusa2.launch",
       "target": "hayabusa2.arrival",
       "value": "Next recorded mission milestone",
@@ -9196,7 +8912,6 @@
       }
     },
     {
-      "id": "sequence:hayabusa2.arrival:hayabusa2.return",
       "source": "hayabusa2.arrival",
       "target": "hayabusa2.return",
       "value": "Next recorded mission milestone",
@@ -9209,7 +8924,6 @@
       }
     },
     {
-      "id": "part-of:osiris-rex.phase:osiris-rex.launch",
       "source": "osiris-rex.phase",
       "target": "osiris-rex.launch",
       "value": "Contains milestone",
@@ -9222,7 +8936,6 @@
       }
     },
     {
-      "id": "part-of:osiris-rex.phase:osiris-rex.arrival",
       "source": "osiris-rex.phase",
       "target": "osiris-rex.arrival",
       "value": "Contains milestone",
@@ -9235,7 +8948,6 @@
       }
     },
     {
-      "id": "part-of:osiris-rex.phase:osiris-rex.sample",
       "source": "osiris-rex.phase",
       "target": "osiris-rex.sample",
       "value": "Contains milestone",
@@ -9248,7 +8960,6 @@
       }
     },
     {
-      "id": "part-of:osiris-rex.phase:osiris-rex.return",
       "source": "osiris-rex.phase",
       "target": "osiris-rex.return",
       "value": "Contains milestone",
@@ -9261,7 +8972,6 @@
       }
     },
     {
-      "id": "sequence:osiris-rex.launch:osiris-rex.arrival",
       "source": "osiris-rex.launch",
       "target": "osiris-rex.arrival",
       "value": "Next recorded mission milestone",
@@ -9274,7 +8984,6 @@
       }
     },
     {
-      "id": "sequence:osiris-rex.arrival:osiris-rex.sample",
       "source": "osiris-rex.arrival",
       "target": "osiris-rex.sample",
       "value": "Next recorded mission milestone",
@@ -9287,7 +8996,6 @@
       }
     },
     {
-      "id": "sequence:osiris-rex.sample:osiris-rex.return",
       "source": "osiris-rex.sample",
       "target": "osiris-rex.return",
       "value": "Next recorded mission milestone",
@@ -9300,7 +9008,6 @@
       }
     },
     {
-      "id": "part-of:sts-1.phase:sts-1.launch",
       "source": "sts-1.phase",
       "target": "sts-1.launch",
       "value": "Contains milestone",
@@ -9313,7 +9020,6 @@
       }
     },
     {
-      "id": "part-of:sts-1.phase:sts-1.return",
       "source": "sts-1.phase",
       "target": "sts-1.return",
       "value": "Contains milestone",
@@ -9326,7 +9032,6 @@
       }
     },
     {
-      "id": "sequence:sts-1.launch:sts-1.return",
       "source": "sts-1.launch",
       "target": "sts-1.return",
       "value": "Next recorded mission milestone",
@@ -9339,7 +9044,6 @@
       }
     },
     {
-      "id": "part-of:sts-135.phase:sts-135.launch",
       "source": "sts-135.phase",
       "target": "sts-135.launch",
       "value": "Contains milestone",
@@ -9352,7 +9056,6 @@
       }
     },
     {
-      "id": "part-of:sts-135.phase:sts-135.dock",
       "source": "sts-135.phase",
       "target": "sts-135.dock",
       "value": "Contains milestone",
@@ -9365,7 +9068,6 @@
       }
     },
     {
-      "id": "part-of:sts-135.phase:sts-135.return",
       "source": "sts-135.phase",
       "target": "sts-135.return",
       "value": "Contains milestone",
@@ -9378,7 +9080,6 @@
       }
     },
     {
-      "id": "sequence:sts-135.launch:sts-135.dock",
       "source": "sts-135.launch",
       "target": "sts-135.dock",
       "value": "Next recorded mission milestone",
@@ -9391,7 +9092,6 @@
       }
     },
     {
-      "id": "sequence:sts-135.dock:sts-135.return",
       "source": "sts-135.dock",
       "target": "sts-135.return",
       "value": "Next recorded mission milestone",
@@ -9404,7 +9104,6 @@
       }
     },
     {
-      "id": "part-of:dragon-c2.phase:dragon-c2.launch",
       "source": "dragon-c2.phase",
       "target": "dragon-c2.launch",
       "value": "Contains milestone",
@@ -9417,7 +9116,6 @@
       }
     },
     {
-      "id": "part-of:dragon-c2.phase:dragon-c2.capture",
       "source": "dragon-c2.phase",
       "target": "dragon-c2.capture",
       "value": "Contains milestone",
@@ -9430,7 +9128,6 @@
       }
     },
     {
-      "id": "part-of:dragon-c2.phase:dragon-c2.return",
       "source": "dragon-c2.phase",
       "target": "dragon-c2.return",
       "value": "Contains milestone",
@@ -9443,7 +9140,6 @@
       }
     },
     {
-      "id": "sequence:dragon-c2.launch:dragon-c2.capture",
       "source": "dragon-c2.launch",
       "target": "dragon-c2.capture",
       "value": "Next recorded mission milestone",
@@ -9456,7 +9152,6 @@
       }
     },
     {
-      "id": "sequence:dragon-c2.capture:dragon-c2.return",
       "source": "dragon-c2.capture",
       "target": "dragon-c2.return",
       "value": "Next recorded mission milestone",
@@ -9469,7 +9164,6 @@
       }
     },
     {
-      "id": "part-of:demo-2.phase:demo-2.launch",
       "source": "demo-2.phase",
       "target": "demo-2.launch",
       "value": "Contains milestone",
@@ -9482,7 +9176,6 @@
       }
     },
     {
-      "id": "part-of:demo-2.phase:demo-2.dock",
       "source": "demo-2.phase",
       "target": "demo-2.dock",
       "value": "Contains milestone",
@@ -9495,7 +9188,6 @@
       }
     },
     {
-      "id": "part-of:demo-2.phase:demo-2.return",
       "source": "demo-2.phase",
       "target": "demo-2.return",
       "value": "Contains milestone",
@@ -9508,7 +9200,6 @@
       }
     },
     {
-      "id": "sequence:demo-2.launch:demo-2.dock",
       "source": "demo-2.launch",
       "target": "demo-2.dock",
       "value": "Next recorded mission milestone",
@@ -9521,7 +9212,6 @@
       }
     },
     {
-      "id": "sequence:demo-2.dock:demo-2.return",
       "source": "demo-2.dock",
       "target": "demo-2.return",
       "value": "Next recorded mission milestone",
@@ -9534,7 +9224,6 @@
       }
     },
     {
-      "id": "part-of:artemis-1.phase:artemis-1.launch",
       "source": "artemis-1.phase",
       "target": "artemis-1.launch",
       "value": "Contains milestone",
@@ -9547,7 +9236,6 @@
       }
     },
     {
-      "id": "part-of:artemis-1.phase:artemis-1.orbit",
       "source": "artemis-1.phase",
       "target": "artemis-1.orbit",
       "value": "Contains milestone",
@@ -9560,7 +9248,6 @@
       }
     },
     {
-      "id": "part-of:artemis-1.phase:artemis-1.return",
       "source": "artemis-1.phase",
       "target": "artemis-1.return",
       "value": "Contains milestone",
@@ -9573,7 +9260,6 @@
       }
     },
     {
-      "id": "sequence:artemis-1.launch:artemis-1.orbit",
       "source": "artemis-1.launch",
       "target": "artemis-1.orbit",
       "value": "Next recorded mission milestone",
@@ -9586,7 +9272,6 @@
       }
     },
     {
-      "id": "sequence:artemis-1.orbit:artemis-1.return",
       "source": "artemis-1.orbit",
       "target": "artemis-1.return",
       "value": "Next recorded mission milestone",
@@ -9599,7 +9284,6 @@
       }
     },
     {
-      "id": "part-of:blue-ghost-1.phase:blue-ghost-1.launch",
       "source": "blue-ghost-1.phase",
       "target": "blue-ghost-1.launch",
       "value": "Contains milestone",
@@ -9612,7 +9296,6 @@
       }
     },
     {
-      "id": "part-of:blue-ghost-1.phase:blue-ghost-1.arrival",
       "source": "blue-ghost-1.phase",
       "target": "blue-ghost-1.arrival",
       "value": "Contains milestone",
@@ -9625,7 +9308,6 @@
       }
     },
     {
-      "id": "sequence:blue-ghost-1.launch:blue-ghost-1.arrival",
       "source": "blue-ghost-1.launch",
       "target": "blue-ghost-1.arrival",
       "value": "Next recorded mission milestone",
@@ -9638,7 +9320,6 @@
       }
     },
     {
-      "id": "part-of:kepler.phase:kepler.launch",
       "source": "kepler.phase",
       "target": "kepler.launch",
       "value": "Contains milestone",
@@ -9651,7 +9332,6 @@
       }
     },
     {
-      "id": "part-of:kepler.phase:kepler.retire",
       "source": "kepler.phase",
       "target": "kepler.retire",
       "value": "Contains milestone",
@@ -9664,7 +9344,6 @@
       }
     },
     {
-      "id": "sequence:kepler.launch:kepler.retire",
       "source": "kepler.launch",
       "target": "kepler.retire",
       "value": "Next recorded mission milestone",
@@ -9677,7 +9356,6 @@
       }
     },
     {
-      "id": "part-of:spitzer.phase:spitzer.launch",
       "source": "spitzer.phase",
       "target": "spitzer.launch",
       "value": "Contains milestone",
@@ -9690,7 +9368,6 @@
       }
     },
     {
-      "id": "part-of:spitzer.phase:spitzer.warm",
       "source": "spitzer.phase",
       "target": "spitzer.warm",
       "value": "Contains milestone",
@@ -9703,7 +9380,6 @@
       }
     },
     {
-      "id": "part-of:spitzer.phase:spitzer.end",
       "source": "spitzer.phase",
       "target": "spitzer.end",
       "value": "Contains milestone",
@@ -9716,7 +9392,6 @@
       }
     },
     {
-      "id": "sequence:spitzer.launch:spitzer.warm",
       "source": "spitzer.launch",
       "target": "spitzer.warm",
       "value": "Next recorded mission milestone",
@@ -9729,7 +9404,6 @@
       }
     },
     {
-      "id": "sequence:spitzer.warm:spitzer.end",
       "source": "spitzer.warm",
       "target": "spitzer.end",
       "value": "Next recorded mission milestone",
@@ -9742,7 +9416,6 @@
       }
     },
     {
-      "id": "part-of:herschel.phase:herschel.launch",
       "source": "herschel.phase",
       "target": "herschel.launch",
       "value": "Contains milestone",
@@ -9755,7 +9428,6 @@
       }
     },
     {
-      "id": "part-of:herschel.phase:herschel.end",
       "source": "herschel.phase",
       "target": "herschel.end",
       "value": "Contains milestone",
@@ -9768,7 +9440,6 @@
       }
     },
     {
-      "id": "sequence:herschel.launch:herschel.end",
       "source": "herschel.launch",
       "target": "herschel.end",
       "value": "Next recorded mission milestone",
@@ -9781,7 +9452,6 @@
       }
     },
     {
-      "id": "part-of:webb.phase:webb.launch",
       "source": "webb.phase",
       "target": "webb.launch",
       "value": "Contains milestone",
@@ -9794,7 +9464,6 @@
       }
     },
     {
-      "id": "part-of:webb.phase:webb.l2",
       "source": "webb.phase",
       "target": "webb.l2",
       "value": "Contains milestone",
@@ -9807,7 +9476,6 @@
       }
     },
     {
-      "id": "part-of:webb.phase:webb.science",
       "source": "webb.phase",
       "target": "webb.science",
       "value": "Contains milestone",
@@ -9820,7 +9488,6 @@
       }
     },
     {
-      "id": "sequence:webb.launch:webb.l2",
       "source": "webb.launch",
       "target": "webb.l2",
       "value": "Next recorded mission milestone",
@@ -9833,7 +9500,6 @@
       }
     },
     {
-      "id": "sequence:webb.l2:webb.science",
       "source": "webb.l2",
       "target": "webb.science",
       "value": "Next recorded mission milestone",
@@ -9846,7 +9512,6 @@
       }
     },
     {
-      "id": "part-of:parker.phase:parker.launch",
       "source": "parker.phase",
       "target": "parker.launch",
       "value": "Contains milestone",
@@ -9859,7 +9524,6 @@
       }
     },
     {
-      "id": "part-of:parker.phase:parker.encounter",
       "source": "parker.phase",
       "target": "parker.encounter",
       "value": "Contains milestone",
@@ -9872,7 +9536,6 @@
       }
     },
     {
-      "id": "sequence:parker.launch:parker.encounter",
       "source": "parker.launch",
       "target": "parker.encounter",
       "value": "Next recorded mission milestone",
@@ -9885,7 +9548,6 @@
       }
     },
     {
-      "id": "dependency:apollo-11.separate:apollo-11.columbia",
       "source": "apollo-11.separate",
       "target": "apollo-11.columbia",
       "value": "Begins phase",
@@ -9898,7 +9560,6 @@
       }
     },
     {
-      "id": "rendezvous:apollo-11.columbia:apollo-11.dock",
       "source": "apollo-11.columbia",
       "target": "apollo-11.dock",
       "value": "Rejoins at docking",
@@ -9911,7 +9572,6 @@
       }
     },
     {
-      "id": "dependency:apollo-11.separate:apollo-11.descent",
       "source": "apollo-11.separate",
       "target": "apollo-11.descent",
       "value": "Begins phase",
@@ -9924,7 +9584,6 @@
       }
     },
     {
-      "id": "dependency:apollo-11.descent:apollo-11.landing",
       "source": "apollo-11.descent",
       "target": "apollo-11.landing",
       "value": "Ends phase",
@@ -9937,7 +9596,6 @@
       }
     },
     {
-      "id": "dependency:apollo-11.landing:apollo-11.surface",
       "source": "apollo-11.landing",
       "target": "apollo-11.surface",
       "value": "Begins phase",
@@ -9950,7 +9608,6 @@
       }
     },
     {
-      "id": "dependency:apollo-11.surface:apollo-11.liftoff",
       "source": "apollo-11.surface",
       "target": "apollo-11.liftoff",
       "value": "Ends phase",
@@ -9963,7 +9620,6 @@
       }
     },
     {
-      "id": "dependency:apollo-11.liftoff:apollo-11.ascent",
       "source": "apollo-11.liftoff",
       "target": "apollo-11.ascent",
       "value": "Begins phase",
@@ -9976,7 +9632,6 @@
       }
     },
     {
-      "id": "rendezvous:apollo-11.ascent:apollo-11.dock",
       "source": "apollo-11.ascent",
       "target": "apollo-11.dock",
       "value": "Rejoins at docking",
@@ -9989,7 +9644,6 @@
       }
     },
     {
-      "id": "part-of:apollo-11.surface:apollo-11.first-step",
       "source": "apollo-11.surface",
       "target": "apollo-11.first-step",
       "value": "First step during surface stay",
@@ -10002,7 +9656,6 @@
       }
     },
     {
-      "id": "reference:gemini-8.dock:apollo-10.milestone",
       "source": "gemini-8.dock",
       "target": "apollo-10.milestone",
       "value": "Earlier docking demonstration",
@@ -10015,7 +9668,6 @@
       }
     },
     {
-      "id": "reference:surveyor-3.arrival:apollo-12.milestone",
       "source": "surveyor-3.arrival",
       "target": "apollo-12.milestone",
       "value": "Apollo 12 visited Surveyor 3",
@@ -10028,7 +9680,6 @@
       }
     },
     {
-      "id": "rendezvous:zarya.launch:sts-88.join",
       "source": "zarya.launch",
       "target": "sts-88.join",
       "value": "Zarya joined to Unity",
@@ -10041,7 +9692,6 @@
       }
     },
     {
-      "id": "rendezvous:mir.phase:sts-71.dock",
       "source": "mir.phase",
       "target": "sts-71.dock",
       "value": "Mir received Atlantis",
@@ -10054,7 +9704,6 @@
       }
     },
     {
-      "id": "part-of:skylab.phase:skylab-2.phase",
       "source": "skylab.phase",
       "target": "skylab-2.phase",
       "value": "Hosted first crew",
@@ -10067,7 +9716,6 @@
       }
     },
     {
-      "id": "part-of:skylab.phase:skylab-3.phase",
       "source": "skylab.phase",
       "target": "skylab-3.phase",
       "value": "Hosted second crew",
@@ -10080,7 +9728,6 @@
       }
     },
     {
-      "id": "part-of:skylab.phase:skylab-4.phase",
       "source": "skylab.phase",
       "target": "skylab-4.phase",
       "value": "Hosted third crew",
@@ -10093,7 +9740,6 @@
       }
     },
     {
-      "id": "reference:hubble.launch:hubble.repair",
       "source": "hubble.launch",
       "target": "hubble.repair",
       "value": "Servicing the same telescope",
@@ -10106,7 +9752,6 @@
       }
     },
     {
-      "id": "reference:sts-1.launch:sts-135.return",
       "source": "sts-1.launch",
       "target": "sts-135.return",
       "value": "First and last Shuttle flights",
@@ -10119,7 +9764,6 @@
       }
     },
     {
-      "id": "reference:voyager-2.launch:voyager-1.launch",
       "source": "voyager-2.launch",
       "target": "voyager-1.launch",
       "value": "Twin Voyager spacecraft",
@@ -10132,7 +9776,6 @@
       }
     },
     {
-      "id": "reference:spirit.launch:opportunity.launch",
       "source": "spirit.launch",
       "target": "opportunity.launch",
       "value": "Twin Mars Exploration Rovers",
@@ -10145,7 +9788,6 @@
       }
     },
     {
-      "id": "reference:viking-1.launch:viking-2.launch",
       "source": "viking-1.launch",
       "target": "viking-2.launch",
       "value": "Paired Viking missions",
@@ -10158,7 +9800,6 @@
       }
     },
     {
-      "id": "reference:dragon-c2.capture:demo-2.dock",
       "source": "dragon-c2.capture",
       "target": "demo-2.dock",
       "value": "Cargo and crew transport demonstrations",
@@ -10171,7 +9812,6 @@
       }
     },
     {
-      "id": "reference:sts-88.join:iss-expedition-1.arrive",
       "source": "sts-88.join",
       "target": "iss-expedition-1.arrive",
       "value": "Assembly before first residency",
@@ -10184,7 +9824,6 @@
       }
     },
     {
-      "id": "sequence:sputnik-1.launch:explorer-1.launch",
       "source": "sputnik-1.launch",
       "target": "explorer-1.launch",
       "value": "Later selected milestone · chronology only",
@@ -10197,7 +9836,6 @@
       }
     },
     {
-      "id": "sequence:explorer-1.launch:vostok-1.launch",
       "source": "explorer-1.launch",
       "target": "vostok-1.launch",
       "value": "Later selected milestone · chronology only",
@@ -10210,7 +9848,6 @@
       }
     },
     {
-      "id": "sequence:vostok-1.launch:vostok-6.launch",
       "source": "vostok-1.launch",
       "target": "vostok-6.launch",
       "value": "Later selected milestone · chronology only",
@@ -10223,7 +9860,6 @@
       }
     },
     {
-      "id": "sequence:vostok-6.launch:voskhod-2.eva",
       "source": "vostok-6.launch",
       "target": "voskhod-2.eva",
       "value": "Later selected milestone · chronology only",
@@ -10236,7 +9872,6 @@
       }
     },
     {
-      "id": "sequence:voskhod-2.eva:gemini-8.dock",
       "source": "voskhod-2.eva",
       "target": "gemini-8.dock",
       "value": "Later selected milestone · chronology only",
@@ -10249,7 +9884,6 @@
       }
     },
     {
-      "id": "sequence:apollo-8.milestone:apollo-11.launch",
       "source": "apollo-8.milestone",
       "target": "apollo-11.launch",
       "value": "Later selected milestone · chronology only",
@@ -10262,7 +9896,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.launch:apollo-11.landing",
       "source": "apollo-11.launch",
       "target": "apollo-11.landing",
       "value": "Later selected milestone · chronology only",
@@ -10275,7 +9908,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.landing:apollo-11.return",
       "source": "apollo-11.landing",
       "target": "apollo-11.return",
       "value": "Later selected milestone · chronology only",
@@ -10288,7 +9920,6 @@
       }
     },
     {
-      "id": "sequence:apollo-11.return:apollo-13.milestone",
       "source": "apollo-11.return",
       "target": "apollo-13.milestone",
       "value": "Later selected milestone · chronology only",
@@ -10301,7 +9932,6 @@
       }
     },
     {
-      "id": "sequence:apollo-13.milestone:apollo-17.milestone",
       "source": "apollo-13.milestone",
       "target": "apollo-17.milestone",
       "value": "Later selected milestone · chronology only",
@@ -10314,7 +9944,6 @@
       }
     },
     {
-      "id": "sequence:salyut-1.launch:skylab.launch",
       "source": "salyut-1.launch",
       "target": "skylab.launch",
       "value": "Later selected milestone · chronology only",
@@ -10327,7 +9956,6 @@
       }
     },
     {
-      "id": "sequence:skylab.launch:mir.launch",
       "source": "skylab.launch",
       "target": "mir.launch",
       "value": "Later selected milestone · chronology only",
@@ -10340,7 +9968,6 @@
       }
     },
     {
-      "id": "sequence:mir.launch:sts-71.dock",
       "source": "mir.launch",
       "target": "sts-71.dock",
       "value": "Later selected milestone · chronology only",
@@ -10353,7 +9980,6 @@
       }
     },
     {
-      "id": "sequence:sts-71.dock:zarya.launch",
       "source": "sts-71.dock",
       "target": "zarya.launch",
       "value": "Later selected milestone · chronology only",
@@ -10366,7 +9992,6 @@
       }
     },
     {
-      "id": "sequence:iss-expedition-1.arrive:tianhe.launch",
       "source": "iss-expedition-1.arrive",
       "target": "tianhe.launch",
       "value": "Later selected milestone · chronology only",
@@ -10379,7 +10004,6 @@
       }
     },
     {
-      "id": "sequence:luna-2.arrival:luna-3.arrival",
       "source": "luna-2.arrival",
       "target": "luna-3.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10392,7 +10016,6 @@
       }
     },
     {
-      "id": "sequence:luna-3.arrival:luna-9.arrival",
       "source": "luna-3.arrival",
       "target": "luna-9.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10405,7 +10028,6 @@
       }
     },
     {
-      "id": "sequence:luna-9.arrival:surveyor-1.arrival",
       "source": "luna-9.arrival",
       "target": "surveyor-1.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10418,7 +10040,6 @@
       }
     },
     {
-      "id": "sequence:surveyor-1.arrival:change-1.arrival",
       "source": "surveyor-1.arrival",
       "target": "change-1.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10431,7 +10052,6 @@
       }
     },
     {
-      "id": "sequence:change-1.arrival:change-4.arrival",
       "source": "change-1.arrival",
       "target": "change-4.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10444,7 +10064,6 @@
       }
     },
     {
-      "id": "sequence:change-4.arrival:chandrayaan-3.arrival",
       "source": "change-4.arrival",
       "target": "chandrayaan-3.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10457,7 +10076,6 @@
       }
     },
     {
-      "id": "sequence:chandrayaan-3.arrival:change-6.return",
       "source": "chandrayaan-3.arrival",
       "target": "change-6.return",
       "value": "Later selected milestone · chronology only",
@@ -10470,7 +10088,6 @@
       }
     },
     {
-      "id": "sequence:mariner-4.arrival:mariner-9.arrival",
       "source": "mariner-4.arrival",
       "target": "mariner-9.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10483,7 +10100,6 @@
       }
     },
     {
-      "id": "sequence:mariner-9.arrival:viking-1.arrival",
       "source": "mariner-9.arrival",
       "target": "viking-1.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10496,7 +10112,6 @@
       }
     },
     {
-      "id": "sequence:viking-1.arrival:pathfinder.arrival",
       "source": "viking-1.arrival",
       "target": "pathfinder.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10509,7 +10124,6 @@
       }
     },
     {
-      "id": "sequence:pathfinder.arrival:mars-express.arrival",
       "source": "pathfinder.arrival",
       "target": "mars-express.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10522,7 +10136,6 @@
       }
     },
     {
-      "id": "sequence:mars-express.arrival:curiosity.arrival",
       "source": "mars-express.arrival",
       "target": "curiosity.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10535,7 +10148,6 @@
       }
     },
     {
-      "id": "sequence:curiosity.arrival:mom.arrival",
       "source": "curiosity.arrival",
       "target": "mom.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10548,7 +10160,6 @@
       }
     },
     {
-      "id": "sequence:mom.arrival:perseverance.arrival",
       "source": "mom.arrival",
       "target": "perseverance.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10561,7 +10172,6 @@
       }
     },
     {
-      "id": "sequence:mariner-2.venus:pioneer-10.jupiter",
       "source": "mariner-2.venus",
       "target": "pioneer-10.jupiter",
       "value": "Later selected milestone · chronology only",
@@ -10574,7 +10184,6 @@
       }
     },
     {
-      "id": "sequence:pioneer-10.jupiter:voyager-2.neptune",
       "source": "pioneer-10.jupiter",
       "target": "voyager-2.neptune",
       "value": "Later selected milestone · chronology only",
@@ -10587,7 +10196,6 @@
       }
     },
     {
-      "id": "sequence:voyager-2.neptune:galileo.jupiter",
       "source": "voyager-2.neptune",
       "target": "galileo.jupiter",
       "value": "Later selected milestone · chronology only",
@@ -10600,7 +10208,6 @@
       }
     },
     {
-      "id": "sequence:galileo.jupiter:cassini.titan",
       "source": "galileo.jupiter",
       "target": "cassini.titan",
       "value": "Later selected milestone · chronology only",
@@ -10613,7 +10220,6 @@
       }
     },
     {
-      "id": "sequence:cassini.titan:rosetta.philae",
       "source": "cassini.titan",
       "target": "rosetta.philae",
       "value": "Later selected milestone · chronology only",
@@ -10626,7 +10232,6 @@
       }
     },
     {
-      "id": "sequence:rosetta.philae:new-horizons.pluto",
       "source": "rosetta.philae",
       "target": "new-horizons.pluto",
       "value": "Later selected milestone · chronology only",
@@ -10639,7 +10244,6 @@
       }
     },
     {
-      "id": "sequence:new-horizons.pluto:hayabusa2.return",
       "source": "new-horizons.pluto",
       "target": "hayabusa2.return",
       "value": "Later selected milestone · chronology only",
@@ -10652,7 +10256,6 @@
       }
     },
     {
-      "id": "sequence:hayabusa2.return:osiris-rex.return",
       "source": "hayabusa2.return",
       "target": "osiris-rex.return",
       "value": "Later selected milestone · chronology only",
@@ -10665,7 +10268,6 @@
       }
     },
     {
-      "id": "sequence:ariane-1.launch:sts-1.launch",
       "source": "ariane-1.launch",
       "target": "sts-1.launch",
       "value": "Later selected milestone · chronology only",
@@ -10678,7 +10280,6 @@
       }
     },
     {
-      "id": "sequence:sts-1.launch:falcon-1.orbit",
       "source": "sts-1.launch",
       "target": "falcon-1.orbit",
       "value": "Later selected milestone · chronology only",
@@ -10691,7 +10292,6 @@
       }
     },
     {
-      "id": "sequence:falcon-1.orbit:dragon-c2.capture",
       "source": "falcon-1.orbit",
       "target": "dragon-c2.capture",
       "value": "Later selected milestone · chronology only",
@@ -10704,7 +10304,6 @@
       }
     },
     {
-      "id": "sequence:dragon-c2.capture:falcon-9.land",
       "source": "dragon-c2.capture",
       "target": "falcon-9.land",
       "value": "Later selected milestone · chronology only",
@@ -10717,7 +10316,6 @@
       }
     },
     {
-      "id": "sequence:falcon-9.land:demo-2.launch",
       "source": "falcon-9.land",
       "target": "demo-2.launch",
       "value": "Later selected milestone · chronology only",
@@ -10730,7 +10328,6 @@
       }
     },
     {
-      "id": "sequence:demo-2.launch:artemis-1.return",
       "source": "demo-2.launch",
       "target": "artemis-1.return",
       "value": "Later selected milestone · chronology only",
@@ -10743,7 +10340,6 @@
       }
     },
     {
-      "id": "sequence:artemis-1.return:blue-ghost-1.arrival",
       "source": "artemis-1.return",
       "target": "blue-ghost-1.arrival",
       "value": "Later selected milestone · chronology only",
@@ -10756,7 +10352,6 @@
       }
     },
     {
-      "id": "sequence:hubble.launch:chandra.launch",
       "source": "hubble.launch",
       "target": "chandra.launch",
       "value": "Later selected milestone · chronology only",
@@ -10769,7 +10364,6 @@
       }
     },
     {
-      "id": "sequence:chandra.launch:kepler.launch",
       "source": "chandra.launch",
       "target": "kepler.launch",
       "value": "Later selected milestone · chronology only",
@@ -10782,7 +10376,6 @@
       }
     },
     {
-      "id": "sequence:kepler.launch:webb.science",
       "source": "kepler.launch",
       "target": "webb.science",
       "value": "Later selected milestone · chronology only",
@@ -10795,7 +10388,6 @@
       }
     },
     {
-      "id": "sequence:webb.science:parker.encounter",
       "source": "webb.science",
       "target": "parker.encounter",
       "value": "Later selected milestone · chronology only",

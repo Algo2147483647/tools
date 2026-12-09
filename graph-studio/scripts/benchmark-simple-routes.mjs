@@ -95,9 +95,9 @@ for (let g = 0; g < 3; g++) {
   for (let n = 0; n < 5; n++) {
     const id = `${g}-${n}`;
     nodes[id] = { title: `Stage ${n}` };
-    hierarchy_edges.push({ id: `h${id}`, source: `g${g}`, target: id });
-    if (n) edges.push({ id: `e${id}`, source: `${g}-${n - 1}`, target: id });
-    if (g && n % 2 === 0) edges.push({ id: `cross${id}`, source: `${g - 1}-${n}`, target: id });
+    hierarchy_edges.push({ source: `g${g}`, target: id });
+    if (n) edges.push({ source: `${g}-${n - 1}`, target: id });
+    if (g && n % 2 === 0) edges.push({ source: `${g - 1}-${n}`, target: id });
   }
 }
 const view = { collapsedGroupIds: [], focusGroupId: null };

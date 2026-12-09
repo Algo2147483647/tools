@@ -60581,7 +60581,6 @@
   },
   "edges": [
     {
-      "id": "constellation:0",
       "source": "hip:9640",
       "target": "hip:5447",
       "value": "Andromeda",
@@ -60590,7 +60589,6 @@
       }
     },
     {
-      "id": "constellation:1",
       "source": "hip:5447",
       "target": "hip:3092",
       "value": "Andromeda",
@@ -60599,7 +60597,6 @@
       }
     },
     {
-      "id": "constellation:2",
       "source": "hip:3092",
       "target": "hip:677",
       "value": "Andromeda",
@@ -60608,7 +60605,6 @@
       }
     },
     {
-      "id": "constellation:3",
       "source": "hip:4463",
       "target": "hip:3693",
       "value": "Andromeda",
@@ -60617,7 +60613,6 @@
       }
     },
     {
-      "id": "constellation:4",
       "source": "hip:3693",
       "target": "hip:3031",
       "value": "Andromeda",
@@ -60626,7 +60621,6 @@
       }
     },
     {
-      "id": "constellation:5",
       "source": "hip:3031",
       "target": "hip:3092",
       "value": "Andromeda",
@@ -60635,7 +60629,6 @@
       }
     },
     {
-      "id": "constellation:6",
       "source": "hip:3092",
       "target": "hip:2912",
       "value": "Andromeda",
@@ -60644,7 +60637,6 @@
       }
     },
     {
-      "id": "constellation:7",
       "source": "hip:2912",
       "target": "hip:116631",
       "value": "Andromeda",
@@ -60653,7 +60645,6 @@
       }
     },
     {
-      "id": "constellation:8",
       "source": "hip:116631",
       "target": "hip:113726",
       "value": "Andromeda",
@@ -60662,7 +60653,6 @@
       }
     },
     {
-      "id": "constellation:9",
       "source": "hip:116631",
       "target": "hip:116805",
       "value": "Andromeda",
@@ -60671,7 +60661,6 @@
       }
     },
     {
-      "id": "constellation:10",
       "source": "hip:116805",
       "target": "hip:116584",
       "value": "Andromeda",
@@ -60680,7 +60669,6 @@
       }
     },
     {
-      "id": "constellation:11",
       "source": "hip:5447",
       "target": "hip:4436",
       "value": "Andromeda",
@@ -60689,7 +60677,6 @@
       }
     },
     {
-      "id": "constellation:12",
       "source": "hip:4436",
       "target": "hip:3881",
       "value": "Andromeda",
@@ -60698,7 +60685,6 @@
       }
     },
     {
-      "id": "constellation:13",
       "source": "hip:3881",
       "target": "hip:5434",
       "value": "Andromeda",
@@ -60707,7 +60693,6 @@
       }
     },
     {
-      "id": "constellation:14",
       "source": "hip:5434",
       "target": "hip:7607",
       "value": "Andromeda",
@@ -60716,7 +60701,6 @@
       }
     },
     {
-      "id": "constellation:15",
       "source": "hip:116805",
       "target": "hip:117221",
       "value": "Andromeda",
@@ -60725,7 +60709,6 @@
       }
     },
     {
-      "id": "constellation:16",
       "source": "hip:46515",
       "target": "hip:51172",
       "value": "Antlia",
@@ -60734,7 +60717,6 @@
       }
     },
     {
-      "id": "constellation:17",
       "source": "hip:51172",
       "target": "hip:53502",
       "value": "Antlia",
@@ -60743,7 +60725,6 @@
       }
     },
     {
-      "id": "constellation:18",
       "source": "hip:72370",
       "target": "hip:80047",
       "value": "Apus",
@@ -60752,7 +60733,6 @@
       }
     },
     {
-      "id": "constellation:19",
       "source": "hip:80047",
       "target": "hip:81852",
       "value": "Apus",
@@ -60761,7 +60741,6 @@
       }
     },
     {
-      "id": "constellation:20",
       "source": "hip:81852",
       "target": "hip:81065",
       "value": "Apus",
@@ -60770,7 +60749,6 @@
       }
     },
     {
-      "id": "constellation:21",
       "source": "hip:102618",
       "target": "hip:103045",
       "value": "Aquarius",
@@ -60779,7 +60757,6 @@
       }
     },
     {
-      "id": "constellation:22",
       "source": "hip:103045",
       "target": "hip:106278",
       "value": "Aquarius",
@@ -60788,7 +60765,6 @@
       }
     },
     {
-      "id": "constellation:23",
       "source": "hip:106278",
       "target": "hip:109074",
       "value": "Aquarius",
@@ -60797,7 +60773,6 @@
       }
     },
     {
-      "id": "constellation:24",
       "source": "hip:109074",
       "target": "hip:110395",
       "value": "Aquarius",
@@ -60806,7 +60781,6 @@
       }
     },
     {
-      "id": "constellation:25",
       "source": "hip:110395",
       "target": "hip:110960",
       "value": "Aquarius",
@@ -60815,7 +60789,6 @@
       }
     },
     {
-      "id": "constellation:26",
       "source": "hip:110960",
       "target": "hip:111497",
       "value": "Aquarius",
@@ -60824,7 +60797,6 @@
       }
     },
     {
-      "id": "constellation:27",
       "source": "hip:111497",
       "target": "hip:112961",
       "value": "Aquarius",
@@ -60833,7 +60805,6 @@
       }
     },
     {
-      "id": "constellation:28",
       "source": "hip:112961",
       "target": "hip:115033",
       "value": "Aquarius",
@@ -60842,7 +60813,6 @@
       }
     },
     {
-      "id": "constellation:29",
       "source": "hip:115033",
       "target": "hip:114341",
       "value": "Aquarius",
@@ -60851,7 +60821,6 @@
       }
     },
     {
-      "id": "constellation:30",
       "source": "hip:106278",
       "target": "hip:109139",
       "value": "Aquarius",
@@ -60860,7 +60829,6 @@
       }
     },
     {
-      "id": "constellation:31",
       "source": "hip:109074",
       "target": "hip:110003",
       "value": "Aquarius",
@@ -60869,7 +60837,6 @@
       }
     },
     {
-      "id": "constellation:32",
       "source": "hip:110960",
       "target": "hip:110672",
       "value": "Aquarius",
@@ -60878,7 +60845,6 @@
       }
     },
     {
-      "id": "constellation:33",
       "source": "hip:115438",
       "target": "hip:115033",
       "value": "Aquarius",
@@ -60887,7 +60853,6 @@
       }
     },
     {
-      "id": "constellation:34",
       "source": "hip:115033",
       "target": "hip:116901",
       "value": "Aquarius",
@@ -60896,7 +60861,6 @@
       }
     },
     {
-      "id": "constellation:35",
       "source": "hip:97278",
       "target": "hip:97649",
       "value": "Aquila",
@@ -60905,7 +60869,6 @@
       }
     },
     {
-      "id": "constellation:36",
       "source": "hip:97649",
       "target": "hip:98036",
       "value": "Aquila",
@@ -60914,7 +60877,6 @@
       }
     },
     {
-      "id": "constellation:37",
       "source": "hip:98036",
       "target": "hip:99473",
       "value": "Aquila",
@@ -60923,7 +60885,6 @@
       }
     },
     {
-      "id": "constellation:38",
       "source": "hip:99473",
       "target": "hip:97804",
       "value": "Aquila",
@@ -60932,7 +60893,6 @@
       }
     },
     {
-      "id": "constellation:39",
       "source": "hip:97804",
       "target": "hip:95501",
       "value": "Aquila",
@@ -60941,7 +60901,6 @@
       }
     },
     {
-      "id": "constellation:40",
       "source": "hip:95501",
       "target": "hip:93747",
       "value": "Aquila",
@@ -60950,7 +60909,6 @@
       }
     },
     {
-      "id": "constellation:41",
       "source": "hip:93747",
       "target": "hip:97649",
       "value": "Aquila",
@@ -60959,7 +60917,6 @@
       }
     },
     {
-      "id": "constellation:42",
       "source": "hip:97649",
       "target": "hip:95501",
       "value": "Aquila",
@@ -60968,7 +60925,6 @@
       }
     },
     {
-      "id": "constellation:43",
       "source": "hip:95501",
       "target": "hip:93805",
       "value": "Aquila",
@@ -60977,7 +60933,6 @@
       }
     },
     {
-      "id": "constellation:44",
       "source": "hip:85267",
       "target": "hip:85727",
       "value": "Ara",
@@ -60986,7 +60941,6 @@
       }
     },
     {
-      "id": "constellation:45",
       "source": "hip:85727",
       "target": "hip:82363",
       "value": "Ara",
@@ -60995,7 +60949,6 @@
       }
     },
     {
-      "id": "constellation:46",
       "source": "hip:82363",
       "target": "hip:83081",
       "value": "Ara",
@@ -61004,7 +60957,6 @@
       }
     },
     {
-      "id": "constellation:47",
       "source": "hip:83081",
       "target": "hip:83153",
       "value": "Ara",
@@ -61013,7 +60965,6 @@
       }
     },
     {
-      "id": "constellation:48",
       "source": "hip:83153",
       "target": "hip:85792",
       "value": "Ara",
@@ -61022,7 +60973,6 @@
       }
     },
     {
-      "id": "constellation:49",
       "source": "hip:85792",
       "target": "hip:85258",
       "value": "Ara",
@@ -61031,7 +60981,6 @@
       }
     },
     {
-      "id": "constellation:50",
       "source": "hip:13209",
       "target": "hip:9884",
       "value": "Aries",
@@ -61040,7 +60989,6 @@
       }
     },
     {
-      "id": "constellation:51",
       "source": "hip:9884",
       "target": "hip:8903",
       "value": "Aries",
@@ -61049,7 +60997,6 @@
       }
     },
     {
-      "id": "constellation:52",
       "source": "hip:8903",
       "target": "hip:8832",
       "value": "Aries",
@@ -61058,7 +61005,6 @@
       }
     },
     {
-      "id": "constellation:53",
       "source": "hip:28360",
       "target": "hip:24608",
       "value": "Auriga",
@@ -61067,7 +61013,6 @@
       }
     },
     {
-      "id": "constellation:54",
       "source": "hip:24608",
       "target": "hip:23767",
       "value": "Auriga",
@@ -61076,7 +61021,6 @@
       }
     },
     {
-      "id": "constellation:55",
       "source": "hip:23767",
       "target": "hip:23015",
       "value": "Auriga",
@@ -61085,7 +61029,6 @@
       }
     },
     {
-      "id": "constellation:56",
       "source": "hip:23015",
       "target": "hip:25428",
       "value": "Auriga",
@@ -61094,7 +61037,6 @@
       }
     },
     {
-      "id": "constellation:57",
       "source": "hip:25428",
       "target": "hip:28380",
       "value": "Auriga",
@@ -61103,7 +61045,6 @@
       }
     },
     {
-      "id": "constellation:58",
       "source": "hip:28380",
       "target": "hip:28360",
       "value": "Auriga",
@@ -61112,7 +61053,6 @@
       }
     },
     {
-      "id": "constellation:59",
       "source": "hip:28360",
       "target": "hip:28358",
       "value": "Auriga",
@@ -61121,7 +61061,6 @@
       }
     },
     {
-      "id": "constellation:60",
       "source": "hip:28358",
       "target": "hip:24608",
       "value": "Auriga",
@@ -61130,7 +61069,6 @@
       }
     },
     {
-      "id": "constellation:61",
       "source": "hip:24608",
       "target": "hip:23416",
       "value": "Auriga",
@@ -61139,7 +61077,6 @@
       }
     },
     {
-      "id": "constellation:62",
       "source": "hip:23416",
       "target": "hip:23453",
       "value": "Auriga",
@@ -61148,7 +61085,6 @@
       }
     },
     {
-      "id": "constellation:63",
       "source": "hip:67275",
       "target": "hip:67927",
       "value": "Boötes",
@@ -61157,7 +61093,6 @@
       }
     },
     {
-      "id": "constellation:64",
       "source": "hip:67927",
       "target": "hip:69673",
       "value": "Boötes",
@@ -61166,7 +61101,6 @@
       }
     },
     {
-      "id": "constellation:65",
       "source": "hip:69673",
       "target": "hip:71053",
       "value": "Boötes",
@@ -61175,7 +61109,6 @@
       }
     },
     {
-      "id": "constellation:66",
       "source": "hip:71053",
       "target": "hip:71075",
       "value": "Boötes",
@@ -61184,7 +61117,6 @@
       }
     },
     {
-      "id": "constellation:67",
       "source": "hip:71075",
       "target": "hip:73555",
       "value": "Boötes",
@@ -61193,7 +61125,6 @@
       }
     },
     {
-      "id": "constellation:68",
       "source": "hip:73555",
       "target": "hip:74666",
       "value": "Boötes",
@@ -61202,7 +61133,6 @@
       }
     },
     {
-      "id": "constellation:69",
       "source": "hip:74666",
       "target": "hip:72105",
       "value": "Boötes",
@@ -61211,7 +61141,6 @@
       }
     },
     {
-      "id": "constellation:70",
       "source": "hip:72105",
       "target": "hip:69673",
       "value": "Boötes",
@@ -61220,7 +61149,6 @@
       }
     },
     {
-      "id": "constellation:71",
       "source": "hip:69673",
       "target": "hip:71795",
       "value": "Boötes",
@@ -61229,7 +61157,6 @@
       }
     },
     {
-      "id": "constellation:72",
       "source": "hip:71075",
       "target": "hip:69732",
       "value": "Boötes",
@@ -61238,7 +61165,6 @@
       }
     },
     {
-      "id": "constellation:73",
       "source": "hip:69732",
       "target": "line-star:5044",
       "value": "Boötes",
@@ -61247,7 +61173,6 @@
       }
     },
     {
-      "id": "constellation:74",
       "source": "line-star:5044",
       "target": "hip:70497",
       "value": "Boötes",
@@ -61256,7 +61181,6 @@
       }
     },
     {
-      "id": "constellation:75",
       "source": "hip:70497",
       "target": "hip:69732",
       "value": "Boötes",
@@ -61265,7 +61189,6 @@
       }
     },
     {
-      "id": "constellation:76",
       "source": "hip:21060",
       "target": "hip:21770",
       "value": "Caelum",
@@ -61274,7 +61197,6 @@
       }
     },
     {
-      "id": "constellation:77",
       "source": "hip:21770",
       "target": "hip:21861",
       "value": "Caelum",
@@ -61283,7 +61205,6 @@
       }
     },
     {
-      "id": "constellation:78",
       "source": "hip:21861",
       "target": "hip:23595",
       "value": "Caelum",
@@ -61292,7 +61213,6 @@
       }
     },
     {
-      "id": "constellation:79",
       "source": "hip:23040",
       "target": "hip:23522",
       "value": "Camelopardalis",
@@ -61301,7 +61221,6 @@
       }
     },
     {
-      "id": "constellation:80",
       "source": "hip:23522",
       "target": "hip:22783",
       "value": "Camelopardalis",
@@ -61310,7 +61229,6 @@
       }
     },
     {
-      "id": "constellation:81",
       "source": "hip:22783",
       "target": "hip:17959",
       "value": "Camelopardalis",
@@ -61319,7 +61237,6 @@
       }
     },
     {
-      "id": "constellation:82",
       "source": "hip:17959",
       "target": "hip:17884",
       "value": "Camelopardalis",
@@ -61328,7 +61245,6 @@
       }
     },
     {
-      "id": "constellation:83",
       "source": "hip:17884",
       "target": "hip:16228",
       "value": "Camelopardalis",
@@ -61337,7 +61253,6 @@
       }
     },
     {
-      "id": "constellation:84",
       "source": "hip:22783",
       "target": "hip:29997",
       "value": "Camelopardalis",
@@ -61346,7 +61261,6 @@
       }
     },
     {
-      "id": "constellation:85",
       "source": "hip:29997",
       "target": "hip:33694",
       "value": "Camelopardalis",
@@ -61355,7 +61269,6 @@
       }
     },
     {
-      "id": "constellation:86",
       "source": "hip:44066",
       "target": "hip:42911",
       "value": "Cancer",
@@ -61364,7 +61277,6 @@
       }
     },
     {
-      "id": "constellation:87",
       "source": "hip:42911",
       "target": "hip:42806",
       "value": "Cancer",
@@ -61373,7 +61285,6 @@
       }
     },
     {
-      "id": "constellation:88",
       "source": "hip:42806",
       "target": "line-star:5045",
       "value": "Cancer",
@@ -61382,7 +61293,6 @@
       }
     },
     {
-      "id": "constellation:89",
       "source": "hip:42911",
       "target": "hip:40526",
       "value": "Cancer",
@@ -61391,7 +61301,6 @@
       }
     },
     {
-      "id": "constellation:90",
       "source": "hip:63121",
       "target": "hip:61317",
       "value": "Canes Venatici",
@@ -61400,7 +61309,6 @@
       }
     },
     {
-      "id": "constellation:91",
       "source": "hip:30324",
       "target": "hip:32349",
       "value": "Canis Major",
@@ -61409,7 +61317,6 @@
       }
     },
     {
-      "id": "constellation:92",
       "source": "hip:32349",
       "target": "hip:33977",
       "value": "Canis Major",
@@ -61418,7 +61325,6 @@
       }
     },
     {
-      "id": "constellation:93",
       "source": "hip:33977",
       "target": "hip:34444",
       "value": "Canis Major",
@@ -61427,7 +61333,6 @@
       }
     },
     {
-      "id": "constellation:94",
       "source": "hip:34444",
       "target": "hip:33856",
       "value": "Canis Major",
@@ -61436,7 +61341,6 @@
       }
     },
     {
-      "id": "constellation:95",
       "source": "hip:33856",
       "target": "hip:33579",
       "value": "Canis Major",
@@ -61445,7 +61349,6 @@
       }
     },
     {
-      "id": "constellation:96",
       "source": "hip:33579",
       "target": "hip:30122",
       "value": "Canis Major",
@@ -61454,7 +61357,6 @@
       }
     },
     {
-      "id": "constellation:97",
       "source": "hip:35904",
       "target": "hip:34444",
       "value": "Canis Major",
@@ -61463,7 +61365,6 @@
       }
     },
     {
-      "id": "constellation:98",
       "source": "hip:32349",
       "target": "hip:33347",
       "value": "Canis Major",
@@ -61472,7 +61373,6 @@
       }
     },
     {
-      "id": "constellation:99",
       "source": "hip:33347",
       "target": "hip:34045",
       "value": "Canis Major",
@@ -61481,7 +61381,6 @@
       }
     },
     {
-      "id": "constellation:100",
       "source": "hip:34045",
       "target": "hip:33160",
       "value": "Canis Major",
@@ -61490,7 +61389,6 @@
       }
     },
     {
-      "id": "constellation:101",
       "source": "hip:33160",
       "target": "hip:33347",
       "value": "Canis Major",
@@ -61499,7 +61397,6 @@
       }
     },
     {
-      "id": "constellation:102",
       "source": "hip:37279",
       "target": "hip:36188",
       "value": "Canis Minor",
@@ -61508,7 +61405,6 @@
       }
     },
     {
-      "id": "constellation:103",
       "source": "hip:100027",
       "target": "hip:100345",
       "value": "Capricornus",
@@ -61517,7 +61413,6 @@
       }
     },
     {
-      "id": "constellation:104",
       "source": "hip:100345",
       "target": "hip:101027",
       "value": "Capricornus",
@@ -61526,7 +61421,6 @@
       }
     },
     {
-      "id": "constellation:105",
       "source": "hip:101027",
       "target": "hip:102485",
       "value": "Capricornus",
@@ -61535,7 +61429,6 @@
       }
     },
     {
-      "id": "constellation:106",
       "source": "hip:102485",
       "target": "hip:102978",
       "value": "Capricornus",
@@ -61544,7 +61437,6 @@
       }
     },
     {
-      "id": "constellation:107",
       "source": "hip:102978",
       "target": "hip:105881",
       "value": "Capricornus",
@@ -61553,7 +61445,6 @@
       }
     },
     {
-      "id": "constellation:108",
       "source": "hip:105881",
       "target": "hip:107556",
       "value": "Capricornus",
@@ -61562,7 +61453,6 @@
       }
     },
     {
-      "id": "constellation:109",
       "source": "hip:107556",
       "target": "hip:106985",
       "value": "Capricornus",
@@ -61571,7 +61461,6 @@
       }
     },
     {
-      "id": "constellation:110",
       "source": "hip:106985",
       "target": "hip:105515",
       "value": "Capricornus",
@@ -61580,7 +61469,6 @@
       }
     },
     {
-      "id": "constellation:111",
       "source": "hip:105515",
       "target": "hip:104139",
       "value": "Capricornus",
@@ -61589,7 +61477,6 @@
       }
     },
     {
-      "id": "constellation:112",
       "source": "hip:104139",
       "target": "hip:100027",
       "value": "Capricornus",
@@ -61598,7 +61485,6 @@
       }
     },
     {
-      "id": "constellation:113",
       "source": "hip:31685",
       "target": "hip:30438",
       "value": "Carina",
@@ -61607,7 +61493,6 @@
       }
     },
     {
-      "id": "constellation:114",
       "source": "hip:30438",
       "target": "hip:45238",
       "value": "Carina",
@@ -61616,7 +61501,6 @@
       }
     },
     {
-      "id": "constellation:115",
       "source": "hip:45238",
       "target": "hip:50099",
       "value": "Carina",
@@ -61625,7 +61509,6 @@
       }
     },
     {
-      "id": "constellation:116",
       "source": "hip:50099",
       "target": "hip:52419",
       "value": "Carina",
@@ -61634,7 +61517,6 @@
       }
     },
     {
-      "id": "constellation:117",
       "source": "hip:52419",
       "target": "hip:51576",
       "value": "Carina",
@@ -61643,7 +61525,6 @@
       }
     },
     {
-      "id": "constellation:118",
       "source": "hip:51576",
       "target": "hip:50371",
       "value": "Carina",
@@ -61652,7 +61533,6 @@
       }
     },
     {
-      "id": "constellation:119",
       "source": "hip:50371",
       "target": "hip:45556",
       "value": "Carina",
@@ -61661,7 +61541,6 @@
       }
     },
     {
-      "id": "constellation:120",
       "source": "hip:45556",
       "target": "hip:41037",
       "value": "Carina",
@@ -61670,7 +61549,6 @@
       }
     },
     {
-      "id": "constellation:121",
       "source": "hip:41037",
       "target": "hip:38827",
       "value": "Carina",
@@ -61679,7 +61557,6 @@
       }
     },
     {
-      "id": "constellation:122",
       "source": "hip:38827",
       "target": "hip:39953",
       "value": "Carina",
@@ -61688,7 +61565,6 @@
       }
     },
     {
-      "id": "constellation:123",
       "source": "hip:39953",
       "target": "hip:42913",
       "value": "Carina",
@@ -61697,7 +61573,6 @@
       }
     },
     {
-      "id": "constellation:124",
       "source": "hip:42913",
       "target": "hip:45556",
       "value": "Carina",
@@ -61706,7 +61581,6 @@
       }
     },
     {
-      "id": "constellation:125",
       "source": "hip:52419",
       "target": "hip:54301",
       "value": "Carina",
@@ -61715,7 +61589,6 @@
       }
     },
     {
-      "id": "constellation:126",
       "source": "hip:54301",
       "target": "hip:54461",
       "value": "Carina",
@@ -61724,7 +61597,6 @@
       }
     },
     {
-      "id": "constellation:127",
       "source": "hip:54461",
       "target": "hip:54751",
       "value": "Carina",
@@ -61733,7 +61605,6 @@
       }
     },
     {
-      "id": "constellation:128",
       "source": "hip:54751",
       "target": "hip:54463",
       "value": "Carina",
@@ -61742,7 +61613,6 @@
       }
     },
     {
-      "id": "constellation:129",
       "source": "hip:54463",
       "target": "hip:53253",
       "value": "Carina",
@@ -61751,7 +61621,6 @@
       }
     },
     {
-      "id": "constellation:130",
       "source": "hip:53253",
       "target": "hip:51576",
       "value": "Carina",
@@ -61760,7 +61629,6 @@
       }
     },
     {
-      "id": "constellation:131",
       "source": "hip:8886",
       "target": "hip:6686",
       "value": "Cassiopeia",
@@ -61769,7 +61637,6 @@
       }
     },
     {
-      "id": "constellation:132",
       "source": "hip:6686",
       "target": "hip:4427",
       "value": "Cassiopeia",
@@ -61778,7 +61645,6 @@
       }
     },
     {
-      "id": "constellation:133",
       "source": "hip:4427",
       "target": "hip:3179",
       "value": "Cassiopeia",
@@ -61787,7 +61653,6 @@
       }
     },
     {
-      "id": "constellation:134",
       "source": "hip:3179",
       "target": "hip:746",
       "value": "Cassiopeia",
@@ -61796,7 +61661,6 @@
       }
     },
     {
-      "id": "constellation:135",
       "source": "hip:55425",
       "target": "hip:59196",
       "value": "Centaurus",
@@ -61805,7 +61669,6 @@
       }
     },
     {
-      "id": "constellation:136",
       "source": "hip:59196",
       "target": "hip:60823",
       "value": "Centaurus",
@@ -61814,7 +61677,6 @@
       }
     },
     {
-      "id": "constellation:137",
       "source": "hip:60823",
       "target": "hip:61932",
       "value": "Centaurus",
@@ -61823,7 +61685,6 @@
       }
     },
     {
-      "id": "constellation:138",
       "source": "hip:61932",
       "target": "hip:66657",
       "value": "Centaurus",
@@ -61832,7 +61693,6 @@
       }
     },
     {
-      "id": "constellation:139",
       "source": "hip:66657",
       "target": "hip:68002",
       "value": "Centaurus",
@@ -61841,7 +61701,6 @@
       }
     },
     {
-      "id": "constellation:140",
       "source": "hip:68002",
       "target": "hip:67472",
       "value": "Centaurus",
@@ -61850,7 +61709,6 @@
       }
     },
     {
-      "id": "constellation:141",
       "source": "hip:67472",
       "target": "hip:67464",
       "value": "Centaurus",
@@ -61859,7 +61717,6 @@
       }
     },
     {
-      "id": "constellation:142",
       "source": "hip:67464",
       "target": "hip:68933",
       "value": "Centaurus",
@@ -61868,7 +61725,6 @@
       }
     },
     {
-      "id": "constellation:143",
       "source": "hip:68933",
       "target": "hip:71352",
       "value": "Centaurus",
@@ -61877,7 +61733,6 @@
       }
     },
     {
-      "id": "constellation:144",
       "source": "hip:71352",
       "target": "hip:73334",
       "value": "Centaurus",
@@ -61886,7 +61741,6 @@
       }
     },
     {
-      "id": "constellation:145",
       "source": "hip:67464",
       "target": "hip:65109",
       "value": "Centaurus",
@@ -61895,7 +61749,6 @@
       }
     },
     {
-      "id": "constellation:146",
       "source": "hip:71681",
       "target": "hip:66657",
       "value": "Centaurus",
@@ -61904,7 +61757,6 @@
       }
     },
     {
-      "id": "constellation:147",
       "source": "hip:66657",
       "target": "hip:68702",
       "value": "Centaurus",
@@ -61913,7 +61765,6 @@
       }
     },
     {
-      "id": "constellation:148",
       "source": "hip:60823",
       "target": "hip:59449",
       "value": "Centaurus",
@@ -61922,7 +61773,6 @@
       }
     },
     {
-      "id": "constellation:149",
       "source": "hip:59449",
       "target": "hip:56243",
       "value": "Centaurus",
@@ -61931,7 +61781,6 @@
       }
     },
     {
-      "id": "constellation:150",
       "source": "hip:101093",
       "target": "hip:102422",
       "value": "Cepheus",
@@ -61940,7 +61789,6 @@
       }
     },
     {
-      "id": "constellation:151",
       "source": "hip:102422",
       "target": "hip:105199",
       "value": "Cepheus",
@@ -61949,7 +61797,6 @@
       }
     },
     {
-      "id": "constellation:152",
       "source": "hip:105199",
       "target": "hip:107259",
       "value": "Cepheus",
@@ -61958,7 +61805,6 @@
       }
     },
     {
-      "id": "constellation:153",
       "source": "hip:107259",
       "target": "hip:109857",
       "value": "Cepheus",
@@ -61967,7 +61813,6 @@
       }
     },
     {
-      "id": "constellation:154",
       "source": "hip:109857",
       "target": "hip:109492",
       "value": "Cepheus",
@@ -61976,7 +61821,6 @@
       }
     },
     {
-      "id": "constellation:155",
       "source": "hip:109492",
       "target": "hip:110991",
       "value": "Cepheus",
@@ -61985,7 +61829,6 @@
       }
     },
     {
-      "id": "constellation:156",
       "source": "hip:110991",
       "target": "hip:112724",
       "value": "Cepheus",
@@ -61994,7 +61837,6 @@
       }
     },
     {
-      "id": "constellation:157",
       "source": "hip:112724",
       "target": "hip:116727",
       "value": "Cepheus",
@@ -62003,7 +61845,6 @@
       }
     },
     {
-      "id": "constellation:158",
       "source": "hip:116727",
       "target": "hip:106032",
       "value": "Cepheus",
@@ -62012,7 +61853,6 @@
       }
     },
     {
-      "id": "constellation:159",
       "source": "hip:106032",
       "target": "hip:105199",
       "value": "Cepheus",
@@ -62021,7 +61861,6 @@
       }
     },
     {
-      "id": "constellation:160",
       "source": "hip:106032",
       "target": "hip:112724",
       "value": "Cepheus",
@@ -62030,7 +61869,6 @@
       }
     },
     {
-      "id": "constellation:161",
       "source": "hip:12706",
       "target": "hip:12093",
       "value": "Cetus",
@@ -62039,7 +61877,6 @@
       }
     },
     {
-      "id": "constellation:162",
       "source": "hip:12093",
       "target": "hip:11484",
       "value": "Cetus",
@@ -62048,7 +61885,6 @@
       }
     },
     {
-      "id": "constellation:163",
       "source": "hip:11484",
       "target": "hip:12828",
       "value": "Cetus",
@@ -62057,7 +61893,6 @@
       }
     },
     {
-      "id": "constellation:164",
       "source": "hip:12828",
       "target": "hip:13954",
       "value": "Cetus",
@@ -62066,7 +61901,6 @@
       }
     },
     {
-      "id": "constellation:165",
       "source": "hip:13954",
       "target": "hip:14135",
       "value": "Cetus",
@@ -62075,7 +61909,6 @@
       }
     },
     {
-      "id": "constellation:166",
       "source": "hip:14135",
       "target": "hip:12706",
       "value": "Cetus",
@@ -62084,7 +61917,6 @@
       }
     },
     {
-      "id": "constellation:167",
       "source": "hip:12706",
       "target": "hip:12387",
       "value": "Cetus",
@@ -62093,7 +61925,6 @@
       }
     },
     {
-      "id": "constellation:168",
       "source": "hip:12387",
       "target": "line-star:5046",
       "value": "Cetus",
@@ -62102,7 +61933,6 @@
       }
     },
     {
-      "id": "constellation:169",
       "source": "line-star:5046",
       "target": "hip:8645",
       "value": "Cetus",
@@ -62111,7 +61941,6 @@
       }
     },
     {
-      "id": "constellation:170",
       "source": "hip:8645",
       "target": "hip:8102",
       "value": "Cetus",
@@ -62120,7 +61949,6 @@
       }
     },
     {
-      "id": "constellation:171",
       "source": "hip:8102",
       "target": "hip:3419",
       "value": "Cetus",
@@ -62129,7 +61957,6 @@
       }
     },
     {
-      "id": "constellation:172",
       "source": "hip:3419",
       "target": "hip:1562",
       "value": "Cetus",
@@ -62138,7 +61965,6 @@
       }
     },
     {
-      "id": "constellation:173",
       "source": "hip:1562",
       "target": "hip:5364",
       "value": "Cetus",
@@ -62147,7 +61973,6 @@
       }
     },
     {
-      "id": "constellation:174",
       "source": "hip:5364",
       "target": "hip:6537",
       "value": "Cetus",
@@ -62156,7 +61981,6 @@
       }
     },
     {
-      "id": "constellation:175",
       "source": "hip:6537",
       "target": "hip:8645",
       "value": "Cetus",
@@ -62165,7 +61989,6 @@
       }
     },
     {
-      "id": "constellation:176",
       "source": "hip:40702",
       "target": "hip:51839",
       "value": "Chamaeleon",
@@ -62174,7 +61997,6 @@
       }
     },
     {
-      "id": "constellation:177",
       "source": "hip:51839",
       "target": "hip:52595",
       "value": "Chamaeleon",
@@ -62183,7 +62005,6 @@
       }
     },
     {
-      "id": "constellation:178",
       "source": "hip:52595",
       "target": "hip:60000",
       "value": "Chamaeleon",
@@ -62192,7 +62013,6 @@
       }
     },
     {
-      "id": "constellation:179",
       "source": "hip:60000",
       "target": "hip:58484",
       "value": "Chamaeleon",
@@ -62201,7 +62021,6 @@
       }
     },
     {
-      "id": "constellation:180",
       "source": "hip:58484",
       "target": "hip:51839",
       "value": "Chamaeleon",
@@ -62210,7 +62029,6 @@
       }
     },
     {
-      "id": "constellation:181",
       "source": "hip:74824",
       "target": "hip:71908",
       "value": "Circinus",
@@ -62219,7 +62037,6 @@
       }
     },
     {
-      "id": "constellation:182",
       "source": "hip:71908",
       "target": "hip:75323",
       "value": "Circinus",
@@ -62228,7 +62045,6 @@
       }
     },
     {
-      "id": "constellation:183",
       "source": "hip:30277",
       "target": "hip:27628",
       "value": "Columba",
@@ -62237,7 +62053,6 @@
       }
     },
     {
-      "id": "constellation:184",
       "source": "hip:27628",
       "target": "hip:26634",
       "value": "Columba",
@@ -62246,7 +62061,6 @@
       }
     },
     {
-      "id": "constellation:185",
       "source": "hip:26634",
       "target": "hip:25859",
       "value": "Columba",
@@ -62255,7 +62069,6 @@
       }
     },
     {
-      "id": "constellation:186",
       "source": "hip:27628",
       "target": "hip:28328",
       "value": "Columba",
@@ -62264,7 +62077,6 @@
       }
     },
     {
-      "id": "constellation:187",
       "source": "hip:64241",
       "target": "hip:64394",
       "value": "Coma Berenices",
@@ -62273,7 +62085,6 @@
       }
     },
     {
-      "id": "constellation:188",
       "source": "hip:64394",
       "target": "hip:60742",
       "value": "Coma Berenices",
@@ -62282,7 +62093,6 @@
       }
     },
     {
-      "id": "constellation:189",
       "source": "hip:93174",
       "target": "hip:93825",
       "value": "Corona Austrina",
@@ -62291,7 +62101,6 @@
       }
     },
     {
-      "id": "constellation:190",
       "source": "hip:93825",
       "target": "hip:94114",
       "value": "Corona Austrina",
@@ -62300,7 +62109,6 @@
       }
     },
     {
-      "id": "constellation:191",
       "source": "hip:94114",
       "target": "hip:94160",
       "value": "Corona Austrina",
@@ -62309,7 +62117,6 @@
       }
     },
     {
-      "id": "constellation:192",
       "source": "hip:94160",
       "target": "hip:94005",
       "value": "Corona Austrina",
@@ -62318,7 +62125,6 @@
       }
     },
     {
-      "id": "constellation:193",
       "source": "hip:94005",
       "target": "hip:93542",
       "value": "Corona Austrina",
@@ -62327,7 +62133,6 @@
       }
     },
     {
-      "id": "constellation:194",
       "source": "hip:93542",
       "target": "hip:92382",
       "value": "Corona Austrina",
@@ -62336,7 +62141,6 @@
       }
     },
     {
-      "id": "constellation:195",
       "source": "hip:92382",
       "target": "hip:90982",
       "value": "Corona Austrina",
@@ -62345,7 +62149,6 @@
       }
     },
     {
-      "id": "constellation:196",
       "source": "hip:76127",
       "target": "hip:75695",
       "value": "Corona Borealis",
@@ -62354,7 +62157,6 @@
       }
     },
     {
-      "id": "constellation:197",
       "source": "hip:75695",
       "target": "hip:76267",
       "value": "Corona Borealis",
@@ -62363,7 +62165,6 @@
       }
     },
     {
-      "id": "constellation:198",
       "source": "hip:76267",
       "target": "hip:76952",
       "value": "Corona Borealis",
@@ -62372,7 +62173,6 @@
       }
     },
     {
-      "id": "constellation:199",
       "source": "hip:76952",
       "target": "hip:77512",
       "value": "Corona Borealis",
@@ -62381,7 +62181,6 @@
       }
     },
     {
-      "id": "constellation:200",
       "source": "hip:77512",
       "target": "hip:78159",
       "value": "Corona Borealis",
@@ -62390,7 +62189,6 @@
       }
     },
     {
-      "id": "constellation:201",
       "source": "hip:78159",
       "target": "hip:78493",
       "value": "Corona Borealis",
@@ -62399,7 +62197,6 @@
       }
     },
     {
-      "id": "constellation:202",
       "source": "hip:59199",
       "target": "hip:59316",
       "value": "Corvus",
@@ -62408,7 +62205,6 @@
       }
     },
     {
-      "id": "constellation:203",
       "source": "hip:59316",
       "target": "hip:59803",
       "value": "Corvus",
@@ -62417,7 +62213,6 @@
       }
     },
     {
-      "id": "constellation:204",
       "source": "hip:59803",
       "target": "hip:60965",
       "value": "Corvus",
@@ -62426,7 +62221,6 @@
       }
     },
     {
-      "id": "constellation:205",
       "source": "hip:60965",
       "target": "hip:61359",
       "value": "Corvus",
@@ -62435,7 +62229,6 @@
       }
     },
     {
-      "id": "constellation:206",
       "source": "hip:61359",
       "target": "hip:59316",
       "value": "Corvus",
@@ -62444,7 +62237,6 @@
       }
     },
     {
-      "id": "constellation:207",
       "source": "hip:56633",
       "target": "hip:55687",
       "value": "Crater",
@@ -62453,7 +62245,6 @@
       }
     },
     {
-      "id": "constellation:208",
       "source": "hip:55687",
       "target": "hip:55282",
       "value": "Crater",
@@ -62462,7 +62253,6 @@
       }
     },
     {
-      "id": "constellation:209",
       "source": "hip:55282",
       "target": "hip:53740",
       "value": "Crater",
@@ -62471,7 +62261,6 @@
       }
     },
     {
-      "id": "constellation:210",
       "source": "hip:53740",
       "target": "hip:54682",
       "value": "Crater",
@@ -62480,7 +62269,6 @@
       }
     },
     {
-      "id": "constellation:211",
       "source": "hip:54682",
       "target": "hip:55598",
       "value": "Crater",
@@ -62489,7 +62277,6 @@
       }
     },
     {
-      "id": "constellation:212",
       "source": "hip:55598",
       "target": "hip:55705",
       "value": "Crater",
@@ -62498,7 +62285,6 @@
       }
     },
     {
-      "id": "constellation:213",
       "source": "hip:55705",
       "target": "hip:57283",
       "value": "Crater",
@@ -62507,7 +62293,6 @@
       }
     },
     {
-      "id": "constellation:214",
       "source": "hip:57283",
       "target": "hip:58188",
       "value": "Crater",
@@ -62516,7 +62301,6 @@
       }
     },
     {
-      "id": "constellation:215",
       "source": "hip:55282",
       "target": "hip:55705",
       "value": "Crater",
@@ -62525,7 +62309,6 @@
       }
     },
     {
-      "id": "constellation:216",
       "source": "hip:62434",
       "target": "hip:59747",
       "value": "Crux",
@@ -62534,7 +62317,6 @@
       }
     },
     {
-      "id": "constellation:217",
       "source": "hip:60718",
       "target": "hip:61084",
       "value": "Crux",
@@ -62543,7 +62325,6 @@
       }
     },
     {
-      "id": "constellation:218",
       "source": "hip:104732",
       "target": "hip:102488",
       "value": "Cygnus",
@@ -62552,7 +62333,6 @@
       }
     },
     {
-      "id": "constellation:219",
       "source": "hip:102488",
       "target": "hip:100453",
       "value": "Cygnus",
@@ -62561,7 +62341,6 @@
       }
     },
     {
-      "id": "constellation:220",
       "source": "hip:100453",
       "target": "hip:97165",
       "value": "Cygnus",
@@ -62570,7 +62349,6 @@
       }
     },
     {
-      "id": "constellation:221",
       "source": "hip:97165",
       "target": "hip:95853",
       "value": "Cygnus",
@@ -62579,7 +62357,6 @@
       }
     },
     {
-      "id": "constellation:222",
       "source": "hip:95853",
       "target": "hip:94779",
       "value": "Cygnus",
@@ -62588,7 +62365,6 @@
       }
     },
     {
-      "id": "constellation:223",
       "source": "hip:102098",
       "target": "hip:100453",
       "value": "Cygnus",
@@ -62597,7 +62373,6 @@
       }
     },
     {
-      "id": "constellation:224",
       "source": "hip:100453",
       "target": "hip:98110",
       "value": "Cygnus",
@@ -62606,7 +62381,6 @@
       }
     },
     {
-      "id": "constellation:225",
       "source": "hip:98110",
       "target": "hip:95947",
       "value": "Cygnus",
@@ -62615,7 +62389,6 @@
       }
     },
     {
-      "id": "constellation:226",
       "source": "hip:101421",
       "target": "hip:101769",
       "value": "Delphinus",
@@ -62624,7 +62397,6 @@
       }
     },
     {
-      "id": "constellation:227",
       "source": "hip:101769",
       "target": "hip:101958",
       "value": "Delphinus",
@@ -62633,7 +62405,6 @@
       }
     },
     {
-      "id": "constellation:228",
       "source": "hip:101958",
       "target": "hip:102531",
       "value": "Delphinus",
@@ -62642,7 +62413,6 @@
       }
     },
     {
-      "id": "constellation:229",
       "source": "hip:102531",
       "target": "hip:102281",
       "value": "Delphinus",
@@ -62651,7 +62421,6 @@
       }
     },
     {
-      "id": "constellation:230",
       "source": "hip:102281",
       "target": "hip:101769",
       "value": "Delphinus",
@@ -62660,7 +62429,6 @@
       }
     },
     {
-      "id": "constellation:231",
       "source": "hip:19893",
       "target": "hip:21281",
       "value": "Dorado",
@@ -62669,7 +62437,6 @@
       }
     },
     {
-      "id": "constellation:232",
       "source": "hip:21281",
       "target": "hip:26069",
       "value": "Dorado",
@@ -62678,7 +62445,6 @@
       }
     },
     {
-      "id": "constellation:233",
       "source": "hip:26069",
       "target": "hip:27100",
       "value": "Dorado",
@@ -62687,7 +62453,6 @@
       }
     },
     {
-      "id": "constellation:234",
       "source": "hip:27100",
       "target": "hip:27890",
       "value": "Dorado",
@@ -62696,7 +62461,6 @@
       }
     },
     {
-      "id": "constellation:235",
       "source": "hip:27890",
       "target": "hip:26069",
       "value": "Dorado",
@@ -62705,7 +62469,6 @@
       }
     },
     {
-      "id": "constellation:236",
       "source": "hip:26069",
       "target": "hip:23693",
       "value": "Dorado",
@@ -62714,7 +62477,6 @@
       }
     },
     {
-      "id": "constellation:237",
       "source": "hip:23693",
       "target": "hip:21281",
       "value": "Dorado",
@@ -62723,7 +62485,6 @@
       }
     },
     {
-      "id": "constellation:238",
       "source": "hip:87585",
       "target": "hip:87833",
       "value": "Draco",
@@ -62732,7 +62493,6 @@
       }
     },
     {
-      "id": "constellation:239",
       "source": "hip:87833",
       "target": "hip:85670",
       "value": "Draco",
@@ -62741,7 +62501,6 @@
       }
     },
     {
-      "id": "constellation:240",
       "source": "hip:85670",
       "target": "hip:85829",
       "value": "Draco",
@@ -62750,7 +62509,6 @@
       }
     },
     {
-      "id": "constellation:241",
       "source": "hip:85829",
       "target": "hip:87585",
       "value": "Draco",
@@ -62759,7 +62517,6 @@
       }
     },
     {
-      "id": "constellation:242",
       "source": "hip:87585",
       "target": "hip:94376",
       "value": "Draco",
@@ -62768,7 +62525,6 @@
       }
     },
     {
-      "id": "constellation:243",
       "source": "hip:94376",
       "target": "hip:89908",
       "value": "Draco",
@@ -62777,7 +62533,6 @@
       }
     },
     {
-      "id": "constellation:244",
       "source": "hip:89908",
       "target": "hip:83895",
       "value": "Draco",
@@ -62786,7 +62541,6 @@
       }
     },
     {
-      "id": "constellation:245",
       "source": "hip:83895",
       "target": "hip:80331",
       "value": "Draco",
@@ -62795,7 +62549,6 @@
       }
     },
     {
-      "id": "constellation:246",
       "source": "hip:80331",
       "target": "hip:78527",
       "value": "Draco",
@@ -62804,7 +62557,6 @@
       }
     },
     {
-      "id": "constellation:247",
       "source": "hip:78527",
       "target": "hip:75458",
       "value": "Draco",
@@ -62813,7 +62565,6 @@
       }
     },
     {
-      "id": "constellation:248",
       "source": "hip:75458",
       "target": "hip:68756",
       "value": "Draco",
@@ -62822,7 +62573,6 @@
       }
     },
     {
-      "id": "constellation:249",
       "source": "hip:68756",
       "target": "hip:61281",
       "value": "Draco",
@@ -62831,7 +62581,6 @@
       }
     },
     {
-      "id": "constellation:250",
       "source": "hip:61281",
       "target": "hip:56211",
       "value": "Draco",
@@ -62840,7 +62589,6 @@
       }
     },
     {
-      "id": "constellation:251",
       "source": "hip:89908",
       "target": "hip:89937",
       "value": "Draco",
@@ -62849,7 +62597,6 @@
       }
     },
     {
-      "id": "constellation:252",
       "source": "hip:94376",
       "target": "hip:97433",
       "value": "Draco",
@@ -62858,7 +62605,6 @@
       }
     },
     {
-      "id": "constellation:253",
       "source": "hip:104987",
       "target": "hip:104858",
       "value": "Equuleus",
@@ -62867,7 +62613,6 @@
       }
     },
     {
-      "id": "constellation:254",
       "source": "hip:104858",
       "target": "hip:104521",
       "value": "Equuleus",
@@ -62876,7 +62621,6 @@
       }
     },
     {
-      "id": "constellation:255",
       "source": "hip:23875",
       "target": "hip:22109",
       "value": "Eridanus",
@@ -62885,7 +62629,6 @@
       }
     },
     {
-      "id": "constellation:256",
       "source": "hip:22109",
       "target": "hip:21444",
       "value": "Eridanus",
@@ -62894,7 +62637,6 @@
       }
     },
     {
-      "id": "constellation:257",
       "source": "hip:21444",
       "target": "hip:19587",
       "value": "Eridanus",
@@ -62903,7 +62645,6 @@
       }
     },
     {
-      "id": "constellation:258",
       "source": "hip:19587",
       "target": "hip:18543",
       "value": "Eridanus",
@@ -62912,7 +62653,6 @@
       }
     },
     {
-      "id": "constellation:259",
       "source": "hip:18543",
       "target": "hip:17593",
       "value": "Eridanus",
@@ -62921,7 +62661,6 @@
       }
     },
     {
-      "id": "constellation:260",
       "source": "hip:17593",
       "target": "hip:17378",
       "value": "Eridanus",
@@ -62930,7 +62669,6 @@
       }
     },
     {
-      "id": "constellation:261",
       "source": "hip:17378",
       "target": "hip:16537",
       "value": "Eridanus",
@@ -62939,7 +62677,6 @@
       }
     },
     {
-      "id": "constellation:262",
       "source": "hip:16537",
       "target": "hip:13701",
       "value": "Eridanus",
@@ -62948,7 +62685,6 @@
       }
     },
     {
-      "id": "constellation:263",
       "source": "hip:13701",
       "target": "hip:12770",
       "value": "Eridanus",
@@ -62957,7 +62693,6 @@
       }
     },
     {
-      "id": "constellation:264",
       "source": "hip:12770",
       "target": "hip:12843",
       "value": "Eridanus",
@@ -62966,7 +62701,6 @@
       }
     },
     {
-      "id": "constellation:265",
       "source": "hip:12843",
       "target": "hip:14146",
       "value": "Eridanus",
@@ -62975,7 +62709,6 @@
       }
     },
     {
-      "id": "constellation:266",
       "source": "hip:14146",
       "target": "hip:15474",
       "value": "Eridanus",
@@ -62984,7 +62717,6 @@
       }
     },
     {
-      "id": "constellation:267",
       "source": "hip:15474",
       "target": "hip:16611",
       "value": "Eridanus",
@@ -62993,7 +62725,6 @@
       }
     },
     {
-      "id": "constellation:268",
       "source": "hip:16611",
       "target": "hip:17651",
       "value": "Eridanus",
@@ -63002,7 +62733,6 @@
       }
     },
     {
-      "id": "constellation:269",
       "source": "hip:17651",
       "target": "hip:21393",
       "value": "Eridanus",
@@ -63011,7 +62741,6 @@
       }
     },
     {
-      "id": "constellation:270",
       "source": "hip:21393",
       "target": "hip:20535",
       "value": "Eridanus",
@@ -63020,7 +62749,6 @@
       }
     },
     {
-      "id": "constellation:271",
       "source": "hip:20535",
       "target": "hip:20042",
       "value": "Eridanus",
@@ -63029,7 +62757,6 @@
       }
     },
     {
-      "id": "constellation:272",
       "source": "hip:20042",
       "target": "hip:17874",
       "value": "Eridanus",
@@ -63038,7 +62765,6 @@
       }
     },
     {
-      "id": "constellation:273",
       "source": "hip:17874",
       "target": "hip:16870",
       "value": "Eridanus",
@@ -63047,7 +62773,6 @@
       }
     },
     {
-      "id": "constellation:274",
       "source": "hip:16870",
       "target": "hip:15510",
       "value": "Eridanus",
@@ -63056,7 +62781,6 @@
       }
     },
     {
-      "id": "constellation:275",
       "source": "hip:15510",
       "target": "hip:13847",
       "value": "Eridanus",
@@ -63065,7 +62789,6 @@
       }
     },
     {
-      "id": "constellation:276",
       "source": "hip:13847",
       "target": "hip:12486",
       "value": "Eridanus",
@@ -63074,7 +62797,6 @@
       }
     },
     {
-      "id": "constellation:277",
       "source": "hip:12486",
       "target": "hip:11407",
       "value": "Eridanus",
@@ -63083,7 +62805,6 @@
       }
     },
     {
-      "id": "constellation:278",
       "source": "hip:11407",
       "target": "hip:10602",
       "value": "Eridanus",
@@ -63092,7 +62813,6 @@
       }
     },
     {
-      "id": "constellation:279",
       "source": "hip:10602",
       "target": "hip:9007",
       "value": "Eridanus",
@@ -63101,7 +62821,6 @@
       }
     },
     {
-      "id": "constellation:280",
       "source": "hip:9007",
       "target": "hip:7588",
       "value": "Eridanus",
@@ -63110,7 +62829,6 @@
       }
     },
     {
-      "id": "constellation:281",
       "source": "hip:14879",
       "target": "hip:13147",
       "value": "Fornax",
@@ -63119,7 +62837,6 @@
       }
     },
     {
-      "id": "constellation:282",
       "source": "hip:13147",
       "target": "hip:9677",
       "value": "Fornax",
@@ -63128,7 +62845,6 @@
       }
     },
     {
-      "id": "constellation:283",
       "source": "hip:29655",
       "target": "hip:30343",
       "value": "Gemini",
@@ -63137,7 +62853,6 @@
       }
     },
     {
-      "id": "constellation:284",
       "source": "hip:30343",
       "target": "hip:32246",
       "value": "Gemini",
@@ -63146,7 +62861,6 @@
       }
     },
     {
-      "id": "constellation:285",
       "source": "hip:32246",
       "target": "hip:34693",
       "value": "Gemini",
@@ -63155,7 +62869,6 @@
       }
     },
     {
-      "id": "constellation:286",
       "source": "hip:34693",
       "target": "hip:36850",
       "value": "Gemini",
@@ -63164,7 +62877,6 @@
       }
     },
     {
-      "id": "constellation:287",
       "source": "hip:36850",
       "target": "hip:37826",
       "value": "Gemini",
@@ -63173,7 +62885,6 @@
       }
     },
     {
-      "id": "constellation:288",
       "source": "hip:37826",
       "target": "hip:36962",
       "value": "Gemini",
@@ -63182,7 +62893,6 @@
       }
     },
     {
-      "id": "constellation:289",
       "source": "hip:36962",
       "target": "hip:35550",
       "value": "Gemini",
@@ -63191,7 +62901,6 @@
       }
     },
     {
-      "id": "constellation:290",
       "source": "hip:35550",
       "target": "hip:34088",
       "value": "Gemini",
@@ -63200,7 +62909,6 @@
       }
     },
     {
-      "id": "constellation:291",
       "source": "hip:34088",
       "target": "hip:31681",
       "value": "Gemini",
@@ -63209,7 +62917,6 @@
       }
     },
     {
-      "id": "constellation:292",
       "source": "hip:31681",
       "target": "hip:32362",
       "value": "Gemini",
@@ -63218,7 +62925,6 @@
       }
     },
     {
-      "id": "constellation:293",
       "source": "hip:35550",
       "target": "hip:35350",
       "value": "Gemini",
@@ -63227,7 +62933,6 @@
       }
     },
     {
-      "id": "constellation:294",
       "source": "hip:113638",
       "target": "hip:112623",
       "value": "Grus",
@@ -63236,7 +62941,6 @@
       }
     },
     {
-      "id": "constellation:295",
       "source": "hip:112623",
       "target": "hip:112122",
       "value": "Grus",
@@ -63245,7 +62949,6 @@
       }
     },
     {
-      "id": "constellation:296",
       "source": "hip:112122",
       "target": "hip:111043",
       "value": "Grus",
@@ -63254,7 +62957,6 @@
       }
     },
     {
-      "id": "constellation:297",
       "source": "hip:111043",
       "target": "hip:109268",
       "value": "Grus",
@@ -63263,7 +62965,6 @@
       }
     },
     {
-      "id": "constellation:298",
       "source": "hip:109268",
       "target": "hip:112122",
       "value": "Grus",
@@ -63272,7 +62973,6 @@
       }
     },
     {
-      "id": "constellation:299",
       "source": "hip:110997",
       "target": "hip:109908",
       "value": "Grus",
@@ -63281,7 +62981,6 @@
       }
     },
     {
-      "id": "constellation:300",
       "source": "hip:109908",
       "target": "hip:109111",
       "value": "Grus",
@@ -63290,7 +62989,6 @@
       }
     },
     {
-      "id": "constellation:301",
       "source": "hip:109111",
       "target": "hip:108085",
       "value": "Grus",
@@ -63299,7 +62997,6 @@
       }
     },
     {
-      "id": "constellation:302",
       "source": "hip:80170",
       "target": "hip:80816",
       "value": "Hercules",
@@ -63308,7 +63005,6 @@
       }
     },
     {
-      "id": "constellation:303",
       "source": "hip:80816",
       "target": "hip:81693",
       "value": "Hercules",
@@ -63317,7 +63013,6 @@
       }
     },
     {
-      "id": "constellation:304",
       "source": "hip:81693",
       "target": "hip:81833",
       "value": "Hercules",
@@ -63326,7 +63021,6 @@
       }
     },
     {
-      "id": "constellation:305",
       "source": "hip:81833",
       "target": "hip:81126",
       "value": "Hercules",
@@ -63335,7 +63029,6 @@
       }
     },
     {
-      "id": "constellation:306",
       "source": "hip:81126",
       "target": "hip:79992",
       "value": "Hercules",
@@ -63344,7 +63037,6 @@
       }
     },
     {
-      "id": "constellation:307",
       "source": "hip:79992",
       "target": "hip:79101",
       "value": "Hercules",
@@ -63353,7 +63045,6 @@
       }
     },
     {
-      "id": "constellation:308",
       "source": "hip:79101",
       "target": "hip:77760",
       "value": "Hercules",
@@ -63362,7 +63053,6 @@
       }
     },
     {
-      "id": "constellation:309",
       "source": "hip:81693",
       "target": "hip:83207",
       "value": "Hercules",
@@ -63371,7 +63061,6 @@
       }
     },
     {
-      "id": "constellation:310",
       "source": "hip:81833",
       "target": "hip:84380",
       "value": "Hercules",
@@ -63380,7 +63069,6 @@
       }
     },
     {
-      "id": "constellation:311",
       "source": "hip:87808",
       "target": "hip:85112",
       "value": "Hercules",
@@ -63389,7 +63077,6 @@
       }
     },
     {
-      "id": "constellation:312",
       "source": "hip:85112",
       "target": "hip:84380",
       "value": "Hercules",
@@ -63398,7 +63085,6 @@
       }
     },
     {
-      "id": "constellation:313",
       "source": "hip:84380",
       "target": "hip:83207",
       "value": "Hercules",
@@ -63407,7 +63093,6 @@
       }
     },
     {
-      "id": "constellation:314",
       "source": "hip:83207",
       "target": "hip:84379",
       "value": "Hercules",
@@ -63416,7 +63101,6 @@
       }
     },
     {
-      "id": "constellation:315",
       "source": "hip:84379",
       "target": "hip:86974",
       "value": "Hercules",
@@ -63425,7 +63109,6 @@
       }
     },
     {
-      "id": "constellation:316",
       "source": "hip:86974",
       "target": "hip:87933",
       "value": "Hercules",
@@ -63434,7 +63117,6 @@
       }
     },
     {
-      "id": "constellation:317",
       "source": "hip:87933",
       "target": "hip:88794",
       "value": "Hercules",
@@ -63443,7 +63125,6 @@
       }
     },
     {
-      "id": "constellation:318",
       "source": "hip:84345",
       "target": "hip:80816",
       "value": "Hercules",
@@ -63452,7 +63133,6 @@
       }
     },
     {
-      "id": "constellation:319",
       "source": "hip:19747",
       "target": "hip:12653",
       "value": "Horologium",
@@ -63461,7 +63141,6 @@
       }
     },
     {
-      "id": "constellation:320",
       "source": "hip:12653",
       "target": "hip:12225",
       "value": "Horologium",
@@ -63470,7 +63149,6 @@
       }
     },
     {
-      "id": "constellation:321",
       "source": "hip:12225",
       "target": "hip:12484",
       "value": "Horologium",
@@ -63479,7 +63157,6 @@
       }
     },
     {
-      "id": "constellation:322",
       "source": "hip:12484",
       "target": "hip:14240",
       "value": "Horologium",
@@ -63488,7 +63165,6 @@
       }
     },
     {
-      "id": "constellation:323",
       "source": "hip:14240",
       "target": "hip:13884",
       "value": "Horologium",
@@ -63497,7 +63173,6 @@
       }
     },
     {
-      "id": "constellation:324",
       "source": "hip:43109",
       "target": "hip:43234",
       "value": "Hydra",
@@ -63506,7 +63181,6 @@
       }
     },
     {
-      "id": "constellation:325",
       "source": "hip:43234",
       "target": "hip:42799",
       "value": "Hydra",
@@ -63515,7 +63189,6 @@
       }
     },
     {
-      "id": "constellation:326",
       "source": "hip:42799",
       "target": "hip:42402",
       "value": "Hydra",
@@ -63524,7 +63197,6 @@
       }
     },
     {
-      "id": "constellation:327",
       "source": "hip:42402",
       "target": "hip:42313",
       "value": "Hydra",
@@ -63533,7 +63205,6 @@
       }
     },
     {
-      "id": "constellation:328",
       "source": "hip:42313",
       "target": "hip:43109",
       "value": "Hydra",
@@ -63542,7 +63213,6 @@
       }
     },
     {
-      "id": "constellation:329",
       "source": "hip:43109",
       "target": "hip:43813",
       "value": "Hydra",
@@ -63551,7 +63221,6 @@
       }
     },
     {
-      "id": "constellation:330",
       "source": "hip:43813",
       "target": "hip:45336",
       "value": "Hydra",
@@ -63560,7 +63229,6 @@
       }
     },
     {
-      "id": "constellation:331",
       "source": "hip:45336",
       "target": "hip:47431",
       "value": "Hydra",
@@ -63569,7 +63237,6 @@
       }
     },
     {
-      "id": "constellation:332",
       "source": "hip:47431",
       "target": "hip:46390",
       "value": "Hydra",
@@ -63578,7 +63245,6 @@
       }
     },
     {
-      "id": "constellation:333",
       "source": "hip:46390",
       "target": "hip:48356",
       "value": "Hydra",
@@ -63587,7 +63253,6 @@
       }
     },
     {
-      "id": "constellation:334",
       "source": "hip:48356",
       "target": "hip:49841",
       "value": "Hydra",
@@ -63596,7 +63261,6 @@
       }
     },
     {
-      "id": "constellation:335",
       "source": "hip:49841",
       "target": "hip:51069",
       "value": "Hydra",
@@ -63605,7 +63269,6 @@
       }
     },
     {
-      "id": "constellation:336",
       "source": "hip:51069",
       "target": "hip:52943",
       "value": "Hydra",
@@ -63614,7 +63277,6 @@
       }
     },
     {
-      "id": "constellation:337",
       "source": "hip:52943",
       "target": "hip:56343",
       "value": "Hydra",
@@ -63623,7 +63285,6 @@
       }
     },
     {
-      "id": "constellation:338",
       "source": "hip:56343",
       "target": "hip:57936",
       "value": "Hydra",
@@ -63632,7 +63293,6 @@
       }
     },
     {
-      "id": "constellation:339",
       "source": "hip:57936",
       "target": "hip:64962",
       "value": "Hydra",
@@ -63641,7 +63301,6 @@
       }
     },
     {
-      "id": "constellation:340",
       "source": "hip:64962",
       "target": "hip:68895",
       "value": "Hydra",
@@ -63650,7 +63309,6 @@
       }
     },
     {
-      "id": "constellation:341",
       "source": "hip:68895",
       "target": "hip:72571",
       "value": "Hydra",
@@ -63659,7 +63317,6 @@
       }
     },
     {
-      "id": "constellation:342",
       "source": "hip:2021",
       "target": "hip:17678",
       "value": "Hydrus",
@@ -63668,7 +63325,6 @@
       }
     },
     {
-      "id": "constellation:343",
       "source": "hip:17678",
       "target": "hip:12394",
       "value": "Hydrus",
@@ -63677,7 +63333,6 @@
       }
     },
     {
-      "id": "constellation:344",
       "source": "hip:12394",
       "target": "hip:11001",
       "value": "Hydrus",
@@ -63686,7 +63341,6 @@
       }
     },
     {
-      "id": "constellation:345",
       "source": "hip:11001",
       "target": "hip:8928",
       "value": "Hydrus",
@@ -63695,7 +63349,6 @@
       }
     },
     {
-      "id": "constellation:346",
       "source": "hip:8928",
       "target": "hip:9236",
       "value": "Hydrus",
@@ -63704,7 +63357,6 @@
       }
     },
     {
-      "id": "constellation:347",
       "source": "hip:101772",
       "target": "hip:102333",
       "value": "Indus",
@@ -63713,7 +63365,6 @@
       }
     },
     {
-      "id": "constellation:348",
       "source": "hip:102333",
       "target": "hip:103227",
       "value": "Indus",
@@ -63722,7 +63373,6 @@
       }
     },
     {
-      "id": "constellation:349",
       "source": "hip:103227",
       "target": "hip:108431",
       "value": "Indus",
@@ -63731,7 +63381,6 @@
       }
     },
     {
-      "id": "constellation:350",
       "source": "hip:108431",
       "target": "hip:105319",
       "value": "Indus",
@@ -63740,7 +63389,6 @@
       }
     },
     {
-      "id": "constellation:351",
       "source": "hip:105319",
       "target": "hip:101772",
       "value": "Indus",
@@ -63749,7 +63397,6 @@
       }
     },
     {
-      "id": "constellation:352",
       "source": "hip:110538",
       "target": "hip:111169",
       "value": "Lacerta",
@@ -63758,7 +63405,6 @@
       }
     },
     {
-      "id": "constellation:353",
       "source": "hip:111169",
       "target": "hip:111022",
       "value": "Lacerta",
@@ -63767,7 +63413,6 @@
       }
     },
     {
-      "id": "constellation:354",
       "source": "hip:111022",
       "target": "hip:110351",
       "value": "Lacerta",
@@ -63776,7 +63421,6 @@
       }
     },
     {
-      "id": "constellation:355",
       "source": "hip:110351",
       "target": "hip:111104",
       "value": "Lacerta",
@@ -63785,7 +63429,6 @@
       }
     },
     {
-      "id": "constellation:356",
       "source": "hip:111104",
       "target": "hip:111944",
       "value": "Lacerta",
@@ -63794,7 +63437,6 @@
       }
     },
     {
-      "id": "constellation:357",
       "source": "hip:111944",
       "target": "hip:111022",
       "value": "Lacerta",
@@ -63803,7 +63445,6 @@
       }
     },
     {
-      "id": "constellation:358",
       "source": "hip:111022",
       "target": "hip:110609",
       "value": "Lacerta",
@@ -63812,7 +63453,6 @@
       }
     },
     {
-      "id": "constellation:359",
       "source": "hip:110609",
       "target": "hip:110538",
       "value": "Lacerta",
@@ -63821,7 +63461,6 @@
       }
     },
     {
-      "id": "constellation:360",
       "source": "hip:111104",
       "target": "hip:109754",
       "value": "Lacerta",
@@ -63830,7 +63469,6 @@
       }
     },
     {
-      "id": "constellation:361",
       "source": "hip:109754",
       "target": "hip:109937",
       "value": "Lacerta",
@@ -63839,7 +63477,6 @@
       }
     },
     {
-      "id": "constellation:362",
       "source": "hip:49669",
       "target": "hip:49583",
       "value": "Leo",
@@ -63848,7 +63485,6 @@
       }
     },
     {
-      "id": "constellation:363",
       "source": "hip:49583",
       "target": "hip:50583",
       "value": "Leo",
@@ -63857,7 +63493,6 @@
       }
     },
     {
-      "id": "constellation:364",
       "source": "hip:50583",
       "target": "hip:54872",
       "value": "Leo",
@@ -63866,7 +63501,6 @@
       }
     },
     {
-      "id": "constellation:365",
       "source": "hip:54872",
       "target": "hip:57632",
       "value": "Leo",
@@ -63875,7 +63509,6 @@
       }
     },
     {
-      "id": "constellation:366",
       "source": "hip:57632",
       "target": "hip:54879",
       "value": "Leo",
@@ -63884,7 +63517,6 @@
       }
     },
     {
-      "id": "constellation:367",
       "source": "hip:54879",
       "target": "hip:49669",
       "value": "Leo",
@@ -63893,7 +63525,6 @@
       }
     },
     {
-      "id": "constellation:368",
       "source": "hip:50583",
       "target": "hip:50335",
       "value": "Leo",
@@ -63902,7 +63533,6 @@
       }
     },
     {
-      "id": "constellation:369",
       "source": "hip:50335",
       "target": "hip:48455",
       "value": "Leo",
@@ -63911,7 +63541,6 @@
       }
     },
     {
-      "id": "constellation:370",
       "source": "hip:48455",
       "target": "hip:47908",
       "value": "Leo",
@@ -63920,7 +63549,6 @@
       }
     },
     {
-      "id": "constellation:371",
       "source": "hip:49593",
       "target": "hip:51056",
       "value": "Leo Minor",
@@ -63929,7 +63557,6 @@
       }
     },
     {
-      "id": "constellation:372",
       "source": "hip:51056",
       "target": "hip:53229",
       "value": "Leo Minor",
@@ -63938,7 +63565,6 @@
       }
     },
     {
-      "id": "constellation:373",
       "source": "hip:53229",
       "target": "hip:51233",
       "value": "Leo Minor",
@@ -63947,7 +63573,6 @@
       }
     },
     {
-      "id": "constellation:374",
       "source": "hip:51233",
       "target": "hip:49593",
       "value": "Leo Minor",
@@ -63956,7 +63581,6 @@
       }
     },
     {
-      "id": "constellation:375",
       "source": "hip:49593",
       "target": "hip:46952",
       "value": "Leo Minor",
@@ -63965,7 +63589,6 @@
       }
     },
     {
-      "id": "constellation:376",
       "source": "hip:28910",
       "target": "hip:28103",
       "value": "Lepus",
@@ -63974,7 +63597,6 @@
       }
     },
     {
-      "id": "constellation:377",
       "source": "hip:28103",
       "target": "hip:27288",
       "value": "Lepus",
@@ -63983,7 +63605,6 @@
       }
     },
     {
-      "id": "constellation:378",
       "source": "hip:27288",
       "target": "hip:25985",
       "value": "Lepus",
@@ -63992,7 +63613,6 @@
       }
     },
     {
-      "id": "constellation:379",
       "source": "hip:25985",
       "target": "hip:24305",
       "value": "Lepus",
@@ -64001,7 +63621,6 @@
       }
     },
     {
-      "id": "constellation:380",
       "source": "hip:24305",
       "target": "hip:23685",
       "value": "Lepus",
@@ -64010,7 +63629,6 @@
       }
     },
     {
-      "id": "constellation:381",
       "source": "hip:23685",
       "target": "hip:25606",
       "value": "Lepus",
@@ -64019,7 +63637,6 @@
       }
     },
     {
-      "id": "constellation:382",
       "source": "hip:25606",
       "target": "hip:27072",
       "value": "Lepus",
@@ -64028,7 +63645,6 @@
       }
     },
     {
-      "id": "constellation:383",
       "source": "hip:27072",
       "target": "hip:27654",
       "value": "Lepus",
@@ -64037,7 +63653,6 @@
       }
     },
     {
-      "id": "constellation:384",
       "source": "hip:24327",
       "target": "hip:24305",
       "value": "Lepus",
@@ -64046,7 +63661,6 @@
       }
     },
     {
-      "id": "constellation:385",
       "source": "hip:24305",
       "target": "hip:24845",
       "value": "Lepus",
@@ -64055,7 +63669,6 @@
       }
     },
     {
-      "id": "constellation:386",
       "source": "hip:73714",
       "target": "hip:72622",
       "value": "Libra",
@@ -64064,7 +63677,6 @@
       }
     },
     {
-      "id": "constellation:387",
       "source": "hip:72622",
       "target": "hip:74785",
       "value": "Libra",
@@ -64073,7 +63685,6 @@
       }
     },
     {
-      "id": "constellation:388",
       "source": "hip:74785",
       "target": "hip:76333",
       "value": "Libra",
@@ -64082,7 +63693,6 @@
       }
     },
     {
-      "id": "constellation:389",
       "source": "hip:76333",
       "target": "hip:76470",
       "value": "Libra",
@@ -64091,7 +63701,6 @@
       }
     },
     {
-      "id": "constellation:390",
       "source": "hip:76470",
       "target": "hip:76600",
       "value": "Libra",
@@ -64100,7 +63709,6 @@
       }
     },
     {
-      "id": "constellation:391",
       "source": "hip:72622",
       "target": "hip:76333",
       "value": "Libra",
@@ -64109,7 +63717,6 @@
       }
     },
     {
-      "id": "constellation:392",
       "source": "hip:77634",
       "target": "hip:76705",
       "value": "Lupus",
@@ -64118,7 +63725,6 @@
       }
     },
     {
-      "id": "constellation:393",
       "source": "hip:76705",
       "target": "hip:75177",
       "value": "Lupus",
@@ -64127,7 +63733,6 @@
       }
     },
     {
-      "id": "constellation:394",
       "source": "hip:75177",
       "target": "hip:75141",
       "value": "Lupus",
@@ -64136,7 +63741,6 @@
       }
     },
     {
-      "id": "constellation:395",
       "source": "hip:75141",
       "target": "hip:73273",
       "value": "Lupus",
@@ -64145,7 +63749,6 @@
       }
     },
     {
-      "id": "constellation:396",
       "source": "hip:73273",
       "target": "hip:71860",
       "value": "Lupus",
@@ -64154,7 +63757,6 @@
       }
     },
     {
-      "id": "constellation:397",
       "source": "hip:71860",
       "target": "hip:74395",
       "value": "Lupus",
@@ -64163,7 +63765,6 @@
       }
     },
     {
-      "id": "constellation:398",
       "source": "hip:74395",
       "target": "hip:74911",
       "value": "Lupus",
@@ -64172,7 +63773,6 @@
       }
     },
     {
-      "id": "constellation:399",
       "source": "hip:74911",
       "target": "hip:75264",
       "value": "Lupus",
@@ -64181,7 +63781,6 @@
       }
     },
     {
-      "id": "constellation:400",
       "source": "hip:75264",
       "target": "hip:76297",
       "value": "Lupus",
@@ -64190,7 +63789,6 @@
       }
     },
     {
-      "id": "constellation:401",
       "source": "hip:76297",
       "target": "hip:78384",
       "value": "Lupus",
@@ -64199,7 +63797,6 @@
       }
     },
     {
-      "id": "constellation:402",
       "source": "hip:78384",
       "target": "hip:78918",
       "value": "Lupus",
@@ -64208,7 +63805,6 @@
       }
     },
     {
-      "id": "constellation:403",
       "source": "hip:75141",
       "target": "hip:76297",
       "value": "Lupus",
@@ -64217,7 +63813,6 @@
       }
     },
     {
-      "id": "constellation:404",
       "source": "hip:30060",
       "target": "hip:33449",
       "value": "Lynx",
@@ -64226,7 +63821,6 @@
       }
     },
     {
-      "id": "constellation:405",
       "source": "hip:33449",
       "target": "hip:36145",
       "value": "Lynx",
@@ -64235,7 +63829,6 @@
       }
     },
     {
-      "id": "constellation:406",
       "source": "hip:36145",
       "target": "hip:41075",
       "value": "Lynx",
@@ -64244,7 +63837,6 @@
       }
     },
     {
-      "id": "constellation:407",
       "source": "hip:41075",
       "target": "hip:44248",
       "value": "Lynx",
@@ -64253,7 +63845,6 @@
       }
     },
     {
-      "id": "constellation:408",
       "source": "hip:44248",
       "target": "hip:45688",
       "value": "Lynx",
@@ -64262,7 +63853,6 @@
       }
     },
     {
-      "id": "constellation:409",
       "source": "hip:45688",
       "target": "hip:45860",
       "value": "Lynx",
@@ -64271,7 +63861,6 @@
       }
     },
     {
-      "id": "constellation:410",
       "source": "hip:91971",
       "target": "hip:91926",
       "value": "Lyra",
@@ -64280,7 +63869,6 @@
       }
     },
     {
-      "id": "constellation:411",
       "source": "hip:91926",
       "target": "hip:91262",
       "value": "Lyra",
@@ -64289,7 +63877,6 @@
       }
     },
     {
-      "id": "constellation:412",
       "source": "hip:91262",
       "target": "hip:91971",
       "value": "Lyra",
@@ -64298,7 +63885,6 @@
       }
     },
     {
-      "id": "constellation:413",
       "source": "hip:91971",
       "target": "hip:92791",
       "value": "Lyra",
@@ -64307,7 +63893,6 @@
       }
     },
     {
-      "id": "constellation:414",
       "source": "hip:92791",
       "target": "hip:93194",
       "value": "Lyra",
@@ -64316,7 +63901,6 @@
       }
     },
     {
-      "id": "constellation:415",
       "source": "hip:93194",
       "target": "hip:92420",
       "value": "Lyra",
@@ -64325,7 +63909,6 @@
       }
     },
     {
-      "id": "constellation:416",
       "source": "hip:92420",
       "target": "hip:91971",
       "value": "Lyra",
@@ -64334,7 +63917,6 @@
       }
     },
     {
-      "id": "constellation:417",
       "source": "hip:29271",
       "target": "hip:25918",
       "value": "Mensa",
@@ -64343,7 +63925,6 @@
       }
     },
     {
-      "id": "constellation:418",
       "source": "hip:25918",
       "target": "hip:22871",
       "value": "Mensa",
@@ -64352,7 +63933,6 @@
       }
     },
     {
-      "id": "constellation:419",
       "source": "hip:22871",
       "target": "hip:23467",
       "value": "Mensa",
@@ -64361,7 +63941,6 @@
       }
     },
     {
-      "id": "constellation:420",
       "source": "hip:102831",
       "target": "hip:102693",
       "value": "Microscopium",
@@ -64370,7 +63949,6 @@
       }
     },
     {
-      "id": "constellation:421",
       "source": "hip:102693",
       "target": "hip:105382",
       "value": "Microscopium",
@@ -64379,7 +63957,6 @@
       }
     },
     {
-      "id": "constellation:422",
       "source": "hip:105382",
       "target": "hip:105140",
       "value": "Microscopium",
@@ -64388,7 +63965,6 @@
       }
     },
     {
-      "id": "constellation:423",
       "source": "hip:105140",
       "target": "hip:103738",
       "value": "Microscopium",
@@ -64397,7 +63973,6 @@
       }
     },
     {
-      "id": "constellation:424",
       "source": "hip:103738",
       "target": "hip:102831",
       "value": "Microscopium",
@@ -64406,7 +63981,6 @@
       }
     },
     {
-      "id": "constellation:425",
       "source": "hip:37447",
       "target": "hip:39863",
       "value": "Monoceros",
@@ -64415,7 +63989,6 @@
       }
     },
     {
-      "id": "constellation:426",
       "source": "hip:39863",
       "target": "hip:34769",
       "value": "Monoceros",
@@ -64424,7 +63997,6 @@
       }
     },
     {
-      "id": "constellation:427",
       "source": "hip:34769",
       "target": "hip:30867",
       "value": "Monoceros",
@@ -64433,7 +64005,6 @@
       }
     },
     {
-      "id": "constellation:428",
       "source": "hip:30867",
       "target": "hip:29651",
       "value": "Monoceros",
@@ -64442,7 +64013,6 @@
       }
     },
     {
-      "id": "constellation:429",
       "source": "hip:34769",
       "target": "hip:32578",
       "value": "Monoceros",
@@ -64451,7 +64021,6 @@
       }
     },
     {
-      "id": "constellation:430",
       "source": "hip:32578",
       "target": "hip:30419",
       "value": "Monoceros",
@@ -64460,7 +64029,6 @@
       }
     },
     {
-      "id": "constellation:431",
       "source": "hip:30419",
       "target": "hip:31216",
       "value": "Monoceros",
@@ -64469,7 +64037,6 @@
       }
     },
     {
-      "id": "constellation:432",
       "source": "hip:31216",
       "target": "hip:31978",
       "value": "Monoceros",
@@ -64478,7 +64045,6 @@
       }
     },
     {
-      "id": "constellation:433",
       "source": "hip:57363",
       "target": "hip:59929",
       "value": "Musca",
@@ -64487,7 +64053,6 @@
       }
     },
     {
-      "id": "constellation:434",
       "source": "hip:59929",
       "target": "hip:61585",
       "value": "Musca",
@@ -64496,7 +64061,6 @@
       }
     },
     {
-      "id": "constellation:435",
       "source": "hip:61585",
       "target": "hip:62322",
       "value": "Musca",
@@ -64505,7 +64069,6 @@
       }
     },
     {
-      "id": "constellation:436",
       "source": "hip:62322",
       "target": "hip:63613",
       "value": "Musca",
@@ -64514,7 +64077,6 @@
       }
     },
     {
-      "id": "constellation:437",
       "source": "hip:63613",
       "target": "hip:61199",
       "value": "Musca",
@@ -64523,7 +64085,6 @@
       }
     },
     {
-      "id": "constellation:438",
       "source": "hip:61199",
       "target": "hip:61585",
       "value": "Musca",
@@ -64532,7 +64093,6 @@
       }
     },
     {
-      "id": "constellation:439",
       "source": "hip:78914",
       "target": "hip:80582",
       "value": "Norma",
@@ -64541,7 +64101,6 @@
       }
     },
     {
-      "id": "constellation:440",
       "source": "hip:80582",
       "target": "hip:80000",
       "value": "Norma",
@@ -64550,7 +64109,6 @@
       }
     },
     {
-      "id": "constellation:441",
       "source": "hip:80000",
       "target": "hip:78639",
       "value": "Norma",
@@ -64559,7 +64117,6 @@
       }
     },
     {
-      "id": "constellation:442",
       "source": "hip:78639",
       "target": "hip:78914",
       "value": "Norma",
@@ -64568,7 +64125,6 @@
       }
     },
     {
-      "id": "constellation:443",
       "source": "hip:70638",
       "target": "hip:112405",
       "value": "Octans",
@@ -64577,7 +64133,6 @@
       }
     },
     {
-      "id": "constellation:444",
       "source": "hip:112405",
       "target": "hip:107089",
       "value": "Octans",
@@ -64586,7 +64141,6 @@
       }
     },
     {
-      "id": "constellation:445",
       "source": "hip:107089",
       "target": "hip:70638",
       "value": "Octans",
@@ -64595,7 +64149,6 @@
       }
     },
     {
-      "id": "constellation:446",
       "source": "hip:88048",
       "target": "hip:87108",
       "value": "Ophiuchus",
@@ -64604,7 +64157,6 @@
       }
     },
     {
-      "id": "constellation:447",
       "source": "hip:87108",
       "target": "hip:86742",
       "value": "Ophiuchus",
@@ -64613,7 +64165,6 @@
       }
     },
     {
-      "id": "constellation:448",
       "source": "hip:86742",
       "target": "hip:86032",
       "value": "Ophiuchus",
@@ -64622,7 +64173,6 @@
       }
     },
     {
-      "id": "constellation:449",
       "source": "hip:86032",
       "target": "hip:83000",
       "value": "Ophiuchus",
@@ -64631,7 +64181,6 @@
       }
     },
     {
-      "id": "constellation:450",
       "source": "hip:83000",
       "target": "hip:80883",
       "value": "Ophiuchus",
@@ -64640,7 +64189,6 @@
       }
     },
     {
-      "id": "constellation:451",
       "source": "hip:80883",
       "target": "hip:79593",
       "value": "Ophiuchus",
@@ -64649,7 +64197,6 @@
       }
     },
     {
-      "id": "constellation:452",
       "source": "hip:79593",
       "target": "hip:79882",
       "value": "Ophiuchus",
@@ -64658,7 +64205,6 @@
       }
     },
     {
-      "id": "constellation:453",
       "source": "hip:79882",
       "target": "hip:81377",
       "value": "Ophiuchus",
@@ -64667,7 +64213,6 @@
       }
     },
     {
-      "id": "constellation:454",
       "source": "hip:81377",
       "target": "hip:84012",
       "value": "Ophiuchus",
@@ -64676,7 +64221,6 @@
       }
     },
     {
-      "id": "constellation:455",
       "source": "hip:83000",
       "target": "hip:81377",
       "value": "Ophiuchus",
@@ -64685,7 +64229,6 @@
       }
     },
     {
-      "id": "constellation:456",
       "source": "hip:81377",
       "target": "hip:80894",
       "value": "Ophiuchus",
@@ -64694,7 +64237,6 @@
       }
     },
     {
-      "id": "constellation:457",
       "source": "hip:80894",
       "target": "hip:80569",
       "value": "Ophiuchus",
@@ -64703,7 +64245,6 @@
       }
     },
     {
-      "id": "constellation:458",
       "source": "hip:80569",
       "target": "hip:80343",
       "value": "Ophiuchus",
@@ -64712,7 +64253,6 @@
       }
     },
     {
-      "id": "constellation:459",
       "source": "hip:80343",
       "target": "hip:80473",
       "value": "Ophiuchus",
@@ -64721,7 +64261,6 @@
       }
     },
     {
-      "id": "constellation:460",
       "source": "hip:86742",
       "target": "hip:84012",
       "value": "Ophiuchus",
@@ -64730,7 +64269,6 @@
       }
     },
     {
-      "id": "constellation:461",
       "source": "hip:84012",
       "target": "hip:84970",
       "value": "Ophiuchus",
@@ -64739,7 +64277,6 @@
       }
     },
     {
-      "id": "constellation:462",
       "source": "hip:84970",
       "target": "hip:85423",
       "value": "Ophiuchus",
@@ -64748,7 +64285,6 @@
       }
     },
     {
-      "id": "constellation:463",
       "source": "hip:29038",
       "target": "hip:27913",
       "value": "Orion",
@@ -64757,7 +64293,6 @@
       }
     },
     {
-      "id": "constellation:464",
       "source": "hip:27913",
       "target": "hip:28716",
       "value": "Orion",
@@ -64766,7 +64301,6 @@
       }
     },
     {
-      "id": "constellation:465",
       "source": "hip:28716",
       "target": "hip:29426",
       "value": "Orion",
@@ -64775,7 +64309,6 @@
       }
     },
     {
-      "id": "constellation:466",
       "source": "hip:29426",
       "target": "hip:28614",
       "value": "Orion",
@@ -64784,7 +64317,6 @@
       }
     },
     {
-      "id": "constellation:467",
       "source": "hip:28614",
       "target": "hip:27989",
       "value": "Orion",
@@ -64793,7 +64325,6 @@
       }
     },
     {
-      "id": "constellation:468",
       "source": "hip:27989",
       "target": "hip:25336",
       "value": "Orion",
@@ -64802,7 +64333,6 @@
       }
     },
     {
-      "id": "constellation:469",
       "source": "hip:25336",
       "target": "hip:22845",
       "value": "Orion",
@@ -64811,7 +64341,6 @@
       }
     },
     {
-      "id": "constellation:470",
       "source": "hip:23123",
       "target": "hip:22797",
       "value": "Orion",
@@ -64820,7 +64349,6 @@
       }
     },
     {
-      "id": "constellation:471",
       "source": "hip:22797",
       "target": "hip:22549",
       "value": "Orion",
@@ -64829,7 +64357,6 @@
       }
     },
     {
-      "id": "constellation:472",
       "source": "hip:22549",
       "target": "hip:22449",
       "value": "Orion",
@@ -64838,7 +64365,6 @@
       }
     },
     {
-      "id": "constellation:473",
       "source": "hip:22449",
       "target": "hip:22509",
       "value": "Orion",
@@ -64847,7 +64373,6 @@
       }
     },
     {
-      "id": "constellation:474",
       "source": "hip:22509",
       "target": "hip:22845",
       "value": "Orion",
@@ -64856,7 +64381,6 @@
       }
     },
     {
-      "id": "constellation:475",
       "source": "hip:22845",
       "target": "hip:22957",
       "value": "Orion",
@@ -64865,7 +64389,6 @@
       }
     },
     {
-      "id": "constellation:476",
       "source": "hip:22957",
       "target": "hip:23607",
       "value": "Orion",
@@ -64874,7 +64397,6 @@
       }
     },
     {
-      "id": "constellation:477",
       "source": "hip:23607",
       "target": "hip:24010",
       "value": "Orion",
@@ -64883,7 +64405,6 @@
       }
     },
     {
-      "id": "constellation:478",
       "source": "hip:24436",
       "target": "hip:25281",
       "value": "Orion",
@@ -64892,7 +64413,6 @@
       }
     },
     {
-      "id": "constellation:479",
       "source": "hip:25281",
       "target": "hip:25930",
       "value": "Orion",
@@ -64901,7 +64421,6 @@
       }
     },
     {
-      "id": "constellation:480",
       "source": "hip:25930",
       "target": "hip:25336",
       "value": "Orion",
@@ -64910,7 +64429,6 @@
       }
     },
     {
-      "id": "constellation:481",
       "source": "hip:25336",
       "target": "hip:26207",
       "value": "Orion",
@@ -64919,7 +64437,6 @@
       }
     },
     {
-      "id": "constellation:482",
       "source": "hip:26207",
       "target": "hip:27989",
       "value": "Orion",
@@ -64928,7 +64445,6 @@
       }
     },
     {
-      "id": "constellation:483",
       "source": "hip:27989",
       "target": "hip:26727",
       "value": "Orion",
@@ -64937,7 +64453,6 @@
       }
     },
     {
-      "id": "constellation:484",
       "source": "hip:26727",
       "target": "hip:27366",
       "value": "Orion",
@@ -64946,7 +64461,6 @@
       }
     },
     {
-      "id": "constellation:485",
       "source": "hip:26727",
       "target": "hip:26311",
       "value": "Orion",
@@ -64955,7 +64469,6 @@
       }
     },
     {
-      "id": "constellation:486",
       "source": "hip:26311",
       "target": "hip:25930",
       "value": "Orion",
@@ -64964,7 +64477,6 @@
       }
     },
     {
-      "id": "constellation:487",
       "source": "hip:100751",
       "target": "hip:102395",
       "value": "Pavo",
@@ -64973,7 +64485,6 @@
       }
     },
     {
-      "id": "constellation:488",
       "source": "hip:102395",
       "target": "hip:99240",
       "value": "Pavo",
@@ -64982,7 +64493,6 @@
       }
     },
     {
-      "id": "constellation:489",
       "source": "hip:99240",
       "target": "hip:92609",
       "value": "Pavo",
@@ -64991,7 +64501,6 @@
       }
     },
     {
-      "id": "constellation:490",
       "source": "hip:92609",
       "target": "hip:90098",
       "value": "Pavo",
@@ -65000,7 +64509,6 @@
       }
     },
     {
-      "id": "constellation:491",
       "source": "hip:90098",
       "target": "hip:88866",
       "value": "Pavo",
@@ -65009,7 +64517,6 @@
       }
     },
     {
-      "id": "constellation:492",
       "source": "hip:88866",
       "target": "hip:86929",
       "value": "Pavo",
@@ -65018,7 +64525,6 @@
       }
     },
     {
-      "id": "constellation:493",
       "source": "hip:86929",
       "target": "hip:91792",
       "value": "Pavo",
@@ -65027,7 +64533,6 @@
       }
     },
     {
-      "id": "constellation:494",
       "source": "hip:91792",
       "target": "hip:98495",
       "value": "Pavo",
@@ -65036,7 +64541,6 @@
       }
     },
     {
-      "id": "constellation:495",
       "source": "hip:98495",
       "target": "hip:102395",
       "value": "Pavo",
@@ -65045,7 +64549,6 @@
       }
     },
     {
-      "id": "constellation:496",
       "source": "hip:102395",
       "target": "hip:105858",
       "value": "Pavo",
@@ -65054,7 +64557,6 @@
       }
     },
     {
-      "id": "constellation:497",
       "source": "hip:109410",
       "target": "hip:112158",
       "value": "Pegasus",
@@ -65063,7 +64565,6 @@
       }
     },
     {
-      "id": "constellation:498",
       "source": "hip:112158",
       "target": "hip:113881",
       "value": "Pegasus",
@@ -65072,7 +64573,6 @@
       }
     },
     {
-      "id": "constellation:499",
       "source": "hip:113881",
       "target": "hip:677",
       "value": "Pegasus",
@@ -65081,7 +64581,6 @@
       }
     },
     {
-      "id": "constellation:500",
       "source": "hip:677",
       "target": "hip:1067",
       "value": "Pegasus",
@@ -65090,7 +64589,6 @@
       }
     },
     {
-      "id": "constellation:501",
       "source": "hip:1067",
       "target": "hip:113963",
       "value": "Pegasus",
@@ -65099,7 +64597,6 @@
       }
     },
     {
-      "id": "constellation:502",
       "source": "hip:113963",
       "target": "hip:112447",
       "value": "Pegasus",
@@ -65108,7 +64605,6 @@
       }
     },
     {
-      "id": "constellation:503",
       "source": "hip:112447",
       "target": "hip:112029",
       "value": "Pegasus",
@@ -65117,7 +64613,6 @@
       }
     },
     {
-      "id": "constellation:504",
       "source": "hip:112029",
       "target": "hip:109427",
       "value": "Pegasus",
@@ -65126,7 +64621,6 @@
       }
     },
     {
-      "id": "constellation:505",
       "source": "hip:109427",
       "target": "hip:107315",
       "value": "Pegasus",
@@ -65135,7 +64629,6 @@
       }
     },
     {
-      "id": "constellation:506",
       "source": "hip:113963",
       "target": "hip:113881",
       "value": "Pegasus",
@@ -65144,7 +64637,6 @@
       }
     },
     {
-      "id": "constellation:507",
       "source": "hip:113881",
       "target": "hip:112748",
       "value": "Pegasus",
@@ -65153,7 +64645,6 @@
       }
     },
     {
-      "id": "constellation:508",
       "source": "hip:112748",
       "target": "hip:112440",
       "value": "Pegasus",
@@ -65162,7 +64653,6 @@
       }
     },
     {
-      "id": "constellation:509",
       "source": "hip:112440",
       "target": "hip:109176",
       "value": "Pegasus",
@@ -65171,7 +64661,6 @@
       }
     },
     {
-      "id": "constellation:510",
       "source": "hip:109176",
       "target": "hip:107354",
       "value": "Pegasus",
@@ -65180,7 +64669,6 @@
       }
     },
     {
-      "id": "constellation:511",
       "source": "hip:17448",
       "target": "hip:18246",
       "value": "Perseus",
@@ -65189,7 +64677,6 @@
       }
     },
     {
-      "id": "constellation:512",
       "source": "hip:18246",
       "target": "hip:18614",
       "value": "Perseus",
@@ -65198,7 +64685,6 @@
       }
     },
     {
-      "id": "constellation:513",
       "source": "hip:18614",
       "target": "hip:18532",
       "value": "Perseus",
@@ -65207,7 +64693,6 @@
       }
     },
     {
-      "id": "constellation:514",
       "source": "hip:18532",
       "target": "hip:17529",
       "value": "Perseus",
@@ -65216,7 +64701,6 @@
       }
     },
     {
-      "id": "constellation:515",
       "source": "hip:17529",
       "target": "hip:17358",
       "value": "Perseus",
@@ -65225,7 +64709,6 @@
       }
     },
     {
-      "id": "constellation:516",
       "source": "hip:17358",
       "target": "hip:16826",
       "value": "Perseus",
@@ -65234,7 +64717,6 @@
       }
     },
     {
-      "id": "constellation:517",
       "source": "hip:16826",
       "target": "hip:15863",
       "value": "Perseus",
@@ -65243,7 +64725,6 @@
       }
     },
     {
-      "id": "constellation:518",
       "source": "hip:15863",
       "target": "hip:14328",
       "value": "Perseus",
@@ -65252,7 +64733,6 @@
       }
     },
     {
-      "id": "constellation:519",
       "source": "hip:14328",
       "target": "hip:13268",
       "value": "Perseus",
@@ -65261,7 +64741,6 @@
       }
     },
     {
-      "id": "constellation:520",
       "source": "hip:13268",
       "target": "hip:13531",
       "value": "Perseus",
@@ -65270,7 +64749,6 @@
       }
     },
     {
-      "id": "constellation:521",
       "source": "hip:13531",
       "target": "hip:14632",
       "value": "Perseus",
@@ -65279,7 +64757,6 @@
       }
     },
     {
-      "id": "constellation:522",
       "source": "hip:14632",
       "target": "hip:14668",
       "value": "Perseus",
@@ -65288,7 +64765,6 @@
       }
     },
     {
-      "id": "constellation:523",
       "source": "hip:14668",
       "target": "hip:14576",
       "value": "Perseus",
@@ -65297,7 +64773,6 @@
       }
     },
     {
-      "id": "constellation:524",
       "source": "hip:14576",
       "target": "hip:14817",
       "value": "Perseus",
@@ -65306,7 +64781,6 @@
       }
     },
     {
-      "id": "constellation:525",
       "source": "hip:14817",
       "target": "hip:14354",
       "value": "Perseus",
@@ -65315,7 +64789,6 @@
       }
     },
     {
-      "id": "constellation:526",
       "source": "hip:14354",
       "target": "hip:13879",
       "value": "Perseus",
@@ -65324,7 +64797,6 @@
       }
     },
     {
-      "id": "constellation:527",
       "source": "hip:13879",
       "target": "hip:13949",
       "value": "Perseus",
@@ -65333,7 +64805,6 @@
       }
     },
     {
-      "id": "constellation:528",
       "source": "hip:13949",
       "target": "hip:14576",
       "value": "Perseus",
@@ -65342,7 +64813,6 @@
       }
     },
     {
-      "id": "constellation:529",
       "source": "hip:19167",
       "target": "hip:19812",
       "value": "Perseus",
@@ -65351,7 +64821,6 @@
       }
     },
     {
-      "id": "constellation:530",
       "source": "hip:19812",
       "target": "hip:19343",
       "value": "Perseus",
@@ -65360,7 +64829,6 @@
       }
     },
     {
-      "id": "constellation:531",
       "source": "hip:19343",
       "target": "hip:17358",
       "value": "Perseus",
@@ -65369,7 +64837,6 @@
       }
     },
     {
-      "id": "constellation:532",
       "source": "hip:14632",
       "target": "hip:12777",
       "value": "Perseus",
@@ -65378,7 +64845,6 @@
       }
     },
     {
-      "id": "constellation:533",
       "source": "hip:12777",
       "target": "hip:8068",
       "value": "Perseus",
@@ -65387,7 +64853,6 @@
       }
     },
     {
-      "id": "constellation:534",
       "source": "hip:2081",
       "target": "hip:5165",
       "value": "Phoenix",
@@ -65396,7 +64861,6 @@
       }
     },
     {
-      "id": "constellation:535",
       "source": "hip:5165",
       "target": "hip:6867",
       "value": "Phoenix",
@@ -65405,7 +64869,6 @@
       }
     },
     {
-      "id": "constellation:536",
       "source": "hip:6867",
       "target": "hip:7083",
       "value": "Phoenix",
@@ -65414,7 +64877,6 @@
       }
     },
     {
-      "id": "constellation:537",
       "source": "hip:7083",
       "target": "hip:5348",
       "value": "Phoenix",
@@ -65423,7 +64885,6 @@
       }
     },
     {
-      "id": "constellation:538",
       "source": "hip:5348",
       "target": "hip:5165",
       "value": "Phoenix",
@@ -65432,7 +64893,6 @@
       }
     },
     {
-      "id": "constellation:539",
       "source": "hip:5165",
       "target": "hip:765",
       "value": "Phoenix",
@@ -65441,7 +64901,6 @@
       }
     },
     {
-      "id": "constellation:540",
       "source": "hip:765",
       "target": "hip:2081",
       "value": "Phoenix",
@@ -65450,7 +64909,6 @@
       }
     },
     {
-      "id": "constellation:541",
       "source": "hip:32607",
       "target": "hip:27530",
       "value": "Pictor",
@@ -65459,7 +64917,6 @@
       }
     },
     {
-      "id": "constellation:542",
       "source": "hip:27530",
       "target": "hip:27321",
       "value": "Pictor",
@@ -65468,7 +64925,6 @@
       }
     },
     {
-      "id": "constellation:543",
       "source": "hip:5742",
       "target": "hip:5586",
       "value": "Pisces",
@@ -65477,7 +64933,6 @@
       }
     },
     {
-      "id": "constellation:544",
       "source": "hip:5586",
       "target": "hip:6193",
       "value": "Pisces",
@@ -65486,7 +64941,6 @@
       }
     },
     {
-      "id": "constellation:545",
       "source": "hip:6193",
       "target": "hip:5742",
       "value": "Pisces",
@@ -65495,7 +64949,6 @@
       }
     },
     {
-      "id": "constellation:546",
       "source": "hip:5742",
       "target": "hip:5571",
       "value": "Pisces",
@@ -65504,7 +64957,6 @@
       }
     },
     {
-      "id": "constellation:547",
       "source": "hip:5571",
       "target": "hip:7097",
       "value": "Pisces",
@@ -65513,7 +64965,6 @@
       }
     },
     {
-      "id": "constellation:548",
       "source": "hip:7097",
       "target": "hip:8198",
       "value": "Pisces",
@@ -65522,7 +64973,6 @@
       }
     },
     {
-      "id": "constellation:549",
       "source": "hip:8198",
       "target": "hip:9487",
       "value": "Pisces",
@@ -65531,7 +64981,6 @@
       }
     },
     {
-      "id": "constellation:550",
       "source": "hip:9487",
       "target": "hip:8833",
       "value": "Pisces",
@@ -65540,7 +64989,6 @@
       }
     },
     {
-      "id": "constellation:551",
       "source": "hip:8833",
       "target": "hip:7884",
       "value": "Pisces",
@@ -65549,7 +64997,6 @@
       }
     },
     {
-      "id": "constellation:552",
       "source": "hip:7884",
       "target": "hip:7007",
       "value": "Pisces",
@@ -65558,7 +65005,6 @@
       }
     },
     {
-      "id": "constellation:553",
       "source": "hip:7007",
       "target": "hip:5737",
       "value": "Pisces",
@@ -65567,7 +65013,6 @@
       }
     },
     {
-      "id": "constellation:554",
       "source": "hip:5737",
       "target": "hip:4906",
       "value": "Pisces",
@@ -65576,7 +65021,6 @@
       }
     },
     {
-      "id": "constellation:555",
       "source": "hip:4906",
       "target": "hip:3786",
       "value": "Pisces",
@@ -65585,7 +65029,6 @@
       }
     },
     {
-      "id": "constellation:556",
       "source": "hip:3786",
       "target": "hip:118268",
       "value": "Pisces",
@@ -65594,7 +65037,6 @@
       }
     },
     {
-      "id": "constellation:557",
       "source": "hip:118268",
       "target": "hip:116771",
       "value": "Pisces",
@@ -65603,7 +65045,6 @@
       }
     },
     {
-      "id": "constellation:558",
       "source": "hip:116771",
       "target": "hip:115830",
       "value": "Pisces",
@@ -65612,7 +65053,6 @@
       }
     },
     {
-      "id": "constellation:559",
       "source": "hip:115830",
       "target": "hip:115227",
       "value": "Pisces",
@@ -65621,7 +65061,6 @@
       }
     },
     {
-      "id": "constellation:560",
       "source": "hip:115227",
       "target": "hip:114971",
       "value": "Pisces",
@@ -65630,7 +65069,6 @@
       }
     },
     {
-      "id": "constellation:561",
       "source": "hip:114971",
       "target": "hip:115738",
       "value": "Pisces",
@@ -65639,7 +65077,6 @@
       }
     },
     {
-      "id": "constellation:562",
       "source": "hip:115738",
       "target": "hip:116928",
       "value": "Pisces",
@@ -65648,7 +65085,6 @@
       }
     },
     {
-      "id": "constellation:563",
       "source": "hip:116928",
       "target": "hip:117245",
       "value": "Pisces",
@@ -65657,7 +65093,6 @@
       }
     },
     {
-      "id": "constellation:564",
       "source": "hip:117245",
       "target": "hip:116771",
       "value": "Pisces",
@@ -65666,7 +65101,6 @@
       }
     },
     {
-      "id": "constellation:565",
       "source": "hip:114971",
       "target": "hip:113889",
       "value": "Pisces",
@@ -65675,7 +65109,6 @@
       }
     },
     {
-      "id": "constellation:566",
       "source": "hip:111954",
       "target": "hip:113368",
       "value": "Piscis Austrinus",
@@ -65684,7 +65117,6 @@
       }
     },
     {
-      "id": "constellation:567",
       "source": "hip:113368",
       "target": "hip:113246",
       "value": "Piscis Austrinus",
@@ -65693,7 +65125,6 @@
       }
     },
     {
-      "id": "constellation:568",
       "source": "hip:113246",
       "target": "hip:112948",
       "value": "Piscis Austrinus",
@@ -65702,7 +65133,6 @@
       }
     },
     {
-      "id": "constellation:569",
       "source": "hip:112948",
       "target": "hip:111188",
       "value": "Piscis Austrinus",
@@ -65711,7 +65141,6 @@
       }
     },
     {
-      "id": "constellation:570",
       "source": "hip:111188",
       "target": "hip:109285",
       "value": "Piscis Austrinus",
@@ -65720,7 +65149,6 @@
       }
     },
     {
-      "id": "constellation:571",
       "source": "hip:109285",
       "target": "hip:107380",
       "value": "Piscis Austrinus",
@@ -65729,7 +65157,6 @@
       }
     },
     {
-      "id": "constellation:572",
       "source": "hip:107380",
       "target": "hip:107608",
       "value": "Piscis Austrinus",
@@ -65738,7 +65165,6 @@
       }
     },
     {
-      "id": "constellation:573",
       "source": "hip:107608",
       "target": "hip:109285",
       "value": "Piscis Austrinus",
@@ -65747,7 +65173,6 @@
       }
     },
     {
-      "id": "constellation:574",
       "source": "hip:109285",
       "target": "hip:111954",
       "value": "Piscis Austrinus",
@@ -65756,7 +65181,6 @@
       }
     },
     {
-      "id": "constellation:575",
       "source": "hip:31685",
       "target": "hip:35264",
       "value": "Puppis",
@@ -65765,7 +65189,6 @@
       }
     },
     {
-      "id": "constellation:576",
       "source": "hip:35264",
       "target": "hip:36917",
       "value": "Puppis",
@@ -65774,7 +65197,6 @@
       }
     },
     {
-      "id": "constellation:577",
       "source": "hip:36917",
       "target": "hip:37229",
       "value": "Puppis",
@@ -65783,7 +65205,6 @@
       }
     },
     {
-      "id": "constellation:578",
       "source": "hip:37229",
       "target": "hip:38170",
       "value": "Puppis",
@@ -65792,7 +65213,6 @@
       }
     },
     {
-      "id": "constellation:579",
       "source": "hip:38170",
       "target": "hip:38835",
       "value": "Puppis",
@@ -65801,7 +65221,6 @@
       }
     },
     {
-      "id": "constellation:580",
       "source": "hip:38835",
       "target": "hip:39757",
       "value": "Puppis",
@@ -65810,7 +65229,6 @@
       }
     },
     {
-      "id": "constellation:581",
       "source": "hip:39757",
       "target": "hip:39429",
       "value": "Puppis",
@@ -65819,7 +65237,6 @@
       }
     },
     {
-      "id": "constellation:582",
       "source": "hip:39429",
       "target": "hip:39953",
       "value": "Puppis",
@@ -65828,7 +65245,6 @@
       }
     },
     {
-      "id": "constellation:583",
       "source": "hip:38170",
       "target": "hip:38070",
       "value": "Puppis",
@@ -65837,7 +65253,6 @@
       }
     },
     {
-      "id": "constellation:584",
       "source": "hip:38070",
       "target": "hip:37677",
       "value": "Puppis",
@@ -65846,7 +65261,6 @@
       }
     },
     {
-      "id": "constellation:585",
       "source": "hip:37677",
       "target": "hip:36917",
       "value": "Puppis",
@@ -65855,7 +65269,6 @@
       }
     },
     {
-      "id": "constellation:586",
       "source": "hip:39429",
       "target": "hip:42515",
       "value": "Pyxis",
@@ -65864,7 +65277,6 @@
       }
     },
     {
-      "id": "constellation:587",
       "source": "hip:42515",
       "target": "hip:42828",
       "value": "Pyxis",
@@ -65873,7 +65285,6 @@
       }
     },
     {
-      "id": "constellation:588",
       "source": "hip:42828",
       "target": "hip:43409",
       "value": "Pyxis",
@@ -65882,7 +65293,6 @@
       }
     },
     {
-      "id": "constellation:589",
       "source": "hip:19780",
       "target": "hip:19921",
       "value": "Reticulum",
@@ -65891,7 +65301,6 @@
       }
     },
     {
-      "id": "constellation:590",
       "source": "hip:19921",
       "target": "hip:18597",
       "value": "Reticulum",
@@ -65900,7 +65309,6 @@
       }
     },
     {
-      "id": "constellation:591",
       "source": "hip:18597",
       "target": "hip:17440",
       "value": "Reticulum",
@@ -65909,7 +65317,6 @@
       }
     },
     {
-      "id": "constellation:592",
       "source": "hip:17440",
       "target": "hip:19780",
       "value": "Reticulum",
@@ -65918,7 +65325,6 @@
       }
     },
     {
-      "id": "constellation:593",
       "source": "hip:96757",
       "target": "hip:97365",
       "value": "Sagitta",
@@ -65927,7 +65333,6 @@
       }
     },
     {
-      "id": "constellation:594",
       "source": "hip:97365",
       "target": "hip:98337",
       "value": "Sagitta",
@@ -65936,7 +65341,6 @@
       }
     },
     {
-      "id": "constellation:595",
       "source": "hip:96837",
       "target": "hip:97365",
       "value": "Sagitta",
@@ -65945,7 +65349,6 @@
       }
     },
     {
-      "id": "constellation:596",
       "source": "hip:89642",
       "target": "hip:90185",
       "value": "Sagittarius",
@@ -65954,7 +65357,6 @@
       }
     },
     {
-      "id": "constellation:597",
       "source": "hip:90185",
       "target": "hip:89931",
       "value": "Sagittarius",
@@ -65963,7 +65365,6 @@
       }
     },
     {
-      "id": "constellation:598",
       "source": "hip:89931",
       "target": "hip:90496",
       "value": "Sagittarius",
@@ -65972,7 +65373,6 @@
       }
     },
     {
-      "id": "constellation:599",
       "source": "hip:90496",
       "target": "hip:89341",
       "value": "Sagittarius",
@@ -65981,7 +65381,6 @@
       }
     },
     {
-      "id": "constellation:600",
       "source": "hip:95241",
       "target": "hip:95347",
       "value": "Sagittarius",
@@ -65990,7 +65389,6 @@
       }
     },
     {
-      "id": "constellation:601",
       "source": "hip:95347",
       "target": "hip:93506",
       "value": "Sagittarius",
@@ -65999,7 +65397,6 @@
       }
     },
     {
-      "id": "constellation:602",
       "source": "hip:93506",
       "target": "hip:92041",
       "value": "Sagittarius",
@@ -66008,7 +65405,6 @@
       }
     },
     {
-      "id": "constellation:603",
       "source": "hip:92041",
       "target": "hip:90496",
       "value": "Sagittarius",
@@ -66017,7 +65413,6 @@
       }
     },
     {
-      "id": "constellation:604",
       "source": "hip:98032",
       "target": "hip:98412",
       "value": "Sagittarius",
@@ -66026,7 +65421,6 @@
       }
     },
     {
-      "id": "constellation:605",
       "source": "hip:98412",
       "target": "hip:98066",
       "value": "Sagittarius",
@@ -66035,7 +65429,6 @@
       }
     },
     {
-      "id": "constellation:606",
       "source": "hip:98066",
       "target": "hip:96465",
       "value": "Sagittarius",
@@ -66044,7 +65437,6 @@
       }
     },
     {
-      "id": "constellation:607",
       "source": "hip:96465",
       "target": "hip:95477",
       "value": "Sagittarius",
@@ -66053,7 +65445,6 @@
       }
     },
     {
-      "id": "constellation:608",
       "source": "hip:95477",
       "target": "hip:94643",
       "value": "Sagittarius",
@@ -66062,7 +65453,6 @@
       }
     },
     {
-      "id": "constellation:609",
       "source": "hip:94643",
       "target": "hip:92855",
       "value": "Sagittarius",
@@ -66071,7 +65461,6 @@
       }
     },
     {
-      "id": "constellation:610",
       "source": "hip:92855",
       "target": "hip:92041",
       "value": "Sagittarius",
@@ -66080,7 +65469,6 @@
       }
     },
     {
-      "id": "constellation:611",
       "source": "hip:92041",
       "target": "hip:89931",
       "value": "Sagittarius",
@@ -66089,7 +65477,6 @@
       }
     },
     {
-      "id": "constellation:612",
       "source": "hip:89931",
       "target": "hip:88635",
       "value": "Sagittarius",
@@ -66098,7 +65485,6 @@
       }
     },
     {
-      "id": "constellation:613",
       "source": "hip:88635",
       "target": "hip:90185",
       "value": "Sagittarius",
@@ -66107,7 +65493,6 @@
       }
     },
     {
-      "id": "constellation:614",
       "source": "hip:90185",
       "target": "hip:93506",
       "value": "Sagittarius",
@@ -66116,7 +65501,6 @@
       }
     },
     {
-      "id": "constellation:615",
       "source": "hip:93506",
       "target": "hip:93864",
       "value": "Sagittarius",
@@ -66125,7 +65509,6 @@
       }
     },
     {
-      "id": "constellation:616",
       "source": "hip:93864",
       "target": "hip:92855",
       "value": "Sagittarius",
@@ -66134,7 +65517,6 @@
       }
     },
     {
-      "id": "constellation:617",
       "source": "hip:92855",
       "target": "hip:93683",
       "value": "Sagittarius",
@@ -66143,7 +65525,6 @@
       }
     },
     {
-      "id": "constellation:618",
       "source": "hip:93683",
       "target": "hip:94141",
       "value": "Sagittarius",
@@ -66152,7 +65533,6 @@
       }
     },
     {
-      "id": "constellation:619",
       "source": "hip:94141",
       "target": "hip:94820",
       "value": "Sagittarius",
@@ -66161,7 +65541,6 @@
       }
     },
     {
-      "id": "constellation:620",
       "source": "hip:94820",
       "target": "hip:95168",
       "value": "Sagittarius",
@@ -66170,7 +65549,6 @@
       }
     },
     {
-      "id": "constellation:621",
       "source": "hip:95168",
       "target": "hip:95176",
       "value": "Sagittarius",
@@ -66179,7 +65557,6 @@
       }
     },
     {
-      "id": "constellation:622",
       "source": "hip:93683",
       "target": "hip:93085",
       "value": "Sagittarius",
@@ -66188,7 +65565,6 @@
       }
     },
     {
-      "id": "constellation:623",
       "source": "hip:93085",
       "target": "hip:92761",
       "value": "Sagittarius",
@@ -66197,7 +65573,6 @@
       }
     },
     {
-      "id": "constellation:624",
       "source": "hip:92761",
       "target": "hip:92855",
       "value": "Sagittarius",
@@ -66206,7 +65581,6 @@
       }
     },
     {
-      "id": "constellation:625",
       "source": "hip:78265",
       "target": "hip:78401",
       "value": "Scorpius",
@@ -66215,7 +65589,6 @@
       }
     },
     {
-      "id": "constellation:626",
       "source": "hip:78401",
       "target": "hip:78820",
       "value": "Scorpius",
@@ -66224,7 +65597,6 @@
       }
     },
     {
-      "id": "constellation:627",
       "source": "hip:78401",
       "target": "hip:80112",
       "value": "Scorpius",
@@ -66233,7 +65605,6 @@
       }
     },
     {
-      "id": "constellation:628",
       "source": "hip:80112",
       "target": "hip:80763",
       "value": "Scorpius",
@@ -66242,7 +65613,6 @@
       }
     },
     {
-      "id": "constellation:629",
       "source": "hip:80763",
       "target": "hip:81266",
       "value": "Scorpius",
@@ -66251,7 +65621,6 @@
       }
     },
     {
-      "id": "constellation:630",
       "source": "hip:81266",
       "target": "hip:82396",
       "value": "Scorpius",
@@ -66260,7 +65629,6 @@
       }
     },
     {
-      "id": "constellation:631",
       "source": "hip:82396",
       "target": "hip:82514",
       "value": "Scorpius",
@@ -66269,7 +65637,6 @@
       }
     },
     {
-      "id": "constellation:632",
       "source": "hip:82514",
       "target": "hip:82729",
       "value": "Scorpius",
@@ -66278,7 +65645,6 @@
       }
     },
     {
-      "id": "constellation:633",
       "source": "hip:82729",
       "target": "hip:84143",
       "value": "Scorpius",
@@ -66287,7 +65653,6 @@
       }
     },
     {
-      "id": "constellation:634",
       "source": "hip:84143",
       "target": "hip:86228",
       "value": "Scorpius",
@@ -66296,7 +65661,6 @@
       }
     },
     {
-      "id": "constellation:635",
       "source": "hip:86228",
       "target": "hip:87073",
       "value": "Scorpius",
@@ -66305,7 +65669,6 @@
       }
     },
     {
-      "id": "constellation:636",
       "source": "hip:87073",
       "target": "hip:86670",
       "value": "Scorpius",
@@ -66314,7 +65677,6 @@
       }
     },
     {
-      "id": "constellation:637",
       "source": "hip:86670",
       "target": "hip:85927",
       "value": "Scorpius",
@@ -66323,7 +65685,6 @@
       }
     },
     {
-      "id": "constellation:638",
       "source": "hip:4577",
       "target": "hip:117452",
       "value": "Sculptor",
@@ -66332,7 +65693,6 @@
       }
     },
     {
-      "id": "constellation:639",
       "source": "hip:117452",
       "target": "hip:115102",
       "value": "Sculptor",
@@ -66341,7 +65701,6 @@
       }
     },
     {
-      "id": "constellation:640",
       "source": "hip:115102",
       "target": "hip:116231",
       "value": "Sculptor",
@@ -66350,7 +65709,6 @@
       }
     },
     {
-      "id": "constellation:641",
       "source": "hip:91117",
       "target": "hip:92175",
       "value": "Scutum",
@@ -66359,7 +65717,6 @@
       }
     },
     {
-      "id": "constellation:642",
       "source": "hip:92175",
       "target": "hip:91726",
       "value": "Scutum",
@@ -66368,7 +65725,6 @@
       }
     },
     {
-      "id": "constellation:643",
       "source": "hip:91726",
       "target": "hip:90595",
       "value": "Scutum",
@@ -66377,7 +65733,6 @@
       }
     },
     {
-      "id": "constellation:644",
       "source": "hip:90595",
       "target": "hip:91117",
       "value": "Scutum",
@@ -66386,7 +65741,6 @@
       }
     },
     {
-      "id": "constellation:645",
       "source": "hip:77233",
       "target": "hip:76852",
       "value": "Serpens",
@@ -66395,7 +65749,6 @@
       }
     },
     {
-      "id": "constellation:646",
       "source": "hip:76852",
       "target": "hip:77450",
       "value": "Serpens",
@@ -66404,7 +65757,6 @@
       }
     },
     {
-      "id": "constellation:647",
       "source": "hip:77450",
       "target": "hip:78072",
       "value": "Serpens",
@@ -66413,7 +65765,6 @@
       }
     },
     {
-      "id": "constellation:648",
       "source": "hip:78072",
       "target": "hip:77233",
       "value": "Serpens",
@@ -66422,7 +65773,6 @@
       }
     },
     {
-      "id": "constellation:649",
       "source": "hip:77233",
       "target": "hip:76276",
       "value": "Serpens",
@@ -66431,7 +65781,6 @@
       }
     },
     {
-      "id": "constellation:650",
       "source": "hip:76276",
       "target": "hip:77070",
       "value": "Serpens",
@@ -66440,7 +65789,6 @@
       }
     },
     {
-      "id": "constellation:651",
       "source": "hip:77070",
       "target": "hip:77622",
       "value": "Serpens",
@@ -66449,7 +65797,6 @@
       }
     },
     {
-      "id": "constellation:652",
       "source": "hip:77622",
       "target": "hip:79593",
       "value": "Serpens",
@@ -66458,7 +65805,6 @@
       }
     },
     {
-      "id": "constellation:653",
       "source": "hip:84012",
       "target": "hip:86263",
       "value": "Serpens",
@@ -66467,7 +65813,6 @@
       }
     },
     {
-      "id": "constellation:654",
       "source": "hip:86263",
       "target": "hip:88048",
       "value": "Serpens",
@@ -66476,7 +65821,6 @@
       }
     },
     {
-      "id": "constellation:655",
       "source": "hip:88048",
       "target": "hip:88404",
       "value": "Serpens",
@@ -66485,7 +65829,6 @@
       }
     },
     {
-      "id": "constellation:656",
       "source": "hip:88404",
       "target": "hip:89962",
       "value": "Serpens",
@@ -66494,7 +65837,6 @@
       }
     },
     {
-      "id": "constellation:657",
       "source": "hip:89962",
       "target": "hip:92946",
       "value": "Serpens",
@@ -66503,7 +65845,6 @@
       }
     },
     {
-      "id": "constellation:658",
       "source": "hip:49641",
       "target": "hip:48437",
       "value": "Sextans",
@@ -66512,7 +65853,6 @@
       }
     },
     {
-      "id": "constellation:659",
       "source": "hip:48437",
       "target": "hip:51362",
       "value": "Sextans",
@@ -66521,7 +65861,6 @@
       }
     },
     {
-      "id": "constellation:660",
       "source": "hip:51362",
       "target": "hip:51437",
       "value": "Sextans",
@@ -66530,7 +65869,6 @@
       }
     },
     {
-      "id": "constellation:661",
       "source": "hip:26451",
       "target": "hip:21421",
       "value": "Taurus",
@@ -66539,7 +65877,6 @@
       }
     },
     {
-      "id": "constellation:662",
       "source": "hip:21421",
       "target": "hip:20894",
       "value": "Taurus",
@@ -66548,7 +65885,6 @@
       }
     },
     {
-      "id": "constellation:663",
       "source": "hip:20894",
       "target": "hip:20205",
       "value": "Taurus",
@@ -66557,7 +65893,6 @@
       }
     },
     {
-      "id": "constellation:664",
       "source": "hip:20205",
       "target": "hip:20455",
       "value": "Taurus",
@@ -66566,7 +65901,6 @@
       }
     },
     {
-      "id": "constellation:665",
       "source": "hip:20455",
       "target": "hip:20889",
       "value": "Taurus",
@@ -66575,7 +65909,6 @@
       }
     },
     {
-      "id": "constellation:666",
       "source": "hip:20889",
       "target": "hip:25428",
       "value": "Taurus",
@@ -66584,7 +65917,6 @@
       }
     },
     {
-      "id": "constellation:667",
       "source": "hip:20205",
       "target": "hip:18724",
       "value": "Taurus",
@@ -66593,7 +65925,6 @@
       }
     },
     {
-      "id": "constellation:668",
       "source": "hip:18724",
       "target": "hip:16083",
       "value": "Taurus",
@@ -66602,7 +65933,6 @@
       }
     },
     {
-      "id": "constellation:669",
       "source": "hip:16083",
       "target": "hip:18907",
       "value": "Taurus",
@@ -66611,7 +65941,6 @@
       }
     },
     {
-      "id": "constellation:670",
       "source": "hip:16083",
       "target": "hip:15900",
       "value": "Taurus",
@@ -66620,7 +65949,6 @@
       }
     },
     {
-      "id": "constellation:671",
       "source": "hip:15900",
       "target": "hip:16852",
       "value": "Taurus",
@@ -66629,7 +65957,6 @@
       }
     },
     {
-      "id": "constellation:672",
       "source": "hip:89112",
       "target": "hip:90422",
       "value": "Telescopium",
@@ -66638,7 +65965,6 @@
       }
     },
     {
-      "id": "constellation:673",
       "source": "hip:90422",
       "target": "hip:90568",
       "value": "Telescopium",
@@ -66647,7 +65973,6 @@
       }
     },
     {
-      "id": "constellation:674",
       "source": "hip:8796",
       "target": "hip:10064",
       "value": "Triangulum",
@@ -66656,7 +65981,6 @@
       }
     },
     {
-      "id": "constellation:675",
       "source": "hip:10064",
       "target": "hip:10670",
       "value": "Triangulum",
@@ -66665,7 +65989,6 @@
       }
     },
     {
-      "id": "constellation:676",
       "source": "hip:10670",
       "target": "hip:8796",
       "value": "Triangulum",
@@ -66674,7 +65997,6 @@
       }
     },
     {
-      "id": "constellation:677",
       "source": "hip:82273",
       "target": "hip:77952",
       "value": "Triangulum Australe",
@@ -66683,7 +66005,6 @@
       }
     },
     {
-      "id": "constellation:678",
       "source": "hip:77952",
       "target": "hip:74946",
       "value": "Triangulum Australe",
@@ -66692,7 +66013,6 @@
       }
     },
     {
-      "id": "constellation:679",
       "source": "hip:74946",
       "target": "hip:82273",
       "value": "Triangulum Australe",
@@ -66701,7 +66021,6 @@
       }
     },
     {
-      "id": "constellation:680",
       "source": "hip:110130",
       "target": "hip:114996",
       "value": "Tucana",
@@ -66710,7 +66029,6 @@
       }
     },
     {
-      "id": "constellation:681",
       "source": "hip:114996",
       "target": "hip:2484",
       "value": "Tucana",
@@ -66719,7 +66037,6 @@
       }
     },
     {
-      "id": "constellation:682",
       "source": "hip:2484",
       "target": "hip:1599",
       "value": "Tucana",
@@ -66728,7 +66045,6 @@
       }
     },
     {
-      "id": "constellation:683",
       "source": "hip:1599",
       "target": "hip:118322",
       "value": "Tucana",
@@ -66737,7 +66053,6 @@
       }
     },
     {
-      "id": "constellation:684",
       "source": "hip:118322",
       "target": "hip:110838",
       "value": "Tucana",
@@ -66746,7 +66061,6 @@
       }
     },
     {
-      "id": "constellation:685",
       "source": "hip:110838",
       "target": "hip:110130",
       "value": "Tucana",
@@ -66755,7 +66069,6 @@
       }
     },
     {
-      "id": "constellation:686",
       "source": "hip:59774",
       "target": "hip:54061",
       "value": "Ursa Major",
@@ -66764,7 +66077,6 @@
       }
     },
     {
-      "id": "constellation:687",
       "source": "hip:54061",
       "target": "hip:53910",
       "value": "Ursa Major",
@@ -66773,7 +66085,6 @@
       }
     },
     {
-      "id": "constellation:688",
       "source": "hip:53910",
       "target": "hip:58001",
       "value": "Ursa Major",
@@ -66782,7 +66093,6 @@
       }
     },
     {
-      "id": "constellation:689",
       "source": "hip:58001",
       "target": "hip:59774",
       "value": "Ursa Major",
@@ -66791,7 +66101,6 @@
       }
     },
     {
-      "id": "constellation:690",
       "source": "hip:59774",
       "target": "hip:62956",
       "value": "Ursa Major",
@@ -66800,7 +66109,6 @@
       }
     },
     {
-      "id": "constellation:691",
       "source": "hip:62956",
       "target": "hip:65378",
       "value": "Ursa Major",
@@ -66809,7 +66117,6 @@
       }
     },
     {
-      "id": "constellation:692",
       "source": "hip:65378",
       "target": "hip:67301",
       "value": "Ursa Major",
@@ -66818,7 +66125,6 @@
       }
     },
     {
-      "id": "constellation:693",
       "source": "hip:58001",
       "target": "hip:57399",
       "value": "Ursa Major",
@@ -66827,7 +66133,6 @@
       }
     },
     {
-      "id": "constellation:694",
       "source": "hip:57399",
       "target": "hip:55219",
       "value": "Ursa Major",
@@ -66836,7 +66141,6 @@
       }
     },
     {
-      "id": "constellation:695",
       "source": "hip:55219",
       "target": "hip:55203",
       "value": "Ursa Major",
@@ -66845,7 +66149,6 @@
       }
     },
     {
-      "id": "constellation:696",
       "source": "hip:57399",
       "target": "hip:54539",
       "value": "Ursa Major",
@@ -66854,7 +66157,6 @@
       }
     },
     {
-      "id": "constellation:697",
       "source": "hip:54539",
       "target": "hip:50801",
       "value": "Ursa Major",
@@ -66863,7 +66165,6 @@
       }
     },
     {
-      "id": "constellation:698",
       "source": "hip:54539",
       "target": "hip:50372",
       "value": "Ursa Major",
@@ -66872,7 +66173,6 @@
       }
     },
     {
-      "id": "constellation:699",
       "source": "hip:54061",
       "target": "hip:46733",
       "value": "Ursa Major",
@@ -66881,7 +66181,6 @@
       }
     },
     {
-      "id": "constellation:700",
       "source": "hip:46733",
       "target": "hip:41704",
       "value": "Ursa Major",
@@ -66890,7 +66189,6 @@
       }
     },
     {
-      "id": "constellation:701",
       "source": "hip:41704",
       "target": "hip:48319",
       "value": "Ursa Major",
@@ -66899,7 +66197,6 @@
       }
     },
     {
-      "id": "constellation:702",
       "source": "hip:48319",
       "target": "hip:53910",
       "value": "Ursa Major",
@@ -66908,7 +66205,6 @@
       }
     },
     {
-      "id": "constellation:703",
       "source": "hip:53910",
       "target": "hip:48402",
       "value": "Ursa Major",
@@ -66917,7 +66213,6 @@
       }
     },
     {
-      "id": "constellation:704",
       "source": "hip:48402",
       "target": "hip:46853",
       "value": "Ursa Major",
@@ -66926,7 +66221,6 @@
       }
     },
     {
-      "id": "constellation:705",
       "source": "hip:46853",
       "target": "hip:44127",
       "value": "Ursa Major",
@@ -66935,7 +66229,6 @@
       }
     },
     {
-      "id": "constellation:706",
       "source": "hip:44471",
       "target": "hip:46853",
       "value": "Ursa Major",
@@ -66944,7 +66237,6 @@
       }
     },
     {
-      "id": "constellation:707",
       "source": "hip:77055",
       "target": "hip:79822",
       "value": "Ursa Minor",
@@ -66953,7 +66245,6 @@
       }
     },
     {
-      "id": "constellation:708",
       "source": "hip:79822",
       "target": "hip:75097",
       "value": "Ursa Minor",
@@ -66962,7 +66253,6 @@
       }
     },
     {
-      "id": "constellation:709",
       "source": "hip:75097",
       "target": "hip:72607",
       "value": "Ursa Minor",
@@ -66971,7 +66261,6 @@
       }
     },
     {
-      "id": "constellation:710",
       "source": "hip:72607",
       "target": "hip:77055",
       "value": "Ursa Minor",
@@ -66980,7 +66269,6 @@
       }
     },
     {
-      "id": "constellation:711",
       "source": "hip:77055",
       "target": "hip:82080",
       "value": "Ursa Minor",
@@ -66989,7 +66277,6 @@
       }
     },
     {
-      "id": "constellation:712",
       "source": "hip:82080",
       "target": "hip:85822",
       "value": "Ursa Minor",
@@ -66998,7 +66285,6 @@
       }
     },
     {
-      "id": "constellation:713",
       "source": "hip:85822",
       "target": "hip:11767",
       "value": "Ursa Minor",
@@ -67007,7 +66293,6 @@
       }
     },
     {
-      "id": "constellation:714",
       "source": "hip:42913",
       "target": "hip:45941",
       "value": "Vela",
@@ -67016,7 +66301,6 @@
       }
     },
     {
-      "id": "constellation:715",
       "source": "hip:45941",
       "target": "hip:48774",
       "value": "Vela",
@@ -67025,7 +66309,6 @@
       }
     },
     {
-      "id": "constellation:716",
       "source": "hip:48774",
       "target": "hip:52727",
       "value": "Vela",
@@ -67034,7 +66317,6 @@
       }
     },
     {
-      "id": "constellation:717",
       "source": "hip:52727",
       "target": "hip:50191",
       "value": "Vela",
@@ -67043,7 +66325,6 @@
       }
     },
     {
-      "id": "constellation:718",
       "source": "hip:50191",
       "target": "hip:46651",
       "value": "Vela",
@@ -67052,7 +66333,6 @@
       }
     },
     {
-      "id": "constellation:719",
       "source": "hip:46651",
       "target": "hip:44816",
       "value": "Vela",
@@ -67061,7 +66341,6 @@
       }
     },
     {
-      "id": "constellation:720",
       "source": "hip:44816",
       "target": "hip:39953",
       "value": "Vela",
@@ -67070,7 +66349,6 @@
       }
     },
     {
-      "id": "constellation:721",
       "source": "hip:57380",
       "target": "hip:57757",
       "value": "Virgo",
@@ -67079,7 +66357,6 @@
       }
     },
     {
-      "id": "constellation:722",
       "source": "hip:57757",
       "target": "hip:60129",
       "value": "Virgo",
@@ -67088,7 +66365,6 @@
       }
     },
     {
-      "id": "constellation:723",
       "source": "hip:60129",
       "target": "hip:61941",
       "value": "Virgo",
@@ -67097,7 +66373,6 @@
       }
     },
     {
-      "id": "constellation:724",
       "source": "hip:61941",
       "target": "hip:64238",
       "value": "Virgo",
@@ -67106,7 +66381,6 @@
       }
     },
     {
-      "id": "constellation:725",
       "source": "hip:64238",
       "target": "hip:65474",
       "value": "Virgo",
@@ -67115,7 +66389,6 @@
       }
     },
     {
-      "id": "constellation:726",
       "source": "hip:65474",
       "target": "hip:69701",
       "value": "Virgo",
@@ -67124,7 +66397,6 @@
       }
     },
     {
-      "id": "constellation:727",
       "source": "hip:69701",
       "target": "hip:71957",
       "value": "Virgo",
@@ -67133,7 +66405,6 @@
       }
     },
     {
-      "id": "constellation:728",
       "source": "hip:63608",
       "target": "hip:63090",
       "value": "Virgo",
@@ -67142,7 +66413,6 @@
       }
     },
     {
-      "id": "constellation:729",
       "source": "hip:63090",
       "target": "hip:61941",
       "value": "Virgo",
@@ -67151,7 +66421,6 @@
       }
     },
     {
-      "id": "constellation:730",
       "source": "hip:64238",
       "target": "hip:66249",
       "value": "Virgo",
@@ -67160,7 +66429,6 @@
       }
     },
     {
-      "id": "constellation:731",
       "source": "hip:66249",
       "target": "hip:68520",
       "value": "Virgo",
@@ -67169,7 +66437,6 @@
       }
     },
     {
-      "id": "constellation:732",
       "source": "hip:68520",
       "target": "hip:72220",
       "value": "Virgo",
@@ -67178,7 +66445,6 @@
       }
     },
     {
-      "id": "constellation:733",
       "source": "hip:44382",
       "target": "hip:41312",
       "value": "Volans",
@@ -67187,7 +66453,6 @@
       }
     },
     {
-      "id": "constellation:734",
       "source": "hip:41312",
       "target": "hip:39794",
       "value": "Volans",
@@ -67196,7 +66461,6 @@
       }
     },
     {
-      "id": "constellation:735",
       "source": "hip:39794",
       "target": "hip:35228",
       "value": "Volans",
@@ -67205,7 +66469,6 @@
       }
     },
     {
-      "id": "constellation:736",
       "source": "hip:35228",
       "target": "hip:34481",
       "value": "Volans",
@@ -67214,7 +66477,6 @@
       }
     },
     {
-      "id": "constellation:737",
       "source": "hip:34481",
       "target": "hip:39794",
       "value": "Volans",
@@ -67223,7 +66485,6 @@
       }
     },
     {
-      "id": "constellation:738",
       "source": "hip:39794",
       "target": "hip:44382",
       "value": "Volans",
@@ -67232,7 +66493,6 @@
       }
     },
     {
-      "id": "constellation:739",
       "source": "hip:94703",
       "target": "hip:95771",
       "value": "Vulpecula",
@@ -67241,7 +66501,6 @@
       }
     },
     {
-      "id": "constellation:740",
       "source": "hip:95771",
       "target": "hip:97886",
       "value": "Vulpecula",
@@ -67250,7 +66509,6 @@
       }
     },
     {
-      "id": "constellation:741",
       "source": "hip:97886",
       "target": "hip:98543",
       "value": "Vulpecula",
@@ -67259,7 +66517,6 @@
       }
     },
     {
-      "id": "constellation:742",
       "source": "hip:98543",
       "target": "hip:99874",
       "value": "Vulpecula",

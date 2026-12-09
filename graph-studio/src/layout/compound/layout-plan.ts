@@ -56,7 +56,7 @@ export interface LayoutCandidate {
   metrics: LayoutMetrics;
   validation: LayoutValidation;
   changedNodeIds: string[];
-  changedEdgeIds: string[];
+  changedEdges: { source: string; target: string }[];
   expandedGroupIds: string[];
   unmetPreferences: string[];
 }

@@ -1,5 +1,6 @@
 import { nodeMatchesType, type TypeSelection } from "../typeFilter";
 import { getNodeTitle } from "../accessors";
+import { edgePairKey, getEdgeKey } from "../edgeKeys";
 import type { CompoundView, GraphEdge, NormalizedDag } from "../types";
 import { indexHierarchy, isHierarchyDescendant } from "./hierarchy";
 
@@ -13,14 +14,14 @@ export interface CompoundItem {
   external: boolean;
   depth: number;
   leafCount: number;
-  internalEdgeIds: string[];
+  internalEdgeCount: number;
 }
 
 export interface CompoundEdge {
   id: string;
   source: string;
   target: string;
-  originalEdgeIds: string[];
+  originalEdges: Pick<GraphEdge, "source" | "target" | "value">[];
   label: string;
 }
 
@@ -59,7 +60,7 @@ export function projectCompoundGraph(
       external,
       depth: external ? 0 : (index.depth.get(id) ?? 0) - (focus ? index.depth.get(focus)! + 1 : 0),
       leafCount: index.leafCount.get(id) ?? 1,
-      internalEdgeIds: [],
+      internalEdgeCount: 0,
     };
     items.set(id, item);
     return item;
@@ -93,20 +94,20 @@ export function projectCompoundGraph(
     const source = representative.get(edge.source)!;
     const target = representative.get(edge.target)!;
     if (source === target) {
-      items.get(source)!.internalEdgeIds.push(edge.id);
+      items.get(source)!.internalEdgeCount++;
       continue;
     }
-    // Summarize each visible direction once; retain all relationship values through their original IDs.
-    const key = JSON.stringify([source, target]);
+    // Summarize each visible direction once while retaining its underlying relationships.
+    const key = edgePairKey({ source, target });
     const aggregate = aggregates.get(key) ?? { source, target, edges: [] };
     aggregate.edges.push(edge);
     aggregates.set(key, aggregate);
   }
-  const edges = [...aggregates].map(([key, bucket]) => ({
-    id: `aggregate:${key}`,
+  const edges = [...aggregates.values()].map((bucket) => ({
+    id: getEdgeKey(bucket.edges[0], bucket),
     source: bucket.source,
     target: bucket.target,
-    originalEdgeIds: bucket.edges.map((edge) => edge.id),
+    originalEdges: bucket.edges.map(({ source, target, value }) => ({ source, target, value })),
     label: bucket.edges.length > 1 ? `${bucket.edges.length} edges` : String(bucket.edges[0].value ?? ""),
   }));
   return { items: [...items.values()].sort((a, b) => a.depth - b.depth), edges, representative, focusGroupId: focus };

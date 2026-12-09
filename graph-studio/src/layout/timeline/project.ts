@@ -48,7 +48,6 @@ export function projectTimelineStage(
       range
         ? routeTimelineEdge(
             {
-              id: edge.id,
               source: edge.source,
               target: edge.target,
               value: edge.weight,
@@ -75,6 +74,7 @@ export function projectTimelineStage(
             axis,
             [],
             stage.timeline?.edgeRouting,
+            edge.id,
           )
         : edge,
     );

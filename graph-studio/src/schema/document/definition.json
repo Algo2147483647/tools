@@ -92,12 +92,6 @@
       "description": "One relationship; directed endpoint pairs must be unique."
     },
     {
-      "path": "edges[].id",
-      "type": "string",
-      "requirement": "Required",
-      "description": "Nonempty identifier unique within the edge collection."
-    },
-    {
       "path": "edges[].source",
       "type": "string",
       "requirement": "Required",
@@ -141,12 +135,6 @@
           "type": "object",
           "requirement": "Required",
           "description": "One membership; each child has at most one parent and containment is acyclic."
-        },
-        {
-          "path": "hierarchy_edges[].id",
-          "type": "string",
-          "requirement": "Required",
-          "description": "Identifier unique within the membership collection."
         },
         {
           "path": "hierarchy_edges[].source",

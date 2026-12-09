@@ -98,19 +98,15 @@ export function normalizeDagInput(input: unknown): NormalizedDag {
       validateSpaceCoordinates(node.space, spatial, `/nodes/${key}/space`);
     } else if (spatial && node.space !== undefined) throw new Error(`/nodes/${key}/space must be a coordinate array.`);
   });
-  const ids = new Set<string>();
   const pairs = new Set<string>();
   input.edges.forEach((edge, i) => {
     const path = `/edges/${i}`;
     if (!isRecord(edge)) throw new Error(`${path} must be an object.`);
     for (const name of Object.keys(edge))
-      if (!["id", "source", "target", "value", "metadata"].includes(name))
+      if (!["source", "target", "value", "metadata"].includes(name))
         throw new Error(`Unknown edge field ${path}/${name}. Put custom fields in metadata.`);
-    validateNodeKey(edge.id, `${path}/id`);
     validateNodeKey(edge.source, `${path}/source`);
     validateNodeKey(edge.target, `${path}/target`);
-    if (ids.has(edge.id)) throw new Error(`${path}: duplicate edge ID "${edge.id}".`);
-    ids.add(edge.id);
     if (
       !Object.prototype.hasOwnProperty.call(nodes, edge.source) ||
       !Object.prototype.hasOwnProperty.call(nodes, edge.target)

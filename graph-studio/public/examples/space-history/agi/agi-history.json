@@ -4961,7 +4961,6 @@
   },
   "edges": [
     {
-      "id": "agi-edge-0001",
       "source": "leibniz",
       "target": "boole",
       "value": "Reading order within this strand",
@@ -4981,7 +4980,6 @@
       }
     },
     {
-      "id": "agi-edge-0002",
       "source": "boole",
       "target": "frege",
       "value": "Reading order within this strand",
@@ -5001,7 +4999,6 @@
       }
     },
     {
-      "id": "agi-edge-0003",
       "source": "frege",
       "target": "godel",
       "value": "Reading order within this strand",
@@ -5021,7 +5018,6 @@
       }
     },
     {
-      "id": "agi-edge-0004",
       "source": "godel",
       "target": "church",
       "value": "Reading order within this strand",
@@ -5041,7 +5037,6 @@
       }
     },
     {
-      "id": "agi-edge-0005",
       "source": "church",
       "target": "turing-machine",
       "value": "Independent formalizations clarify effective computation",
@@ -5061,7 +5056,6 @@
       }
     },
     {
-      "id": "agi-edge-0006",
       "source": "turing-machine",
       "target": "shannon",
       "value": "Reading order within this strand",
@@ -5081,7 +5075,6 @@
       }
     },
     {
-      "id": "agi-edge-0007",
       "source": "shannon",
       "target": "wiener",
       "value": "Reading order within this strand",
@@ -5101,7 +5094,6 @@
       }
     },
     {
-      "id": "agi-edge-0008",
       "source": "wiener",
       "target": "solomonoff",
       "value": "Reading order within this strand",
@@ -5121,7 +5113,6 @@
       }
     },
     {
-      "id": "agi-edge-0009",
       "source": "solomonoff",
       "target": "kolmogorov",
       "value": "Reading order within this strand",
@@ -5141,7 +5132,6 @@
       }
     },
     {
-      "id": "agi-edge-0010",
       "source": "kolmogorov",
       "target": "cook",
       "value": "Reading order within this strand",
@@ -5161,7 +5151,6 @@
       }
     },
     {
-      "id": "agi-edge-0011",
       "source": "cook",
       "target": "mdl",
       "value": "Reading order within this strand",
@@ -5181,7 +5170,6 @@
       }
     },
     {
-      "id": "agi-edge-0012",
       "source": "logic-theorist",
       "target": "advice-taker",
       "value": "Reading order within this strand",
@@ -5201,7 +5189,6 @@
       }
     },
     {
-      "id": "agi-edge-0013",
       "source": "advice-taker",
       "target": "gps",
       "value": "Reading order within this strand",
@@ -5221,7 +5208,6 @@
       }
     },
     {
-      "id": "agi-edge-0014",
       "source": "gps",
       "target": "lisp",
       "value": "Reading order within this strand",
@@ -5241,7 +5227,6 @@
       }
     },
     {
-      "id": "agi-edge-0015",
       "source": "lisp",
       "target": "dendral",
       "value": "Reading order within this strand",
@@ -5261,7 +5246,6 @@
       }
     },
     {
-      "id": "agi-edge-0016",
       "source": "dendral",
       "target": "robinson",
       "value": "Reading order within this strand",
@@ -5281,7 +5265,6 @@
       }
     },
     {
-      "id": "agi-edge-0017",
       "source": "robinson",
       "target": "astar",
       "value": "Reading order within this strand",
@@ -5301,7 +5284,6 @@
       }
     },
     {
-      "id": "agi-edge-0018",
       "source": "astar",
       "target": "frame-problem",
       "value": "Reading order within this strand",
@@ -5321,7 +5303,6 @@
       }
     },
     {
-      "id": "agi-edge-0019",
       "source": "frame-problem",
       "target": "shrdlu",
       "value": "Reading order within this strand",
@@ -5341,7 +5322,6 @@
       }
     },
     {
-      "id": "agi-edge-0020",
       "source": "shrdlu",
       "target": "strips",
       "value": "Reading order within this strand",
@@ -5361,7 +5341,6 @@
       }
     },
     {
-      "id": "agi-edge-0021",
       "source": "strips",
       "target": "prolog",
       "value": "Reading order within this strand",
@@ -5381,7 +5360,6 @@
       }
     },
     {
-      "id": "agi-edge-0022",
       "source": "prolog",
       "target": "mycin",
       "value": "Reading order within this strand",
@@ -5401,7 +5379,6 @@
       }
     },
     {
-      "id": "agi-edge-0023",
       "source": "mycin",
       "target": "nonmonotonic",
       "value": "Reading order within this strand",
@@ -5422,7 +5399,6 @@
       }
     },
     {
-      "id": "agi-edge-0024",
       "source": "nonmonotonic",
       "target": "r1",
       "value": "Reading order within this strand",
@@ -5443,7 +5419,6 @@
       }
     },
     {
-      "id": "agi-edge-0025",
       "source": "r1",
       "target": "cyc",
       "value": "Reading order within this strand",
@@ -5463,7 +5438,6 @@
       }
     },
     {
-      "id": "agi-edge-0026",
       "source": "cyc",
       "target": "robbins-proof",
       "value": "Reading order within this strand",
@@ -5483,7 +5457,6 @@
       }
     },
     {
-      "id": "agi-edge-0027",
       "source": "robbins-proof",
       "target": "alphageometry",
       "value": "Formal reasoning meets learned proposal generation",
@@ -5503,7 +5476,6 @@
       }
     },
     {
-      "id": "agi-edge-0028",
       "source": "alphageometry",
       "target": "alphaproof",
       "value": "Olympiad reasoning combines multiple specialized proof systems",
@@ -5523,7 +5495,6 @@
       }
     },
     {
-      "id": "agi-edge-0029",
       "source": "alphaproof",
       "target": "flt-formalization",
       "value": "Machine-checkable proof construction expands in scale",
@@ -5543,7 +5514,6 @@
       }
     },
     {
-      "id": "agi-edge-0030",
       "source": "frames",
       "target": "physical-symbol",
       "value": "Reading order within this strand",
@@ -5563,7 +5533,6 @@
       }
     },
     {
-      "id": "agi-edge-0031",
       "source": "physical-symbol",
       "target": "act",
       "value": "Reading order within this strand",
@@ -5583,7 +5552,6 @@
       }
     },
     {
-      "id": "agi-edge-0032",
       "source": "act",
       "target": "society-mind",
       "value": "Reading order within this strand",
@@ -5603,7 +5571,6 @@
       }
     },
     {
-      "id": "agi-edge-0033",
       "source": "society-mind",
       "target": "soar",
       "value": "Reading order within this strand",
@@ -5623,7 +5590,6 @@
       }
     },
     {
-      "id": "agi-edge-0034",
       "source": "soar",
       "target": "act-r",
       "value": "Reading order within this strand",
@@ -5643,7 +5609,6 @@
       }
     },
     {
-      "id": "agi-edge-0035",
       "source": "act-r",
       "target": "bdi",
       "value": "Reading order within this strand",
@@ -5663,7 +5628,6 @@
       }
     },
     {
-      "id": "agi-edge-0036",
       "source": "bdi",
       "target": "nars",
       "value": "Reading order within this strand",
@@ -5683,7 +5647,6 @@
       }
     },
     {
-      "id": "agi-edge-0037",
       "source": "nars",
       "target": "aixi",
       "value": "Reading order within this strand",
@@ -5703,7 +5666,6 @@
       }
     },
     {
-      "id": "agi-edge-0038",
       "source": "aixi",
       "target": "godel-machine",
       "value": "Reading order within this strand",
@@ -5723,7 +5685,6 @@
       }
     },
     {
-      "id": "agi-edge-0039",
       "source": "godel-machine",
       "target": "agi-book",
       "value": "Reading order within this strand",
@@ -5743,7 +5704,6 @@
       }
     },
     {
-      "id": "agi-edge-0040",
       "source": "agi-book",
       "target": "universal-intelligence",
       "value": "Reading order within this strand",
@@ -5763,7 +5723,6 @@
       }
     },
     {
-      "id": "agi-edge-0041",
       "source": "universal-intelligence",
       "target": "opencog",
       "value": "Reading order within this strand",
@@ -5783,7 +5742,6 @@
       }
     },
     {
-      "id": "agi-edge-0042",
       "source": "opencog",
       "target": "ntm",
       "value": "Reading order within this strand",
@@ -5803,7 +5761,6 @@
       }
     },
     {
-      "id": "agi-edge-0043",
       "source": "ntm",
       "target": "lake-think",
       "value": "Reading order within this strand",
@@ -5823,7 +5780,6 @@
       }
     },
     {
-      "id": "agi-edge-0044",
       "source": "lake-think",
       "target": "reward-hypothesis",
       "value": "Reading order within this strand",
@@ -5843,7 +5799,6 @@
       }
     },
     {
-      "id": "agi-edge-0045",
       "source": "reward-hypothesis",
       "target": "gato",
       "value": "Compare reward-centered generality with broad sequence-based policies",
@@ -5863,7 +5818,6 @@
       }
     },
     {
-      "id": "agi-edge-0046",
       "source": "mcculloch-pitts",
       "target": "turing-unorganized",
       "value": "Parallel early approaches to networks of simple units",
@@ -5883,7 +5837,6 @@
       }
     },
     {
-      "id": "agi-edge-0047",
       "source": "turing-unorganized",
       "target": "hebb",
       "value": "Reading order within this strand",
@@ -5903,7 +5856,6 @@
       }
     },
     {
-      "id": "agi-edge-0048",
       "source": "hebb",
       "target": "perceptron",
       "value": "Reading order within this strand",
@@ -5923,7 +5875,6 @@
       }
     },
     {
-      "id": "agi-edge-0049",
       "source": "perceptron",
       "target": "adaline",
       "value": "Reading order within this strand",
@@ -5943,7 +5894,6 @@
       }
     },
     {
-      "id": "agi-edge-0050",
       "source": "adaline",
       "target": "backprop-linnainmaa",
       "value": "Reading order within this strand",
@@ -5963,7 +5913,6 @@
       }
     },
     {
-      "id": "agi-edge-0051",
       "source": "backprop-linnainmaa",
       "target": "werbos",
       "value": "Reverse differentiation connects to trainable nonlinear systems",
@@ -5983,7 +5932,6 @@
       }
     },
     {
-      "id": "agi-edge-0052",
       "source": "werbos",
       "target": "neocognitron",
       "value": "Reading order within this strand",
@@ -6003,7 +5951,6 @@
       }
     },
     {
-      "id": "agi-edge-0053",
       "source": "neocognitron",
       "target": "hopfield",
       "value": "Reading order within this strand",
@@ -6023,7 +5970,6 @@
       }
     },
     {
-      "id": "agi-edge-0054",
       "source": "hopfield",
       "target": "boltzmann",
       "value": "Energy-based neural models gain stochastic learning",
@@ -6043,7 +5989,6 @@
       }
     },
     {
-      "id": "agi-edge-0055",
       "source": "boltzmann",
       "target": "backprop",
       "value": "Reading order within this strand",
@@ -6063,7 +6008,6 @@
       }
     },
     {
-      "id": "agi-edge-0056",
       "source": "backprop",
       "target": "lenet-early",
       "value": "Reading order within this strand",
@@ -6083,7 +6027,6 @@
       }
     },
     {
-      "id": "agi-edge-0057",
       "source": "lenet-early",
       "target": "elman",
       "value": "Reading order within this strand",
@@ -6103,7 +6046,6 @@
       }
     },
     {
-      "id": "agi-edge-0058",
       "source": "elman",
       "target": "lstm",
       "value": "Recurrent learning motivates better long-range credit assignment",
@@ -6123,7 +6065,6 @@
       }
     },
     {
-      "id": "agi-edge-0059",
       "source": "lstm",
       "target": "lenet5",
       "value": "Reading order within this strand",
@@ -6143,7 +6084,6 @@
       }
     },
     {
-      "id": "agi-edge-0060",
       "source": "lenet5",
       "target": "dbn",
       "value": "Reading order within this strand",
@@ -6163,7 +6103,6 @@
       }
     },
     {
-      "id": "agi-edge-0061",
       "source": "dbn",
       "target": "alexnet",
       "value": "Reading order within this strand",
@@ -6183,7 +6122,6 @@
       }
     },
     {
-      "id": "agi-edge-0062",
       "source": "alexnet",
       "target": "vae",
       "value": "Reading order within this strand",
@@ -6203,7 +6141,6 @@
       }
     },
     {
-      "id": "agi-edge-0063",
       "source": "vae",
       "target": "adam",
       "value": "Reading order within this strand",
@@ -6223,7 +6160,6 @@
       }
     },
     {
-      "id": "agi-edge-0064",
       "source": "adam",
       "target": "gan",
       "value": "Reading order within this strand",
@@ -6243,7 +6179,6 @@
       }
     },
     {
-      "id": "agi-edge-0065",
       "source": "gan",
       "target": "resnet",
       "value": "Reading order within this strand",
@@ -6263,7 +6198,6 @@
       }
     },
     {
-      "id": "agi-edge-0066",
       "source": "resnet",
       "target": "moe",
       "value": "Reading order within this strand",
@@ -6283,7 +6217,6 @@
       }
     },
     {
-      "id": "agi-edge-0067",
       "source": "moe",
       "target": "ddpm",
       "value": "Reading order within this strand",
@@ -6303,7 +6236,6 @@
       }
     },
     {
-      "id": "agi-edge-0068",
       "source": "ddpm",
       "target": "vit",
       "value": "Reading order within this strand",
@@ -6323,7 +6255,6 @@
       }
     },
     {
-      "id": "agi-edge-0069",
       "source": "vit",
       "target": "mamba",
       "value": "Reading order within this strand",
@@ -6343,7 +6274,6 @@
       }
     },
     {
-      "id": "agi-edge-0070",
       "source": "bayes",
       "target": "robbins-monro",
       "value": "Reading order within this strand",
@@ -6363,7 +6293,6 @@
       }
     },
     {
-      "id": "agi-edge-0071",
       "source": "robbins-monro",
       "target": "em",
       "value": "Reading order within this strand",
@@ -6383,7 +6312,6 @@
       }
     },
     {
-      "id": "agi-edge-0072",
       "source": "em",
       "target": "pac",
       "value": "Reading order within this strand",
@@ -6403,7 +6331,6 @@
       }
     },
     {
-      "id": "agi-edge-0073",
       "source": "pac",
       "target": "pearl",
       "value": "Reading order within this strand",
@@ -6423,7 +6350,6 @@
       }
     },
     {
-      "id": "agi-edge-0074",
       "source": "pearl",
       "target": "hmm-speech",
       "value": "Reading order within this strand",
@@ -6443,7 +6369,6 @@
       }
     },
     {
-      "id": "agi-edge-0075",
       "source": "hmm-speech",
       "target": "svm",
       "value": "Reading order within this strand",
@@ -6463,7 +6388,6 @@
       }
     },
     {
-      "id": "agi-edge-0076",
       "source": "svm",
       "target": "causality",
       "value": "Reading order within this strand",
@@ -6483,7 +6407,6 @@
       }
     },
     {
-      "id": "agi-edge-0077",
       "source": "causality",
       "target": "lake-bpl",
       "value": "Reading order within this strand",
@@ -6503,7 +6426,6 @@
       }
     },
     {
-      "id": "agi-edge-0078",
       "source": "shannon-chess",
       "target": "bellman",
       "value": "Reading order within this strand",
@@ -6523,7 +6445,6 @@
       }
     },
     {
-      "id": "agi-edge-0079",
       "source": "bellman",
       "target": "samuel",
       "value": "Reading order within this strand",
@@ -6543,7 +6464,6 @@
       }
     },
     {
-      "id": "agi-edge-0080",
       "source": "samuel",
       "target": "pomdp",
       "value": "Reading order within this strand",
@@ -6563,7 +6483,6 @@
       }
     },
     {
-      "id": "agi-edge-0081",
       "source": "pomdp",
       "target": "td",
       "value": "Reading order within this strand",
@@ -6583,7 +6502,6 @@
       }
     },
     {
-      "id": "agi-edge-0082",
       "source": "td",
       "target": "q-learning",
       "value": "Reading order within this strand",
@@ -6604,7 +6522,6 @@
       }
     },
     {
-      "id": "agi-edge-0083",
       "source": "q-learning",
       "target": "dyna",
       "value": "Reading order within this strand",
@@ -6625,7 +6542,6 @@
       }
     },
     {
-      "id": "agi-edge-0084",
       "source": "dyna",
       "target": "reinforce",
       "value": "Reading order within this strand",
@@ -6645,7 +6561,6 @@
       }
     },
     {
-      "id": "agi-edge-0085",
       "source": "reinforce",
       "target": "td-gammon",
       "value": "Reading order within this strand",
@@ -6665,7 +6580,6 @@
       }
     },
     {
-      "id": "agi-edge-0086",
       "source": "td-gammon",
       "target": "options",
       "value": "Reading order within this strand",
@@ -6685,7 +6599,6 @@
       }
     },
     {
-      "id": "agi-edge-0087",
       "source": "options",
       "target": "uct",
       "value": "Reading order within this strand",
@@ -6705,7 +6618,6 @@
       }
     },
     {
-      "id": "agi-edge-0088",
       "source": "uct",
       "target": "dqn-preprint",
       "value": "Reading order within this strand",
@@ -6725,7 +6637,6 @@
       }
     },
     {
-      "id": "agi-edge-0089",
       "source": "dqn-preprint",
       "target": "dqn-nature",
       "value": "Early experiments expand into a broader published study",
@@ -6745,7 +6656,6 @@
       }
     },
     {
-      "id": "agi-edge-0090",
       "source": "dqn-nature",
       "target": "alphago-paper",
       "value": "Reading order within this strand",
@@ -6765,7 +6675,6 @@
       }
     },
     {
-      "id": "agi-edge-0091",
       "source": "alphago-paper",
       "target": "ppo",
       "value": "Reading order within this strand",
@@ -6785,7 +6694,6 @@
       }
     },
     {
-      "id": "agi-edge-0092",
       "source": "ppo",
       "target": "alphago-zero",
       "value": "Reading order within this strand",
@@ -6805,7 +6713,6 @@
       }
     },
     {
-      "id": "agi-edge-0093",
       "source": "alphago-zero",
       "target": "alphazero",
       "value": "The method expands to additional board games",
@@ -6825,7 +6732,6 @@
       }
     },
     {
-      "id": "agi-edge-0094",
       "source": "alphazero",
       "target": "alphastar",
       "value": "Reading order within this strand",
@@ -6845,7 +6751,6 @@
       }
     },
     {
-      "id": "agi-edge-0095",
       "source": "alphastar",
       "target": "muzero",
       "value": "Reading order within this strand",
@@ -6865,7 +6770,6 @@
       }
     },
     {
-      "id": "agi-edge-0096",
       "source": "muzero",
       "target": "decision-transformer",
       "value": "Reading order within this strand",
@@ -6885,7 +6789,6 @@
       }
     },
     {
-      "id": "agi-edge-0097",
       "source": "shakey",
       "target": "brooks",
       "value": "Reading order within this strand",
@@ -6905,7 +6808,6 @@
       }
     },
     {
-      "id": "agi-edge-0098",
       "source": "brooks",
       "target": "brooks-no-representation",
       "value": "Reading order within this strand",
@@ -6925,7 +6827,6 @@
       }
     },
     {
-      "id": "agi-edge-0099",
       "source": "brooks-no-representation",
       "target": "darpa-challenge",
       "value": "Reading order within this strand",
@@ -6945,7 +6846,6 @@
       }
     },
     {
-      "id": "agi-edge-0100",
       "source": "darpa-challenge",
       "target": "free-energy",
       "value": "Reading order within this strand",
@@ -6965,7 +6865,6 @@
       }
     },
     {
-      "id": "agi-edge-0101",
       "source": "free-energy",
       "target": "world-models",
       "value": "Reading order within this strand",
@@ -6985,7 +6884,6 @@
       }
     },
     {
-      "id": "agi-edge-0102",
       "source": "world-models",
       "target": "dreamer",
       "value": "Learned compressed dynamics support policy learning",
@@ -7005,7 +6903,6 @@
       }
     },
     {
-      "id": "agi-edge-0103",
       "source": "dreamer",
       "target": "lecun-jepa",
       "value": "Reading order within this strand",
@@ -7025,7 +6922,6 @@
       }
     },
     {
-      "id": "agi-edge-0104",
       "source": "lecun-jepa",
       "target": "rt1",
       "value": "Reading order within this strand",
@@ -7045,7 +6941,6 @@
       }
     },
     {
-      "id": "agi-edge-0105",
       "source": "rt1",
       "target": "saycan",
       "value": "Reading order within this strand",
@@ -7065,7 +6960,6 @@
       }
     },
     {
-      "id": "agi-edge-0106",
       "source": "saycan",
       "target": "ijepa",
       "value": "Reading order within this strand",
@@ -7085,7 +6979,6 @@
       }
     },
     {
-      "id": "agi-edge-0107",
       "source": "ijepa",
       "target": "rt2",
       "value": "Reading order within this strand",
@@ -7105,7 +6998,6 @@
       }
     },
     {
-      "id": "agi-edge-0108",
       "source": "rt2",
       "target": "dreamerv3",
       "value": "Reading order within this strand",
@@ -7125,7 +7017,6 @@
       }
     },
     {
-      "id": "agi-edge-0109",
       "source": "dreamerv3",
       "target": "genie",
       "value": "Reading order within this strand",
@@ -7145,7 +7036,6 @@
       }
     },
     {
-      "id": "agi-edge-0110",
       "source": "genie",
       "target": "pi0",
       "value": "Reading order within this strand",
@@ -7165,7 +7055,6 @@
       }
     },
     {
-      "id": "agi-edge-0111",
       "source": "pi0",
       "target": "sima",
       "value": "Reading order within this strand",
@@ -7185,7 +7074,6 @@
       }
     },
     {
-      "id": "agi-edge-0112",
       "source": "sima",
       "target": "sora",
       "value": "Reading order within this strand",
@@ -7205,7 +7093,6 @@
       }
     },
     {
-      "id": "agi-edge-0113",
       "source": "sora",
       "target": "v-jepa2",
       "value": "Reading order within this strand",
@@ -7225,7 +7112,6 @@
       }
     },
     {
-      "id": "agi-edge-0114",
       "source": "v-jepa2",
       "target": "gemini-robotics",
       "value": "Reading order within this strand",
@@ -7245,7 +7131,6 @@
       }
     },
     {
-      "id": "agi-edge-0115",
       "source": "gemini-robotics",
       "target": "genie3",
       "value": "Reading order within this strand",
@@ -7265,7 +7150,6 @@
       }
     },
     {
-      "id": "agi-edge-0116",
       "source": "ngram-foundation",
       "target": "chomsky",
       "value": "Reading order within this strand",
@@ -7285,7 +7169,6 @@
       }
     },
     {
-      "id": "agi-edge-0117",
       "source": "chomsky",
       "target": "eliza",
       "value": "Reading order within this strand",
@@ -7305,7 +7188,6 @@
       }
     },
     {
-      "id": "agi-edge-0118",
       "source": "eliza",
       "target": "brown-smt",
       "value": "Reading order within this strand",
@@ -7325,7 +7207,6 @@
       }
     },
     {
-      "id": "agi-edge-0119",
       "source": "brown-smt",
       "target": "bengio-lm",
       "value": "Reading order within this strand",
@@ -7345,7 +7226,6 @@
       }
     },
     {
-      "id": "agi-edge-0120",
       "source": "bengio-lm",
       "target": "word2vec",
       "value": "Distributed language representations become more scalable",
@@ -7365,7 +7245,6 @@
       }
     },
     {
-      "id": "agi-edge-0121",
       "source": "word2vec",
       "target": "attention",
       "value": "Reading order within this strand",
@@ -7385,7 +7264,6 @@
       }
     },
     {
-      "id": "agi-edge-0122",
       "source": "attention",
       "target": "seq2seq",
       "value": "Compare dynamic alignment with fixed-vector encoder-decoder representations",
@@ -7405,7 +7283,6 @@
       }
     },
     {
-      "id": "agi-edge-0123",
       "source": "seq2seq",
       "target": "transformer",
       "value": "Reading order within this strand",
@@ -7425,7 +7302,6 @@
       }
     },
     {
-      "id": "agi-edge-0124",
       "source": "transformer",
       "target": "bert",
       "value": "Masked pretraining uses a Transformer encoder",
@@ -7445,7 +7321,6 @@
       }
     },
     {
-      "id": "agi-edge-0125",
       "source": "bert",
       "target": "gpt1",
       "value": "Reading order within this strand",
@@ -7465,7 +7340,6 @@
       }
     },
     {
-      "id": "agi-edge-0126",
       "source": "gpt1",
       "target": "ulmfit",
       "value": "Reading order within this strand",
@@ -7485,7 +7359,6 @@
       }
     },
     {
-      "id": "agi-edge-0127",
       "source": "ulmfit",
       "target": "gpt2",
       "value": "Reading order within this strand",
@@ -7505,7 +7378,6 @@
       }
     },
     {
-      "id": "agi-edge-0128",
       "source": "gpt2",
       "target": "kaplan-scaling",
       "value": "Reading order within this strand",
@@ -7525,7 +7397,6 @@
       }
     },
     {
-      "id": "agi-edge-0129",
       "source": "kaplan-scaling",
       "target": "gpt3",
       "value": "Reading order within this strand",
@@ -7545,7 +7416,6 @@
       }
     },
     {
-      "id": "agi-edge-0130",
       "source": "gpt3",
       "target": "clip",
       "value": "Reading order within this strand",
@@ -7565,7 +7435,6 @@
       }
     },
     {
-      "id": "agi-edge-0131",
       "source": "clip",
       "target": "flan",
       "value": "Reading order within this strand",
@@ -7585,7 +7454,6 @@
       }
     },
     {
-      "id": "agi-edge-0132",
       "source": "flan",
       "target": "chinchilla",
       "value": "Reading order within this strand",
@@ -7605,7 +7473,6 @@
       }
     },
     {
-      "id": "agi-edge-0133",
       "source": "chinchilla",
       "target": "chatgpt",
       "value": "Reading order within this strand",
@@ -7625,7 +7492,6 @@
       }
     },
     {
-      "id": "agi-edge-0134",
       "source": "chatgpt",
       "target": "gemini",
       "value": "Reading order within this strand",
@@ -7645,7 +7511,6 @@
       }
     },
     {
-      "id": "agi-edge-0135",
       "source": "gemini",
       "target": "gpt4",
       "value": "Reading order within this strand",
@@ -7666,7 +7531,6 @@
       }
     },
     {
-      "id": "agi-edge-0136",
       "source": "gpt4",
       "target": "qwen2",
       "value": "Reading order within this strand",
@@ -7687,7 +7551,6 @@
       }
     },
     {
-      "id": "agi-edge-0137",
       "source": "qwen2",
       "target": "gpt4o",
       "value": "Reading order within this strand",
@@ -7707,7 +7570,6 @@
       }
     },
     {
-      "id": "agi-edge-0138",
       "source": "holland",
       "target": "schmidhuber-meta",
       "value": "Reading order within this strand",
@@ -7727,7 +7589,6 @@
       }
     },
     {
-      "id": "agi-edge-0139",
       "source": "schmidhuber-meta",
       "target": "neat",
       "value": "Reading order within this strand",
@@ -7747,7 +7608,6 @@
       }
     },
     {
-      "id": "agi-edge-0140",
       "source": "neat",
       "target": "curriculum",
       "value": "Reading order within this strand",
@@ -7767,7 +7627,6 @@
       }
     },
     {
-      "id": "agi-edge-0141",
       "source": "curriculum",
       "target": "novelty-search",
       "value": "Reading order within this strand",
@@ -7787,7 +7646,6 @@
       }
     },
     {
-      "id": "agi-edge-0142",
       "source": "novelty-search",
       "target": "ewc",
       "value": "Reading order within this strand",
@@ -7807,7 +7665,6 @@
       }
     },
     {
-      "id": "agi-edge-0143",
       "source": "ewc",
       "target": "maml",
       "value": "Reading order within this strand",
@@ -7827,7 +7684,6 @@
       }
     },
     {
-      "id": "agi-edge-0144",
       "source": "maml",
       "target": "poet",
       "value": "Reading order within this strand",
@@ -7847,7 +7703,6 @@
       }
     },
     {
-      "id": "agi-edge-0145",
       "source": "poet",
       "target": "dreamcoder",
       "value": "Reading order within this strand",
@@ -7867,7 +7722,6 @@
       }
     },
     {
-      "id": "agi-edge-0146",
       "source": "dreamcoder",
       "target": "alphaevolve",
       "value": "Reading order within this strand",
@@ -7887,7 +7741,6 @@
       }
     },
     {
-      "id": "agi-edge-0147",
       "source": "dartmouth-proposal",
       "target": "dartmouth-workshop",
       "value": "The proposal is followed by the summer research project",
@@ -7907,7 +7760,6 @@
       }
     },
     {
-      "id": "agi-edge-0148",
       "source": "dartmouth-workshop",
       "target": "fifth-generation",
       "value": "Reading order within this strand",
@@ -7928,7 +7780,6 @@
       }
     },
     {
-      "id": "agi-edge-0149",
       "source": "fifth-generation",
       "target": "symbolics-chapter11",
       "value": "Reading order within this strand",
@@ -7948,7 +7799,6 @@
       }
     },
     {
-      "id": "agi-edge-0150",
       "source": "symbolics-chapter11",
       "target": "cuda",
       "value": "Reading order within this strand",
@@ -7968,7 +7818,6 @@
       }
     },
     {
-      "id": "agi-edge-0151",
       "source": "cuda",
       "target": "agi08",
       "value": "Reading order within this strand",
@@ -7988,7 +7837,6 @@
       }
     },
     {
-      "id": "agi-edge-0152",
       "source": "agi08",
       "target": "imagenet",
       "value": "Reading order within this strand",
@@ -8008,7 +7856,6 @@
       }
     },
     {
-      "id": "agi-edge-0153",
       "source": "imagenet",
       "target": "deepmind-founded",
       "value": "Reading order within this strand",
@@ -8028,7 +7875,6 @@
       }
     },
     {
-      "id": "agi-edge-0154",
       "source": "deepmind-founded",
       "target": "openai-founded",
       "value": "Reading order within this strand",
@@ -8048,7 +7894,6 @@
       }
     },
     {
-      "id": "agi-edge-0155",
       "source": "openai-founded",
       "target": "anthropic-founded",
       "value": "Reading order within this strand",
@@ -8068,7 +7913,6 @@
       }
     },
     {
-      "id": "agi-edge-0156",
       "source": "anthropic-founded",
       "target": "llama",
       "value": "Reading order within this strand",
@@ -8088,7 +7932,6 @@
       }
     },
     {
-      "id": "agi-edge-0157",
       "source": "llama",
       "target": "openx",
       "value": "Reading order within this strand",
@@ -8108,7 +7951,6 @@
       }
     },
     {
-      "id": "agi-edge-0158",
       "source": "openx",
       "target": "deepseek-v3",
       "value": "Reading order within this strand",
@@ -8128,7 +7970,6 @@
       }
     },
     {
-      "id": "agi-edge-0159",
       "source": "deepseek-v3",
       "target": "llama3",
       "value": "Reading order within this strand",
@@ -8148,7 +7989,6 @@
       }
     },
     {
-      "id": "agi-edge-0160",
       "source": "llama3",
       "target": "rd-measurement",
       "value": "Reading order within this strand",
@@ -8168,7 +8008,6 @@
       }
     },
     {
-      "id": "agi-edge-0161",
       "source": "turing-test",
       "target": "alpac",
       "value": "Reading order within this strand",
@@ -8188,7 +8027,6 @@
       }
     },
     {
-      "id": "agi-edge-0162",
       "source": "alpac",
       "target": "perceptrons",
       "value": "Reading order within this strand",
@@ -8208,7 +8046,6 @@
       }
     },
     {
-      "id": "agi-edge-0163",
       "source": "perceptrons",
       "target": "dreyfus",
       "value": "Reading order within this strand",
@@ -8228,7 +8065,6 @@
       }
     },
     {
-      "id": "agi-edge-0164",
       "source": "dreyfus",
       "target": "lighthill",
       "value": "Reading order within this strand",
@@ -8248,7 +8084,6 @@
       }
     },
     {
-      "id": "agi-edge-0165",
       "source": "lighthill",
       "target": "chinese-room",
       "value": "Reading order within this strand",
@@ -8268,7 +8103,6 @@
       }
     },
     {
-      "id": "agi-edge-0166",
       "source": "chinese-room",
       "target": "expert-maintenance",
       "value": "Reading order within this strand",
@@ -8288,7 +8122,6 @@
       }
     },
     {
-      "id": "agi-edge-0167",
       "source": "expert-maintenance",
       "target": "fodor-pylyshyn",
       "value": "Reading order within this strand",
@@ -8308,7 +8141,6 @@
       }
     },
     {
-      "id": "agi-edge-0168",
       "source": "fodor-pylyshyn",
       "target": "grounding",
       "value": "Reading order within this strand",
@@ -8328,7 +8160,6 @@
       }
     },
     {
-      "id": "agi-edge-0169",
       "source": "grounding",
       "target": "deep-blue",
       "value": "Reading order within this strand",
@@ -8349,7 +8180,6 @@
       }
     },
     {
-      "id": "agi-edge-0170",
       "source": "deep-blue",
       "target": "watson",
       "value": "Reading order within this strand",
@@ -8370,7 +8200,6 @@
       }
     },
     {
-      "id": "agi-edge-0171",
       "source": "watson",
       "target": "alphago-match",
       "value": "Reading order within this strand",
@@ -8390,7 +8219,6 @@
       }
     },
     {
-      "id": "agi-edge-0172",
       "source": "alphago-match",
       "target": "bitter-lesson",
       "value": "Reading order within this strand",
@@ -8410,7 +8238,6 @@
       }
     },
     {
-      "id": "agi-edge-0173",
       "source": "bitter-lesson",
       "target": "arc",
       "value": "Reading order within this strand",
@@ -8430,7 +8257,6 @@
       }
     },
     {
-      "id": "agi-edge-0174",
       "source": "arc",
       "target": "alphafold2",
       "value": "Reading order within this strand",
@@ -8451,7 +8277,6 @@
       }
     },
     {
-      "id": "agi-edge-0175",
       "source": "alphafold2",
       "target": "mmlu",
       "value": "Reading order within this strand",
@@ -8472,7 +8297,6 @@
       }
     },
     {
-      "id": "agi-edge-0176",
       "source": "mmlu",
       "target": "foundation-models",
       "value": "Reading order within this strand",
@@ -8492,7 +8316,6 @@
       }
     },
     {
-      "id": "agi-edge-0177",
       "source": "foundation-models",
       "target": "agentbench",
       "value": "Reading order within this strand",
@@ -8512,7 +8335,6 @@
       }
     },
     {
-      "id": "agi-edge-0178",
       "source": "agentbench",
       "target": "emergence-mirage",
       "value": "Reading order within this strand",
@@ -8532,7 +8354,6 @@
       }
     },
     {
-      "id": "agi-edge-0179",
       "source": "emergence-mirage",
       "target": "swebench",
       "value": "Reading order within this strand",
@@ -8552,7 +8373,6 @@
       }
     },
     {
-      "id": "agi-edge-0180",
       "source": "swebench",
       "target": "web-arena",
       "value": "Reading order within this strand",
@@ -8572,7 +8392,6 @@
       }
     },
     {
-      "id": "agi-edge-0181",
       "source": "web-arena",
       "target": "sparks",
       "value": "Reading order within this strand",
@@ -8592,7 +8411,6 @@
       }
     },
     {
-      "id": "agi-edge-0182",
       "source": "sparks",
       "target": "levels-agi",
       "value": "Binary AGI claims motivate multidimensional classification",
@@ -8612,7 +8430,6 @@
       }
     },
     {
-      "id": "agi-edge-0183",
       "source": "levels-agi",
       "target": "osworld",
       "value": "Reading order within this strand",
@@ -8632,7 +8449,6 @@
       }
     },
     {
-      "id": "agi-edge-0184",
       "source": "osworld",
       "target": "hle",
       "value": "Reading order within this strand",
@@ -8652,7 +8468,6 @@
       }
     },
     {
-      "id": "agi-edge-0185",
       "source": "hle",
       "target": "metr-horizon",
       "value": "Reading order within this strand",
@@ -8673,7 +8488,6 @@
       }
     },
     {
-      "id": "agi-edge-0186",
       "source": "metr-horizon",
       "target": "arc2",
       "value": "Reading order within this strand",
@@ -8694,7 +8508,6 @@
       }
     },
     {
-      "id": "agi-edge-0187",
       "source": "arc2",
       "target": "first-proof",
       "value": "Reading order within this strand",
@@ -8714,7 +8527,6 @@
       }
     },
     {
-      "id": "agi-edge-0188",
       "source": "first-proof",
       "target": "arc3",
       "value": "Reading order within this strand",
@@ -8734,7 +8546,6 @@
       }
     },
     {
-      "id": "agi-edge-0189",
       "source": "arc3",
       "target": "astra-arc3",
       "value": "Later evaluation separates model and harness contributions",
@@ -8754,7 +8565,6 @@
       }
     },
     {
-      "id": "agi-edge-0190",
       "source": "good",
       "target": "inverse-rl",
       "value": "Reading order within this strand",
@@ -8775,7 +8585,6 @@
       }
     },
     {
-      "id": "agi-edge-0191",
       "source": "inverse-rl",
       "target": "cirl",
       "value": "Inferring objectives becomes a cooperative interaction problem",
@@ -8795,7 +8604,6 @@
       }
     },
     {
-      "id": "agi-edge-0192",
       "source": "cirl",
       "target": "concrete-safety",
       "value": "Reading order within this strand",
@@ -8815,7 +8623,6 @@
       }
     },
     {
-      "id": "agi-edge-0193",
       "source": "concrete-safety",
       "target": "rlhf",
       "value": "Reading order within this strand",
@@ -8835,7 +8642,6 @@
       }
     },
     {
-      "id": "agi-edge-0194",
       "source": "rlhf",
       "target": "neural-scaling-risk",
       "value": "Reading order within this strand",
@@ -8855,7 +8661,6 @@
       }
     },
     {
-      "id": "agi-edge-0195",
       "source": "neural-scaling-risk",
       "target": "stochastic-parrots",
       "value": "Reading order within this strand",
@@ -8875,7 +8680,6 @@
       }
     },
     {
-      "id": "agi-edge-0196",
       "source": "stochastic-parrots",
       "target": "transformer-circuits",
       "value": "Reading order within this strand",
@@ -8895,7 +8699,6 @@
       }
     },
     {
-      "id": "agi-edge-0197",
       "source": "transformer-circuits",
       "target": "instructgpt",
       "value": "Reading order within this strand",
@@ -8915,7 +8718,6 @@
       }
     },
     {
-      "id": "agi-edge-0198",
       "source": "instructgpt",
       "target": "constitutional",
       "value": "Reading order within this strand",
@@ -8935,7 +8737,6 @@
       }
     },
     {
-      "id": "agi-edge-0199",
       "source": "constitutional",
       "target": "dpo",
       "value": "Different post-training methods address preference-based behavior",
@@ -8955,7 +8756,6 @@
       }
     },
     {
-      "id": "agi-edge-0200",
       "source": "dpo",
       "target": "sleeper-agents",
       "value": "Reading order within this strand",
@@ -8975,7 +8775,6 @@
       }
     },
     {
-      "id": "agi-edge-0201",
       "source": "sleeper-agents",
       "target": "sae-features",
       "value": "Reading order within this strand",
@@ -8995,7 +8794,6 @@
       }
     },
     {
-      "id": "agi-edge-0202",
       "source": "sae-features",
       "target": "alignment-faking",
       "value": "Reading order within this strand",
@@ -9015,7 +8813,6 @@
       }
     },
     {
-      "id": "agi-edge-0203",
       "source": "alignment-faking",
       "target": "agent-misalignment",
       "value": "Alignment evaluation extends into consequential agent scenarios",
@@ -9035,7 +8832,6 @@
       }
     },
     {
-      "id": "agi-edge-0204",
       "source": "agent-misalignment",
       "target": "trustworthy-agents",
       "value": "Reading order within this strand",
@@ -9055,7 +8851,6 @@
       }
     },
     {
-      "id": "agi-edge-0205",
       "source": "trustworthy-agents",
       "target": "unintended-actions",
       "value": "Reading order within this strand",
@@ -9075,7 +8870,6 @@
       }
     },
     {
-      "id": "agi-edge-0206",
       "source": "rag",
       "target": "codex",
       "value": "Reading order within this strand",
@@ -9095,7 +8889,6 @@
       }
     },
     {
-      "id": "agi-edge-0207",
       "source": "codex",
       "target": "cot",
       "value": "Reading order within this strand",
@@ -9115,7 +8908,6 @@
       }
     },
     {
-      "id": "agi-edge-0208",
       "source": "cot",
       "target": "react",
       "value": "Intermediate reasoning is interleaved with tool actions",
@@ -9135,7 +8927,6 @@
       }
     },
     {
-      "id": "agi-edge-0209",
       "source": "react",
       "target": "generative-agents",
       "value": "Reading order within this strand",
@@ -9155,7 +8946,6 @@
       }
     },
     {
-      "id": "agi-edge-0210",
       "source": "generative-agents",
       "target": "process-supervision",
       "value": "Reading order within this strand",
@@ -9175,7 +8965,6 @@
       }
     },
     {
-      "id": "agi-edge-0211",
       "source": "process-supervision",
       "target": "toolformer",
       "value": "Reading order within this strand",
@@ -9195,7 +8984,6 @@
       }
     },
     {
-      "id": "agi-edge-0212",
       "source": "toolformer",
       "target": "tree-thoughts",
       "value": "Reading order within this strand",
@@ -9215,7 +9003,6 @@
       }
     },
     {
-      "id": "agi-edge-0213",
       "source": "tree-thoughts",
       "target": "voyager",
       "value": "Reading order within this strand",
@@ -9235,7 +9022,6 @@
       }
     },
     {
-      "id": "agi-edge-0214",
       "source": "voyager",
       "target": "funsearch",
       "value": "Reading order within this strand",
@@ -9255,7 +9041,6 @@
       }
     },
     {
-      "id": "agi-edge-0215",
       "source": "funsearch",
       "target": "test-time-scaling",
       "value": "Reading order within this strand",
@@ -9275,7 +9060,6 @@
       }
     },
     {
-      "id": "agi-edge-0216",
       "source": "test-time-scaling",
       "target": "o1",
       "value": "Inference computation becomes a central model-development axis",
@@ -9295,7 +9079,6 @@
       }
     },
     {
-      "id": "agi-edge-0217",
       "source": "o1",
       "target": "deepseek-r1",
       "value": "Reasoning-focused reinforcement learning broadens across laboratories",
@@ -9315,7 +9098,6 @@
       }
     },
     {
-      "id": "agi-edge-0218",
       "source": "deepseek-r1",
       "target": "imo-gold",
       "value": "Reading order within this strand",
@@ -9335,7 +9117,6 @@
       }
     },
     {
-      "id": "agi-edge-0219",
       "source": "imo-gold",
       "target": "deepseekmath2",
       "value": "Reading order within this strand",
@@ -9355,7 +9136,6 @@
       }
     },
     {
-      "id": "agi-edge-0220",
       "source": "deepseekmath2",
       "target": "aletheia",
       "value": "Reading order within this strand",
@@ -9375,7 +9155,6 @@
       }
     },
     {
-      "id": "agi-edge-0221",
       "source": "boole",
       "target": "mcculloch-pitts",
       "value": "Logical operations meet idealized neural networks",
@@ -9395,7 +9174,6 @@
       }
     },
     {
-      "id": "agi-edge-0222",
       "source": "frege",
       "target": "robinson",
       "value": "First-order representation supports automated inference",
@@ -9415,7 +9193,6 @@
       }
     },
     {
-      "id": "agi-edge-0223",
       "source": "godel",
       "target": "godel-machine",
       "value": "Formal provability constrains self-modification",
@@ -9435,7 +9212,6 @@
       }
     },
     {
-      "id": "agi-edge-0224",
       "source": "turing-machine",
       "target": "solomonoff",
       "value": "Universal programs supply a space of explanations",
@@ -9455,7 +9231,6 @@
       }
     },
     {
-      "id": "agi-edge-0225",
       "source": "turing-machine",
       "target": "ntm",
       "value": "External memory revisits algorithmic computation through learning",
@@ -9475,7 +9250,6 @@
       }
     },
     {
-      "id": "agi-edge-0226",
       "source": "turing-test",
       "target": "dartmouth-proposal",
       "value": "Learning-machine questions enter a collective research agenda",
@@ -9495,7 +9269,6 @@
       }
     },
     {
-      "id": "agi-edge-0227",
       "source": "dartmouth-workshop",
       "target": "logic-theorist",
       "value": "Symbolic proof search exemplifies the early program",
@@ -9516,7 +9289,6 @@
       }
     },
     {
-      "id": "agi-edge-0228",
       "source": "dartmouth-workshop",
       "target": "perceptron",
       "value": "Neural learning develops alongside symbolic research",
@@ -9537,7 +9309,6 @@
       }
     },
     {
-      "id": "agi-edge-0229",
       "source": "logic-theorist",
       "target": "gps",
       "value": "Heuristic proof search broadens into problem-solving research",
@@ -9557,7 +9328,6 @@
       }
     },
     {
-      "id": "agi-edge-0230",
       "source": "gps",
       "target": "physical-symbol",
       "value": "General problem solving informs the symbol-system hypothesis",
@@ -9577,7 +9347,6 @@
       }
     },
     {
-      "id": "agi-edge-0231",
       "source": "physical-symbol",
       "target": "soar",
       "value": "A symbolic general-intelligence hypothesis informs an architecture",
@@ -9597,7 +9366,6 @@
       }
     },
     {
-      "id": "agi-edge-0232",
       "source": "act",
       "target": "act-r",
       "value": "The cognitive architecture develops into ACT-R",
@@ -9617,7 +9385,6 @@
       }
     },
     {
-      "id": "agi-edge-0233",
       "source": "soar",
       "target": "gato",
       "value": "Compare integrated cognition with shared neural policies",
@@ -9637,7 +9404,6 @@
       }
     },
     {
-      "id": "agi-edge-0234",
       "source": "frames",
       "target": "cyc",
       "value": "Structured background knowledge motivates large knowledge stores",
@@ -9657,7 +9423,6 @@
       }
     },
     {
-      "id": "agi-edge-0235",
       "source": "advice-taker",
       "target": "frame-problem",
       "value": "Reasoning about action exposes persistence and change",
@@ -9677,7 +9442,6 @@
       }
     },
     {
-      "id": "agi-edge-0236",
       "source": "frame-problem",
       "target": "nonmonotonic",
       "value": "Revisable inference addresses aspects of common-sense representation",
@@ -9698,7 +9462,6 @@
       }
     },
     {
-      "id": "agi-edge-0237",
       "source": "robinson",
       "target": "prolog",
       "value": "Unification and proof search support logic programming",
@@ -9718,7 +9481,6 @@
       }
     },
     {
-      "id": "agi-edge-0238",
       "source": "shakey",
       "target": "strips",
       "value": "Robot planning motivates an explicit action formalism",
@@ -9739,7 +9501,6 @@
       }
     },
     {
-      "id": "agi-edge-0239",
       "source": "astar",
       "target": "strips",
       "value": "Heuristic search and action representation meet in planning",
@@ -9759,7 +9520,6 @@
       }
     },
     {
-      "id": "agi-edge-0240",
       "source": "strips",
       "target": "bdi",
       "value": "Planning connects to persistent goals and intentions",
@@ -9779,7 +9539,6 @@
       }
     },
     {
-      "id": "agi-edge-0241",
       "source": "dendral",
       "target": "mycin",
       "value": "Knowledge-intensive AI extends to another expert domain",
@@ -9799,7 +9558,6 @@
       }
     },
     {
-      "id": "agi-edge-0242",
       "source": "mycin",
       "target": "r1",
       "value": "Specialist rules move toward organizational deployment",
@@ -9819,7 +9577,6 @@
       }
     },
     {
-      "id": "agi-edge-0243",
       "source": "r1",
       "target": "expert-maintenance",
       "value": "Operational experience exposes maintenance demands",
@@ -9839,7 +9596,6 @@
       }
     },
     {
-      "id": "agi-edge-0244",
       "source": "expert-maintenance",
       "target": "symbolics-chapter11",
       "value": "Knowledge-system constraints accompany a changing AI market",
@@ -9859,7 +9615,6 @@
       }
     },
     {
-      "id": "agi-edge-0245",
       "source": "alpac",
       "target": "brown-smt",
       "value": "Later statistical translation revisits an earlier challenged task",
@@ -9879,7 +9634,6 @@
       }
     },
     {
-      "id": "agi-edge-0246",
       "source": "lighthill",
       "target": "bitter-lesson",
       "value": "Scalability remains a recurring criterion of success",
@@ -9899,7 +9653,6 @@
       }
     },
     {
-      "id": "agi-edge-0247",
       "source": "perceptron",
       "target": "perceptrons",
       "value": "A learning architecture becomes the subject of a limitation analysis",
@@ -9919,7 +9672,6 @@
       }
     },
     {
-      "id": "agi-edge-0248",
       "source": "perceptrons",
       "target": "backprop",
       "value": "Multilayer training changes the practical question",
@@ -9939,7 +9691,6 @@
       }
     },
     {
-      "id": "agi-edge-0249",
       "source": "werbos",
       "target": "backprop",
       "value": "Earlier learning work precedes broad popularization",
@@ -9959,7 +9710,6 @@
       }
     },
     {
-      "id": "agi-edge-0250",
       "source": "hebb",
       "target": "hopfield",
       "value": "Activity-dependent learning meets associative dynamics",
@@ -9979,7 +9729,6 @@
       }
     },
     {
-      "id": "agi-edge-0251",
       "source": "boltzmann",
       "target": "dbn",
       "value": "Restricted energy models become building blocks of deep learning",
@@ -9999,7 +9748,6 @@
       }
     },
     {
-      "id": "agi-edge-0252",
       "source": "neocognitron",
       "target": "lenet-early",
       "value": "Hierarchical local visual processing meets gradient training",
@@ -10019,7 +9767,6 @@
       }
     },
     {
-      "id": "agi-edge-0253",
       "source": "lenet-early",
       "target": "lenet5",
       "value": "Early convolutional recognition develops into a mature system",
@@ -10039,7 +9786,6 @@
       }
     },
     {
-      "id": "agi-edge-0254",
       "source": "lenet5",
       "target": "alexnet",
       "value": "Convolutional representations scale with data and compute",
@@ -10059,7 +9805,6 @@
       }
     },
     {
-      "id": "agi-edge-0255",
       "source": "imagenet",
       "target": "alexnet",
       "value": "A common large dataset enables the reported breakthrough",
@@ -10079,7 +9824,6 @@
       }
     },
     {
-      "id": "agi-edge-0256",
       "source": "cuda",
       "target": "alexnet",
       "value": "GPU programming supports practical deep-network training",
@@ -10099,7 +9843,6 @@
       }
     },
     {
-      "id": "agi-edge-0257",
       "source": "alexnet",
       "target": "dqn-preprint",
       "value": "Convolutional perception is combined with action-value learning",
@@ -10119,7 +9862,6 @@
       }
     },
     {
-      "id": "agi-edge-0258",
       "source": "q-learning",
       "target": "dqn-preprint",
       "value": "Action-value learning is extended with neural approximation",
@@ -10140,7 +9882,6 @@
       }
     },
     {
-      "id": "agi-edge-0259",
       "source": "bellman",
       "target": "td",
       "value": "Value recursion connects to learning from experience",
@@ -10160,7 +9901,6 @@
       }
     },
     {
-      "id": "agi-edge-0260",
       "source": "td",
       "target": "td-gammon",
       "value": "Temporal-difference learning drives self-play evaluation",
@@ -10180,7 +9920,6 @@
       }
     },
     {
-      "id": "agi-edge-0261",
       "source": "samuel",
       "target": "td-gammon",
       "value": "Self-play and learned evaluation recur in later game systems",
@@ -10200,7 +9939,6 @@
       }
     },
     {
-      "id": "agi-edge-0262",
       "source": "shannon-chess",
       "target": "deep-blue",
       "value": "Evaluation and search scale into expert chess performance",
@@ -10221,7 +9959,6 @@
       }
     },
     {
-      "id": "agi-edge-0263",
       "source": "uct",
       "target": "alphago-paper",
       "value": "Monte Carlo tree search is guided by learned networks",
@@ -10241,7 +9978,6 @@
       }
     },
     {
-      "id": "agi-edge-0264",
       "source": "alphago-paper",
       "target": "alphago-match",
       "value": "The architecture is tested in the Lee Sedol match",
@@ -10261,7 +9997,6 @@
       }
     },
     {
-      "id": "agi-edge-0265",
       "source": "alphago-paper",
       "target": "alphago-zero",
       "value": "Human demonstrations are replaced by self-play in the later system",
@@ -10281,7 +10016,6 @@
       }
     },
     {
-      "id": "agi-edge-0266",
       "source": "alphazero",
       "target": "muzero",
       "value": "Planning adds learned rather than supplied dynamics",
@@ -10301,7 +10035,6 @@
       }
     },
     {
-      "id": "agi-edge-0267",
       "source": "dyna",
       "target": "dreamer",
       "value": "Model-generated experience becomes latent imagination",
@@ -10321,7 +10054,6 @@
       }
     },
     {
-      "id": "agi-edge-0268",
       "source": "vae",
       "target": "world-models",
       "value": "Latent visual modeling supplies a world-model component",
@@ -10341,7 +10073,6 @@
       }
     },
     {
-      "id": "agi-edge-0269",
       "source": "lstm",
       "target": "seq2seq",
       "value": "Recurrent memory supports encoder-decoder generation",
@@ -10361,7 +10092,6 @@
       }
     },
     {
-      "id": "agi-edge-0270",
       "source": "attention",
       "target": "transformer",
       "value": "Attention becomes the central sequence-processing mechanism",
@@ -10381,7 +10111,6 @@
       }
     },
     {
-      "id": "agi-edge-0271",
       "source": "resnet",
       "target": "transformer",
       "value": "Residual paths support trainable stacked computations",
@@ -10401,7 +10130,6 @@
       }
     },
     {
-      "id": "agi-edge-0272",
       "source": "brown-smt",
       "target": "seq2seq",
       "value": "Learned sequence transformation replaces many separately engineered parts",
@@ -10421,7 +10149,6 @@
       }
     },
     {
-      "id": "agi-edge-0273",
       "source": "transformer",
       "target": "gpt1",
       "value": "Autoregressive pretraining uses a Transformer decoder",
@@ -10441,7 +10168,6 @@
       }
     },
     {
-      "id": "agi-edge-0274",
       "source": "gpt1",
       "target": "gpt2",
       "value": "Generative pretraining scales toward prompt-based tasks",
@@ -10461,7 +10187,6 @@
       }
     },
     {
-      "id": "agi-edge-0275",
       "source": "gpt2",
       "target": "gpt3",
       "value": "Larger models are tested on in-context few-shot adaptation",
@@ -10481,7 +10206,6 @@
       }
     },
     {
-      "id": "agi-edge-0276",
       "source": "kaplan-scaling",
       "target": "chinchilla",
       "value": "Later experiments revise resource-allocation conclusions",
@@ -10501,7 +10225,6 @@
       }
     },
     {
-      "id": "agi-edge-0277",
       "source": "gpt3",
       "target": "cot",
       "value": "Prompted intermediate computation improves selected reasoning tasks",
@@ -10521,7 +10244,6 @@
       }
     },
     {
-      "id": "agi-edge-0278",
       "source": "gpt3",
       "target": "foundation-models",
       "value": "Broad pretrained systems motivate a common conceptual category",
@@ -10541,7 +10263,6 @@
       }
     },
     {
-      "id": "agi-edge-0279",
       "source": "vit",
       "target": "clip",
       "value": "Visual representations meet language-based task interfaces",
@@ -10561,7 +10282,6 @@
       }
     },
     {
-      "id": "agi-edge-0280",
       "source": "clip",
       "target": "gpt4",
       "value": "Image-language integration broadens into multimodal models",
@@ -10582,7 +10302,6 @@
       }
     },
     {
-      "id": "agi-edge-0281",
       "source": "flan",
       "target": "instructgpt",
       "value": "Instruction learning meets preference-based post-training",
@@ -10602,7 +10321,6 @@
       }
     },
     {
-      "id": "agi-edge-0282",
       "source": "reinforce",
       "target": "ppo",
       "value": "Policy-gradient estimators develop into practical optimization",
@@ -10622,7 +10340,6 @@
       }
     },
     {
-      "id": "agi-edge-0283",
       "source": "ppo",
       "target": "instructgpt",
       "value": "Policy optimization trains against a learned preference reward",
@@ -10642,7 +10359,6 @@
       }
     },
     {
-      "id": "agi-edge-0284",
       "source": "rlhf",
       "target": "instructgpt",
       "value": "Preference-based reward learning is adapted to language behavior",
@@ -10662,7 +10378,6 @@
       }
     },
     {
-      "id": "agi-edge-0285",
       "source": "instructgpt",
       "target": "chatgpt",
       "value": "Instruction-following post-training informs conversational deployment",
@@ -10682,7 +10397,6 @@
       }
     },
     {
-      "id": "agi-edge-0286",
       "source": "eliza",
       "target": "chatgpt",
       "value": "Conversational behavior again raises questions about perceived understanding",
@@ -10702,7 +10416,6 @@
       }
     },
     {
-      "id": "agi-edge-0287",
       "source": "chinese-room",
       "target": "sparks",
       "value": "Behavioral breadth and understanding remain contested",
@@ -10722,7 +10435,6 @@
       }
     },
     {
-      "id": "agi-edge-0288",
       "source": "grounding",
       "target": "clip",
       "value": "Multimodal learning engages the grounding question",
@@ -10742,7 +10454,6 @@
       }
     },
     {
-      "id": "agi-edge-0289",
       "source": "grounding",
       "target": "saycan",
       "value": "Language is tested against physically executable actions",
@@ -10762,7 +10473,6 @@
       }
     },
     {
-      "id": "agi-edge-0290",
       "source": "brooks",
       "target": "saycan",
       "value": "Situated action becomes combined with high-level language guidance",
@@ -10782,7 +10492,6 @@
       }
     },
     {
-      "id": "agi-edge-0291",
       "source": "rt1",
       "target": "rt2",
       "value": "Robot policies incorporate vision-language knowledge transfer",
@@ -10802,7 +10511,6 @@
       }
     },
     {
-      "id": "agi-edge-0292",
       "source": "rt2",
       "target": "gemini-robotics",
       "value": "Multimodal robot-action models continue to broaden",
@@ -10822,7 +10530,6 @@
       }
     },
     {
-      "id": "agi-edge-0293",
       "source": "openx",
       "target": "pi0",
       "value": "Shared robotic experience supports generalist policy research",
@@ -10842,7 +10549,6 @@
       }
     },
     {
-      "id": "agi-edge-0294",
       "source": "ddpm",
       "target": "pi0",
       "value": "Generative continuous-action policies join the foundation-model toolkit",
@@ -10862,7 +10568,6 @@
       }
     },
     {
-      "id": "agi-edge-0295",
       "source": "world-models",
       "target": "genie",
       "value": "Predictive environment modeling expands into interactive generation",
@@ -10882,7 +10587,6 @@
       }
     },
     {
-      "id": "agi-edge-0296",
       "source": "genie",
       "target": "genie3",
       "value": "The interactive world-model line scales up",
@@ -10902,7 +10606,6 @@
       }
     },
     {
-      "id": "agi-edge-0297",
       "source": "lecun-jepa",
       "target": "ijepa",
       "value": "Joint-embedding prediction receives an image implementation",
@@ -10922,7 +10625,6 @@
       }
     },
     {
-      "id": "agi-edge-0298",
       "source": "ijepa",
       "target": "v-jepa2",
       "value": "Predictive representations extend to video and action planning",
@@ -10942,7 +10644,6 @@
       }
     },
     {
-      "id": "agi-edge-0299",
       "source": "dreamer",
       "target": "dreamerv3",
       "value": "World-model learning is made more robust across domains",
@@ -10962,7 +10663,6 @@
       }
     },
     {
-      "id": "agi-edge-0300",
       "source": "decision-transformer",
       "target": "gato",
       "value": "Sequence modeling connects diverse actions and observations",
@@ -10982,7 +10682,6 @@
       }
     },
     {
-      "id": "agi-edge-0301",
       "source": "gato",
       "target": "rt2",
       "value": "Shared token-based modeling reaches vision-language-action policies",
@@ -11002,7 +10701,6 @@
       }
     },
     {
-      "id": "agi-edge-0302",
       "source": "solomonoff",
       "target": "aixi",
       "value": "Universal induction is joined with reward-maximizing decisions",
@@ -11022,7 +10720,6 @@
       }
     },
     {
-      "id": "agi-edge-0303",
       "source": "bellman",
       "target": "aixi",
       "value": "Sequential decision theory joins universal environment prediction",
@@ -11042,7 +10739,6 @@
       }
     },
     {
-      "id": "agi-edge-0304",
       "source": "aixi",
       "target": "universal-intelligence",
       "value": "Ideal agents motivate a formal measure across environments",
@@ -11062,7 +10758,6 @@
       }
     },
     {
-      "id": "agi-edge-0305",
       "source": "nars",
       "target": "universal-intelligence",
       "value": "Compare resource-bounded adaptation with idealized breadth",
@@ -11082,7 +10777,6 @@
       }
     },
     {
-      "id": "agi-edge-0306",
       "source": "universal-intelligence",
       "target": "arc",
       "value": "Evaluation debates shift toward skill-acquisition efficiency",
@@ -11102,7 +10796,6 @@
       }
     },
     {
-      "id": "agi-edge-0307",
       "source": "agi-book",
       "target": "agi08",
       "value": "A developing AGI community gains a recurring conference",
@@ -11122,7 +10815,6 @@
       }
     },
     {
-      "id": "agi-edge-0308",
       "source": "agi08",
       "target": "opencog",
       "value": "Integrative architecture work develops within the AGI community",
@@ -11142,7 +10834,6 @@
       }
     },
     {
-      "id": "agi-edge-0309",
       "source": "physical-symbol",
       "target": "opencog",
       "value": "Explicit knowledge and inference remain parts of hybrid architectures",
@@ -11162,7 +10853,6 @@
       }
     },
     {
-      "id": "agi-edge-0310",
       "source": "holland",
       "target": "neat",
       "value": "Evolutionary search is applied to neural topology and weights",
@@ -11182,7 +10872,6 @@
       }
     },
     {
-      "id": "agi-edge-0311",
       "source": "neat",
       "target": "poet",
       "value": "Neuroevolution extends to coevolving environments",
@@ -11202,7 +10891,6 @@
       }
     },
     {
-      "id": "agi-edge-0312",
       "source": "novelty-search",
       "target": "poet",
       "value": "Exploration beyond a fixed objective informs open-ended learning",
@@ -11222,7 +10910,6 @@
       }
     },
     {
-      "id": "agi-edge-0313",
       "source": "curriculum",
       "target": "poet",
       "value": "Curricula become generated rather than only prescribed",
@@ -11242,7 +10929,6 @@
       }
     },
     {
-      "id": "agi-edge-0314",
       "source": "schmidhuber-meta",
       "target": "maml",
       "value": "Learning-to-learn develops into gradient-based meta-optimization",
@@ -11262,7 +10948,6 @@
       }
     },
     {
-      "id": "agi-edge-0315",
       "source": "lake-bpl",
       "target": "dreamcoder",
       "value": "Compositional programs develop into learned reusable libraries",
@@ -11282,7 +10967,6 @@
       }
     },
     {
-      "id": "agi-edge-0316",
       "source": "dreamcoder",
       "target": "voyager",
       "value": "Compare program libraries with an agent's persistent code skills",
@@ -11302,7 +10986,6 @@
       }
     },
     {
-      "id": "agi-edge-0317",
       "source": "ewc",
       "target": "voyager",
       "value": "Persistent skill growth raises the broader continual-learning problem",
@@ -11322,7 +11005,6 @@
       }
     },
     {
-      "id": "agi-edge-0318",
       "source": "lake-think",
       "target": "arc",
       "value": "Human learning efficiency motivates generalization-focused tests",
@@ -11342,7 +11024,6 @@
       }
     },
     {
-      "id": "agi-edge-0319",
       "source": "fodor-pylyshyn",
       "target": "arc",
       "value": "Systematic composition remains an evaluation concern",
@@ -11362,7 +11043,6 @@
       }
     },
     {
-      "id": "agi-edge-0320",
       "source": "pac",
       "target": "svm",
       "value": "Formal generalization questions connect to practical statistical learning",
@@ -11382,7 +11062,6 @@
       }
     },
     {
-      "id": "agi-edge-0321",
       "source": "bayes",
       "target": "pearl",
       "value": "Probabilistic belief updating gains graphical structure",
@@ -11402,7 +11081,6 @@
       }
     },
     {
-      "id": "agi-edge-0322",
       "source": "pearl",
       "target": "causality",
       "value": "Statistical dependence is distinguished from intervention",
@@ -11422,7 +11100,6 @@
       }
     },
     {
-      "id": "agi-edge-0323",
       "source": "causality",
       "target": "v-jepa2",
       "value": "Compare causal intervention with action-conditioned prediction",
@@ -11442,7 +11119,6 @@
       }
     },
     {
-      "id": "agi-edge-0324",
       "source": "pomdp",
       "target": "free-energy",
       "value": "Hidden-state inference is a shared problem with different formulations",
@@ -11462,7 +11138,6 @@
       }
     },
     {
-      "id": "agi-edge-0325",
       "source": "em",
       "target": "vae",
       "value": "Latent-variable inference develops into neural variational learning",
@@ -11482,7 +11157,6 @@
       }
     },
     {
-      "id": "agi-edge-0326",
       "source": "solomonoff",
       "target": "mdl",
       "value": "Description length links ideal induction with practical model selection",
@@ -11502,7 +11176,6 @@
       }
     },
     {
-      "id": "agi-edge-0327",
       "source": "kolmogorov",
       "target": "universal-intelligence",
       "value": "Algorithmic complexity informs environment weighting",
@@ -11522,7 +11195,6 @@
       }
     },
     {
-      "id": "agi-edge-0328",
       "source": "good",
       "target": "godel-machine",
       "value": "Conditional self-improvement is placed in a proof-based formalism",
@@ -11543,7 +11215,6 @@
       }
     },
     {
-      "id": "agi-edge-0329",
       "source": "godel-machine",
       "target": "rd-measurement",
       "value": "Compare theoretical self-rewriting with measured research automation",
@@ -11563,7 +11234,6 @@
       }
     },
     {
-      "id": "agi-edge-0330",
       "source": "cirl",
       "target": "rlhf",
       "value": "Compare objective inference with preference-based reward learning",
@@ -11583,7 +11253,6 @@
       }
     },
     {
-      "id": "agi-edge-0331",
       "source": "concrete-safety",
       "target": "neural-scaling-risk",
       "value": "Objective design expands to learned internal objectives",
@@ -11603,7 +11272,6 @@
       }
     },
     {
-      "id": "agi-edge-0332",
       "source": "neural-scaling-risk",
       "target": "alignment-faking",
       "value": "Conceptual objective mismatch motivates controlled experiments",
@@ -11623,7 +11291,6 @@
       }
     },
     {
-      "id": "agi-edge-0333",
       "source": "transformer-circuits",
       "target": "sae-features",
       "value": "Mechanistic analysis scales toward production-model features",
@@ -11643,7 +11310,6 @@
       }
     },
     {
-      "id": "agi-edge-0334",
       "source": "sleeper-agents",
       "target": "alignment-faking",
       "value": "Controlled model organisms probe distinct alignment failure modes",
@@ -11663,7 +11329,6 @@
       }
     },
     {
-      "id": "agi-edge-0335",
       "source": "agent-misalignment",
       "target": "unintended-actions",
       "value": "Stress tests are complemented by documented operational observations",
@@ -11683,7 +11348,6 @@
       }
     },
     {
-      "id": "agi-edge-0336",
       "source": "react",
       "target": "trustworthy-agents",
       "value": "Tool-using loops make action oversight a central concern",
@@ -11703,7 +11367,6 @@
       }
     },
     {
-      "id": "agi-edge-0337",
       "source": "codex",
       "target": "toolformer",
       "value": "Generated code and external APIs broaden model computation",
@@ -11723,7 +11386,6 @@
       }
     },
     {
-      "id": "agi-edge-0338",
       "source": "rag",
       "target": "react",
       "value": "External evidence can enter an iterative action loop",
@@ -11743,7 +11405,6 @@
       }
     },
     {
-      "id": "agi-edge-0339",
       "source": "react",
       "target": "voyager",
       "value": "Interactive loops accumulate reusable skills",
@@ -11763,7 +11424,6 @@
       }
     },
     {
-      "id": "agi-edge-0340",
       "source": "react",
       "target": "web-arena",
       "value": "Web environments test long action sequences",
@@ -11783,7 +11443,6 @@
       }
     },
     {
-      "id": "agi-edge-0341",
       "source": "codex",
       "target": "swebench",
       "value": "Code evaluation expands from functions to repository repair",
@@ -11803,7 +11462,6 @@
       }
     },
     {
-      "id": "agi-edge-0342",
       "source": "agentbench",
       "target": "osworld",
       "value": "Interactive evaluation extends to desktop environments",
@@ -11823,7 +11481,6 @@
       }
     },
     {
-      "id": "agi-edge-0343",
       "source": "swebench",
       "target": "metr-horizon",
       "value": "End-to-end task success is related to human task duration",
@@ -11844,7 +11501,6 @@
       }
     },
     {
-      "id": "agi-edge-0344",
       "source": "cot",
       "target": "tree-thoughts",
       "value": "Linear reasoning expands into explicit branch search",
@@ -11864,7 +11520,6 @@
       }
     },
     {
-      "id": "agi-edge-0345",
       "source": "tree-thoughts",
       "target": "test-time-scaling",
       "value": "Inference search becomes a resource-allocation question",
@@ -11884,7 +11539,6 @@
       }
     },
     {
-      "id": "agi-edge-0346",
       "source": "process-supervision",
       "target": "test-time-scaling",
       "value": "Verifier quality affects the value of more inference compute",
@@ -11904,7 +11558,6 @@
       }
     },
     {
-      "id": "agi-edge-0347",
       "source": "moe",
       "target": "deepseek-v3",
       "value": "Sparse experts support efficient large-model capacity",
@@ -11924,7 +11577,6 @@
       }
     },
     {
-      "id": "agi-edge-0348",
       "source": "deepseek-v3",
       "target": "deepseek-r1",
       "value": "A pretrained model underlies the reasoning-training pipeline",
@@ -11944,7 +11596,6 @@
       }
     },
     {
-      "id": "agi-edge-0349",
       "source": "deepseek-r1",
       "target": "deepseekmath2",
       "value": "Reasoning research places greater emphasis on verification",
@@ -11964,7 +11615,6 @@
       }
     },
     {
-      "id": "agi-edge-0350",
       "source": "robinson",
       "target": "robbins-proof",
       "value": "Automated symbolic deduction resolves a mathematical conjecture",
@@ -11984,7 +11634,6 @@
       }
     },
     {
-      "id": "agi-edge-0351",
       "source": "alphaproof",
       "target": "imo-gold",
       "value": "Compare formal proof systems with natural-language mathematical reasoning",
@@ -12004,7 +11653,6 @@
       }
     },
     {
-      "id": "agi-edge-0352",
       "source": "funsearch",
       "target": "alphaevolve",
       "value": "Program generation and selection expand into algorithm discovery",
@@ -12024,7 +11672,6 @@
       }
     },
     {
-      "id": "agi-edge-0353",
       "source": "alphaevolve",
       "target": "rd-measurement",
       "value": "Improvements to computing become part of research-automation measurement",
@@ -12044,7 +11691,6 @@
       }
     },
     {
-      "id": "agi-edge-0354",
       "source": "imo-gold",
       "target": "aletheia",
       "value": "Competition reasoning extends toward expert-directed research",
@@ -12064,7 +11710,6 @@
       }
     },
     {
-      "id": "agi-edge-0355",
       "source": "aletheia",
       "target": "first-proof",
       "value": "Research-level arguments require independent scrutiny",
@@ -12084,7 +11729,6 @@
       }
     },
     {
-      "id": "agi-edge-0356",
       "source": "mmlu",
       "target": "hle",
       "value": "Expert evaluation seeks additional headroom",
@@ -12104,7 +11748,6 @@
       }
     },
     {
-      "id": "agi-edge-0357",
       "source": "gpt4",
       "target": "sparks",
       "value": "Broad model behavior prompts an explicit AGI interpretation",
@@ -12125,7 +11768,6 @@
       }
     },
     {
-      "id": "agi-edge-0358",
       "source": "arc",
       "target": "arc2",
       "value": "A successor evaluation targets remaining abstraction gaps",
@@ -12145,7 +11787,6 @@
       }
     },
     {
-      "id": "agi-edge-0359",
       "source": "arc2",
       "target": "arc3",
       "value": "Static abstraction tests expand into interactive adaptation",
@@ -12165,7 +11806,6 @@
       }
     },
     {
-      "id": "agi-edge-0360",
       "source": "ngram-foundation",
       "target": "brown-smt",
       "value": "Statistical language regularities become translation models",
@@ -12185,7 +11825,6 @@
       }
     },
     {
-      "id": "agi-edge-0361",
       "source": "chomsky",
       "target": "brown-smt",
       "value": "Formal grammar and statistical estimation develop as competing emphases",
@@ -12205,7 +11844,6 @@
       }
     },
     {
-      "id": "agi-edge-0362",
       "source": "openai-founded",
       "target": "gpt1",
       "value": "Institutional research produces generative-pretraining systems",
@@ -12225,7 +11863,6 @@
       }
     },
     {
-      "id": "agi-edge-0363",
       "source": "deepmind-founded",
       "target": "dqn-preprint",
       "value": "The research organization develops deep reinforcement learning",
@@ -12245,7 +11882,6 @@
       }
     },
     {
-      "id": "agi-edge-0364",
       "source": "anthropic-founded",
       "target": "constitutional",
       "value": "The organization develops principles-based post-training",
@@ -12265,7 +11901,6 @@
       }
     },
     {
-      "id": "agi-edge-0365",
       "source": "llama",
       "target": "llama3",
       "value": "Released model weights expand in capability and scope",
@@ -12285,7 +11920,6 @@
       }
     },
     {
-      "id": "agi-edge-0366",
       "source": "llama",
       "target": "qwen2",
       "value": "Parallel model ecosystems broaden access and language coverage",
@@ -12305,7 +11939,6 @@
       }
     },
     {
-      "id": "agi-edge-0367",
       "source": "stochastic-parrots",
       "target": "foundation-models",
       "value": "Data and social risks accompany the reusable-model paradigm",
@@ -12325,7 +11958,6 @@
       }
     },
     {
-      "id": "agi-edge-0368",
       "source": "foundation-models",
       "target": "levels-agi",
       "value": "Reusable training paradigms are distinguished from capability levels",
@@ -12345,7 +11977,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0369",
       "source": "phase-formal-foundations",
       "target": "godel",
       "value": "Milestone in this research phase",
@@ -12370,7 +12001,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0370",
       "source": "phase-formal-foundations",
       "target": "church",
       "value": "Milestone in this research phase",
@@ -12395,7 +12025,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0371",
       "source": "phase-formal-foundations",
       "target": "turing-machine",
       "value": "Milestone in this research phase",
@@ -12420,7 +12049,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0372",
       "source": "phase-formal-foundations",
       "target": "shannon",
       "value": "Milestone in this research phase",
@@ -12445,7 +12073,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0373",
       "source": "phase-formal-foundations",
       "target": "wiener",
       "value": "Milestone in this research phase",
@@ -12470,7 +12097,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0374",
       "source": "phase-formal-foundations",
       "target": "turing-test",
       "value": "Milestone in this research phase",
@@ -12495,7 +12121,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0375",
       "source": "phase-early-symbolic",
       "target": "logic-theorist",
       "value": "Milestone in this research phase",
@@ -12520,7 +12145,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0376",
       "source": "phase-early-symbolic",
       "target": "gps",
       "value": "Milestone in this research phase",
@@ -12545,7 +12169,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0377",
       "source": "phase-early-symbolic",
       "target": "advice-taker",
       "value": "Milestone in this research phase",
@@ -12570,7 +12193,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0378",
       "source": "phase-early-symbolic",
       "target": "shrdlu",
       "value": "Milestone in this research phase",
@@ -12595,7 +12217,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0379",
       "source": "phase-early-symbolic",
       "target": "strips",
       "value": "Milestone in this research phase",
@@ -12620,7 +12241,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0380",
       "source": "phase-early-symbolic",
       "target": "prolog",
       "value": "Milestone in this research phase",
@@ -12645,7 +12265,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0381",
       "source": "phase-knowledge-engineering",
       "target": "dendral",
       "value": "Milestone in this research phase",
@@ -12669,7 +12288,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0382",
       "source": "phase-knowledge-engineering",
       "target": "mycin",
       "value": "Milestone in this research phase",
@@ -12693,7 +12311,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0383",
       "source": "phase-knowledge-engineering",
       "target": "r1",
       "value": "Milestone in this research phase",
@@ -12717,7 +12334,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0384",
       "source": "phase-knowledge-engineering",
       "target": "cyc",
       "value": "Milestone in this research phase",
@@ -12741,7 +12357,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0385",
       "source": "phase-knowledge-engineering",
       "target": "expert-maintenance",
       "value": "Milestone in this research phase",
@@ -12765,7 +12380,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0386",
       "source": "phase-early-neural",
       "target": "mcculloch-pitts",
       "value": "Milestone in this research phase",
@@ -12790,7 +12404,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0387",
       "source": "phase-early-neural",
       "target": "turing-unorganized",
       "value": "Milestone in this research phase",
@@ -12815,7 +12428,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0388",
       "source": "phase-early-neural",
       "target": "hebb",
       "value": "Milestone in this research phase",
@@ -12840,7 +12452,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0389",
       "source": "phase-early-neural",
       "target": "perceptron",
       "value": "Milestone in this research phase",
@@ -12865,7 +12476,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0390",
       "source": "phase-early-neural",
       "target": "adaline",
       "value": "Milestone in this research phase",
@@ -12890,7 +12500,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0391",
       "source": "phase-early-neural",
       "target": "perceptrons",
       "value": "Milestone in this research phase",
@@ -12915,7 +12524,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0392",
       "source": "phase-connectionism",
       "target": "hopfield",
       "value": "Milestone in this research phase",
@@ -12941,7 +12549,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0393",
       "source": "phase-connectionism",
       "target": "boltzmann",
       "value": "Milestone in this research phase",
@@ -12967,7 +12574,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0394",
       "source": "phase-connectionism",
       "target": "backprop",
       "value": "Milestone in this research phase",
@@ -12993,7 +12599,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0395",
       "source": "phase-connectionism",
       "target": "lenet-early",
       "value": "Milestone in this research phase",
@@ -13019,7 +12624,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0396",
       "source": "phase-connectionism",
       "target": "elman",
       "value": "Milestone in this research phase",
@@ -13045,7 +12649,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0397",
       "source": "phase-connectionism",
       "target": "lstm",
       "value": "Milestone in this research phase",
@@ -13071,7 +12674,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0398",
       "source": "phase-connectionism",
       "target": "lenet5",
       "value": "Milestone in this research phase",
@@ -13097,7 +12699,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0399",
       "source": "phase-deep-representations",
       "target": "dbn",
       "value": "Milestone in this research phase",
@@ -13122,7 +12723,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0400",
       "source": "phase-deep-representations",
       "target": "alexnet",
       "value": "Milestone in this research phase",
@@ -13147,7 +12747,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0401",
       "source": "phase-deep-representations",
       "target": "vae",
       "value": "Milestone in this research phase",
@@ -13172,7 +12771,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0402",
       "source": "phase-deep-representations",
       "target": "gan",
       "value": "Milestone in this research phase",
@@ -13197,7 +12795,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0403",
       "source": "phase-deep-representations",
       "target": "resnet",
       "value": "Milestone in this research phase",
@@ -13222,7 +12819,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0404",
       "source": "phase-deep-representations",
       "target": "transformer",
       "value": "Milestone in this research phase",
@@ -13247,7 +12843,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0405",
       "source": "phase-statistical-learning",
       "target": "pac",
       "value": "Milestone in this research phase",
@@ -13272,7 +12867,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0406",
       "source": "phase-statistical-learning",
       "target": "pearl",
       "value": "Milestone in this research phase",
@@ -13297,7 +12891,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0407",
       "source": "phase-statistical-learning",
       "target": "hmm-speech",
       "value": "Milestone in this research phase",
@@ -13322,7 +12915,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0408",
       "source": "phase-statistical-learning",
       "target": "svm",
       "value": "Milestone in this research phase",
@@ -13347,7 +12939,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0409",
       "source": "phase-statistical-learning",
       "target": "causality",
       "value": "Milestone in this research phase",
@@ -13372,7 +12963,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0410",
       "source": "phase-statistical-learning",
       "target": "bengio-lm",
       "value": "Milestone in this research phase",
@@ -13397,7 +12987,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0411",
       "source": "phase-cognitive-integration",
       "target": "act",
       "value": "Milestone in this research phase",
@@ -13422,7 +13011,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0412",
       "source": "phase-cognitive-integration",
       "target": "soar",
       "value": "Milestone in this research phase",
@@ -13447,7 +13035,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0413",
       "source": "phase-cognitive-integration",
       "target": "act-r",
       "value": "Milestone in this research phase",
@@ -13472,7 +13059,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0414",
       "source": "phase-cognitive-integration",
       "target": "nars",
       "value": "Milestone in this research phase",
@@ -13497,7 +13083,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0415",
       "source": "phase-cognitive-integration",
       "target": "agi-book",
       "value": "Milestone in this research phase",
@@ -13522,7 +13107,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0416",
       "source": "phase-cognitive-integration",
       "target": "agi08",
       "value": "Milestone in this research phase",
@@ -13547,7 +13131,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0417",
       "source": "phase-universal-agents",
       "target": "solomonoff",
       "value": "Milestone in this research phase",
@@ -13571,7 +13154,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0418",
       "source": "phase-universal-agents",
       "target": "kolmogorov",
       "value": "Milestone in this research phase",
@@ -13595,7 +13177,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0419",
       "source": "phase-universal-agents",
       "target": "aixi",
       "value": "Milestone in this research phase",
@@ -13619,7 +13200,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0420",
       "source": "phase-universal-agents",
       "target": "godel-machine",
       "value": "Milestone in this research phase",
@@ -13643,7 +13223,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0421",
       "source": "phase-universal-agents",
       "target": "universal-intelligence",
       "value": "Milestone in this research phase",
@@ -13667,7 +13246,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0422",
       "source": "phase-rl-foundations",
       "target": "td",
       "value": "Milestone in this research phase",
@@ -13693,7 +13271,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0423",
       "source": "phase-rl-foundations",
       "target": "q-learning",
       "value": "Milestone in this research phase",
@@ -13719,7 +13296,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0424",
       "source": "phase-rl-foundations",
       "target": "dyna",
       "value": "Milestone in this research phase",
@@ -13745,7 +13321,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0425",
       "source": "phase-rl-foundations",
       "target": "reinforce",
       "value": "Milestone in this research phase",
@@ -13771,7 +13346,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0426",
       "source": "phase-rl-foundations",
       "target": "td-gammon",
       "value": "Milestone in this research phase",
@@ -13797,7 +13371,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0427",
       "source": "phase-rl-foundations",
       "target": "options",
       "value": "Milestone in this research phase",
@@ -13823,7 +13396,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0428",
       "source": "phase-deep-rl",
       "target": "dqn-preprint",
       "value": "Milestone in this research phase",
@@ -13847,7 +13419,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0429",
       "source": "phase-deep-rl",
       "target": "dqn-nature",
       "value": "Milestone in this research phase",
@@ -13871,7 +13442,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0430",
       "source": "phase-deep-rl",
       "target": "alphago-paper",
       "value": "Milestone in this research phase",
@@ -13895,7 +13465,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0431",
       "source": "phase-deep-rl",
       "target": "alphago-zero",
       "value": "Milestone in this research phase",
@@ -13919,7 +13488,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0432",
       "source": "phase-deep-rl",
       "target": "alphazero",
       "value": "Milestone in this research phase",
@@ -13943,7 +13511,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0433",
       "source": "phase-open-ended",
       "target": "holland",
       "value": "Milestone in this research phase",
@@ -13968,7 +13535,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0434",
       "source": "phase-open-ended",
       "target": "schmidhuber-meta",
       "value": "Milestone in this research phase",
@@ -13993,7 +13559,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0435",
       "source": "phase-open-ended",
       "target": "neat",
       "value": "Milestone in this research phase",
@@ -14018,7 +13583,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0436",
       "source": "phase-open-ended",
       "target": "novelty-search",
       "value": "Milestone in this research phase",
@@ -14043,7 +13607,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0437",
       "source": "phase-open-ended",
       "target": "maml",
       "value": "Milestone in this research phase",
@@ -14068,7 +13631,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0438",
       "source": "phase-open-ended",
       "target": "poet",
       "value": "Milestone in this research phase",
@@ -14093,7 +13655,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0439",
       "source": "phase-foundation-models",
       "target": "gpt1",
       "value": "Milestone in this research phase",
@@ -14120,7 +13681,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0440",
       "source": "phase-foundation-models",
       "target": "bert",
       "value": "Milestone in this research phase",
@@ -14147,7 +13707,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0441",
       "source": "phase-foundation-models",
       "target": "gpt3",
       "value": "Milestone in this research phase",
@@ -14174,7 +13733,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0442",
       "source": "phase-foundation-models",
       "target": "clip",
       "value": "Milestone in this research phase",
@@ -14201,7 +13759,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0443",
       "source": "phase-foundation-models",
       "target": "chinchilla",
       "value": "Milestone in this research phase",
@@ -14228,7 +13785,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0444",
       "source": "phase-foundation-models",
       "target": "chatgpt",
       "value": "Milestone in this research phase",
@@ -14255,7 +13811,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0445",
       "source": "phase-foundation-models",
       "target": "gpt4",
       "value": "Milestone in this research phase",
@@ -14282,7 +13837,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0446",
       "source": "phase-reasoning-agents",
       "target": "cot",
       "value": "Milestone in this research phase",
@@ -14308,7 +13862,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0447",
       "source": "phase-reasoning-agents",
       "target": "react",
       "value": "Milestone in this research phase",
@@ -14334,7 +13887,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0448",
       "source": "phase-reasoning-agents",
       "target": "voyager",
       "value": "Milestone in this research phase",
@@ -14360,7 +13912,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0449",
       "source": "phase-reasoning-agents",
       "target": "test-time-scaling",
       "value": "Milestone in this research phase",
@@ -14386,7 +13937,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0450",
       "source": "phase-reasoning-agents",
       "target": "o1",
       "value": "Milestone in this research phase",
@@ -14412,7 +13962,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0451",
       "source": "phase-reasoning-agents",
       "target": "deepseek-r1",
       "value": "Milestone in this research phase",
@@ -14438,7 +13987,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0452",
       "source": "phase-reasoning-agents",
       "target": "aletheia",
       "value": "Milestone in this research phase",
@@ -14464,7 +14012,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0453",
       "source": "phase-world-models",
       "target": "world-models",
       "value": "Milestone in this research phase",
@@ -14489,7 +14036,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0454",
       "source": "phase-world-models",
       "target": "dreamer",
       "value": "Milestone in this research phase",
@@ -14514,7 +14060,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0455",
       "source": "phase-world-models",
       "target": "lecun-jepa",
       "value": "Milestone in this research phase",
@@ -14539,7 +14084,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0456",
       "source": "phase-world-models",
       "target": "rt2",
       "value": "Milestone in this research phase",
@@ -14564,7 +14108,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0457",
       "source": "phase-world-models",
       "target": "v-jepa2",
       "value": "Milestone in this research phase",
@@ -14589,7 +14132,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0458",
       "source": "phase-world-models",
       "target": "genie3",
       "value": "Milestone in this research phase",
@@ -14614,7 +14156,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0459",
       "source": "phase-formal-neural",
       "target": "alphageometry",
       "value": "Milestone in this research phase",
@@ -14636,7 +14177,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0460",
       "source": "phase-formal-neural",
       "target": "alphaproof",
       "value": "Milestone in this research phase",
@@ -14658,7 +14198,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0461",
       "source": "phase-formal-neural",
       "target": "flt-formalization",
       "value": "Milestone in this research phase",
@@ -14680,7 +14219,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0462",
       "source": "phase-generality-evaluation",
       "target": "arc",
       "value": "Milestone in this research phase",
@@ -14707,7 +14245,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0463",
       "source": "phase-generality-evaluation",
       "target": "levels-agi",
       "value": "Milestone in this research phase",
@@ -14734,7 +14271,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0464",
       "source": "phase-generality-evaluation",
       "target": "swebench",
       "value": "Milestone in this research phase",
@@ -14761,7 +14297,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0465",
       "source": "phase-generality-evaluation",
       "target": "metr-horizon",
       "value": "Milestone in this research phase",
@@ -14788,7 +14323,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0466",
       "source": "phase-generality-evaluation",
       "target": "arc2",
       "value": "Milestone in this research phase",
@@ -14815,7 +14349,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0467",
       "source": "phase-generality-evaluation",
       "target": "arc3",
       "value": "Milestone in this research phase",
@@ -14842,7 +14375,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0468",
       "source": "phase-generality-evaluation",
       "target": "astra-arc3",
       "value": "Milestone in this research phase",
@@ -14869,7 +14401,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0469",
       "source": "phase-technical-alignment",
       "target": "concrete-safety",
       "value": "Milestone in this research phase",
@@ -14895,7 +14426,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0470",
       "source": "phase-technical-alignment",
       "target": "rlhf",
       "value": "Milestone in this research phase",
@@ -14921,7 +14451,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0471",
       "source": "phase-technical-alignment",
       "target": "instructgpt",
       "value": "Milestone in this research phase",
@@ -14947,7 +14476,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0472",
       "source": "phase-technical-alignment",
       "target": "constitutional",
       "value": "Milestone in this research phase",
@@ -14973,7 +14501,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0473",
       "source": "phase-technical-alignment",
       "target": "sae-features",
       "value": "Milestone in this research phase",
@@ -14999,7 +14526,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0474",
       "source": "phase-technical-alignment",
       "target": "alignment-faking",
       "value": "Milestone in this research phase",
@@ -15025,7 +14551,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0475",
       "source": "phase-technical-alignment",
       "target": "unintended-actions",
       "value": "Milestone in this research phase",
@@ -15051,7 +14576,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0476",
       "source": "phase-early-critique",
       "target": "alpac",
       "value": "Milestone in this research phase",
@@ -15074,7 +14598,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0477",
       "source": "phase-early-critique",
       "target": "perceptrons",
       "value": "Milestone in this research phase",
@@ -15097,7 +14620,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0478",
       "source": "phase-early-critique",
       "target": "dreyfus",
       "value": "Milestone in this research phase",
@@ -15120,7 +14642,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0479",
       "source": "phase-early-critique",
       "target": "lighthill",
       "value": "Milestone in this research phase",
@@ -15143,7 +14664,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0480",
       "source": "phase-commercial-reassessment",
       "target": "expert-maintenance",
       "value": "Milestone in this research phase",
@@ -15165,7 +14685,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0482",
       "source": "phase-commercial-reassessment",
       "target": "symbolics-chapter11",
       "value": "Milestone in this research phase",
@@ -15187,7 +14706,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0483",
       "source": "program-fgcs",
       "target": "fifth-generation",
       "value": "Launch milestone within the FGCS research program",
@@ -15207,7 +14725,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0484",
       "source": "program-deep-blue",
       "target": "deep-blue",
       "value": "Match victory concludes the selected development window",
@@ -15228,7 +14745,6 @@
       }
     },
     {
-      "id": "agi-period-edge-0485",
       "source": "program-calo",
       "target": "bdi",
       "value": "Earlier BDI architecture supplies context for assistant integration",

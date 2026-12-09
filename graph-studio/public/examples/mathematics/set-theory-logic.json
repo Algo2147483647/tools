@@ -326,7 +326,6 @@
   },
   "edges": [
     {
-      "id": "subject.set-theory-logic--sl.sets",
       "source": "subject.set-theory-logic",
       "target": "sl.sets",
       "value": "contains",
@@ -336,7 +335,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.syntax",
       "source": "sl.sets",
       "target": "sl.syntax",
       "value": "prerequisite",
@@ -346,7 +344,6 @@
       }
     },
     {
-      "id": "sl.syntax--sl.semantics",
       "source": "sl.syntax",
       "target": "sl.semantics",
       "value": "prerequisite",
@@ -356,7 +353,6 @@
       }
     },
     {
-      "id": "sl.semantics--sl.soundness",
       "source": "sl.semantics",
       "target": "sl.soundness",
       "value": "prerequisite",
@@ -366,7 +362,6 @@
       }
     },
     {
-      "id": "sl.soundness--sl.completeness",
       "source": "sl.soundness",
       "target": "sl.completeness",
       "value": "prerequisite",
@@ -376,7 +371,6 @@
       }
     },
     {
-      "id": "sl.completeness--sl.compactness",
       "source": "sl.completeness",
       "target": "sl.compactness",
       "value": "prerequisite",
@@ -386,7 +380,6 @@
       }
     },
     {
-      "id": "sl.semantics--sl.lowenheim-skolem",
       "source": "sl.semantics",
       "target": "sl.lowenheim-skolem",
       "value": "prerequisite",
@@ -396,7 +389,6 @@
       }
     },
     {
-      "id": "sl.choice--sl.lowenheim-skolem",
       "source": "sl.choice",
       "target": "sl.lowenheim-skolem",
       "value": "prerequisite",
@@ -406,7 +398,6 @@
       }
     },
     {
-      "id": "sl.syntax--sl.computability",
       "source": "sl.syntax",
       "target": "sl.computability",
       "value": "prerequisite",
@@ -416,7 +407,6 @@
       }
     },
     {
-      "id": "sl.computability--sl.halting",
       "source": "sl.computability",
       "target": "sl.halting",
       "value": "prerequisite",
@@ -426,7 +416,6 @@
       }
     },
     {
-      "id": "sl.computability--sl.incompleteness-one",
       "source": "sl.computability",
       "target": "sl.incompleteness-one",
       "value": "prerequisite",
@@ -436,7 +425,6 @@
       }
     },
     {
-      "id": "sl.semantics--sl.incompleteness-one",
       "source": "sl.semantics",
       "target": "sl.incompleteness-one",
       "value": "prerequisite",
@@ -446,7 +434,6 @@
       }
     },
     {
-      "id": "sl.incompleteness-one--sl.incompleteness-two",
       "source": "sl.incompleteness-one",
       "target": "sl.incompleteness-two",
       "value": "prerequisite",
@@ -456,7 +443,6 @@
       }
     },
     {
-      "id": "sl.syntax--sl.zf",
       "source": "sl.syntax",
       "target": "sl.zf",
       "value": "prerequisite",
@@ -466,7 +452,6 @@
       }
     },
     {
-      "id": "sl.ordinals--sl.zf",
       "source": "sl.ordinals",
       "target": "sl.zf",
       "value": "prerequisite",
@@ -476,7 +461,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.ordinals",
       "source": "sl.sets",
       "target": "sl.ordinals",
       "value": "prerequisite",
@@ -486,7 +470,6 @@
       }
     },
     {
-      "id": "sl.ordinals--sl.transfinite",
       "source": "sl.ordinals",
       "target": "sl.transfinite",
       "value": "prerequisite",
@@ -496,7 +479,6 @@
       }
     },
     {
-      "id": "sl.ordinals--sl.cardinals",
       "source": "sl.ordinals",
       "target": "sl.cardinals",
       "value": "prerequisite",
@@ -506,7 +488,6 @@
       }
     },
     {
-      "id": "sl.choice--sl.cardinals",
       "source": "sl.choice",
       "target": "sl.cardinals",
       "value": "prerequisite",
@@ -516,7 +497,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.cantor",
       "source": "sl.sets",
       "target": "sl.cantor",
       "value": "prerequisite",
@@ -526,7 +506,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.choice",
       "source": "sl.sets",
       "target": "sl.choice",
       "value": "prerequisite",
@@ -536,7 +515,6 @@
       }
     },
     {
-      "id": "sl.zf--sl.ch",
       "source": "sl.zf",
       "target": "sl.ch",
       "value": "prerequisite",
@@ -546,7 +524,6 @@
       }
     },
     {
-      "id": "sl.cardinals--sl.ch",
       "source": "sl.cardinals",
       "target": "sl.ch",
       "value": "prerequisite",
@@ -556,7 +533,6 @@
       }
     },
     {
-      "id": "sl.cantor--sl.ch",
       "source": "sl.cantor",
       "target": "sl.ch",
       "value": "prerequisite",
@@ -566,7 +542,6 @@
       }
     },
     {
-      "id": "sl.zf--sl.forcing",
       "source": "sl.zf",
       "target": "sl.forcing",
       "value": "prerequisite",
@@ -576,7 +551,6 @@
       }
     },
     {
-      "id": "sl.transfinite--sl.forcing",
       "source": "sl.transfinite",
       "target": "sl.forcing",
       "value": "prerequisite",
@@ -586,7 +560,6 @@
       }
     },
     {
-      "id": "sl.compactness--sl.types",
       "source": "sl.compactness",
       "target": "sl.types",
       "value": "prerequisite",
@@ -596,7 +569,6 @@
       }
     },
     {
-      "id": "sl.lowenheim-skolem--sl.types",
       "source": "sl.lowenheim-skolem",
       "target": "sl.types",
       "value": "prerequisite",

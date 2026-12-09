@@ -49,6 +49,7 @@ const core = (
 const mutation = (type: string, args: any, line: number): ConsoleInstruction => ({ type, ...args, line });
 const appearance = (command: any, line: number): ConsoleInstruction => ({ type: "appearance", command, line });
 const timeValue: Schema = { oneOf: [text, number] };
+const edgeEndpoints = { source: text, target: text };
 const domainSchemas: Record<string, Schema> = {
   group_inspect: object({ id: text, ...page }, []),
   group_create: object({ id: text, title: text, members: ids }, ["id", "members"]),
@@ -68,15 +69,16 @@ const domainSchemas: Record<string, Schema> = {
   }),
   timeline_shift: object({ ids, amount: number, unit: text }),
   flow_inspect: object({ id: text, ...page }, []),
-  flow_set: object({ edge: text, value: { type: "number", minimum: 0 } }),
-  flow_scale: object({ edges: ids, factor: { type: "number", minimum: 0 } }),
+  flow_set: object({ ...edgeEndpoints, value: { type: "number", minimum: 0 } }),
+  flow_scale: object({ edges: list(object(edgeEndpoints), 1), factor: { type: "number", minimum: 0 } }),
   space_inspect: object({ id: text, ...page }, []),
   space_set: object({ id: text, coordinates: list(number, 1) }),
   space_translate: object({ ids, delta: list(number, 1) }),
-  edge_data_inspect: object({ id: text, ...page }, []),
-  edge_data_set: object({ id: text, value: json, metadata: nullable({ type: "object", additionalProperties: true }) }, [
-    "id",
-  ]),
+  edge_data_inspect: object({ ...edgeEndpoints, ...page }, []),
+  edge_data_set: object(
+    { ...edgeEndpoints, value: json, metadata: nullable({ type: "object", additionalProperties: true }) },
+    ["source", "target"],
+  ),
   style_inspect: object({ path: text, ...page }, []),
   style_set: object({ path: text, value: json }),
   view_inspect: object({}),
@@ -128,7 +130,7 @@ export const TOOL_CATALOG: ToolDefinition[] = [
   ),
   core(
     "node_inspect",
-    "Read exact node fields and paginated incoming/outgoing edge IDs. Use field to read one large field.",
+    "Read exact node fields and paginated incoming/outgoing edges. Use field to read one large field.",
     "query",
     object({ id: text, field: text, ...page }, ["id"]),
     { id: "api" },
@@ -221,7 +223,7 @@ export const TOOL_CATALOG: ToolDefinition[] = [
   ),
   core(
     "edge_set",
-    "Create/update an ordinary source→target edge. Sankey values must be finite non-negative numbers. To edit a specific parallel edge, use edge_data_set by ID.",
+    "Create/update an ordinary source→target edge. Sankey values must be finite non-negative numbers.",
     "document",
     object(
       {

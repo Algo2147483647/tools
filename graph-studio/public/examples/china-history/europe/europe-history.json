@@ -13940,7 +13940,6 @@
   },
   "edges": [
     {
-      "id": "e-palace-collapse--alphabet",
       "source": "palace-collapse",
       "target": "alphabet",
       "value": 1,
@@ -13954,7 +13953,6 @@
       }
     },
     {
-      "id": "e-colonies--punic1",
       "source": "colonies",
       "target": "punic1",
       "value": 1,
@@ -13968,7 +13966,6 @@
       }
     },
     {
-      "id": "e-kleisthenes--marathon",
       "source": "kleisthenes",
       "target": "marathon",
       "value": 1,
@@ -13982,7 +13979,6 @@
       }
     },
     {
-      "id": "e-salamis--delian",
       "source": "salamis",
       "target": "delian",
       "value": 1,
@@ -13996,7 +13992,6 @@
       }
     },
     {
-      "id": "e-delian--peloponnesian",
       "source": "delian",
       "target": "peloponnesian",
       "value": 1,
@@ -14010,7 +14005,6 @@
       }
     },
     {
-      "id": "e-parthenon--peloponnesian",
       "source": "parthenon",
       "target": "peloponnesian",
       "value": 1,
@@ -14024,7 +14018,6 @@
       }
     },
     {
-      "id": "e-peloponnesian--athens-plague",
       "source": "peloponnesian",
       "target": "athens-plague",
       "value": 1,
@@ -14038,7 +14031,6 @@
       }
     },
     {
-      "id": "e-sicily--athens-surrender",
       "source": "sicily",
       "target": "athens-surrender",
       "value": 1,
@@ -14052,7 +14044,6 @@
       }
     },
     {
-      "id": "e-athens-surrender--socrates",
       "source": "athens-surrender",
       "target": "socrates",
       "value": 1,
@@ -14066,7 +14057,6 @@
       }
     },
     {
-      "id": "e-leuctra--chaeronea",
       "source": "leuctra",
       "target": "chaeronea",
       "value": 1,
@@ -14080,7 +14070,6 @@
       }
     },
     {
-      "id": "e-alexander-death--euclid",
       "source": "alexander-death",
       "target": "euclid",
       "value": 1,
@@ -14094,7 +14083,6 @@
       }
     },
     {
-      "id": "e-ipsus--pydna",
       "source": "ipsus",
       "target": "pydna",
       "value": 1,
@@ -14108,7 +14096,6 @@
       }
     },
     {
-      "id": "e-pyrrhus--punic1",
       "source": "pyrrhus",
       "target": "punic1",
       "value": 1,
@@ -14122,7 +14109,6 @@
       }
     },
     {
-      "id": "e-zama--pydna",
       "source": "zama",
       "target": "pydna",
       "value": 1,
@@ -14136,7 +14122,6 @@
       }
     },
     {
-      "id": "e-pydna--carthage-corinth",
       "source": "pydna",
       "target": "carthage-corinth",
       "value": 1,
@@ -14150,7 +14135,6 @@
       }
     },
     {
-      "id": "e-carthage-corinth--tiberius",
       "source": "carthage-corinth",
       "target": "tiberius",
       "value": 1,
@@ -14164,7 +14148,6 @@
       }
     },
     {
-      "id": "e-actium--augustus",
       "source": "actium",
       "target": "augustus",
       "value": 1,
@@ -14178,7 +14161,6 @@
       }
     },
     {
-      "id": "e-constitutio--diocletian",
       "source": "constitutio",
       "target": "diocletian",
       "value": 1,
@@ -14192,7 +14174,6 @@
       }
     },
     {
-      "id": "e-third-century--diocletian",
       "source": "third-century",
       "target": "diocletian",
       "value": 1,
@@ -14206,7 +14187,6 @@
       }
     },
     {
-      "id": "e-milvian--milan",
       "source": "milvian",
       "target": "milan",
       "value": 1,
@@ -14220,7 +14200,6 @@
       }
     },
     {
-      "id": "e-nicaea--constantinople330",
       "source": "nicaea",
       "target": "constantinople330",
       "value": 1,
@@ -14234,7 +14213,6 @@
       }
     },
     {
-      "id": "e-division395--rome410",
       "source": "division395",
       "target": "rome410",
       "value": 1,
@@ -14248,7 +14226,6 @@
       }
     },
     {
-      "id": "e-division395--justinian-code",
       "source": "division395",
       "target": "justinian-code",
       "value": 1,
@@ -14262,7 +14239,6 @@
       }
     },
     {
-      "id": "e-vandal-africa--vandal-conquest",
       "source": "vandal-africa",
       "target": "vandal-conquest",
       "value": 1,
@@ -14276,7 +14252,6 @@
       }
     },
     {
-      "id": "e-west476--theodoric",
       "source": "west476",
       "target": "theodoric",
       "value": 1,
@@ -14290,7 +14265,6 @@
       }
     },
     {
-      "id": "e-west476--clovis",
       "source": "west476",
       "target": "clovis",
       "value": 1,
@@ -14304,7 +14278,6 @@
       }
     },
     {
-      "id": "e-justinian-code--gothic-war-end",
       "source": "justinian-code",
       "target": "gothic-war-end",
       "value": 1,
@@ -14318,7 +14291,6 @@
       }
     },
     {
-      "id": "e-yarmuk--iberia711",
       "source": "yarmuk",
       "target": "iberia711",
       "value": 1,
@@ -14332,7 +14304,6 @@
       }
     },
     {
-      "id": "e-iberia711--tours",
       "source": "iberia711",
       "target": "tours",
       "value": 1,
@@ -14346,7 +14317,6 @@
       }
     },
     {
-      "id": "e-charlemagne800--otto962",
       "source": "charlemagne800",
       "target": "otto962",
       "value": 1,
@@ -14360,7 +14330,6 @@
       }
     },
     {
-      "id": "e-verdun843--hugh987",
       "source": "verdun843",
       "target": "hugh987",
       "value": 1,
@@ -14374,7 +14343,6 @@
       }
     },
     {
-      "id": "e-verdun843--lechfeld955",
       "source": "verdun843",
       "target": "lechfeld955",
       "value": 1,
@@ -14388,7 +14356,6 @@
       }
     },
     {
-      "id": "e-lindisfarne--alfred",
       "source": "lindisfarne",
       "target": "alfred",
       "value": 1,
@@ -14402,7 +14369,6 @@
       }
     },
     {
-      "id": "e-normandy911--hastings1066",
       "source": "normandy911",
       "target": "hastings1066",
       "value": 1,
@@ -14416,7 +14382,6 @@
       }
     },
     {
-      "id": "e-cyril-methodius--boris-baptism",
       "source": "cyril-methodius",
       "target": "boris-baptism",
       "value": 1,
@@ -14430,7 +14395,6 @@
       }
     },
     {
-      "id": "e-cyril-methodius--volodymyr988",
       "source": "cyril-methodius",
       "target": "volodymyr988",
       "value": 1,
@@ -14444,7 +14408,6 @@
       }
     },
     {
-      "id": "e-jelling--canute1016",
       "source": "jelling",
       "target": "canute1016",
       "value": 1,
@@ -14458,7 +14421,6 @@
       }
     },
     {
-      "id": "e-otto962--canossa1077",
       "source": "otto962",
       "target": "canossa1077",
       "value": 1,
@@ -14472,7 +14434,6 @@
       }
     },
     {
-      "id": "e-manzikert1071--clermont1095",
       "source": "manzikert1071",
       "target": "clermont1095",
       "value": 1,
@@ -14486,7 +14447,6 @@
       }
     },
     {
-      "id": "e-clermont1095--constantinople1204",
       "source": "clermont1095",
       "target": "constantinople1204",
       "value": 1,
@@ -14500,7 +14460,6 @@
       }
     },
     {
-      "id": "e-constantinople1204--constantinople1261",
       "source": "constantinople1204",
       "target": "constantinople1261",
       "value": 1,
@@ -14514,7 +14473,6 @@
       }
     },
     {
-      "id": "e-hattin1187--acre1291",
       "source": "hattin1187",
       "target": "acre1291",
       "value": 1,
@@ -14528,7 +14486,6 @@
       }
     },
     {
-      "id": "e-teutonic1230--grunwald1410",
       "source": "teutonic1230",
       "target": "grunwald1410",
       "value": 1,
@@ -14542,7 +14499,6 @@
       }
     },
     {
-      "id": "e-mindaugas1253--krewo1385",
       "source": "mindaugas1253",
       "target": "krewo1385",
       "value": 1,
@@ -14556,7 +14512,6 @@
       }
     },
     {
-      "id": "e-kyiv1240--mohi1241",
       "source": "kyiv1240",
       "target": "mohi1241",
       "value": 1,
@@ -14570,7 +14525,6 @@
       }
     },
     {
-      "id": "e-blackdeath1347--jacquerie1358",
       "source": "blackdeath1347",
       "target": "jacquerie1358",
       "value": 1,
@@ -14584,7 +14538,6 @@
       }
     },
     {
-      "id": "e-blackdeath1347--peasants1381",
       "source": "blackdeath1347",
       "target": "peasants1381",
       "value": 1,
@@ -14598,7 +14551,6 @@
       }
     },
     {
-      "id": "e-constance1414--hus1415",
       "source": "constance1414",
       "target": "hus1415",
       "value": 1,
@@ -14612,7 +14564,6 @@
       }
     },
     {
-      "id": "e-osman1302--kosovo1389",
       "source": "osman1302",
       "target": "kosovo1389",
       "value": 1,
@@ -14626,7 +14577,6 @@
       }
     },
     {
-      "id": "e-var1444--constantinople1453",
       "source": "var1444",
       "target": "constantinople1453",
       "value": 1,
@@ -14640,7 +14590,6 @@
       }
     },
     {
-      "id": "e-cosimo1434--italian1494",
       "source": "cosimo1434",
       "target": "italian1494",
       "value": 1,
@@ -14654,7 +14603,6 @@
       }
     },
     {
-      "id": "e-gutenberg1455--erasmus1516",
       "source": "gutenberg1455",
       "target": "erasmus1516",
       "value": 1,
@@ -14668,7 +14616,6 @@
       }
     },
     {
-      "id": "e-gutenberg1455--luther1517",
       "source": "gutenberg1455",
       "target": "luther1517",
       "value": 1,
@@ -14682,7 +14629,6 @@
       }
     },
     {
-      "id": "e-castillon1453--religionwars1562",
       "source": "castillon1453",
       "target": "religionwars1562",
       "value": 1,
@@ -14696,7 +14642,6 @@
       }
     },
     {
-      "id": "e-seville1248--granada1492",
       "source": "seville1248",
       "target": "granada1492",
       "value": 1,
@@ -14710,7 +14655,6 @@
       }
     },
     {
-      "id": "e-granada1492--expulsion1492",
       "source": "granada1492",
       "target": "expulsion1492",
       "value": 1,
@@ -14724,7 +14668,6 @@
       }
     },
     {
-      "id": "e-columbus1492--tordesillas1494",
       "source": "columbus1492",
       "target": "tordesillas1494",
       "value": 1,
@@ -14738,7 +14681,6 @@
       }
     },
     {
-      "id": "e-charles1519--pavia1525",
       "source": "charles1519",
       "target": "pavia1525",
       "value": 1,
@@ -14752,7 +14694,6 @@
       }
     },
     {
-      "id": "e-mohacs1526--buda1541",
       "source": "mohacs1526",
       "target": "buda1541",
       "value": 1,
@@ -14766,7 +14707,6 @@
       }
     },
     {
-      "id": "e-luther1517--supremacy1534",
       "source": "luther1517",
       "target": "supremacy1534",
       "value": 1,
@@ -14780,7 +14720,6 @@
       }
     },
     {
-      "id": "e-augsburg1555--prague1618",
       "source": "augsburg1555",
       "target": "prague1618",
       "value": 1,
@@ -14794,7 +14733,6 @@
       }
     },
     {
-      "id": "e-religionwars1562--nantes1598",
       "source": "religionwars1562",
       "target": "nantes1598",
       "value": 1,
@@ -14808,7 +14746,6 @@
       }
     },
     {
-      "id": "e-nantes1598--fontainebleau1685",
       "source": "nantes1598",
       "target": "fontainebleau1685",
       "value": 1,
@@ -14822,7 +14759,6 @@
       }
     },
     {
-      "id": "e-dutch1568--abjuration1581",
       "source": "dutch1568",
       "target": "abjuration1581",
       "value": 1,
@@ -14836,7 +14772,6 @@
       }
     },
     {
-      "id": "e-abjuration1581--westphalia1648",
       "source": "abjuration1581",
       "target": "westphalia1648",
       "value": 1,
@@ -14850,7 +14785,6 @@
       }
     },
     {
-      "id": "e-gustav1523--swedish1630",
       "source": "gustav1523",
       "target": "swedish1630",
       "value": 1,
@@ -14864,7 +14798,6 @@
       }
     },
     {
-      "id": "e-westphalia1648--pyrenees1659",
       "source": "westphalia1648",
       "target": "pyrenees1659",
       "value": 1,
@@ -14878,7 +14811,6 @@
       }
     },
     {
-      "id": "e-lublin1569--khmelnytsky1648",
       "source": "lublin1569",
       "target": "khmelnytsky1648",
       "value": 1,
@@ -14892,7 +14824,6 @@
       }
     },
     {
-      "id": "e-pereiaslav1654--andrusovo1667",
       "source": "pereiaslav1654",
       "target": "andrusovo1667",
       "value": 1,
@@ -14906,7 +14837,6 @@
       }
     },
     {
-      "id": "e-northern1700--poltava1709",
       "source": "northern1700",
       "target": "poltava1709",
       "value": 1,
@@ -14920,7 +14850,6 @@
       }
     },
     {
-      "id": "e-poltava1709--nystad1721",
       "source": "poltava1709",
       "target": "nystad1721",
       "value": 1,
@@ -14934,7 +14863,6 @@
       }
     },
     {
-      "id": "e-rights1689--bank1694",
       "source": "rights1689",
       "target": "bank1694",
       "value": 1,
@@ -14948,7 +14876,6 @@
       }
     },
     {
-      "id": "e-seven1756--paris1763",
       "source": "seven1756",
       "target": "paris1763",
       "value": 1,
@@ -14962,7 +14889,6 @@
       }
     },
     {
-      "id": "e-paris1763--america1776",
       "source": "paris1763",
       "target": "america1776",
       "value": 1,
@@ -14976,7 +14902,6 @@
       }
     },
     {
-      "id": "e-encyclopedie1751--rights1789",
       "source": "encyclopedie1751",
       "target": "rights1789",
       "value": 1,
@@ -14990,7 +14915,6 @@
       }
     },
     {
-      "id": "e-america1776--estates1789",
       "source": "america1776",
       "target": "estates1789",
       "value": 1,
@@ -15004,7 +14928,6 @@
       }
     },
     {
-      "id": "e-partition1772--poland1791",
       "source": "partition1772",
       "target": "poland1791",
       "value": 1,
@@ -15018,7 +14941,6 @@
       }
     },
     {
-      "id": "e-rights1789--olympe1791",
       "source": "rights1789",
       "target": "olympe1791",
       "value": 1,
@@ -15032,7 +14954,6 @@
       }
     },
     {
-      "id": "e-rights1789--haiti1791",
       "source": "rights1789",
       "target": "haiti1791",
       "value": 1,
@@ -15046,7 +14967,6 @@
       }
     },
     {
-      "id": "e-directory1795--brumaire1799",
       "source": "directory1795",
       "target": "brumaire1799",
       "value": 1,
@@ -15060,7 +14980,6 @@
       }
     },
     {
-      "id": "e-austerlitz1805--hre1806",
       "source": "austerlitz1805",
       "target": "hre1806",
       "value": 1,
@@ -15074,7 +14993,6 @@
       }
     },
     {
-      "id": "e-peninsula1808--cadiz1812",
       "source": "peninsula1808",
       "target": "cadiz1812",
       "value": 1,
@@ -15088,7 +15006,6 @@
       }
     },
     {
-      "id": "e-waterloo1815--vienna1815",
       "source": "waterloo1815",
       "target": "vienna1815",
       "value": 1,
@@ -15102,7 +15019,6 @@
       }
     },
     {
-      "id": "e-watt1769--railway1825",
       "source": "watt1769",
       "target": "railway1825",
       "value": 1,
@@ -15116,7 +15032,6 @@
       }
     },
     {
-      "id": "e-railway1825--factory1833",
       "source": "railway1825",
       "target": "factory1833",
       "value": 1,
@@ -15130,7 +15045,6 @@
       }
     },
     {
-      "id": "e-july1830--belgium1830",
       "source": "july1830",
       "target": "belgium1830",
       "value": 1,
@@ -15144,7 +15058,6 @@
       }
     },
     {
-      "id": "e-1848-france--1848-vienna",
       "source": "1848-france",
       "target": "1848-vienna",
       "value": 1,
@@ -15158,7 +15071,6 @@
       }
     },
     {
-      "id": "e-1848-vienna--1848-frankfurt",
       "source": "1848-vienna",
       "target": "1848-frankfurt",
       "value": 1,
@@ -15172,7 +15084,6 @@
       }
     },
     {
-      "id": "e-1848-vienna--1848-hungary",
       "source": "1848-vienna",
       "target": "1848-hungary",
       "value": 1,
@@ -15186,7 +15097,6 @@
       }
     },
     {
-      "id": "e-1848-france--coup1851",
       "source": "1848-france",
       "target": "coup1851",
       "value": 1,
@@ -15200,7 +15110,6 @@
       }
     },
     {
-      "id": "e-1848-hungary--ausgleich1867",
       "source": "1848-hungary",
       "target": "ausgleich1867",
       "value": 1,
@@ -15214,7 +15123,6 @@
       }
     },
     {
-      "id": "e-1848-frankfurt--austroprussia1866",
       "source": "1848-frankfurt",
       "target": "austroprussia1866",
       "value": 1,
@@ -15228,7 +15136,6 @@
       }
     },
     {
-      "id": "e-garibaldi1860--italy1861",
       "source": "garibaldi1860",
       "target": "italy1861",
       "value": 1,
@@ -15242,7 +15149,6 @@
       }
     },
     {
-      "id": "e-sedan1870--commune1871",
       "source": "sedan1870",
       "target": "commune1871",
       "value": 1,
@@ -15256,7 +15162,6 @@
       }
     },
     {
-      "id": "e-sedan1870--rome1870",
       "source": "sedan1870",
       "target": "rome1870",
       "value": 1,
@@ -15270,7 +15175,6 @@
       }
     },
     {
-      "id": "e-germany1871--threeemperors1873",
       "source": "germany1871",
       "target": "threeemperors1873",
       "value": 1,
@@ -15284,7 +15188,6 @@
       }
     },
     {
-      "id": "e-germany1871--kulturkampf1871",
       "source": "germany1871",
       "target": "kulturkampf1871",
       "value": 1,
@@ -15298,7 +15201,6 @@
       }
     },
     {
-      "id": "e-berlin1878--bosnia1908",
       "source": "berlin1878",
       "target": "bosnia1908",
       "value": 1,
@@ -15312,7 +15214,6 @@
       }
     },
     {
-      "id": "e-congo1885--herero1904",
       "source": "congo1885",
       "target": "herero1904",
       "value": 1,
@@ -15326,7 +15227,6 @@
       }
     },
     {
-      "id": "e-russia1905--february1917",
       "source": "russia1905",
       "target": "february1917",
       "value": 1,
@@ -15340,7 +15240,6 @@
       }
     },
     {
-      "id": "e-balkan1913--sarajevo1914",
       "source": "balkan1913",
       "target": "sarajevo1914",
       "value": 1,
@@ -15354,7 +15253,6 @@
       }
     },
     {
-      "id": "e-entente1907--war1914",
       "source": "entente1907",
       "target": "war1914",
       "value": 1,
@@ -15368,7 +15266,6 @@
       }
     },
     {
-      "id": "e-war1914--tannenberg1914",
       "source": "war1914",
       "target": "tannenberg1914",
       "value": 1,
@@ -15382,7 +15279,6 @@
       }
     },
     {
-      "id": "e-war1914--february1917",
       "source": "war1914",
       "target": "february1917",
       "value": 1,
@@ -15396,7 +15292,6 @@
       }
     },
     {
-      "id": "e-war1914--easter1916",
       "source": "war1914",
       "target": "easter1916",
       "value": 1,
@@ -15410,7 +15305,6 @@
       }
     },
     {
-      "id": "e-germany1918--armistice1918",
       "source": "germany1918",
       "target": "armistice1918",
       "value": 1,
@@ -15424,7 +15318,6 @@
       }
     },
     {
-      "id": "e-armistice1918--versailles1919",
       "source": "armistice1918",
       "target": "versailles1919",
       "value": 1,
@@ -15438,7 +15331,6 @@
       }
     },
     {
-      "id": "e-germany1918--states1918",
       "source": "germany1918",
       "target": "states1918",
       "value": 1,
@@ -15452,7 +15344,6 @@
       }
     },
     {
-      "id": "e-states1918--southslav1918",
       "source": "states1918",
       "target": "southslav1918",
       "value": 1,
@@ -15466,7 +15357,6 @@
       }
     },
     {
-      "id": "e-october1917--finland1917",
       "source": "october1917",
       "target": "finland1917",
       "value": 1,
@@ -15480,7 +15370,6 @@
       }
     },
     {
-      "id": "e-nep1921--ussr1922",
       "source": "nep1921",
       "target": "ussr1922",
       "value": 1,
@@ -15494,7 +15383,6 @@
       }
     },
     {
-      "id": "e-versailles1919--weimar1919",
       "source": "versailles1919",
       "target": "weimar1919",
       "value": 1,
@@ -15508,7 +15396,6 @@
       }
     },
     {
-      "id": "e-ruhr1923--hitler1933",
       "source": "ruhr1923",
       "target": "hitler1933",
       "value": 1,
@@ -15522,7 +15409,6 @@
       }
     },
     {
-      "id": "e-crash1929--hitler1933",
       "source": "crash1929",
       "target": "hitler1933",
       "value": 1,
@@ -15536,7 +15422,6 @@
       }
     },
     {
-      "id": "e-hitler1933--pogrom1938",
       "source": "hitler1933",
       "target": "pogrom1938",
       "value": 1,
@@ -15550,7 +15435,6 @@
       }
     },
     {
-      "id": "e-spain1936--munich1938",
       "source": "spain1936",
       "target": "munich1938",
       "value": 1,
@@ -15564,7 +15448,6 @@
       }
     },
     {
-      "id": "e-pact1939--winter1939",
       "source": "pact1939",
       "target": "winter1939",
       "value": 1,
@@ -15578,7 +15461,6 @@
       }
     },
     {
-      "id": "e-poland1939--katyn1940",
       "source": "poland1939",
       "target": "katyn1940",
       "value": 1,
@@ -15592,7 +15474,6 @@
       }
     },
     {
-      "id": "e-france1940--vichy1940",
       "source": "france1940",
       "target": "vichy1940",
       "value": 1,
@@ -15606,7 +15487,6 @@
       }
     },
     {
-      "id": "e-barbarossa1941--babi1941",
       "source": "barbarossa1941",
       "target": "babi1941",
       "value": 1,
@@ -15620,7 +15500,6 @@
       }
     },
     {
-      "id": "e-wannsee1942--auschwitz1945",
       "source": "wannsee1942",
       "target": "auschwitz1945",
       "value": 1,
@@ -15634,7 +15513,6 @@
       }
     },
     {
-      "id": "e-stalingrad1943--victory1945",
       "source": "stalingrad1943",
       "target": "victory1945",
       "value": 1,
@@ -15648,7 +15526,6 @@
       }
     },
     {
-      "id": "e-normandy1944--victory1945",
       "source": "normandy1944",
       "target": "victory1945",
       "value": 1,
@@ -15662,7 +15539,6 @@
       }
     },
     {
-      "id": "e-victory1945--nuremberg1945",
       "source": "victory1945",
       "target": "nuremberg1945",
       "value": 1,
@@ -15676,7 +15552,6 @@
       }
     },
     {
-      "id": "e-victory1945--potsdam1945",
       "source": "victory1945",
       "target": "potsdam1945",
       "value": 1,
@@ -15690,7 +15565,6 @@
       }
     },
     {
-      "id": "e-potsdam1945--frg1949",
       "source": "potsdam1945",
       "target": "frg1949",
       "value": 1,
@@ -15704,7 +15578,6 @@
       }
     },
     {
-      "id": "e-potsdam1945--gdr1949",
       "source": "potsdam1945",
       "target": "gdr1949",
       "value": 1,
@@ -15718,7 +15591,6 @@
       }
     },
     {
-      "id": "e-marshall1947--schuman1950",
       "source": "marshall1947",
       "target": "schuman1950",
       "value": 1,
@@ -15732,7 +15604,6 @@
       }
     },
     {
-      "id": "e-nato1949--warsaw1955",
       "source": "nato1949",
       "target": "warsaw1955",
       "value": 1,
@@ -15746,7 +15617,6 @@
       }
     },
     {
-      "id": "e-secret1956--hungary1956",
       "source": "secret1956",
       "target": "hungary1956",
       "value": 1,
@@ -15760,7 +15630,6 @@
       }
     },
     {
-      "id": "e-gdr1953--wall1961",
       "source": "gdr1953",
       "target": "wall1961",
       "value": 1,
@@ -15774,7 +15643,6 @@
       }
     },
     {
-      "id": "e-prague1968--charter1977",
       "source": "prague1968",
       "target": "charter1977",
       "value": 1,
@@ -15788,7 +15656,6 @@
       }
     },
     {
-      "id": "e-helsinki1975--charter1977",
       "source": "helsinki1975",
       "target": "charter1977",
       "value": 1,
@@ -15802,7 +15669,6 @@
       }
     },
     {
-      "id": "e-solidarity1980--roundtable1989",
       "source": "solidarity1980",
       "target": "roundtable1989",
       "value": 1,
@@ -15816,7 +15682,6 @@
       }
     },
     {
-      "id": "e-gorbachev1985--roundtable1989",
       "source": "gorbachev1985",
       "target": "roundtable1989",
       "value": 1,
@@ -15830,7 +15695,6 @@
       }
     },
     {
-      "id": "e-gorbachev1985--ussrend1991",
       "source": "gorbachev1985",
       "target": "ussrend1991",
       "value": 1,
@@ -15844,7 +15708,6 @@
       }
     },
     {
-      "id": "e-ostpolitik1970--wall1989",
       "source": "ostpolitik1970",
       "target": "wall1989",
       "value": 1,
@@ -15858,7 +15721,6 @@
       }
     },
     {
-      "id": "e-hungary1989--wall1989",
       "source": "hungary1989",
       "target": "wall1989",
       "value": 1,
@@ -15872,7 +15734,6 @@
       }
     },
     {
-      "id": "e-frg1949--germanunity1990",
       "source": "frg1949",
       "target": "germanunity1990",
       "value": 1,
@@ -15886,7 +15747,6 @@
       }
     },
     {
-      "id": "e-baltic1940--balticway1989",
       "source": "baltic1940",
       "target": "balticway1989",
       "value": 1,
@@ -15900,7 +15760,6 @@
       }
     },
     {
-      "id": "e-baltic1991--ussrend1991",
       "source": "baltic1991",
       "target": "ussrend1991",
       "value": 1,
@@ -15914,7 +15773,6 @@
       }
     },
     {
-      "id": "e-ukraine1991--ussrend1991",
       "source": "ukraine1991",
       "target": "ussrend1991",
       "value": 1,
@@ -15928,7 +15786,6 @@
       }
     },
     {
-      "id": "e-inf1987--paris1990",
       "source": "inf1987",
       "target": "paris1990",
       "value": 1,
@@ -15942,7 +15799,6 @@
       }
     },
     {
-      "id": "e-inf1987--inf2019",
       "source": "inf1987",
       "target": "inf2019",
       "value": 1,
@@ -15956,7 +15812,6 @@
       }
     },
     {
-      "id": "e-tito1948--yugoslavia1991",
       "source": "tito1948",
       "target": "yugoslavia1991",
       "value": 1,
@@ -15970,7 +15825,6 @@
       }
     },
     {
-      "id": "e-srebrenica1995--dayton1995",
       "source": "srebrenica1995",
       "target": "dayton1995",
       "value": 1,
@@ -15984,7 +15838,6 @@
       }
     },
     {
-      "id": "e-bloody1972--belfast1998",
       "source": "bloody1972",
       "target": "belfast1998",
       "value": 1,
@@ -15998,7 +15851,6 @@
       }
     },
     {
-      "id": "e-schengen1985--schengen1995",
       "source": "schengen1985",
       "target": "schengen1995",
       "value": 1,
@@ -16012,7 +15864,6 @@
       }
     },
     {
-      "id": "e-roundtable1989--enlarge2004",
       "source": "roundtable1989",
       "target": "enlarge2004",
       "value": 1,
@@ -16026,7 +15877,6 @@
       }
     },
     {
-      "id": "e-czechslovak1993--enlarge2004",
       "source": "czechslovak1993",
       "target": "enlarge2004",
       "value": 1,
@@ -16040,7 +15890,6 @@
       }
     },
     {
-      "id": "e-baltic1991--enlarge2004",
       "source": "baltic1991",
       "target": "enlarge2004",
       "value": 1,
@@ -16054,7 +15903,6 @@
       }
     },
     {
-      "id": "e-eu1993--brexit2016",
       "source": "eu1993",
       "target": "brexit2016",
       "value": 1,
@@ -16068,7 +15916,6 @@
       }
     },
     {
-      "id": "e-maidan2014--crimea2014",
       "source": "maidan2014",
       "target": "crimea2014",
       "value": 1,
@@ -16082,7 +15929,6 @@
       }
     },
     {
-      "id": "e-invasion2022--finland2023",
       "source": "invasion2022",
       "target": "finland2023",
       "value": 1,
@@ -16096,7 +15942,6 @@
       }
     },
     {
-      "id": "e-invasion2022--candidate2022",
       "source": "invasion2022",
       "target": "candidate2022",
       "value": 1,
@@ -16110,7 +15955,6 @@
       }
     },
     {
-      "id": "e-balkan-eu2007--schengen2025",
       "source": "balkan-eu2007",
       "target": "schengen2025",
       "value": 1,
@@ -16124,7 +15968,6 @@
       }
     },
     {
-      "id": "e-eurocrisis2010--recovery2020",
       "source": "eurocrisis2010",
       "target": "recovery2020",
       "value": 1,
@@ -16138,7 +15981,6 @@
       }
     },
     {
-      "id": "e-knossos-palace--mycenae-graves",
       "source": "knossos-palace",
       "target": "mycenae-graves",
       "value": 1,
@@ -16152,7 +15994,6 @@
       }
     },
     {
-      "id": "e-mycenae-graves--thera",
       "source": "mycenae-graves",
       "target": "thera",
       "value": 1,
@@ -16166,7 +16007,6 @@
       }
     },
     {
-      "id": "e-thera--linear-b",
       "source": "thera",
       "target": "linear-b",
       "value": 1,
@@ -16180,7 +16020,6 @@
       }
     },
     {
-      "id": "e-linear-b--palace-collapse",
       "source": "linear-b",
       "target": "palace-collapse",
       "value": 1,
@@ -16194,7 +16033,6 @@
       }
     },
     {
-      "id": "e-alphabet--olympia",
       "source": "alphabet",
       "target": "olympia",
       "value": 1,
@@ -16208,7 +16046,6 @@
       }
     },
     {
-      "id": "e-olympia--colonies",
       "source": "olympia",
       "target": "colonies",
       "value": 1,
@@ -16222,7 +16059,6 @@
       }
     },
     {
-      "id": "e-colonies--ionian",
       "source": "colonies",
       "target": "ionian",
       "value": 1,
@@ -16236,7 +16072,6 @@
       }
     },
     {
-      "id": "e-ionian--marathon",
       "source": "ionian",
       "target": "marathon",
       "value": 1,
@@ -16250,7 +16085,6 @@
       }
     },
     {
-      "id": "e-marathon--salamis",
       "source": "marathon",
       "target": "salamis",
       "value": 1,
@@ -16264,7 +16098,6 @@
       }
     },
     {
-      "id": "e-salamis--plataea",
       "source": "salamis",
       "target": "plataea",
       "value": 1,
@@ -16278,7 +16111,6 @@
       }
     },
     {
-      "id": "e-plataea--peloponnesian",
       "source": "plataea",
       "target": "peloponnesian",
       "value": 1,
@@ -16292,7 +16124,6 @@
       }
     },
     {
-      "id": "e-peloponnesian--sicily",
       "source": "peloponnesian",
       "target": "sicily",
       "value": 1,
@@ -16306,7 +16137,6 @@
       }
     },
     {
-      "id": "e-sicily--leuctra",
       "source": "sicily",
       "target": "leuctra",
       "value": 1,
@@ -16320,7 +16150,6 @@
       }
     },
     {
-      "id": "e-rome-tradition--republic-tradition",
       "source": "rome-tradition",
       "target": "republic-tradition",
       "value": 1,
@@ -16334,7 +16163,6 @@
       }
     },
     {
-      "id": "e-republic-tradition--plebs",
       "source": "republic-tradition",
       "target": "plebs",
       "value": 1,
@@ -16348,7 +16176,6 @@
       }
     },
     {
-      "id": "e-plebs--twelve-tables",
       "source": "plebs",
       "target": "twelve-tables",
       "value": 1,
@@ -16362,7 +16189,6 @@
       }
     },
     {
-      "id": "e-twelve-tables--gauls-rome",
       "source": "twelve-tables",
       "target": "gauls-rome",
       "value": 1,
@@ -16376,7 +16202,6 @@
       }
     },
     {
-      "id": "e-gauls-rome--hortensia",
       "source": "gauls-rome",
       "target": "hortensia",
       "value": 1,
@@ -16390,7 +16215,6 @@
       }
     },
     {
-      "id": "e-hortensia--pyrrhus",
       "source": "hortensia",
       "target": "pyrrhus",
       "value": 1,
@@ -16404,7 +16228,6 @@
       }
     },
     {
-      "id": "e-pyrrhus--sicily-province",
       "source": "pyrrhus",
       "target": "sicily-province",
       "value": 1,
@@ -16418,7 +16241,6 @@
       }
     },
     {
-      "id": "e-sicily-province--pydna",
       "source": "sicily-province",
       "target": "pydna",
       "value": 1,
@@ -16432,7 +16254,6 @@
       }
     },
     {
-      "id": "e-pydna--tiberius",
       "source": "pydna",
       "target": "tiberius",
       "value": 1,
@@ -16446,7 +16267,6 @@
       }
     },
     {
-      "id": "e-tiberius--gaius",
       "source": "tiberius",
       "target": "gaius",
       "value": 1,
@@ -16460,7 +16280,6 @@
       }
     },
     {
-      "id": "e-gaius--social-war",
       "source": "gaius",
       "target": "social-war",
       "value": 1,
@@ -16474,7 +16293,6 @@
       }
     },
     {
-      "id": "e-social-war--sulla",
       "source": "social-war",
       "target": "sulla",
       "value": 1,
@@ -16488,7 +16306,6 @@
       }
     },
     {
-      "id": "e-sulla--spartacus",
       "source": "sulla",
       "target": "spartacus",
       "value": 1,
@@ -16502,7 +16319,6 @@
       }
     },
     {
-      "id": "e-spartacus--caesar-gaul",
       "source": "spartacus",
       "target": "caesar-gaul",
       "value": 1,
@@ -16516,7 +16332,6 @@
       }
     },
     {
-      "id": "e-caesar-gaul--rubicon",
       "source": "caesar-gaul",
       "target": "rubicon",
       "value": 1,
@@ -16530,7 +16345,6 @@
       }
     },
     {
-      "id": "e-rubicon--caesar-killed",
       "source": "rubicon",
       "target": "caesar-killed",
       "value": 1,
@@ -16544,7 +16358,6 @@
       }
     },
     {
-      "id": "e-caesar-killed--actium",
       "source": "caesar-killed",
       "target": "actium",
       "value": 1,
@@ -16558,7 +16371,6 @@
       }
     },
     {
-      "id": "e-draco--solon",
       "source": "draco",
       "target": "solon",
       "value": 1,
@@ -16572,7 +16384,6 @@
       }
     },
     {
-      "id": "e-solon--peisistratos",
       "source": "solon",
       "target": "peisistratos",
       "value": 1,
@@ -16586,7 +16397,6 @@
       }
     },
     {
-      "id": "e-peisistratos--kleisthenes",
       "source": "peisistratos",
       "target": "kleisthenes",
       "value": 1,
@@ -16600,7 +16410,6 @@
       }
     },
     {
-      "id": "e-kleisthenes--delian",
       "source": "kleisthenes",
       "target": "delian",
       "value": 1,
@@ -16614,7 +16423,6 @@
       }
     },
     {
-      "id": "e-delian--parthenon",
       "source": "delian",
       "target": "parthenon",
       "value": 1,
@@ -16628,7 +16436,6 @@
       }
     },
     {
-      "id": "e-parthenon--athens-plague",
       "source": "parthenon",
       "target": "athens-plague",
       "value": 1,
@@ -16642,7 +16449,6 @@
       }
     },
     {
-      "id": "e-athens-plague--athens-surrender",
       "source": "athens-plague",
       "target": "athens-surrender",
       "value": 1,
@@ -16656,7 +16462,6 @@
       }
     },
     {
-      "id": "e-socrates--academy",
       "source": "socrates",
       "target": "academy",
       "value": 1,
@@ -16670,7 +16475,6 @@
       }
     },
     {
-      "id": "e-academy--euclid",
       "source": "academy",
       "target": "euclid",
       "value": 1,
@@ -16684,7 +16488,6 @@
       }
     },
     {
-      "id": "e-euclid--bologna1088",
       "source": "euclid",
       "target": "bologna1088",
       "value": 1,
@@ -16698,7 +16501,6 @@
       }
     },
     {
-      "id": "e-bologna1088--prague1348",
       "source": "bologna1088",
       "target": "prague1348",
       "value": 1,
@@ -16712,7 +16514,6 @@
       }
     },
     {
-      "id": "e-prague1348--gutenberg1455",
       "source": "prague1348",
       "target": "gutenberg1455",
       "value": 1,
@@ -16726,7 +16527,6 @@
       }
     },
     {
-      "id": "e-gutenberg1455--more1516",
       "source": "gutenberg1455",
       "target": "more1516",
       "value": 1,
@@ -16740,7 +16540,6 @@
       }
     },
     {
-      "id": "e-more1516--erasmus1516",
       "source": "more1516",
       "target": "erasmus1516",
       "value": 1,
@@ -16754,7 +16553,6 @@
       }
     },
     {
-      "id": "e-erasmus1516--quijote1605",
       "source": "erasmus1516",
       "target": "quijote1605",
       "value": 1,
@@ -16768,7 +16566,6 @@
       }
     },
     {
-      "id": "e-quijote1605--encyclopedie1751",
       "source": "quijote1605",
       "target": "encyclopedie1751",
       "value": 1,
@@ -16782,7 +16579,6 @@
       }
     },
     {
-      "id": "e-encyclopedie1751--smith1776",
       "source": "encyclopedie1751",
       "target": "smith1776",
       "value": 1,
@@ -16796,7 +16592,6 @@
       }
     },
     {
-      "id": "e-philip--chaeronea",
       "source": "philip",
       "target": "chaeronea",
       "value": 1,
@@ -16810,7 +16605,6 @@
       }
     },
     {
-      "id": "e-chaeronea--alexander",
       "source": "chaeronea",
       "target": "alexander",
       "value": 1,
@@ -16824,7 +16618,6 @@
       }
     },
     {
-      "id": "e-alexander--gaugamela",
       "source": "alexander",
       "target": "gaugamela",
       "value": 1,
@@ -16838,7 +16631,6 @@
       }
     },
     {
-      "id": "e-gaugamela--alexander-death",
       "source": "gaugamela",
       "target": "alexander-death",
       "value": 1,
@@ -16852,7 +16644,6 @@
       }
     },
     {
-      "id": "e-alexander-death--ipsus",
       "source": "alexander-death",
       "target": "ipsus",
       "value": 1,
@@ -16866,7 +16657,6 @@
       }
     },
     {
-      "id": "e-punic1--hannibal",
       "source": "punic1",
       "target": "hannibal",
       "value": 1,
@@ -16880,7 +16670,6 @@
       }
     },
     {
-      "id": "e-hannibal--cannae",
       "source": "hannibal",
       "target": "cannae",
       "value": 1,
@@ -16894,7 +16683,6 @@
       }
     },
     {
-      "id": "e-cannae--zama",
       "source": "cannae",
       "target": "zama",
       "value": 1,
@@ -16908,7 +16696,6 @@
       }
     },
     {
-      "id": "e-zama--carthage-corinth",
       "source": "zama",
       "target": "carthage-corinth",
       "value": 1,
@@ -16922,7 +16709,6 @@
       }
     },
     {
-      "id": "e-augustus--teutoburg",
       "source": "augustus",
       "target": "teutoburg",
       "value": 1,
@@ -16936,7 +16722,6 @@
       }
     },
     {
-      "id": "e-teutoburg--tiberius-emperor",
       "source": "teutoburg",
       "target": "tiberius-emperor",
       "value": 1,
@@ -16950,7 +16735,6 @@
       }
     },
     {
-      "id": "e-tiberius-emperor--claudius-britain",
       "source": "tiberius-emperor",
       "target": "claudius-britain",
       "value": 1,
@@ -16964,7 +16748,6 @@
       }
     },
     {
-      "id": "e-claudius-britain--boudica",
       "source": "claudius-britain",
       "target": "boudica",
       "value": 1,
@@ -16978,7 +16761,6 @@
       }
     },
     {
-      "id": "e-boudica--vesuvius",
       "source": "boudica",
       "target": "vesuvius",
       "value": 1,
@@ -16992,7 +16774,6 @@
       }
     },
     {
-      "id": "e-vesuvius--dacia",
       "source": "vesuvius",
       "target": "dacia",
       "value": 1,
@@ -17006,7 +16787,6 @@
       }
     },
     {
-      "id": "e-dacia--hadrian-wall",
       "source": "dacia",
       "target": "hadrian-wall",
       "value": 1,
@@ -17020,7 +16800,6 @@
       }
     },
     {
-      "id": "e-hadrian-wall--antonine-plague",
       "source": "hadrian-wall",
       "target": "antonine-plague",
       "value": 1,
@@ -17034,7 +16813,6 @@
       }
     },
     {
-      "id": "e-antonine-plague--constitutio",
       "source": "antonine-plague",
       "target": "constitutio",
       "value": 1,
@@ -17048,7 +16826,6 @@
       }
     },
     {
-      "id": "e-constitutio--third-century",
       "source": "constitutio",
       "target": "third-century",
       "value": 1,
@@ -17062,7 +16839,6 @@
       }
     },
     {
-      "id": "e-jesus--jerusalem70",
       "source": "jesus",
       "target": "jerusalem70",
       "value": 1,
@@ -17076,7 +16852,6 @@
       }
     },
     {
-      "id": "e-jerusalem70--persecution",
       "source": "jerusalem70",
       "target": "persecution",
       "value": 1,
@@ -17090,7 +16865,6 @@
       }
     },
     {
-      "id": "e-persecution--milan",
       "source": "persecution",
       "target": "milan",
       "value": 1,
@@ -17104,7 +16878,6 @@
       }
     },
     {
-      "id": "e-milan--nicaea",
       "source": "milan",
       "target": "nicaea",
       "value": 1,
@@ -17118,7 +16891,6 @@
       }
     },
     {
-      "id": "e-nicaea--thessalonica",
       "source": "nicaea",
       "target": "thessalonica",
       "value": 1,
@@ -17132,7 +16904,6 @@
       }
     },
     {
-      "id": "e-thessalonica--chalcedon",
       "source": "thessalonica",
       "target": "chalcedon",
       "value": 1,
@@ -17146,7 +16917,6 @@
       }
     },
     {
-      "id": "e-chalcedon--benedict",
       "source": "chalcedon",
       "target": "benedict",
       "value": 1,
@@ -17160,7 +16930,6 @@
       }
     },
     {
-      "id": "e-benedict--gregory",
       "source": "benedict",
       "target": "gregory",
       "value": 1,
@@ -17174,7 +16943,6 @@
       }
     },
     {
-      "id": "e-gregory--cluny910",
       "source": "gregory",
       "target": "cluny910",
       "value": 1,
@@ -17188,7 +16956,6 @@
       }
     },
     {
-      "id": "e-cluny910--schism1054",
       "source": "cluny910",
       "target": "schism1054",
       "value": 1,
@@ -17202,7 +16969,6 @@
       }
     },
     {
-      "id": "e-schism1054--lateran1215",
       "source": "schism1054",
       "target": "lateran1215",
       "value": 1,
@@ -17216,7 +16982,6 @@
       }
     },
     {
-      "id": "e-lateran1215--avignon1309",
       "source": "lateran1215",
       "target": "avignon1309",
       "value": 1,
@@ -17230,7 +16995,6 @@
       }
     },
     {
-      "id": "e-avignon1309--constance1414",
       "source": "avignon1309",
       "target": "constance1414",
       "value": 1,
@@ -17244,7 +17008,6 @@
       }
     },
     {
-      "id": "e-diocletian--tetrarchy",
       "source": "diocletian",
       "target": "tetrarchy",
       "value": 1,
@@ -17258,7 +17021,6 @@
       }
     },
     {
-      "id": "e-tetrarchy--milvian",
       "source": "tetrarchy",
       "target": "milvian",
       "value": 1,
@@ -17272,7 +17034,6 @@
       }
     },
     {
-      "id": "e-milvian--constantinople330",
       "source": "milvian",
       "target": "constantinople330",
       "value": 1,
@@ -17286,7 +17047,6 @@
       }
     },
     {
-      "id": "e-constantinople330--adrianople",
       "source": "constantinople330",
       "target": "adrianople",
       "value": 1,
@@ -17300,7 +17060,6 @@
       }
     },
     {
-      "id": "e-adrianople--division395",
       "source": "adrianople",
       "target": "division395",
       "value": 1,
@@ -17314,7 +17073,6 @@
       }
     },
     {
-      "id": "e-rome410--vandal-africa",
       "source": "rome410",
       "target": "vandal-africa",
       "value": 1,
@@ -17328,7 +17086,6 @@
       }
     },
     {
-      "id": "e-vandal-africa--catalaunian",
       "source": "vandal-africa",
       "target": "catalaunian",
       "value": 1,
@@ -17342,7 +17099,6 @@
       }
     },
     {
-      "id": "e-catalaunian--rome455",
       "source": "catalaunian",
       "target": "rome455",
       "value": 1,
@@ -17356,7 +17112,6 @@
       }
     },
     {
-      "id": "e-rome455--west476",
       "source": "rome455",
       "target": "west476",
       "value": 1,
@@ -17370,7 +17125,6 @@
       }
     },
     {
-      "id": "e-clovis--clovis-baptism",
       "source": "clovis",
       "target": "clovis-baptism",
       "value": 1,
@@ -17384,7 +17138,6 @@
       }
     },
     {
-      "id": "e-clovis-baptism--vouille",
       "source": "clovis-baptism",
       "target": "vouille",
       "value": 1,
@@ -17398,7 +17151,6 @@
       }
     },
     {
-      "id": "e-vouille--tours",
       "source": "vouille",
       "target": "tours",
       "value": 1,
@@ -17412,7 +17164,6 @@
       }
     },
     {
-      "id": "e-tours--pepin",
       "source": "tours",
       "target": "pepin",
       "value": 1,
@@ -17426,7 +17177,6 @@
       }
     },
     {
-      "id": "e-pepin--saxon-war",
       "source": "pepin",
       "target": "saxon-war",
       "value": 1,
@@ -17440,7 +17190,6 @@
       }
     },
     {
-      "id": "e-saxon-war--lombard774",
       "source": "saxon-war",
       "target": "lombard774",
       "value": 1,
@@ -17454,7 +17203,6 @@
       }
     },
     {
-      "id": "e-lombard774--charlemagne800",
       "source": "lombard774",
       "target": "charlemagne800",
       "value": 1,
@@ -17468,7 +17216,6 @@
       }
     },
     {
-      "id": "e-charlemagne800--strasbourg842",
       "source": "charlemagne800",
       "target": "strasbourg842",
       "value": 1,
@@ -17482,7 +17229,6 @@
       }
     },
     {
-      "id": "e-strasbourg842--verdun843",
       "source": "strasbourg842",
       "target": "verdun843",
       "value": 1,
@@ -17496,7 +17242,6 @@
       }
     },
     {
-      "id": "e-verdun843--normandy911",
       "source": "verdun843",
       "target": "normandy911",
       "value": 1,
@@ -17510,7 +17255,6 @@
       }
     },
     {
-      "id": "e-theodoric--gothic-war-end",
       "source": "theodoric",
       "target": "gothic-war-end",
       "value": 1,
@@ -17524,7 +17268,6 @@
       }
     },
     {
-      "id": "e-gothic-war-end--lombards",
       "source": "gothic-war-end",
       "target": "lombards",
       "value": 1,
@@ -17538,7 +17281,6 @@
       }
     },
     {
-      "id": "e-lombards--sicily1130",
       "source": "lombards",
       "target": "sicily1130",
       "value": 1,
@@ -17552,7 +17294,6 @@
       }
     },
     {
-      "id": "e-sicily1130--legnano1176",
       "source": "sicily1130",
       "target": "legnano1176",
       "value": 1,
@@ -17566,7 +17307,6 @@
       }
     },
     {
-      "id": "e-legnano1176--vespers1282",
       "source": "legnano1176",
       "target": "vespers1282",
       "value": 1,
@@ -17580,7 +17320,6 @@
       }
     },
     {
-      "id": "e-vespers1282--cosimo1434",
       "source": "vespers1282",
       "target": "cosimo1434",
       "value": 1,
@@ -17594,7 +17333,6 @@
       }
     },
     {
-      "id": "e-italian1494--pavia1525",
       "source": "italian1494",
       "target": "pavia1525",
       "value": 1,
@@ -17608,7 +17346,6 @@
       }
     },
     {
-      "id": "e-pavia1525--rome1527",
       "source": "pavia1525",
       "target": "rome1527",
       "value": 1,
@@ -17622,7 +17359,6 @@
       }
     },
     {
-      "id": "e-justinian-code--nika",
       "source": "justinian-code",
       "target": "nika",
       "value": 1,
@@ -17636,7 +17372,6 @@
       }
     },
     {
-      "id": "e-nika--vandal-conquest",
       "source": "nika",
       "target": "vandal-conquest",
       "value": 1,
@@ -17650,7 +17385,6 @@
       }
     },
     {
-      "id": "e-vandal-conquest--hagia-sophia",
       "source": "vandal-conquest",
       "target": "hagia-sophia",
       "value": 1,
@@ -17664,7 +17398,6 @@
       }
     },
     {
-      "id": "e-hagia-sophia--justinian-plague",
       "source": "hagia-sophia",
       "target": "justinian-plague",
       "value": 1,
@@ -17678,7 +17411,6 @@
       }
     },
     {
-      "id": "e-justinian-plague--heraclius",
       "source": "justinian-plague",
       "target": "heraclius",
       "value": 1,
@@ -17692,7 +17424,6 @@
       }
     },
     {
-      "id": "e-heraclius--nineveh",
       "source": "heraclius",
       "target": "nineveh",
       "value": 1,
@@ -17706,7 +17437,6 @@
       }
     },
     {
-      "id": "e-nineveh--yarmuk",
       "source": "nineveh",
       "target": "yarmuk",
       "value": 1,
@@ -17720,7 +17450,6 @@
       }
     },
     {
-      "id": "e-yarmuk--constantinople717",
       "source": "yarmuk",
       "target": "constantinople717",
       "value": 1,
@@ -17734,7 +17463,6 @@
       }
     },
     {
-      "id": "e-constantinople717--icons843",
       "source": "constantinople717",
       "target": "icons843",
       "value": 1,
@@ -17748,7 +17476,6 @@
       }
     },
     {
-      "id": "e-icons843--manzikert1071",
       "source": "icons843",
       "target": "manzikert1071",
       "value": 1,
@@ -17762,7 +17489,6 @@
       }
     },
     {
-      "id": "e-manzikert1071--constantinople1204",
       "source": "manzikert1071",
       "target": "constantinople1204",
       "value": 1,
@@ -17776,7 +17502,6 @@
       }
     },
     {
-      "id": "e-constantinople1261--var1439",
       "source": "constantinople1261",
       "target": "var1439",
       "value": 1,
@@ -17790,7 +17515,6 @@
       }
     },
     {
-      "id": "e-var1439--constantinople1453",
       "source": "var1439",
       "target": "constantinople1453",
       "value": 1,
@@ -17804,7 +17528,6 @@
       }
     },
     {
-      "id": "e-augustine-mission--whitby",
       "source": "augustine-mission",
       "target": "whitby",
       "value": 1,
@@ -17818,7 +17541,6 @@
       }
     },
     {
-      "id": "e-whitby--alfred",
       "source": "whitby",
       "target": "alfred",
       "value": 1,
@@ -17832,7 +17554,6 @@
       }
     },
     {
-      "id": "e-alfred--athelstan",
       "source": "alfred",
       "target": "athelstan",
       "value": 1,
@@ -17846,7 +17567,6 @@
       }
     },
     {
-      "id": "e-athelstan--canute1016",
       "source": "athelstan",
       "target": "canute1016",
       "value": 1,
@@ -17860,7 +17580,6 @@
       }
     },
     {
-      "id": "e-canute1016--hastings1066",
       "source": "canute1016",
       "target": "hastings1066",
       "value": 1,
@@ -17874,7 +17593,6 @@
       }
     },
     {
-      "id": "e-hastings1066--domesday1086",
       "source": "hastings1066",
       "target": "domesday1086",
       "value": 1,
@@ -17888,7 +17606,6 @@
       }
     },
     {
-      "id": "e-domesday1086--beckett1170",
       "source": "domesday1086",
       "target": "beckett1170",
       "value": 1,
@@ -17902,7 +17619,6 @@
       }
     },
     {
-      "id": "e-beckett1170--magna1215",
       "source": "beckett1170",
       "target": "magna1215",
       "value": 1,
@@ -17916,7 +17632,6 @@
       }
     },
     {
-      "id": "e-magna1215--montfort1265",
       "source": "magna1215",
       "target": "montfort1265",
       "value": 1,
@@ -17930,7 +17645,6 @@
       }
     },
     {
-      "id": "e-montfort1265--bannockburn1314",
       "source": "montfort1265",
       "target": "bannockburn1314",
       "value": 1,
@@ -17944,7 +17658,6 @@
       }
     },
     {
-      "id": "e-bannockburn1314--peasants1381",
       "source": "bannockburn1314",
       "target": "peasants1381",
       "value": 1,
@@ -17958,7 +17671,6 @@
       }
     },
     {
-      "id": "e-peasants1381--bosworth1485",
       "source": "peasants1381",
       "target": "bosworth1485",
       "value": 1,
@@ -17972,7 +17684,6 @@
       }
     },
     {
-      "id": "e-bosworth1485--supremacy1534",
       "source": "bosworth1485",
       "target": "supremacy1534",
       "value": 1,
@@ -17986,7 +17697,6 @@
       }
     },
     {
-      "id": "e-supremacy1534--elizabeth1558",
       "source": "supremacy1534",
       "target": "elizabeth1558",
       "value": 1,
@@ -18000,7 +17710,6 @@
       }
     },
     {
-      "id": "e-elizabeth1558--crowns1603",
       "source": "elizabeth1558",
       "target": "crowns1603",
       "value": 1,
@@ -18014,7 +17723,6 @@
       }
     },
     {
-      "id": "e-crowns1603--petition1628",
       "source": "crowns1603",
       "target": "petition1628",
       "value": 1,
@@ -18028,7 +17736,6 @@
       }
     },
     {
-      "id": "e-petition1628--civil1642",
       "source": "petition1628",
       "target": "civil1642",
       "value": 1,
@@ -18042,7 +17749,6 @@
       }
     },
     {
-      "id": "e-civil1642--charles1649",
       "source": "civil1642",
       "target": "charles1649",
       "value": 1,
@@ -18056,7 +17762,6 @@
       }
     },
     {
-      "id": "e-charles1649--protector1653",
       "source": "charles1649",
       "target": "protector1653",
       "value": 1,
@@ -18070,7 +17775,6 @@
       }
     },
     {
-      "id": "e-protector1653--restoration1660",
       "source": "protector1653",
       "target": "restoration1660",
       "value": 1,
@@ -18084,7 +17788,6 @@
       }
     },
     {
-      "id": "e-restoration1660--habeas1679",
       "source": "restoration1660",
       "target": "habeas1679",
       "value": 1,
@@ -18098,7 +17801,6 @@
       }
     },
     {
-      "id": "e-habeas1679--revolution1688",
       "source": "habeas1679",
       "target": "revolution1688",
       "value": 1,
@@ -18112,7 +17814,6 @@
       }
     },
     {
-      "id": "e-revolution1688--rights1689",
       "source": "revolution1688",
       "target": "rights1689",
       "value": 1,
@@ -18126,7 +17827,6 @@
       }
     },
     {
-      "id": "e-rights1689--union1707",
       "source": "rights1689",
       "target": "union1707",
       "value": 1,
@@ -18140,7 +17840,6 @@
       }
     },
     {
-      "id": "e-union1707--ireland1798",
       "source": "union1707",
       "target": "ireland1798",
       "value": 1,
@@ -18154,7 +17853,6 @@
       }
     },
     {
-      "id": "e-ireland1798--union1801",
       "source": "ireland1798",
       "target": "union1801",
       "value": 1,
@@ -18168,7 +17866,6 @@
       }
     },
     {
-      "id": "e-union1801--famine1845",
       "source": "union1801",
       "target": "famine1845",
       "value": 1,
@@ -18182,7 +17879,6 @@
       }
     },
     {
-      "id": "e-famine1845--easter1916",
       "source": "famine1845",
       "target": "easter1916",
       "value": 1,
@@ -18196,7 +17892,6 @@
       }
     },
     {
-      "id": "e-easter1916--ireland1919",
       "source": "easter1916",
       "target": "ireland1919",
       "value": 1,
@@ -18210,7 +17905,6 @@
       }
     },
     {
-      "id": "e-ireland1919--ireland1921",
       "source": "ireland1919",
       "target": "ireland1921",
       "value": 1,
@@ -18224,7 +17918,6 @@
       }
     },
     {
-      "id": "e-ireland1921--irishcivil1922",
       "source": "ireland1921",
       "target": "irishcivil1922",
       "value": 1,
@@ -18238,7 +17931,6 @@
       }
     },
     {
-      "id": "e-irishcivil1922--bloody1972",
       "source": "irishcivil1922",
       "target": "bloody1972",
       "value": 1,
@@ -18252,7 +17944,6 @@
       }
     },
     {
-      "id": "e-bulgaria681--boris-baptism",
       "source": "bulgaria681",
       "target": "boris-baptism",
       "value": 1,
@@ -18266,7 +17957,6 @@
       }
     },
     {
-      "id": "e-boris-baptism--bulgaria1018",
       "source": "boris-baptism",
       "target": "bulgaria1018",
       "value": 1,
@@ -18280,7 +17970,6 @@
       }
     },
     {
-      "id": "e-bulgaria1018--bulgaria1185",
       "source": "bulgaria1018",
       "target": "bulgaria1185",
       "value": 1,
@@ -18294,7 +17983,6 @@
       }
     },
     {
-      "id": "e-bulgaria1185--serbia1217",
       "source": "bulgaria1185",
       "target": "serbia1217",
       "value": 1,
@@ -18308,7 +17996,6 @@
       }
     },
     {
-      "id": "e-serbia1217--dusan1346",
       "source": "serbia1217",
       "target": "dusan1346",
       "value": 1,
@@ -18322,7 +18009,6 @@
       }
     },
     {
-      "id": "e-dusan1346--kosovo1389",
       "source": "dusan1346",
       "target": "kosovo1389",
       "value": 1,
@@ -18336,7 +18022,6 @@
       }
     },
     {
-      "id": "e-kosovo1389--mohacs1526",
       "source": "kosovo1389",
       "target": "mohacs1526",
       "value": 1,
@@ -18350,7 +18035,6 @@
       }
     },
     {
-      "id": "e-mohacs1526--vienna1529",
       "source": "mohacs1526",
       "target": "vienna1529",
       "value": 1,
@@ -18364,7 +18048,6 @@
       }
     },
     {
-      "id": "e-vienna1529--buda1541",
       "source": "vienna1529",
       "target": "buda1541",
       "value": 1,
@@ -18378,7 +18061,6 @@
       }
     },
     {
-      "id": "e-buda1541--lepanto1571",
       "source": "buda1541",
       "target": "lepanto1571",
       "value": 1,
@@ -18392,7 +18074,6 @@
       }
     },
     {
-      "id": "e-lepanto1571--vienna1683",
       "source": "lepanto1571",
       "target": "vienna1683",
       "value": 1,
@@ -18406,7 +18087,6 @@
       }
     },
     {
-      "id": "e-vienna1683--karlowitz1699",
       "source": "vienna1683",
       "target": "karlowitz1699",
       "value": 1,
@@ -18420,7 +18100,6 @@
       }
     },
     {
-      "id": "e-karlowitz1699--greek1821",
       "source": "karlowitz1699",
       "target": "greek1821",
       "value": 1,
@@ -18434,7 +18113,6 @@
       }
     },
     {
-      "id": "e-greek1821--navarino1827",
       "source": "greek1821",
       "target": "navarino1827",
       "value": 1,
@@ -18448,7 +18126,6 @@
       }
     },
     {
-      "id": "e-navarino1827--tanzimat1839",
       "source": "navarino1827",
       "target": "tanzimat1839",
       "value": 1,
@@ -18462,7 +18139,6 @@
       }
     },
     {
-      "id": "e-tanzimat1839--romania1859",
       "source": "tanzimat1839",
       "target": "romania1859",
       "value": 1,
@@ -18476,7 +18152,6 @@
       }
     },
     {
-      "id": "e-romania1859--berlin1878",
       "source": "romania1859",
       "target": "berlin1878",
       "value": 1,
@@ -18490,7 +18165,6 @@
       }
     },
     {
-      "id": "e-berlin1878--armenian1894",
       "source": "berlin1878",
       "target": "armenian1894",
       "value": 1,
@@ -18504,7 +18178,6 @@
       }
     },
     {
-      "id": "e-armenian1894--youngturk1908",
       "source": "armenian1894",
       "target": "youngturk1908",
       "value": 1,
@@ -18518,7 +18191,6 @@
       }
     },
     {
-      "id": "e-youngturk1908--balkan1912",
       "source": "youngturk1908",
       "target": "balkan1912",
       "value": 1,
@@ -18532,7 +18204,6 @@
       }
     },
     {
-      "id": "e-balkan1912--balkan1913",
       "source": "balkan1912",
       "target": "balkan1913",
       "value": 1,
@@ -18546,7 +18217,6 @@
       }
     },
     {
-      "id": "e-iberia711--cordoba-emirate",
       "source": "iberia711",
       "target": "cordoba-emirate",
       "value": 1,
@@ -18560,7 +18230,6 @@
       }
     },
     {
-      "id": "e-cordoba-emirate--cordoba929",
       "source": "cordoba-emirate",
       "target": "cordoba929",
       "value": 1,
@@ -18574,7 +18243,6 @@
       }
     },
     {
-      "id": "e-cordoba929--taifas1031",
       "source": "cordoba929",
       "target": "taifas1031",
       "value": 1,
@@ -18588,7 +18256,6 @@
       }
     },
     {
-      "id": "e-taifas1031--toledo1085",
       "source": "taifas1031",
       "target": "toledo1085",
       "value": 1,
@@ -18602,7 +18269,6 @@
       }
     },
     {
-      "id": "e-toledo1085--portugal1143",
       "source": "toledo1085",
       "target": "portugal1143",
       "value": 1,
@@ -18616,7 +18282,6 @@
       }
     },
     {
-      "id": "e-portugal1143--lisbon1147",
       "source": "portugal1143",
       "target": "lisbon1147",
       "value": 1,
@@ -18630,7 +18295,6 @@
       }
     },
     {
-      "id": "e-lisbon1147--portugal1179",
       "source": "lisbon1147",
       "target": "portugal1179",
       "value": 1,
@@ -18644,7 +18308,6 @@
       }
     },
     {
-      "id": "e-portugal1179--las-navas1212",
       "source": "portugal1179",
       "target": "las-navas1212",
       "value": 1,
@@ -18658,7 +18321,6 @@
       }
     },
     {
-      "id": "e-las-navas1212--seville1248",
       "source": "las-navas1212",
       "target": "seville1248",
       "value": 1,
@@ -18672,7 +18334,6 @@
       }
     },
     {
-      "id": "e-seville1248--inquisition1478",
       "source": "seville1248",
       "target": "inquisition1478",
       "value": 1,
@@ -18686,7 +18347,6 @@
       }
     },
     {
-      "id": "e-inquisition1478--granada1492",
       "source": "inquisition1478",
       "target": "granada1492",
       "value": 1,
@@ -18700,7 +18360,6 @@
       }
     },
     {
-      "id": "e-expulsion1492--portugal1640",
       "source": "expulsion1492",
       "target": "portugal1640",
       "value": 1,
@@ -18714,7 +18373,6 @@
       }
     },
     {
-      "id": "e-portugal1640--catalonia1640",
       "source": "portugal1640",
       "target": "catalonia1640",
       "value": 1,
@@ -18728,7 +18386,6 @@
       }
     },
     {
-      "id": "e-catalonia1640--lisbon1755",
       "source": "catalonia1640",
       "target": "lisbon1755",
       "value": 1,
@@ -18742,7 +18399,6 @@
       }
     },
     {
-      "id": "e-lisbon1755--cadiz1812",
       "source": "lisbon1755",
       "target": "cadiz1812",
       "value": 1,
@@ -18756,7 +18412,6 @@
       }
     },
     {
-      "id": "e-cadiz1812--portugal1910",
       "source": "cadiz1812",
       "target": "portugal1910",
       "value": 1,
@@ -18770,7 +18425,6 @@
       }
     },
     {
-      "id": "e-lindisfarne--althing930",
       "source": "lindisfarne",
       "target": "althing930",
       "value": 1,
@@ -18784,7 +18438,6 @@
       }
     },
     {
-      "id": "e-althing930--jelling",
       "source": "althing930",
       "target": "jelling",
       "value": 1,
@@ -18798,7 +18451,6 @@
       }
     },
     {
-      "id": "e-jelling--vinland",
       "source": "jelling",
       "target": "vinland",
       "value": 1,
@@ -18812,7 +18464,6 @@
       }
     },
     {
-      "id": "e-vinland--kalmar1397",
       "source": "vinland",
       "target": "kalmar1397",
       "value": 1,
@@ -18826,7 +18477,6 @@
       }
     },
     {
-      "id": "e-kalmar1397--gustav1523",
       "source": "kalmar1397",
       "target": "gustav1523",
       "value": 1,
@@ -18840,7 +18490,6 @@
       }
     },
     {
-      "id": "e-gustav1523--danish1660",
       "source": "gustav1523",
       "target": "danish1660",
       "value": 1,
@@ -18854,7 +18503,6 @@
       }
     },
     {
-      "id": "e-danish1660--northern1700",
       "source": "danish1660",
       "target": "northern1700",
       "value": 1,
@@ -18868,7 +18516,6 @@
       }
     },
     {
-      "id": "e-poltava1709--eidsvoll1814",
       "source": "poltava1709",
       "target": "eidsvoll1814",
       "value": 1,
@@ -18882,7 +18529,6 @@
       }
     },
     {
-      "id": "e-eidsvoll1814--norway1905",
       "source": "eidsvoll1814",
       "target": "norway1905",
       "value": 1,
@@ -18896,7 +18542,6 @@
       }
     },
     {
-      "id": "e-norway1905--finland1917",
       "source": "norway1905",
       "target": "finland1917",
       "value": 1,
@@ -18910,7 +18555,6 @@
       }
     },
     {
-      "id": "e-finland1917--finnish1918",
       "source": "finland1917",
       "target": "finnish1918",
       "value": 1,
@@ -18924,7 +18568,6 @@
       }
     },
     {
-      "id": "e-kyiv882--volodymyr988",
       "source": "kyiv882",
       "target": "volodymyr988",
       "value": 1,
@@ -18938,7 +18581,6 @@
       }
     },
     {
-      "id": "e-volodymyr988--kyiv1240",
       "source": "volodymyr988",
       "target": "kyiv1240",
       "value": 1,
@@ -18952,7 +18594,6 @@
       }
     },
     {
-      "id": "e-kyiv1240--kulikovo1380",
       "source": "kyiv1240",
       "target": "kulikovo1380",
       "value": 1,
@@ -18966,7 +18607,6 @@
       }
     },
     {
-      "id": "e-kulikovo1380--ugra1480",
       "source": "kulikovo1380",
       "target": "ugra1480",
       "value": 1,
@@ -18980,7 +18620,6 @@
       }
     },
     {
-      "id": "e-ugra1480--ivan1547",
       "source": "ugra1480",
       "target": "ivan1547",
       "value": 1,
@@ -18994,7 +18633,6 @@
       }
     },
     {
-      "id": "e-ivan1547--oprichnina1565",
       "source": "ivan1547",
       "target": "oprichnina1565",
       "value": 1,
@@ -19008,7 +18646,6 @@
       }
     },
     {
-      "id": "e-oprichnina1565--romanov1613",
       "source": "oprichnina1565",
       "target": "romanov1613",
       "value": 1,
@@ -19022,7 +18659,6 @@
       }
     },
     {
-      "id": "e-romanov1613--khmelnytsky1648",
       "source": "romanov1613",
       "target": "khmelnytsky1648",
       "value": 1,
@@ -19036,7 +18672,6 @@
       }
     },
     {
-      "id": "e-khmelnytsky1648--ulozhenie1649",
       "source": "khmelnytsky1648",
       "target": "ulozhenie1649",
       "value": 1,
@@ -19050,7 +18685,6 @@
       }
     },
     {
-      "id": "e-ulozhenie1649--pereiaslav1654",
       "source": "ulozhenie1649",
       "target": "pereiaslav1654",
       "value": 1,
@@ -19064,7 +18698,6 @@
       }
     },
     {
-      "id": "e-andrusovo1667--petersburg1703",
       "source": "andrusovo1667",
       "target": "petersburg1703",
       "value": 1,
@@ -19078,7 +18711,6 @@
       }
     },
     {
-      "id": "e-petersburg1703--nystad1721",
       "source": "petersburg1703",
       "target": "nystad1721",
       "value": 1,
@@ -19092,7 +18724,6 @@
       }
     },
     {
-      "id": "e-nystad1721--catherine1762",
       "source": "nystad1721",
       "target": "catherine1762",
       "value": 1,
@@ -19106,7 +18737,6 @@
       }
     },
     {
-      "id": "e-catherine1762--pugachev1773",
       "source": "catherine1762",
       "target": "pugachev1773",
       "value": 1,
@@ -19120,7 +18750,6 @@
       }
     },
     {
-      "id": "e-pugachev1773--crimea1783",
       "source": "pugachev1773",
       "target": "crimea1783",
       "value": 1,
@@ -19134,7 +18763,6 @@
       }
     },
     {
-      "id": "e-crimea1783--decembrists1825",
       "source": "crimea1783",
       "target": "decembrists1825",
       "value": 1,
@@ -19148,7 +18776,6 @@
       }
     },
     {
-      "id": "e-decembrists1825--emancipation1861",
       "source": "decembrists1825",
       "target": "emancipation1861",
       "value": 1,
@@ -19162,7 +18789,6 @@
       }
     },
     {
-      "id": "e-emancipation1861--russia1905",
       "source": "emancipation1861",
       "target": "russia1905",
       "value": 1,
@@ -19176,7 +18802,6 @@
       }
     },
     {
-      "id": "e-lechfeld955--otto962",
       "source": "lechfeld955",
       "target": "otto962",
       "value": 1,
@@ -19190,7 +18815,6 @@
       }
     },
     {
-      "id": "e-canossa1077--worms1122",
       "source": "canossa1077",
       "target": "worms1122",
       "value": 1,
@@ -19204,7 +18828,6 @@
       }
     },
     {
-      "id": "e-worms1122--marchfeld1278",
       "source": "worms1122",
       "target": "marchfeld1278",
       "value": 1,
@@ -19218,7 +18841,6 @@
       }
     },
     {
-      "id": "e-marchfeld1278--swiss1291",
       "source": "marchfeld1278",
       "target": "swiss1291",
       "value": 1,
@@ -19232,7 +18854,6 @@
       }
     },
     {
-      "id": "e-swiss1291--golden1356",
       "source": "swiss1291",
       "target": "golden1356",
       "value": 1,
@@ -19246,7 +18867,6 @@
       }
     },
     {
-      "id": "e-mieszko966--istvan1000",
       "source": "mieszko966",
       "target": "istvan1000",
       "value": 1,
@@ -19260,7 +18880,6 @@
       }
     },
     {
-      "id": "e-istvan1000--goldenbull1222",
       "source": "istvan1000",
       "target": "goldenbull1222",
       "value": 1,
@@ -19274,7 +18893,6 @@
       }
     },
     {
-      "id": "e-goldenbull1222--mohi1241",
       "source": "goldenbull1222",
       "target": "mohi1241",
       "value": 1,
@@ -19288,7 +18906,6 @@
       }
     },
     {
-      "id": "e-mohi1241--krewo1385",
       "source": "mohi1241",
       "target": "krewo1385",
       "value": 1,
@@ -19302,7 +18919,6 @@
       }
     },
     {
-      "id": "e-krewo1385--grunwald1410",
       "source": "krewo1385",
       "target": "grunwald1410",
       "value": 1,
@@ -19316,7 +18932,6 @@
       }
     },
     {
-      "id": "e-grunwald1410--hus1415",
       "source": "grunwald1410",
       "target": "hus1415",
       "value": 1,
@@ -19330,7 +18945,6 @@
       }
     },
     {
-      "id": "e-hus1415--hussite1419",
       "source": "hus1415",
       "target": "hussite1419",
       "value": 1,
@@ -19344,7 +18958,6 @@
       }
     },
     {
-      "id": "e-hussite1419--prussia1525",
       "source": "hussite1419",
       "target": "prussia1525",
       "value": 1,
@@ -19358,7 +18971,6 @@
       }
     },
     {
-      "id": "e-prussia1525--lublin1569",
       "source": "prussia1525",
       "target": "lublin1569",
       "value": 1,
@@ -19372,7 +18984,6 @@
       }
     },
     {
-      "id": "e-lublin1569--warsaw1573",
       "source": "lublin1569",
       "target": "warsaw1573",
       "value": 1,
@@ -19386,7 +18997,6 @@
       }
     },
     {
-      "id": "e-warsaw1573--deluge1655",
       "source": "warsaw1573",
       "target": "deluge1655",
       "value": 1,
@@ -19400,7 +19010,6 @@
       }
     },
     {
-      "id": "e-deluge1655--partition1772",
       "source": "deluge1655",
       "target": "partition1772",
       "value": 1,
@@ -19414,7 +19023,6 @@
       }
     },
     {
-      "id": "e-poland1791--kosciuszko1794",
       "source": "poland1791",
       "target": "kosciuszko1794",
       "value": 1,
@@ -19428,7 +19036,6 @@
       }
     },
     {
-      "id": "e-kosciuszko1794--partition1795",
       "source": "kosciuszko1794",
       "target": "partition1795",
       "value": 1,
@@ -19442,7 +19049,6 @@
       }
     },
     {
-      "id": "e-partition1795--poland1830",
       "source": "partition1795",
       "target": "poland1830",
       "value": 1,
@@ -19456,7 +19062,6 @@
       }
     },
     {
-      "id": "e-poland1830--january1863",
       "source": "poland1830",
       "target": "january1863",
       "value": 1,
@@ -19470,7 +19075,6 @@
       }
     },
     {
-      "id": "e-january1863--ausgleich1867",
       "source": "january1863",
       "target": "ausgleich1867",
       "value": 1,
@@ -19484,7 +19088,6 @@
       }
     },
     {
-      "id": "e-hugh987--albigensian1209",
       "source": "hugh987",
       "target": "albigensian1209",
       "value": 1,
@@ -19498,7 +19101,6 @@
       }
     },
     {
-      "id": "e-albigensian1209--bouvines1214",
       "source": "albigensian1209",
       "target": "bouvines1214",
       "value": 1,
@@ -19512,7 +19114,6 @@
       }
     },
     {
-      "id": "e-bouvines1214--hundred1337",
       "source": "bouvines1214",
       "target": "hundred1337",
       "value": 1,
@@ -19526,7 +19127,6 @@
       }
     },
     {
-      "id": "e-hundred1337--jacquerie1358",
       "source": "hundred1337",
       "target": "jacquerie1358",
       "value": 1,
@@ -19540,7 +19140,6 @@
       }
     },
     {
-      "id": "e-jacquerie1358--jeanne1429",
       "source": "jacquerie1358",
       "target": "jeanne1429",
       "value": 1,
@@ -19554,7 +19153,6 @@
       }
     },
     {
-      "id": "e-jeanne1429--castillon1453",
       "source": "jeanne1429",
       "target": "castillon1453",
       "value": 1,
@@ -19568,7 +19166,6 @@
       }
     },
     {
-      "id": "e-religionwars1562--bartholomew1572",
       "source": "religionwars1562",
       "target": "bartholomew1572",
       "value": 1,
@@ -19582,7 +19179,6 @@
       }
     },
     {
-      "id": "e-bartholomew1572--nantes1598",
       "source": "bartholomew1572",
       "target": "nantes1598",
       "value": 1,
@@ -19596,7 +19192,6 @@
       }
     },
     {
-      "id": "e-nantes1598--fronde1648",
       "source": "nantes1598",
       "target": "fronde1648",
       "value": 1,
@@ -19610,7 +19205,6 @@
       }
     },
     {
-      "id": "e-fronde1648--pyrenees1659",
       "source": "fronde1648",
       "target": "pyrenees1659",
       "value": 1,
@@ -19624,7 +19218,6 @@
       }
     },
     {
-      "id": "e-pyrenees1659--louis1661",
       "source": "pyrenees1659",
       "target": "louis1661",
       "value": 1,
@@ -19638,7 +19231,6 @@
       }
     },
     {
-      "id": "e-louis1661--fontainebleau1685",
       "source": "louis1661",
       "target": "fontainebleau1685",
       "value": 1,
@@ -19652,7 +19244,6 @@
       }
     },
     {
-      "id": "e-clermont1095--rhineland1096",
       "source": "clermont1095",
       "target": "rhineland1096",
       "value": 1,
@@ -19666,7 +19257,6 @@
       }
     },
     {
-      "id": "e-rhineland1096--jerusalem1099",
       "source": "rhineland1096",
       "target": "jerusalem1099",
       "value": 1,
@@ -19680,7 +19270,6 @@
       }
     },
     {
-      "id": "e-jerusalem1099--hattin1187",
       "source": "jerusalem1099",
       "target": "hattin1187",
       "value": 1,
@@ -19694,7 +19283,6 @@
       }
     },
     {
-      "id": "e-lubeck1159--famine1315",
       "source": "lubeck1159",
       "target": "famine1315",
       "value": 1,
@@ -19708,7 +19296,6 @@
       }
     },
     {
-      "id": "e-famine1315--blackdeath1347",
       "source": "famine1315",
       "target": "blackdeath1347",
       "value": 1,
@@ -19722,7 +19309,6 @@
       }
     },
     {
-      "id": "e-blackdeath1347--bank1694",
       "source": "blackdeath1347",
       "target": "bank1694",
       "value": 1,
@@ -19736,7 +19322,6 @@
       }
     },
     {
-      "id": "e-teutonic1230--mindaugas1253",
       "source": "teutonic1230",
       "target": "mindaugas1253",
       "value": 1,
@@ -19750,7 +19335,6 @@
       }
     },
     {
-      "id": "e-osman1302--var1444",
       "source": "osman1302",
       "target": "var1444",
       "value": 1,
@@ -19764,7 +19348,6 @@
       }
     },
     {
-      "id": "e-lagos1444--dias1488",
       "source": "lagos1444",
       "target": "dias1488",
       "value": 1,
@@ -19778,7 +19361,6 @@
       }
     },
     {
-      "id": "e-dias1488--columbus1492",
       "source": "dias1488",
       "target": "columbus1492",
       "value": 1,
@@ -19792,7 +19374,6 @@
       }
     },
     {
-      "id": "e-tordesillas1494--gama1498",
       "source": "tordesillas1494",
       "target": "gama1498",
       "value": 1,
@@ -19806,7 +19387,6 @@
       }
     },
     {
-      "id": "e-gama1498--magellan1519",
       "source": "gama1498",
       "target": "magellan1519",
       "value": 1,
@@ -19820,7 +19400,6 @@
       }
     },
     {
-      "id": "e-magellan1519--armada1588",
       "source": "magellan1519",
       "target": "armada1588",
       "value": 1,
@@ -19834,7 +19413,6 @@
       }
     },
     {
-      "id": "e-armada1588--eic1600",
       "source": "armada1588",
       "target": "eic1600",
       "value": 1,
@@ -19848,7 +19426,6 @@
       }
     },
     {
-      "id": "e-eic1600--voc1602",
       "source": "eic1600",
       "target": "voc1602",
       "value": 1,
@@ -19862,7 +19439,6 @@
       }
     },
     {
-      "id": "e-voc1602--america1776",
       "source": "voc1602",
       "target": "america1776",
       "value": 1,
@@ -19876,7 +19452,6 @@
       }
     },
     {
-      "id": "e-america1776--haiti1791",
       "source": "america1776",
       "target": "haiti1791",
       "value": 1,
@@ -19890,7 +19465,6 @@
       }
     },
     {
-      "id": "e-haiti1791--haiti1804",
       "source": "haiti1791",
       "target": "haiti1804",
       "value": 1,
@@ -19904,7 +19478,6 @@
       }
     },
     {
-      "id": "e-luther1517--worms1521",
       "source": "luther1517",
       "target": "worms1521",
       "value": 1,
@@ -19918,7 +19491,6 @@
       }
     },
     {
-      "id": "e-worms1521--peasants1525",
       "source": "worms1521",
       "target": "peasants1525",
       "value": 1,
@@ -19932,7 +19504,6 @@
       }
     },
     {
-      "id": "e-peasants1525--augsburg1530",
       "source": "peasants1525",
       "target": "augsburg1530",
       "value": 1,
@@ -19946,7 +19517,6 @@
       }
     },
     {
-      "id": "e-augsburg1530--calvin1536",
       "source": "augsburg1530",
       "target": "calvin1536",
       "value": 1,
@@ -19960,7 +19530,6 @@
       }
     },
     {
-      "id": "e-calvin1536--jesuits1540",
       "source": "calvin1536",
       "target": "jesuits1540",
       "value": 1,
@@ -19974,7 +19543,6 @@
       }
     },
     {
-      "id": "e-jesuits1540--trent1545",
       "source": "jesuits1540",
       "target": "trent1545",
       "value": 1,
@@ -19988,7 +19556,6 @@
       }
     },
     {
-      "id": "e-trent1545--augsburg1555",
       "source": "trent1545",
       "target": "augsburg1555",
       "value": 1,
@@ -20002,7 +19569,6 @@
       }
     },
     {
-      "id": "e-charles1519--prussia1701",
       "source": "charles1519",
       "target": "prussia1701",
       "value": 1,
@@ -20016,7 +19582,6 @@
       }
     },
     {
-      "id": "e-prussia1701--austrian1740",
       "source": "prussia1701",
       "target": "austrian1740",
       "value": 1,
@@ -20030,7 +19595,6 @@
       }
     },
     {
-      "id": "e-austrian1740--joseph1781",
       "source": "austrian1740",
       "target": "joseph1781",
       "value": 1,
@@ -20044,7 +19608,6 @@
       }
     },
     {
-      "id": "e-joseph1781--austria1804",
       "source": "joseph1781",
       "target": "austria1804",
       "value": 1,
@@ -20058,7 +19621,6 @@
       }
     },
     {
-      "id": "e-austria1804--hre1806",
       "source": "austria1804",
       "target": "hre1806",
       "value": 1,
@@ -20072,7 +19634,6 @@
       }
     },
     {
-      "id": "e-hre1806--zollverein1834",
       "source": "hre1806",
       "target": "zollverein1834",
       "value": 1,
@@ -20086,7 +19647,6 @@
       }
     },
     {
-      "id": "e-copernicus1543--vesalius1543",
       "source": "copernicus1543",
       "target": "vesalius1543",
       "value": 1,
@@ -20100,7 +19660,6 @@
       }
     },
     {
-      "id": "e-vesalius1543--calendar1582",
       "source": "vesalius1543",
       "target": "calendar1582",
       "value": 1,
@@ -20114,7 +19673,6 @@
       }
     },
     {
-      "id": "e-calendar1582--galileo1610",
       "source": "calendar1582",
       "target": "galileo1610",
       "value": 1,
@@ -20128,7 +19686,6 @@
       }
     },
     {
-      "id": "e-galileo1610--galileo1633",
       "source": "galileo1610",
       "target": "galileo1633",
       "value": 1,
@@ -20142,7 +19699,6 @@
       }
     },
     {
-      "id": "e-galileo1633--royalsociety1662",
       "source": "galileo1633",
       "target": "royalsociety1662",
       "value": 1,
@@ -20156,7 +19712,6 @@
       }
     },
     {
-      "id": "e-royalsociety1662--newton1687",
       "source": "royalsociety1662",
       "target": "newton1687",
       "value": 1,
@@ -20170,7 +19725,6 @@
       }
     },
     {
-      "id": "e-newton1687--watt1769",
       "source": "newton1687",
       "target": "watt1769",
       "value": 1,
@@ -20184,7 +19738,6 @@
       }
     },
     {
-      "id": "e-watt1769--jenner1796",
       "source": "watt1769",
       "target": "jenner1796",
       "value": 1,
@@ -20198,7 +19751,6 @@
       }
     },
     {
-      "id": "e-jenner1796--darwin1859",
       "source": "jenner1796",
       "target": "darwin1859",
       "value": 1,
@@ -20212,7 +19764,6 @@
       }
     },
     {
-      "id": "e-darwin1859--pasteur1885",
       "source": "darwin1859",
       "target": "pasteur1885",
       "value": 1,
@@ -20226,7 +19777,6 @@
       }
     },
     {
-      "id": "e-pasteur1885--radioactivity1898",
       "source": "pasteur1885",
       "target": "radioactivity1898",
       "value": 1,
@@ -20240,7 +19790,6 @@
       }
     },
     {
-      "id": "e-radioactivity1898--einstein1905",
       "source": "radioactivity1898",
       "target": "einstein1905",
       "value": 1,
@@ -20254,7 +19803,6 @@
       }
     },
     {
-      "id": "e-einstein1905--dna1953",
       "source": "einstein1905",
       "target": "dna1953",
       "value": 1,
@@ -20268,7 +19816,6 @@
       }
     },
     {
-      "id": "e-dna1953--sputnik1957",
       "source": "dna1953",
       "target": "sputnik1957",
       "value": 1,
@@ -20282,7 +19829,6 @@
       }
     },
     {
-      "id": "e-sputnik1957--gagarin1961",
       "source": "sputnik1957",
       "target": "gagarin1961",
       "value": 1,
@@ -20296,7 +19842,6 @@
       }
     },
     {
-      "id": "e-dutch1568--utrecht1579",
       "source": "dutch1568",
       "target": "utrecht1579",
       "value": 1,
@@ -20310,7 +19855,6 @@
       }
     },
     {
-      "id": "e-utrecht1579--abjuration1581",
       "source": "utrecht1579",
       "target": "abjuration1581",
       "value": 1,
@@ -20324,7 +19868,6 @@
       }
     },
     {
-      "id": "e-abjuration1581--rampjaar1672",
       "source": "abjuration1581",
       "target": "rampjaar1672",
       "value": 1,
@@ -20338,7 +19881,6 @@
       }
     },
     {
-      "id": "e-rampjaar1672--belgium1830",
       "source": "rampjaar1672",
       "target": "belgium1830",
       "value": 1,
@@ -20352,7 +19894,6 @@
       }
     },
     {
-      "id": "e-prague1618--white1620",
       "source": "prague1618",
       "target": "white1620",
       "value": 1,
@@ -20366,7 +19907,6 @@
       }
     },
     {
-      "id": "e-white1620--swedish1630",
       "source": "white1620",
       "target": "swedish1630",
       "value": 1,
@@ -20380,7 +19920,6 @@
       }
     },
     {
-      "id": "e-swedish1630--france1635",
       "source": "swedish1630",
       "target": "france1635",
       "value": 1,
@@ -20394,7 +19933,6 @@
       }
     },
     {
-      "id": "e-france1635--westphalia1648",
       "source": "france1635",
       "target": "westphalia1648",
       "value": 1,
@@ -20408,7 +19946,6 @@
       }
     },
     {
-      "id": "e-succession1701--utrecht1713",
       "source": "succession1701",
       "target": "utrecht1713",
       "value": 1,
@@ -20422,7 +19959,6 @@
       }
     },
     {
-      "id": "e-utrecht1713--seven1756",
       "source": "utrecht1713",
       "target": "seven1756",
       "value": 1,
@@ -20436,7 +19972,6 @@
       }
     },
     {
-      "id": "e-estates1789--bastille1789",
       "source": "estates1789",
       "target": "bastille1789",
       "value": 1,
@@ -20450,7 +19985,6 @@
       }
     },
     {
-      "id": "e-bastille1789--rights1789",
       "source": "bastille1789",
       "target": "rights1789",
       "value": 1,
@@ -20464,7 +19998,6 @@
       }
     },
     {
-      "id": "e-rights1789--women1789",
       "source": "rights1789",
       "target": "women1789",
       "value": 1,
@@ -20478,7 +20011,6 @@
       }
     },
     {
-      "id": "e-women1789--constitution1791",
       "source": "women1789",
       "target": "constitution1791",
       "value": 1,
@@ -20492,7 +20024,6 @@
       }
     },
     {
-      "id": "e-constitution1791--republic1792",
       "source": "constitution1791",
       "target": "republic1792",
       "value": 1,
@@ -20506,7 +20037,6 @@
       }
     },
     {
-      "id": "e-republic1792--louis1793",
       "source": "republic1792",
       "target": "louis1793",
       "value": 1,
@@ -20520,7 +20050,6 @@
       }
     },
     {
-      "id": "e-louis1793--terror1793",
       "source": "louis1793",
       "target": "terror1793",
       "value": 1,
@@ -20534,7 +20063,6 @@
       }
     },
     {
-      "id": "e-terror1793--thermidor1794",
       "source": "terror1793",
       "target": "thermidor1794",
       "value": 1,
@@ -20548,7 +20076,6 @@
       }
     },
     {
-      "id": "e-thermidor1794--directory1795",
       "source": "thermidor1794",
       "target": "directory1795",
       "value": 1,
@@ -20562,7 +20089,6 @@
       }
     },
     {
-      "id": "e-olympe1791--wollstonecraft1792",
       "source": "olympe1791",
       "target": "wollstonecraft1792",
       "value": 1,
@@ -20576,7 +20102,6 @@
       }
     },
     {
-      "id": "e-wollstonecraft1792--abolition1807",
       "source": "wollstonecraft1792",
       "target": "abolition1807",
       "value": 1,
@@ -20590,7 +20115,6 @@
       }
     },
     {
-      "id": "e-abolition1807--peterloo1819",
       "source": "abolition1807",
       "target": "peterloo1819",
       "value": 1,
@@ -20604,7 +20128,6 @@
       }
     },
     {
-      "id": "e-peterloo1819--reform1832",
       "source": "peterloo1819",
       "target": "reform1832",
       "value": 1,
@@ -20618,7 +20141,6 @@
       }
     },
     {
-      "id": "e-reform1832--slavery1833",
       "source": "reform1832",
       "target": "slavery1833",
       "value": 1,
@@ -20632,7 +20154,6 @@
       }
     },
     {
-      "id": "e-slavery1833--chartism1838",
       "source": "slavery1833",
       "target": "chartism1838",
       "value": 1,
@@ -20646,7 +20167,6 @@
       }
     },
     {
-      "id": "e-chartism1838--manifesto1848",
       "source": "chartism1838",
       "target": "manifesto1848",
       "value": 1,
@@ -20660,7 +20180,6 @@
       }
     },
     {
-      "id": "e-manifesto1848--geneva1864",
       "source": "manifesto1848",
       "target": "geneva1864",
       "value": 1,
@@ -20674,7 +20193,6 @@
       }
     },
     {
-      "id": "e-geneva1864--suffragettes1903",
       "source": "geneva1864",
       "target": "suffragettes1903",
       "value": 1,
@@ -20688,7 +20206,6 @@
       }
     },
     {
-      "id": "e-suffragettes1903--finland1906",
       "source": "suffragettes1903",
       "target": "finland1906",
       "value": 1,
@@ -20702,7 +20219,6 @@
       }
     },
     {
-      "id": "e-brumaire1799--code1804",
       "source": "brumaire1799",
       "target": "code1804",
       "value": 1,
@@ -20716,7 +20232,6 @@
       }
     },
     {
-      "id": "e-code1804--empire1804",
       "source": "code1804",
       "target": "empire1804",
       "value": 1,
@@ -20730,7 +20245,6 @@
       }
     },
     {
-      "id": "e-empire1804--austerlitz1805",
       "source": "empire1804",
       "target": "austerlitz1805",
       "value": 1,
@@ -20744,7 +20258,6 @@
       }
     },
     {
-      "id": "e-austerlitz1805--blockade1806",
       "source": "austerlitz1805",
       "target": "blockade1806",
       "value": 1,
@@ -20758,7 +20271,6 @@
       }
     },
     {
-      "id": "e-blockade1806--peninsula1808",
       "source": "blockade1806",
       "target": "peninsula1808",
       "value": 1,
@@ -20772,7 +20284,6 @@
       }
     },
     {
-      "id": "e-peninsula1808--russia1812",
       "source": "peninsula1808",
       "target": "russia1812",
       "value": 1,
@@ -20786,7 +20297,6 @@
       }
     },
     {
-      "id": "e-russia1812--leipzig1813",
       "source": "russia1812",
       "target": "leipzig1813",
       "value": 1,
@@ -20800,7 +20310,6 @@
       }
     },
     {
-      "id": "e-leipzig1813--waterloo1815",
       "source": "leipzig1813",
       "target": "waterloo1815",
       "value": 1,
@@ -20814,7 +20323,6 @@
       }
     },
     {
-      "id": "e-vienna1815--swiss1848",
       "source": "vienna1815",
       "target": "swiss1848",
       "value": 1,
@@ -20828,7 +20336,6 @@
       }
     },
     {
-      "id": "e-swiss1848--crimean1853",
       "source": "swiss1848",
       "target": "crimean1853",
       "value": 1,
@@ -20842,7 +20349,6 @@
       }
     },
     {
-      "id": "e-crimean1853--paris1856",
       "source": "crimean1853",
       "target": "paris1856",
       "value": 1,
@@ -20856,7 +20362,6 @@
       }
     },
     {
-      "id": "e-july1830--coup1851",
       "source": "july1830",
       "target": "coup1851",
       "value": 1,
@@ -20870,7 +20375,6 @@
       }
     },
     {
-      "id": "e-coup1851--commune1871",
       "source": "coup1851",
       "target": "commune1871",
       "value": 1,
@@ -20884,7 +20388,6 @@
       }
     },
     {
-      "id": "e-commune1871--dreyfus1894",
       "source": "commune1871",
       "target": "dreyfus1894",
       "value": 1,
@@ -20898,7 +20401,6 @@
       }
     },
     {
-      "id": "e-algeria1830--suez1869",
       "source": "algeria1830",
       "target": "suez1869",
       "value": 1,
@@ -20912,7 +20414,6 @@
       }
     },
     {
-      "id": "e-suez1869--berlin1884",
       "source": "suez1869",
       "target": "berlin1884",
       "value": 1,
@@ -20926,7 +20427,6 @@
       }
     },
     {
-      "id": "e-berlin1884--congo1885",
       "source": "berlin1884",
       "target": "congo1885",
       "value": 1,
@@ -20940,7 +20440,6 @@
       }
     },
     {
-      "id": "e-congo1885--southafrica1899",
       "source": "congo1885",
       "target": "southafrica1899",
       "value": 1,
@@ -20954,7 +20453,6 @@
       }
     },
     {
-      "id": "e-southafrica1899--herero1904",
       "source": "southafrica1899",
       "target": "herero1904",
       "value": 1,
@@ -20968,7 +20466,6 @@
       }
     },
     {
-      "id": "e-herero1904--ethiopia1935",
       "source": "herero1904",
       "target": "ethiopia1935",
       "value": 1,
@@ -20982,7 +20479,6 @@
       }
     },
     {
-      "id": "e-1848-frankfurt--1848-hungary",
       "source": "1848-frankfurt",
       "target": "1848-hungary",
       "value": 1,
@@ -20996,7 +20492,6 @@
       }
     },
     {
-      "id": "e-italy1861--rome1870",
       "source": "italy1861",
       "target": "rome1870",
       "value": 1,
@@ -21010,7 +20505,6 @@
       }
     },
     {
-      "id": "e-austroprussia1866--sedan1870",
       "source": "austroprussia1866",
       "target": "sedan1870",
       "value": 1,
@@ -21024,7 +20518,6 @@
       }
     },
     {
-      "id": "e-sedan1870--germany1871",
       "source": "sedan1870",
       "target": "germany1871",
       "value": 1,
@@ -21038,7 +20531,6 @@
       }
     },
     {
-      "id": "e-kulturkampf1871--social1883",
       "source": "kulturkampf1871",
       "target": "social1883",
       "value": 1,
@@ -21052,7 +20544,6 @@
       }
     },
     {
-      "id": "e-threeemperors1873--entente1904",
       "source": "threeemperors1873",
       "target": "entente1904",
       "value": 1,
@@ -21066,7 +20557,6 @@
       }
     },
     {
-      "id": "e-entente1904--entente1907",
       "source": "entente1904",
       "target": "entente1907",
       "value": 1,
@@ -21080,7 +20570,6 @@
       }
     },
     {
-      "id": "e-entente1907--bosnia1908",
       "source": "entente1907",
       "target": "bosnia1908",
       "value": 1,
@@ -21094,7 +20583,6 @@
       }
     },
     {
-      "id": "e-sarajevo1914--war1914",
       "source": "sarajevo1914",
       "target": "war1914",
       "value": 1,
@@ -21108,7 +20596,6 @@
       }
     },
     {
-      "id": "e-war1914--marne1914",
       "source": "war1914",
       "target": "marne1914",
       "value": 1,
@@ -21122,7 +20609,6 @@
       }
     },
     {
-      "id": "e-marne1914--gallipoli1915",
       "source": "marne1914",
       "target": "gallipoli1915",
       "value": 1,
@@ -21136,7 +20622,6 @@
       }
     },
     {
-      "id": "e-gallipoli1915--verdun1916",
       "source": "gallipoli1915",
       "target": "verdun1916",
       "value": 1,
@@ -21150,7 +20635,6 @@
       }
     },
     {
-      "id": "e-verdun1916--armistice1918",
       "source": "verdun1916",
       "target": "armistice1918",
       "value": 1,
@@ -21164,7 +20648,6 @@
       }
     },
     {
-      "id": "e-tannenberg1914--armenian1915",
       "source": "tannenberg1914",
       "target": "armenian1915",
       "value": 1,
@@ -21178,7 +20661,6 @@
       }
     },
     {
-      "id": "e-armenian1915--warsaw1920",
       "source": "armenian1915",
       "target": "warsaw1920",
       "value": 1,
@@ -21192,7 +20674,6 @@
       }
     },
     {
-      "id": "e-warsaw1920--winter1939",
       "source": "warsaw1920",
       "target": "winter1939",
       "value": 1,
@@ -21206,7 +20687,6 @@
       }
     },
     {
-      "id": "e-winter1939--katyn1940",
       "source": "winter1939",
       "target": "katyn1940",
       "value": 1,
@@ -21220,7 +20700,6 @@
       }
     },
     {
-      "id": "e-katyn1940--baltic1940",
       "source": "katyn1940",
       "target": "baltic1940",
       "value": 1,
@@ -21234,7 +20713,6 @@
       }
     },
     {
-      "id": "e-baltic1940--barbarossa1941",
       "source": "baltic1940",
       "target": "barbarossa1941",
       "value": 1,
@@ -21248,7 +20726,6 @@
       }
     },
     {
-      "id": "e-barbarossa1941--stalingrad1943",
       "source": "barbarossa1941",
       "target": "stalingrad1943",
       "value": 1,
@@ -21262,7 +20739,6 @@
       }
     },
     {
-      "id": "e-stalingrad1943--warsaw1944",
       "source": "stalingrad1943",
       "target": "warsaw1944",
       "value": 1,
@@ -21276,7 +20752,6 @@
       }
     },
     {
-      "id": "e-february1917--october1917",
       "source": "february1917",
       "target": "october1917",
       "value": 1,
@@ -21290,7 +20765,6 @@
       }
     },
     {
-      "id": "e-october1917--brest1918",
       "source": "october1917",
       "target": "brest1918",
       "value": 1,
@@ -21304,7 +20778,6 @@
       }
     },
     {
-      "id": "e-brest1918--nep1921",
       "source": "brest1918",
       "target": "nep1921",
       "value": 1,
@@ -21318,7 +20791,6 @@
       }
     },
     {
-      "id": "e-influenza1918--crash1929",
       "source": "influenza1918",
       "target": "crash1929",
       "value": 1,
@@ -21332,7 +20804,6 @@
       }
     },
     {
-      "id": "e-crash1929--vatican1962",
       "source": "crash1929",
       "target": "vatican1962",
       "value": 1,
@@ -21346,7 +20817,6 @@
       }
     },
     {
-      "id": "e-vatican1962--oil1973",
       "source": "vatican1962",
       "target": "oil1973",
       "value": 1,
@@ -21360,7 +20830,6 @@
       }
     },
     {
-      "id": "e-oil1973--thatcher1979",
       "source": "oil1973",
       "target": "thatcher1979",
       "value": 1,
@@ -21374,7 +20843,6 @@
       }
     },
     {
-      "id": "e-thatcher1979--chernobyl1986",
       "source": "thatcher1979",
       "target": "chernobyl1986",
       "value": 1,
@@ -21388,7 +20856,6 @@
       }
     },
     {
-      "id": "e-germany1918--weimar1919",
       "source": "germany1918",
       "target": "weimar1919",
       "value": 1,
@@ -21402,7 +20869,6 @@
       }
     },
     {
-      "id": "e-weimar1919--ruhr1923",
       "source": "weimar1919",
       "target": "ruhr1923",
       "value": 1,
@@ -21416,7 +20882,6 @@
       }
     },
     {
-      "id": "e-states1918--trianon1920",
       "source": "states1918",
       "target": "trianon1920",
       "value": 1,
@@ -21430,7 +20895,6 @@
       }
     },
     {
-      "id": "e-trianon1920--solidarity1980",
       "source": "trianon1920",
       "target": "solidarity1980",
       "value": 1,
@@ -21444,7 +20908,6 @@
       }
     },
     {
-      "id": "e-solidarity1980--martial1981",
       "source": "solidarity1980",
       "target": "martial1981",
       "value": 1,
@@ -21458,7 +20921,6 @@
       }
     },
     {
-      "id": "e-southslav1918--lausanne1923",
       "source": "southslav1918",
       "target": "lausanne1923",
       "value": 1,
@@ -21472,7 +20934,6 @@
       }
     },
     {
-      "id": "e-lausanne1923--turkey1923",
       "source": "lausanne1923",
       "target": "turkey1923",
       "value": 1,
@@ -21486,7 +20947,6 @@
       }
     },
     {
-      "id": "e-turkey1923--tito1948",
       "source": "turkey1923",
       "target": "tito1948",
       "value": 1,
@@ -21500,7 +20960,6 @@
       }
     },
     {
-      "id": "e-tito1948--cyprus1974",
       "source": "tito1948",
       "target": "cyprus1974",
       "value": 1,
@@ -21514,7 +20973,6 @@
       }
     },
     {
-      "id": "e-women1918--popular1936",
       "source": "women1918",
       "target": "popular1936",
       "value": 1,
@@ -21528,7 +20986,6 @@
       }
     },
     {
-      "id": "e-popular1936--nuremberg1945",
       "source": "popular1936",
       "target": "nuremberg1945",
       "value": 1,
@@ -21542,7 +20999,6 @@
       }
     },
     {
-      "id": "e-nuremberg1945--womenfrance1945",
       "source": "nuremberg1945",
       "target": "womenfrance1945",
       "value": 1,
@@ -21556,7 +21012,6 @@
       }
     },
     {
-      "id": "e-womenfrance1945--nhs1948",
       "source": "womenfrance1945",
       "target": "nhs1948",
       "value": 1,
@@ -21570,7 +21025,6 @@
       }
     },
     {
-      "id": "e-nhs1948--coe1949",
       "source": "nhs1948",
       "target": "coe1949",
       "value": 1,
@@ -21584,7 +21038,6 @@
       }
     },
     {
-      "id": "e-coe1949--may1968",
       "source": "coe1949",
       "target": "may1968",
       "value": 1,
@@ -21598,7 +21051,6 @@
       }
     },
     {
-      "id": "e-may1968--swisswomen1971",
       "source": "may1968",
       "target": "swisswomen1971",
       "value": 1,
@@ -21612,7 +21064,6 @@
       }
     },
     {
-      "id": "e-swisswomen1971--charter1977",
       "source": "swisswomen1971",
       "target": "charter1977",
       "value": 1,
@@ -21626,7 +21077,6 @@
       }
     },
     {
-      "id": "e-versailles1919--league1920",
       "source": "versailles1919",
       "target": "league1920",
       "value": 1,
@@ -21640,7 +21090,6 @@
       }
     },
     {
-      "id": "e-league1920--locarno1925",
       "source": "league1920",
       "target": "locarno1925",
       "value": 1,
@@ -21654,7 +21103,6 @@
       }
     },
     {
-      "id": "e-mussolini1922--hitler1933",
       "source": "mussolini1922",
       "target": "hitler1933",
       "value": 1,
@@ -21668,7 +21116,6 @@
       }
     },
     {
-      "id": "e-hitler1933--nuremberg1935",
       "source": "hitler1933",
       "target": "nuremberg1935",
       "value": 1,
@@ -21682,7 +21129,6 @@
       }
     },
     {
-      "id": "e-nuremberg1935--anschluss1938",
       "source": "nuremberg1935",
       "target": "anschluss1938",
       "value": 1,
@@ -21696,7 +21142,6 @@
       }
     },
     {
-      "id": "e-ussr1922--plan1928",
       "source": "ussr1922",
       "target": "plan1928",
       "value": 1,
@@ -21710,7 +21155,6 @@
       }
     },
     {
-      "id": "e-plan1928--famine1932",
       "source": "plan1928",
       "target": "famine1932",
       "value": 1,
@@ -21724,7 +21168,6 @@
       }
     },
     {
-      "id": "e-famine1932--purge1937",
       "source": "famine1932",
       "target": "purge1937",
       "value": 1,
@@ -21738,7 +21181,6 @@
       }
     },
     {
-      "id": "e-purge1937--stalin1953",
       "source": "purge1937",
       "target": "stalin1953",
       "value": 1,
@@ -21752,7 +21194,6 @@
       }
     },
     {
-      "id": "e-stalin1953--secret1956",
       "source": "stalin1953",
       "target": "secret1956",
       "value": 1,
@@ -21766,7 +21207,6 @@
       }
     },
     {
-      "id": "e-secret1956--gorbachev1985",
       "source": "secret1956",
       "target": "gorbachev1985",
       "value": 1,
@@ -21780,7 +21220,6 @@
       }
     },
     {
-      "id": "e-portugal1926--spain1931",
       "source": "portugal1926",
       "target": "spain1931",
       "value": 1,
@@ -21794,7 +21233,6 @@
       }
     },
     {
-      "id": "e-spain1931--spain1936",
       "source": "spain1931",
       "target": "spain1936",
       "value": 1,
@@ -21808,7 +21246,6 @@
       }
     },
     {
-      "id": "e-munich1938--pact1939",
       "source": "munich1938",
       "target": "pact1939",
       "value": 1,
@@ -21822,7 +21259,6 @@
       }
     },
     {
-      "id": "e-pact1939--poland1939",
       "source": "pact1939",
       "target": "poland1939",
       "value": 1,
@@ -21836,7 +21272,6 @@
       }
     },
     {
-      "id": "e-poland1939--france1940",
       "source": "poland1939",
       "target": "france1940",
       "value": 1,
@@ -21850,7 +21285,6 @@
       }
     },
     {
-      "id": "e-france1940--britain1940",
       "source": "france1940",
       "target": "britain1940",
       "value": 1,
@@ -21864,7 +21298,6 @@
       }
     },
     {
-      "id": "e-britain1940--italy1943",
       "source": "britain1940",
       "target": "italy1943",
       "value": 1,
@@ -21878,7 +21311,6 @@
       }
     },
     {
-      "id": "e-italy1943--normandy1944",
       "source": "italy1943",
       "target": "normandy1944",
       "value": 1,
@@ -21892,7 +21324,6 @@
       }
     },
     {
-      "id": "e-pogrom1938--vichy1940",
       "source": "pogrom1938",
       "target": "vichy1940",
       "value": 1,
@@ -21906,7 +21337,6 @@
       }
     },
     {
-      "id": "e-vichy1940--babi1941",
       "source": "vichy1940",
       "target": "babi1941",
       "value": 1,
@@ -21920,7 +21350,6 @@
       }
     },
     {
-      "id": "e-babi1941--wannsee1942",
       "source": "babi1941",
       "target": "wannsee1942",
       "value": 1,
@@ -21934,7 +21363,6 @@
       }
     },
     {
-      "id": "e-wannsee1942--warsawghetto1943",
       "source": "wannsee1942",
       "target": "warsawghetto1943",
       "value": 1,
@@ -21948,7 +21376,6 @@
       }
     },
     {
-      "id": "e-warsawghetto1943--auschwitz1945",
       "source": "warsawghetto1943",
       "target": "auschwitz1945",
       "value": 1,
@@ -21962,7 +21389,6 @@
       }
     },
     {
-      "id": "e-yalta1945--potsdam1945",
       "source": "yalta1945",
       "target": "potsdam1945",
       "value": 1,
@@ -21976,7 +21402,6 @@
       }
     },
     {
-      "id": "e-potsdam1945--greece1946",
       "source": "potsdam1945",
       "target": "greece1946",
       "value": 1,
@@ -21990,7 +21415,6 @@
       }
     },
     {
-      "id": "e-greece1946--marshall1947",
       "source": "greece1946",
       "target": "marshall1947",
       "value": 1,
@@ -22004,7 +21428,6 @@
       }
     },
     {
-      "id": "e-marshall1947--prague1948",
       "source": "marshall1947",
       "target": "prague1948",
       "value": 1,
@@ -22018,7 +21441,6 @@
       }
     },
     {
-      "id": "e-prague1948--berlin1948",
       "source": "prague1948",
       "target": "berlin1948",
       "value": 1,
@@ -22032,7 +21454,6 @@
       }
     },
     {
-      "id": "e-berlin1948--nato1949",
       "source": "berlin1948",
       "target": "nato1949",
       "value": 1,
@@ -22046,7 +21467,6 @@
       }
     },
     {
-      "id": "e-warsaw1955--austria1955",
       "source": "warsaw1955",
       "target": "austria1955",
       "value": 1,
@@ -22060,7 +21480,6 @@
       }
     },
     {
-      "id": "e-austria1955--hungary1956",
       "source": "austria1955",
       "target": "hungary1956",
       "value": 1,
@@ -22074,7 +21493,6 @@
       }
     },
     {
-      "id": "e-hungary1956--cuba1962",
       "source": "hungary1956",
       "target": "cuba1962",
       "value": 1,
@@ -22088,7 +21506,6 @@
       }
     },
     {
-      "id": "e-cuba1962--prague1968",
       "source": "cuba1962",
       "target": "prague1968",
       "value": 1,
@@ -22102,7 +21519,6 @@
       }
     },
     {
-      "id": "e-prague1968--helsinki1975",
       "source": "prague1968",
       "target": "helsinki1975",
       "value": 1,
@@ -22116,7 +21532,6 @@
       }
     },
     {
-      "id": "e-helsinki1975--inf1987",
       "source": "helsinki1975",
       "target": "inf1987",
       "value": 1,
@@ -22130,7 +21545,6 @@
       }
     },
     {
-      "id": "e-italy1946--fifth1958",
       "source": "italy1946",
       "target": "fifth1958",
       "value": 1,
@@ -22144,7 +21558,6 @@
       }
     },
     {
-      "id": "e-fifth1958--greek1967",
       "source": "fifth1958",
       "target": "greek1967",
       "value": 1,
@@ -22158,7 +21571,6 @@
       }
     },
     {
-      "id": "e-greek1967--portugal1974",
       "source": "greek1967",
       "target": "portugal1974",
       "value": 1,
@@ -22172,7 +21584,6 @@
       }
     },
     {
-      "id": "e-portugal1974--greece1974",
       "source": "portugal1974",
       "target": "greece1974",
       "value": 1,
@@ -22186,7 +21597,6 @@
       }
     },
     {
-      "id": "e-greece1974--franco1975",
       "source": "greece1974",
       "target": "franco1975",
       "value": 1,
@@ -22200,7 +21610,6 @@
       }
     },
     {
-      "id": "e-franco1975--spain1978",
       "source": "franco1975",
       "target": "spain1978",
       "value": 1,
@@ -22214,7 +21623,6 @@
       }
     },
     {
-      "id": "e-india1947--algeria1954",
       "source": "india1947",
       "target": "algeria1954",
       "value": 1,
@@ -22228,7 +21636,6 @@
       }
     },
     {
-      "id": "e-algeria1954--suez1956",
       "source": "algeria1954",
       "target": "suez1956",
       "value": 1,
@@ -22242,7 +21649,6 @@
       }
     },
     {
-      "id": "e-suez1956--algeria1962",
       "source": "suez1956",
       "target": "algeria1962",
       "value": 1,
@@ -22256,7 +21662,6 @@
       }
     },
     {
-      "id": "e-frg1949--gdr1949",
       "source": "frg1949",
       "target": "gdr1949",
       "value": 1,
@@ -22270,7 +21675,6 @@
       }
     },
     {
-      "id": "e-gdr1949--gdr1953",
       "source": "gdr1949",
       "target": "gdr1953",
       "value": 1,
@@ -22284,7 +21688,6 @@
       }
     },
     {
-      "id": "e-wall1961--ostpolitik1970",
       "source": "wall1961",
       "target": "ostpolitik1970",
       "value": 1,
@@ -22298,7 +21701,6 @@
       }
     },
     {
-      "id": "e-schuman1950--ecsc1951",
       "source": "schuman1950",
       "target": "ecsc1951",
       "value": 1,
@@ -22312,7 +21714,6 @@
       }
     },
     {
-      "id": "e-ecsc1951--rome1957",
       "source": "ecsc1951",
       "target": "rome1957",
       "value": 1,
@@ -22326,7 +21727,6 @@
       }
     },
     {
-      "id": "e-rome1957--elysee1963",
       "source": "rome1957",
       "target": "elysee1963",
       "value": 1,
@@ -22340,7 +21740,6 @@
       }
     },
     {
-      "id": "e-elysee1963--enlargement1973",
       "source": "elysee1963",
       "target": "enlargement1973",
       "value": 1,
@@ -22354,7 +21753,6 @@
       }
     },
     {
-      "id": "e-enlargement1973--ep1979",
       "source": "enlargement1973",
       "target": "ep1979",
       "value": 1,
@@ -22368,7 +21766,6 @@
       }
     },
     {
-      "id": "e-ep1979--schengen1985",
       "source": "ep1979",
       "target": "schengen1985",
       "value": 1,
@@ -22382,7 +21779,6 @@
       }
     },
     {
-      "id": "e-schengen1985--iberia1986",
       "source": "schengen1985",
       "target": "iberia1986",
       "value": 1,
@@ -22396,7 +21792,6 @@
       }
     },
     {
-      "id": "e-iberia1986--maastricht1992",
       "source": "iberia1986",
       "target": "maastricht1992",
       "value": 1,
@@ -22410,7 +21805,6 @@
       }
     },
     {
-      "id": "e-maastricht1992--eu1993",
       "source": "maastricht1992",
       "target": "eu1993",
       "value": 1,
@@ -22424,7 +21818,6 @@
       }
     },
     {
-      "id": "e-eu1993--eu1995",
       "source": "eu1993",
       "target": "eu1995",
       "value": 1,
@@ -22438,7 +21831,6 @@
       }
     },
     {
-      "id": "e-eu1995--euro1999",
       "source": "eu1995",
       "target": "euro1999",
       "value": 1,
@@ -22452,7 +21844,6 @@
       }
     },
     {
-      "id": "e-euro1999--euro2002",
       "source": "euro1999",
       "target": "euro2002",
       "value": 1,
@@ -22466,7 +21857,6 @@
       }
     },
     {
-      "id": "e-euro2002--enlarge2004",
       "source": "euro2002",
       "target": "enlarge2004",
       "value": 1,
@@ -22480,7 +21870,6 @@
       }
     },
     {
-      "id": "e-enlarge2004--balkan-eu2007",
       "source": "enlarge2004",
       "target": "balkan-eu2007",
       "value": 1,
@@ -22494,7 +21883,6 @@
       }
     },
     {
-      "id": "e-balkan-eu2007--lisbon2007",
       "source": "balkan-eu2007",
       "target": "lisbon2007",
       "value": 1,
@@ -22508,7 +21896,6 @@
       }
     },
     {
-      "id": "e-lisbon2007--lisbon2009",
       "source": "lisbon2007",
       "target": "lisbon2009",
       "value": 1,
@@ -22522,7 +21909,6 @@
       }
     },
     {
-      "id": "e-lisbon2009--croatia2013",
       "source": "lisbon2009",
       "target": "croatia2013",
       "value": 1,
@@ -22536,7 +21922,6 @@
       }
     },
     {
-      "id": "e-croatia2013--recovery2020",
       "source": "croatia2013",
       "target": "recovery2020",
       "value": 1,
@@ -22550,7 +21935,6 @@
       }
     },
     {
-      "id": "e-recovery2020--candidate2022",
       "source": "recovery2020",
       "target": "candidate2022",
       "value": 1,
@@ -22564,7 +21948,6 @@
       }
     },
     {
-      "id": "e-candidate2022--bulgaria2026",
       "source": "candidate2022",
       "target": "bulgaria2026",
       "value": 1,
@@ -22578,7 +21961,6 @@
       }
     },
     {
-      "id": "e-roundtable1989--hungary1989",
       "source": "roundtable1989",
       "target": "hungary1989",
       "value": 1,
@@ -22592,7 +21974,6 @@
       }
     },
     {
-      "id": "e-hungary1989--velvet1989",
       "source": "hungary1989",
       "target": "velvet1989",
       "value": 1,
@@ -22606,7 +21987,6 @@
       }
     },
     {
-      "id": "e-velvet1989--czechslovak1993",
       "source": "velvet1989",
       "target": "czechslovak1993",
       "value": 1,
@@ -22620,7 +22000,6 @@
       }
     },
     {
-      "id": "e-balticway1989--lithuania1990",
       "source": "balticway1989",
       "target": "lithuania1990",
       "value": 1,
@@ -22634,7 +22013,6 @@
       }
     },
     {
-      "id": "e-lithuania1990--baltic1991",
       "source": "lithuania1990",
       "target": "baltic1991",
       "value": 1,
@@ -22648,7 +22026,6 @@
       }
     },
     {
-      "id": "e-wall1989--germanunity1990",
       "source": "wall1989",
       "target": "germanunity1990",
       "value": 1,
@@ -22662,7 +22039,6 @@
       }
     },
     {
-      "id": "e-romania1989--yugoslavia1991",
       "source": "romania1989",
       "target": "yugoslavia1991",
       "value": 1,
@@ -22676,7 +22052,6 @@
       }
     },
     {
-      "id": "e-yugoslavia1991--bosnia1992",
       "source": "yugoslavia1991",
       "target": "bosnia1992",
       "value": 1,
@@ -22690,7 +22065,6 @@
       }
     },
     {
-      "id": "e-bosnia1992--srebrenica1995",
       "source": "bosnia1992",
       "target": "srebrenica1995",
       "value": 1,
@@ -22704,7 +22078,6 @@
       }
     },
     {
-      "id": "e-dayton1995--kosovo1999",
       "source": "dayton1995",
       "target": "kosovo1999",
       "value": 1,
@@ -22718,7 +22091,6 @@
       }
     },
     {
-      "id": "e-kosovo1999--kosovo2008",
       "source": "kosovo1999",
       "target": "kosovo2008",
       "value": 1,
@@ -22732,7 +22104,6 @@
       }
     },
     {
-      "id": "e-paris1990--nato1999",
       "source": "paris1990",
       "target": "nato1999",
       "value": 1,
@@ -22746,7 +22117,6 @@
       }
     },
     {
-      "id": "e-nato1999--georgia2008",
       "source": "nato1999",
       "target": "georgia2008",
       "value": 1,
@@ -22760,7 +22130,6 @@
       }
     },
     {
-      "id": "e-georgia2008--inf2019",
       "source": "georgia2008",
       "target": "inf2019",
       "value": 1,
@@ -22774,7 +22143,6 @@
       }
     },
     {
-      "id": "e-inf2019--finland2023",
       "source": "inf2019",
       "target": "finland2023",
       "value": 1,
@@ -22788,7 +22156,6 @@
       }
     },
     {
-      "id": "e-finland2023--sweden2024",
       "source": "finland2023",
       "target": "sweden2024",
       "value": 1,
@@ -22802,7 +22169,6 @@
       }
     },
     {
-      "id": "e-ukraine1991--orange2004",
       "source": "ukraine1991",
       "target": "orange2004",
       "value": 1,
@@ -22816,7 +22182,6 @@
       }
     },
     {
-      "id": "e-orange2004--maidan2014",
       "source": "orange2004",
       "target": "maidan2014",
       "value": 1,
@@ -22830,7 +22195,6 @@
       }
     },
     {
-      "id": "e-crimea2014--donbas2014",
       "source": "crimea2014",
       "target": "donbas2014",
       "value": 1,
@@ -22844,7 +22208,6 @@
       }
     },
     {
-      "id": "e-donbas2014--invasion2022",
       "source": "donbas2014",
       "target": "invasion2022",
       "value": 1,
@@ -22858,7 +22221,6 @@
       }
     },
     {
-      "id": "e-ussrend1991--russia1993",
       "source": "ussrend1991",
       "target": "russia1993",
       "value": 1,
@@ -22872,7 +22234,6 @@
       }
     },
     {
-      "id": "e-russia1993--chechnya1994",
       "source": "russia1993",
       "target": "chechnya1994",
       "value": 1,
@@ -22886,7 +22247,6 @@
       }
     },
     {
-      "id": "e-chechnya1994--chechnya1999",
       "source": "chechnya1994",
       "target": "chechnya1999",
       "value": 1,
@@ -22900,7 +22260,6 @@
       }
     },
     {
-      "id": "e-schengen1995--refugees2015",
       "source": "schengen1995",
       "target": "refugees2015",
       "value": 1,
@@ -22914,7 +22273,6 @@
       }
     },
     {
-      "id": "e-refugees2015--schengen2025",
       "source": "refugees2015",
       "target": "schengen2025",
       "value": 1,
@@ -22928,7 +22286,6 @@
       }
     },
     {
-      "id": "e-belfast1998--brexit2016",
       "source": "belfast1998",
       "target": "brexit2016",
       "value": 1,
@@ -22942,7 +22299,6 @@
       }
     },
     {
-      "id": "e-brexit2016--brexit2020",
       "source": "brexit2016",
       "target": "brexit2020",
       "value": 1,
@@ -22956,7 +22312,6 @@
       }
     },
     {
-      "id": "e-crisis2008--eurocrisis2010",
       "source": "crisis2008",
       "target": "eurocrisis2010",
       "value": 1,
@@ -22970,7 +22325,6 @@
       }
     },
     {
-      "id": "e-eurocrisis2010--paris2015",
       "source": "eurocrisis2010",
       "target": "paris2015",
       "value": 1,
@@ -22984,7 +22338,6 @@
       }
     },
     {
-      "id": "e-paris2015--covid2020",
       "source": "paris2015",
       "target": "covid2020",
       "value": 1,
@@ -22998,7 +22351,6 @@
       }
     },
     {
-      "id": "e-period-republic--republic-tradition",
       "source": "period-republic",
       "target": "republic-tradition",
       "value": 1,
@@ -23012,7 +22364,6 @@
       }
     },
     {
-      "id": "e-period-republic--augustus",
       "source": "period-republic",
       "target": "augustus",
       "value": 1,
@@ -23026,7 +22377,6 @@
       }
     },
     {
-      "id": "e-period-empire--augustus",
       "source": "period-empire",
       "target": "augustus",
       "value": 1,
@@ -23040,7 +22390,6 @@
       }
     },
     {
-      "id": "e-period-empire--division395",
       "source": "period-empire",
       "target": "division395",
       "value": 1,
@@ -23054,7 +22403,6 @@
       }
     },
     {
-      "id": "e-period-west--division395",
       "source": "period-west",
       "target": "division395",
       "value": 1,
@@ -23068,7 +22416,6 @@
       }
     },
     {
-      "id": "e-period-west--west476",
       "source": "period-west",
       "target": "west476",
       "value": 1,
@@ -23082,7 +22429,6 @@
       }
     },
     {
-      "id": "e-period-byz1--division395",
       "source": "period-byz1",
       "target": "division395",
       "value": 1,
@@ -23096,7 +22442,6 @@
       }
     },
     {
-      "id": "e-period-byz1--constantinople1204",
       "source": "period-byz1",
       "target": "constantinople1204",
       "value": 1,
@@ -23110,7 +22455,6 @@
       }
     },
     {
-      "id": "e-period-byz2--constantinople1261",
       "source": "period-byz2",
       "target": "constantinople1261",
       "value": 1,
@@ -23124,7 +22468,6 @@
       }
     },
     {
-      "id": "e-period-byz2--constantinople1453",
       "source": "period-byz2",
       "target": "constantinople1453",
       "value": 1,
@@ -23138,7 +22481,6 @@
       }
     },
     {
-      "id": "e-period-hre--otto962",
       "source": "period-hre",
       "target": "otto962",
       "value": 1,
@@ -23152,7 +22494,6 @@
       }
     },
     {
-      "id": "e-period-hre--hre1806",
       "source": "period-hre",
       "target": "hre1806",
       "value": 1,
@@ -23166,7 +22507,6 @@
       }
     },
     {
-      "id": "e-period-commonwealth--lublin1569",
       "source": "period-commonwealth",
       "target": "lublin1569",
       "value": 1,
@@ -23180,7 +22520,6 @@
       }
     },
     {
-      "id": "e-period-commonwealth--partition1795",
       "source": "period-commonwealth",
       "target": "partition1795",
       "value": 1,
@@ -23194,7 +22533,6 @@
       }
     },
     {
-      "id": "e-period-thirty--prague1618",
       "source": "period-thirty",
       "target": "prague1618",
       "value": 1,
@@ -23208,7 +22546,6 @@
       }
     },
     {
-      "id": "e-period-thirty--westphalia1648",
       "source": "period-thirty",
       "target": "westphalia1648",
       "value": 1,
@@ -23222,7 +22559,6 @@
       }
     },
     {
-      "id": "e-period-ah--ausgleich1867",
       "source": "period-ah",
       "target": "ausgleich1867",
       "value": 1,
@@ -23236,7 +22572,6 @@
       }
     },
     {
-      "id": "e-period-ah--states1918",
       "source": "period-ah",
       "target": "states1918",
       "value": 1,
@@ -23250,7 +22585,6 @@
       }
     },
     {
-      "id": "e-period-ww1--war1914",
       "source": "period-ww1",
       "target": "war1914",
       "value": 1,
@@ -23264,7 +22598,6 @@
       }
     },
     {
-      "id": "e-period-ww1--armistice1918",
       "source": "period-ww1",
       "target": "armistice1918",
       "value": 1,
@@ -23278,7 +22611,6 @@
       }
     },
     {
-      "id": "e-period-ussr--ussr1922",
       "source": "period-ussr",
       "target": "ussr1922",
       "value": 1,
@@ -23292,7 +22624,6 @@
       }
     },
     {
-      "id": "e-period-ussr--ussrend1991",
       "source": "period-ussr",
       "target": "ussrend1991",
       "value": 1,
@@ -23306,7 +22637,6 @@
       }
     },
     {
-      "id": "e-period-ww2--poland1939",
       "source": "period-ww2",
       "target": "poland1939",
       "value": 1,
@@ -23320,7 +22650,6 @@
       }
     },
     {
-      "id": "e-period-ww2--victory1945",
       "source": "period-ww2",
       "target": "victory1945",
       "value": 1,
@@ -23334,7 +22663,6 @@
       }
     },
     {
-      "id": "e-period-gdr--gdr1949",
       "source": "period-gdr",
       "target": "gdr1949",
       "value": 1,
@@ -23348,7 +22676,6 @@
       }
     },
     {
-      "id": "e-period-gdr--germanunity1990",
       "source": "period-gdr",
       "target": "germanunity1990",
       "value": 1,

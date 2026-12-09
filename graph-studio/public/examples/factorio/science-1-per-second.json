@@ -3866,7 +3866,6 @@
   },
   "edges": [
     {
-      "id": "supply:fluid:ammoniacal-solution",
       "source": "supply:fluid:ammoniacal-solution",
       "target": "material:fluid:ammoniacal-solution",
       "value": 15.333333333333334,
@@ -3878,7 +3877,6 @@
       }
     },
     {
-      "id": "supply:fluid:crude-oil",
       "source": "supply:fluid:crude-oil",
       "target": "material:fluid:crude-oil",
       "value": 79.30661601772712,
@@ -3890,7 +3888,6 @@
       }
     },
     {
-      "id": "supply:fluid:fluorine",
       "source": "supply:fluid:fluorine",
       "target": "material:fluid:fluorine",
       "value": 3.3333333333333335,
@@ -3902,7 +3899,6 @@
       }
     },
     {
-      "id": "supply:fluid:lithium-brine",
       "source": "supply:fluid:lithium-brine",
       "target": "material:fluid:lithium-brine",
       "value": 12.0,
@@ -3914,7 +3910,6 @@
       }
     },
     {
-      "id": "supply:fluid:water",
       "source": "supply:fluid:water",
       "target": "material:fluid:water",
       "value": 187.34645140867363,
@@ -3926,7 +3921,6 @@
       }
     },
     {
-      "id": "surplus:item:battery",
       "source": "material:item:battery",
       "target": "surplus:item:battery",
       "value": 0.33066666666666666,
@@ -3938,7 +3932,6 @@
       }
     },
     {
-      "id": "supply:item:calcite",
       "source": "supply:item:calcite",
       "target": "material:item:calcite",
       "value": 0.18962962962962962,
@@ -3950,7 +3943,6 @@
       }
     },
     {
-      "id": "supply:item:carbonic-asteroid-chunk",
       "source": "supply:item:carbonic-asteroid-chunk",
       "target": "material:item:carbonic-asteroid-chunk",
       "value": 0.18488888888888888,
@@ -3962,7 +3954,6 @@
       }
     },
     {
-      "id": "supply:item:coal",
       "source": "supply:item:coal",
       "target": "material:item:coal",
       "value": 6.41125925925926,
@@ -3974,7 +3965,6 @@
       }
     },
     {
-      "id": "surplus:item:concrete",
       "source": "material:item:concrete",
       "target": "surplus:item:concrete",
       "value": 7.1626666666666665,
@@ -3986,7 +3976,6 @@
       }
     },
     {
-      "id": "supply:item:copper-ore",
       "source": "supply:item:copper-ore",
       "target": "material:item:copper-ore",
       "value": 24.34340740740741,
@@ -3998,7 +3987,6 @@
       }
     },
     {
-      "id": "surplus:item:ice",
       "source": "material:item:ice",
       "target": "surplus:item:ice",
       "value": 4.302222222222222,
@@ -4010,7 +3998,6 @@
       }
     },
     {
-      "id": "surplus:item:iron-gear-wheel",
       "source": "material:item:iron-gear-wheel",
       "target": "surplus:item:iron-gear-wheel",
       "value": 20.04222222222222,
@@ -4022,7 +4009,6 @@
       }
     },
     {
-      "id": "supply:item:iron-ore",
       "source": "supply:item:iron-ore",
       "target": "material:item:iron-ore",
       "value": 49.89548148148148,
@@ -4034,7 +4020,6 @@
       }
     },
     {
-      "id": "supply:item:jellynut",
       "source": "supply:item:jellynut",
       "target": "material:item:jellynut",
       "value": 0.9679821470519145,
@@ -4046,7 +4031,6 @@
       }
     },
     {
-      "id": "surplus:item:jellynut-seed",
       "source": "material:item:jellynut-seed",
       "target": "surplus:item:jellynut-seed",
       "value": 0.01935964294103829,
@@ -4058,7 +4042,6 @@
       }
     },
     {
-      "id": "surplus:item:low-density-structure",
       "source": "material:item:low-density-structure",
       "target": "surplus:item:low-density-structure",
       "value": 0.19377777777777777,
@@ -4070,7 +4053,6 @@
       }
     },
     {
-      "id": "surplus:item:processing-unit",
       "source": "material:item:processing-unit",
       "target": "surplus:item:processing-unit",
       "value": 1.6542222222222223,
@@ -4082,7 +4064,6 @@
       }
     },
     {
-      "id": "supply:item:promethium-asteroid-chunk",
       "source": "supply:item:promethium-asteroid-chunk",
       "target": "material:item:promethium-asteroid-chunk",
       "value": 2.5,
@@ -4094,7 +4075,6 @@
       }
     },
     {
-      "id": "supply:item:scrap",
       "source": "supply:item:scrap",
       "target": "material:item:scrap",
       "value": 119.37777777777778,
@@ -4106,7 +4086,6 @@
       }
     },
     {
-      "id": "surplus:item:solid-fuel",
       "source": "material:item:solid-fuel",
       "target": "surplus:item:solid-fuel",
       "value": 8.289777777777777,
@@ -4118,7 +4097,6 @@
       }
     },
     {
-      "id": "supply:item:stone",
       "source": "supply:item:stone",
       "target": "material:item:stone",
       "value": 18.89585185185185,
@@ -4130,7 +4108,6 @@
       }
     },
     {
-      "id": "supply:item:tungsten-ore",
       "source": "supply:item:tungsten-ore",
       "target": "material:item:tungsten-ore",
       "value": 7.688888888888889,
@@ -4142,7 +4119,6 @@
       }
     },
     {
-      "id": "supply:item:yumako",
       "source": "supply:item:yumako",
       "target": "material:item:yumako",
       "value": 2.6421775898520083,
@@ -4154,7 +4130,6 @@
       }
     },
     {
-      "id": "surplus:item:yumako-seed",
       "source": "material:item:yumako-seed",
       "target": "surplus:item:yumako-seed",
       "value": 0.05284355179704017,
@@ -4166,7 +4141,6 @@
       }
     },
     {
-      "id": "recipe:accumulator:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:accumulator",
       "value": 1.3333333333333333,
@@ -4179,7 +4153,6 @@
       }
     },
     {
-      "id": "recipe:accumulator:input:item:battery",
       "source": "material:item:battery",
       "target": "recipe:accumulator",
       "value": 3.3333333333333335,
@@ -4192,7 +4165,6 @@
       }
     },
     {
-      "id": "recipe:accumulator:output:item:accumulator",
       "source": "recipe:accumulator",
       "target": "material:item:accumulator",
       "value": 0.6666666666666666,
@@ -4205,7 +4177,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:advanced-circuit",
       "value": 2.504,
@@ -4218,7 +4189,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:input:item:plastic-bar",
       "source": "material:item:plastic-bar",
       "target": "recipe:advanced-circuit",
       "value": 2.504,
@@ -4231,7 +4201,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:input:item:copper-cable",
       "source": "material:item:copper-cable",
       "target": "recipe:advanced-circuit",
       "value": 5.008,
@@ -4244,7 +4213,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:output:item:advanced-circuit",
       "source": "recipe:advanced-circuit",
       "target": "material:item:advanced-circuit",
       "value": 1.252,
@@ -4257,7 +4225,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:advanced-oil-processing",
       "value": 39.65330800886356,
@@ -4270,7 +4237,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:input:fluid:crude-oil",
       "source": "material:fluid:crude-oil",
       "target": "recipe:advanced-oil-processing",
       "value": 79.30661601772712,
@@ -4283,7 +4249,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:output:fluid:heavy-oil",
       "source": "recipe:advanced-oil-processing",
       "target": "material:fluid:heavy-oil",
       "value": 19.82665400443178,
@@ -4296,7 +4261,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:output:fluid:light-oil",
       "source": "recipe:advanced-oil-processing",
       "target": "material:fluid:light-oil",
       "value": 35.687977207977205,
@@ -4309,7 +4273,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:output:fluid:petroleum-gas",
       "source": "recipe:advanced-oil-processing",
       "target": "material:fluid:petroleum-gas",
       "value": 43.61863880974992,
@@ -4322,7 +4285,6 @@
       }
     },
     {
-      "id": "recipe:agricultural-science-pack:input:item:bioflux",
       "source": "material:item:bioflux",
       "target": "recipe:agricultural-science-pack",
       "value": 0.6666666666666666,
@@ -4335,7 +4297,6 @@
       }
     },
     {
-      "id": "recipe:agricultural-science-pack:input:item:pentapod-egg",
       "source": "material:item:pentapod-egg",
       "target": "recipe:agricultural-science-pack",
       "value": 0.6666666666666666,
@@ -4348,7 +4309,6 @@
       }
     },
     {
-      "id": "recipe:agricultural-science-pack:input:item:nutrients",
       "source": "material:item:nutrients",
       "target": "recipe:agricultural-science-pack",
       "value": 0.3333333333333333,
@@ -4361,7 +4321,6 @@
       }
     },
     {
-      "id": "recipe:agricultural-science-pack:output:item:agricultural-science-pack",
       "source": "recipe:agricultural-science-pack",
       "target": "material:item:agricultural-science-pack",
       "value": 1.0,
@@ -4374,7 +4333,6 @@
       }
     },
     {
-      "id": "recipe:ammoniacal-solution-separation:input:fluid:ammoniacal-solution",
       "source": "material:fluid:ammoniacal-solution",
       "target": "recipe:ammoniacal-solution-separation",
       "value": 15.333333333333334,
@@ -4387,7 +4345,6 @@
       }
     },
     {
-      "id": "recipe:ammoniacal-solution-separation:output:item:ice",
       "source": "recipe:ammoniacal-solution-separation",
       "target": "material:item:ice",
       "value": 1.5333333333333334,
@@ -4400,7 +4357,6 @@
       }
     },
     {
-      "id": "recipe:ammoniacal-solution-separation:output:fluid:ammonia",
       "source": "recipe:ammoniacal-solution-separation",
       "target": "material:fluid:ammonia",
       "value": 15.333333333333334,
@@ -4413,7 +4369,6 @@
       }
     },
     {
-      "id": "recipe:automation-science-pack:input:item:copper-plate",
       "source": "material:item:copper-plate",
       "target": "recipe:automation-science-pack",
       "value": 1.0,
@@ -4426,7 +4381,6 @@
       }
     },
     {
-      "id": "recipe:automation-science-pack:input:item:iron-gear-wheel",
       "source": "material:item:iron-gear-wheel",
       "target": "recipe:automation-science-pack",
       "value": 1.0,
@@ -4439,7 +4393,6 @@
       }
     },
     {
-      "id": "recipe:automation-science-pack:output:item:automation-science-pack",
       "source": "recipe:automation-science-pack",
       "target": "material:item:automation-science-pack",
       "value": 1.0,
@@ -4452,7 +4405,6 @@
       }
     },
     {
-      "id": "recipe:bioflux:input:item:yumako-mash",
       "source": "material:item:yumako-mash",
       "target": "recipe:bioflux",
       "value": 4.839910735259572,
@@ -4465,7 +4417,6 @@
       }
     },
     {
-      "id": "recipe:bioflux:input:item:jelly",
       "source": "material:item:jelly",
       "target": "recipe:bioflux",
       "value": 3.871928588207658,
@@ -4478,7 +4429,6 @@
       }
     },
     {
-      "id": "recipe:bioflux:input:item:nutrients",
       "source": "material:item:nutrients",
       "target": "recipe:bioflux",
       "value": 0.24199553676297864,
@@ -4491,7 +4441,6 @@
       }
     },
     {
-      "id": "recipe:bioflux:output:item:bioflux",
       "source": "recipe:bioflux",
       "target": "material:item:bioflux",
       "value": 1.935964294103829,
@@ -4504,7 +4453,6 @@
       }
     },
     {
-      "id": "recipe:biter-egg:input:item:bioflux",
       "source": "material:item:bioflux",
       "target": "recipe:biter-egg",
       "value": 0.03333333333333333,
@@ -4517,7 +4465,6 @@
       }
     },
     {
-      "id": "recipe:biter-egg:output:item:biter-egg",
       "source": "recipe:biter-egg",
       "target": "material:item:biter-egg",
       "value": 1.0,
@@ -4530,7 +4477,6 @@
       }
     },
     {
-      "id": "recipe:carbon-fiber:input:item:yumako-mash",
       "source": "material:item:yumako-mash",
       "target": "recipe:carbon-fiber",
       "value": 0.4444444444444444,
@@ -4543,7 +4489,6 @@
       }
     },
     {
-      "id": "recipe:carbon-fiber:input:item:carbon",
       "source": "material:item:carbon",
       "target": "recipe:carbon-fiber",
       "value": 0.044444444444444446,
@@ -4556,7 +4501,6 @@
       }
     },
     {
-      "id": "recipe:carbon-fiber:input:item:nutrients",
       "source": "material:item:nutrients",
       "target": "recipe:carbon-fiber",
       "value": 0.027777777777777776,
@@ -4569,7 +4513,6 @@
       }
     },
     {
-      "id": "recipe:carbon-fiber:output:item:carbon-fiber",
       "source": "recipe:carbon-fiber",
       "target": "material:item:carbon-fiber",
       "value": 0.06666666666666667,
@@ -4582,7 +4525,6 @@
       }
     },
     {
-      "id": "recipe:carbonic-asteroid-crushing:input:item:carbonic-asteroid-chunk",
       "source": "material:item:carbonic-asteroid-chunk",
       "target": "recipe:carbonic-asteroid-crushing",
       "value": 0.2311111111111111,
@@ -4595,7 +4537,6 @@
       }
     },
     {
-      "id": "recipe:carbonic-asteroid-crushing:output:item:carbon",
       "source": "recipe:carbonic-asteroid-crushing",
       "target": "material:item:carbon",
       "value": 2.311111111111111,
@@ -4608,7 +4549,6 @@
       }
     },
     {
-      "id": "recipe:carbonic-asteroid-crushing:output:item:carbonic-asteroid-chunk",
       "source": "recipe:carbonic-asteroid-crushing",
       "target": "material:item:carbonic-asteroid-chunk",
       "value": 0.04622222222222222,
@@ -4622,7 +4562,6 @@
       }
     },
     {
-      "id": "recipe:chemical-science-pack:input:item:engine-unit",
       "source": "material:item:engine-unit",
       "target": "recipe:chemical-science-pack",
       "value": 1.0,
@@ -4635,7 +4574,6 @@
       }
     },
     {
-      "id": "recipe:chemical-science-pack:input:item:advanced-circuit",
       "source": "material:item:advanced-circuit",
       "target": "recipe:chemical-science-pack",
       "value": 1.5,
@@ -4648,7 +4586,6 @@
       }
     },
     {
-      "id": "recipe:chemical-science-pack:input:item:sulfur",
       "source": "material:item:sulfur",
       "target": "recipe:chemical-science-pack",
       "value": 0.5,
@@ -4661,7 +4598,6 @@
       }
     },
     {
-      "id": "recipe:chemical-science-pack:output:item:chemical-science-pack",
       "source": "recipe:chemical-science-pack",
       "target": "material:item:chemical-science-pack",
       "value": 1.0,
@@ -4674,7 +4610,6 @@
       }
     },
     {
-      "id": "recipe:copper-cable:input:item:copper-plate",
       "source": "material:item:copper-plate",
       "target": "recipe:copper-cable",
       "value": 13.636,
@@ -4687,7 +4622,6 @@
       }
     },
     {
-      "id": "recipe:copper-cable:output:item:copper-cable",
       "source": "recipe:copper-cable",
       "target": "material:item:copper-cable",
       "value": 27.272,
@@ -4700,7 +4634,6 @@
       }
     },
     {
-      "id": "recipe:copper-plate:input:item:copper-ore",
       "source": "material:item:copper-ore",
       "target": "recipe:copper-plate",
       "value": 15.454518518518519,
@@ -4713,7 +4646,6 @@
       }
     },
     {
-      "id": "recipe:copper-plate:output:item:copper-plate",
       "source": "recipe:copper-plate",
       "target": "material:item:copper-plate",
       "value": 15.454518518518519,
@@ -4726,7 +4658,6 @@
       }
     },
     {
-      "id": "recipe:cryogenic-science-pack:input:item:ice",
       "source": "material:item:ice",
       "target": "recipe:cryogenic-science-pack",
       "value": 3.0,
@@ -4739,7 +4670,6 @@
       }
     },
     {
-      "id": "recipe:cryogenic-science-pack:input:item:lithium-plate",
       "source": "material:item:lithium-plate",
       "target": "recipe:cryogenic-science-pack",
       "value": 1.0,
@@ -4752,7 +4682,6 @@
       }
     },
     {
-      "id": "recipe:cryogenic-science-pack:input:fluid:fluoroketone-cold",
       "source": "material:fluid:fluoroketone-cold",
       "target": "recipe:cryogenic-science-pack",
       "value": 6.0,
@@ -4765,7 +4694,6 @@
       }
     },
     {
-      "id": "recipe:cryogenic-science-pack:output:item:cryogenic-science-pack",
       "source": "recipe:cryogenic-science-pack",
       "target": "material:item:cryogenic-science-pack",
       "value": 1.0,
@@ -4778,7 +4706,6 @@
       }
     },
     {
-      "id": "recipe:cryogenic-science-pack:output:fluid:fluoroketone-hot",
       "source": "recipe:cryogenic-science-pack",
       "target": "material:fluid:fluoroketone-hot",
       "value": 3.0,
@@ -4792,7 +4719,6 @@
       }
     },
     {
-      "id": "recipe:electric-engine-unit:input:item:engine-unit",
       "source": "material:item:engine-unit",
       "target": "recipe:electric-engine-unit",
       "value": 0.3333333333333333,
@@ -4805,7 +4731,6 @@
       }
     },
     {
-      "id": "recipe:electric-engine-unit:input:fluid:lubricant",
       "source": "material:fluid:lubricant",
       "target": "recipe:electric-engine-unit",
       "value": 5.0,
@@ -4818,7 +4743,6 @@
       }
     },
     {
-      "id": "recipe:electric-engine-unit:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:electric-engine-unit",
       "value": 0.6666666666666666,
@@ -4831,7 +4755,6 @@
       }
     },
     {
-      "id": "recipe:electric-engine-unit:output:item:electric-engine-unit",
       "source": "recipe:electric-engine-unit",
       "target": "material:item:electric-engine-unit",
       "value": 0.3333333333333333,
@@ -4844,7 +4767,6 @@
       }
     },
     {
-      "id": "recipe:electric-furnace:input:item:steel-plate",
       "source": "material:item:steel-plate",
       "target": "recipe:electric-furnace",
       "value": 3.3333333333333335,
@@ -4857,7 +4779,6 @@
       }
     },
     {
-      "id": "recipe:electric-furnace:input:item:advanced-circuit",
       "source": "material:item:advanced-circuit",
       "target": "recipe:electric-furnace",
       "value": 1.6666666666666667,
@@ -4870,7 +4791,6 @@
       }
     },
     {
-      "id": "recipe:electric-furnace:input:item:stone-brick",
       "source": "material:item:stone-brick",
       "target": "recipe:electric-furnace",
       "value": 3.3333333333333335,
@@ -4883,7 +4803,6 @@
       }
     },
     {
-      "id": "recipe:electric-furnace:output:item:electric-furnace",
       "source": "recipe:electric-furnace",
       "target": "material:item:electric-furnace",
       "value": 0.3333333333333333,
@@ -4896,7 +4815,6 @@
       }
     },
     {
-      "id": "recipe:electrolyte:input:item:stone",
       "source": "material:item:stone",
       "target": "recipe:electrolyte",
       "value": 1.4074074074074074,
@@ -4909,7 +4827,6 @@
       }
     },
     {
-      "id": "recipe:electrolyte:input:fluid:heavy-oil",
       "source": "material:fluid:heavy-oil",
       "target": "recipe:electrolyte",
       "value": 14.074074074074074,
@@ -4922,7 +4839,6 @@
       }
     },
     {
-      "id": "recipe:electrolyte:input:fluid:holmium-solution",
       "source": "material:fluid:holmium-solution",
       "target": "recipe:electrolyte",
       "value": 14.074074074074074,
@@ -4935,7 +4851,6 @@
       }
     },
     {
-      "id": "recipe:electrolyte:output:fluid:electrolyte",
       "source": "recipe:electrolyte",
       "target": "material:fluid:electrolyte",
       "value": 21.11111111111111,
@@ -4948,7 +4863,6 @@
       }
     },
     {
-      "id": "recipe:electromagnetic-science-pack:input:item:supercapacitor",
       "source": "material:item:supercapacitor",
       "target": "recipe:electromagnetic-science-pack",
       "value": 0.6666666666666666,
@@ -4961,7 +4875,6 @@
       }
     },
     {
-      "id": "recipe:electromagnetic-science-pack:input:item:accumulator",
       "source": "material:item:accumulator",
       "target": "recipe:electromagnetic-science-pack",
       "value": 0.6666666666666666,
@@ -4974,7 +4887,6 @@
       }
     },
     {
-      "id": "recipe:electromagnetic-science-pack:input:fluid:electrolyte",
       "source": "material:fluid:electrolyte",
       "target": "recipe:electromagnetic-science-pack",
       "value": 16.666666666666668,
@@ -4987,7 +4899,6 @@
       }
     },
     {
-      "id": "recipe:electromagnetic-science-pack:input:fluid:holmium-solution",
       "source": "material:fluid:holmium-solution",
       "target": "recipe:electromagnetic-science-pack",
       "value": 16.666666666666668,
@@ -5000,7 +4911,6 @@
       }
     },
     {
-      "id": "recipe:electromagnetic-science-pack:output:item:electromagnetic-science-pack",
       "source": "recipe:electromagnetic-science-pack",
       "target": "material:item:electromagnetic-science-pack",
       "value": 1.0,
@@ -5013,7 +4923,6 @@
       }
     },
     {
-      "id": "recipe:electronic-circuit:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:electronic-circuit",
       "value": 8.61511111111111,
@@ -5026,7 +4935,6 @@
       }
     },
     {
-      "id": "recipe:electronic-circuit:input:item:copper-cable",
       "source": "material:item:copper-cable",
       "target": "recipe:electronic-circuit",
       "value": 25.845333333333333,
@@ -5039,7 +4947,6 @@
       }
     },
     {
-      "id": "recipe:electronic-circuit:output:item:electronic-circuit",
       "source": "recipe:electronic-circuit",
       "target": "material:item:electronic-circuit",
       "value": 8.61511111111111,
@@ -5052,7 +4959,6 @@
       }
     },
     {
-      "id": "recipe:engine-unit:input:item:steel-plate",
       "source": "material:item:steel-plate",
       "target": "recipe:engine-unit",
       "value": 1.3333333333333333,
@@ -5065,7 +4971,6 @@
       }
     },
     {
-      "id": "recipe:engine-unit:input:item:iron-gear-wheel",
       "source": "material:item:iron-gear-wheel",
       "target": "recipe:engine-unit",
       "value": 1.3333333333333333,
@@ -5078,7 +4983,6 @@
       }
     },
     {
-      "id": "recipe:engine-unit:input:item:pipe",
       "source": "material:item:pipe",
       "target": "recipe:engine-unit",
       "value": 2.6666666666666665,
@@ -5091,7 +4995,6 @@
       }
     },
     {
-      "id": "recipe:engine-unit:output:item:engine-unit",
       "source": "recipe:engine-unit",
       "target": "material:item:engine-unit",
       "value": 1.3333333333333333,
@@ -5104,7 +5007,6 @@
       }
     },
     {
-      "id": "recipe:firearm-magazine:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:firearm-magazine",
       "value": 2.0,
@@ -5117,7 +5019,6 @@
       }
     },
     {
-      "id": "recipe:firearm-magazine:output:item:firearm-magazine",
       "source": "recipe:firearm-magazine",
       "target": "material:item:firearm-magazine",
       "value": 0.5,
@@ -5130,7 +5031,6 @@
       }
     },
     {
-      "id": "recipe:fluoroketone:input:fluid:fluorine",
       "source": "material:fluid:fluorine",
       "target": "recipe:fluoroketone",
       "value": 3.3333333333333335,
@@ -5143,7 +5043,6 @@
       }
     },
     {
-      "id": "recipe:fluoroketone:input:fluid:ammonia",
       "source": "material:fluid:ammonia",
       "target": "recipe:fluoroketone",
       "value": 3.3333333333333335,
@@ -5156,7 +5055,6 @@
       }
     },
     {
-      "id": "recipe:fluoroketone:input:item:solid-fuel",
       "source": "material:item:solid-fuel",
       "target": "recipe:fluoroketone",
       "value": 0.06666666666666667,
@@ -5169,7 +5067,6 @@
       }
     },
     {
-      "id": "recipe:fluoroketone:input:item:lithium",
       "source": "material:item:lithium",
       "target": "recipe:fluoroketone",
       "value": 0.06666666666666667,
@@ -5182,7 +5079,6 @@
       }
     },
     {
-      "id": "recipe:fluoroketone:output:fluid:fluoroketone-hot",
       "source": "recipe:fluoroketone",
       "target": "material:fluid:fluoroketone-hot",
       "value": 3.3333333333333335,
@@ -5195,7 +5091,6 @@
       }
     },
     {
-      "id": "recipe:fluoroketone-cooling:input:fluid:fluoroketone-hot",
       "source": "material:fluid:fluoroketone-hot",
       "target": "recipe:fluoroketone-cooling",
       "value": 6.666666666666667,
@@ -5208,7 +5103,6 @@
       }
     },
     {
-      "id": "recipe:fluoroketone-cooling:output:fluid:fluoroketone-cold",
       "source": "recipe:fluoroketone-cooling",
       "target": "material:fluid:fluoroketone-cold",
       "value": 6.666666666666667,
@@ -5221,7 +5115,6 @@
       }
     },
     {
-      "id": "recipe:flying-robot-frame:input:item:electric-engine-unit",
       "source": "material:item:electric-engine-unit",
       "target": "recipe:flying-robot-frame",
       "value": 0.3333333333333333,
@@ -5234,7 +5127,6 @@
       }
     },
     {
-      "id": "recipe:flying-robot-frame:input:item:battery",
       "source": "material:item:battery",
       "target": "recipe:flying-robot-frame",
       "value": 0.6666666666666666,
@@ -5247,7 +5139,6 @@
       }
     },
     {
-      "id": "recipe:flying-robot-frame:input:item:steel-plate",
       "source": "material:item:steel-plate",
       "target": "recipe:flying-robot-frame",
       "value": 0.3333333333333333,
@@ -5260,7 +5151,6 @@
       }
     },
     {
-      "id": "recipe:flying-robot-frame:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:flying-robot-frame",
       "value": 1.0,
@@ -5273,7 +5163,6 @@
       }
     },
     {
-      "id": "recipe:flying-robot-frame:output:item:flying-robot-frame",
       "source": "recipe:flying-robot-frame",
       "target": "material:item:flying-robot-frame",
       "value": 0.3333333333333333,
@@ -5286,7 +5175,6 @@
       }
     },
     {
-      "id": "recipe:grenade:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:grenade",
       "value": 2.5,
@@ -5299,7 +5187,6 @@
       }
     },
     {
-      "id": "recipe:grenade:input:item:coal",
       "source": "material:item:coal",
       "target": "recipe:grenade",
       "value": 5.0,
@@ -5312,7 +5199,6 @@
       }
     },
     {
-      "id": "recipe:grenade:output:item:grenade",
       "source": "recipe:grenade",
       "target": "material:item:grenade",
       "value": 0.5,
@@ -5325,7 +5211,6 @@
       }
     },
     {
-      "id": "recipe:heavy-oil-cracking:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:heavy-oil-cracking",
       "value": 0.5644349477682811,
@@ -5338,7 +5223,6 @@
       }
     },
     {
-      "id": "recipe:heavy-oil-cracking:input:fluid:heavy-oil",
       "source": "material:fluid:heavy-oil",
       "target": "recipe:heavy-oil-cracking",
       "value": 0.7525799303577081,
@@ -5351,7 +5235,6 @@
       }
     },
     {
-      "id": "recipe:heavy-oil-cracking:output:fluid:light-oil",
       "source": "recipe:heavy-oil-cracking",
       "target": "material:fluid:light-oil",
       "value": 0.5644349477682811,
@@ -5364,7 +5247,6 @@
       }
     },
     {
-      "id": "recipe:holmium-plate:input:fluid:holmium-solution",
       "source": "material:fluid:holmium-solution",
       "target": "recipe:holmium-plate",
       "value": 28.94814814814815,
@@ -5377,7 +5259,6 @@
       }
     },
     {
-      "id": "recipe:holmium-plate:output:item:holmium-plate",
       "source": "recipe:holmium-plate",
       "target": "material:item:holmium-plate",
       "value": 1.4474074074074075,
@@ -5390,7 +5271,6 @@
       }
     },
     {
-      "id": "recipe:holmium-solution:input:item:holmium-ore",
       "source": "material:item:holmium-ore",
       "target": "recipe:holmium-solution",
       "value": 1.1937777777777778,
@@ -5403,7 +5283,6 @@
       }
     },
     {
-      "id": "recipe:holmium-solution:input:item:stone",
       "source": "material:item:stone",
       "target": "recipe:holmium-solution",
       "value": 0.5968888888888889,
@@ -5416,7 +5295,6 @@
       }
     },
     {
-      "id": "recipe:holmium-solution:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:holmium-solution",
       "value": 5.9688888888888885,
@@ -5429,7 +5307,6 @@
       }
     },
     {
-      "id": "recipe:holmium-solution:output:fluid:holmium-solution",
       "source": "recipe:holmium-solution",
       "target": "material:fluid:holmium-solution",
       "value": 59.68888888888889,
@@ -5442,7 +5319,6 @@
       }
     },
     {
-      "id": "recipe:inserter:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:inserter",
       "value": 1.0,
@@ -5455,7 +5331,6 @@
       }
     },
     {
-      "id": "recipe:inserter:input:item:iron-gear-wheel",
       "source": "material:item:iron-gear-wheel",
       "target": "recipe:inserter",
       "value": 1.0,
@@ -5468,7 +5343,6 @@
       }
     },
     {
-      "id": "recipe:inserter:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:inserter",
       "value": 1.0,
@@ -5481,7 +5355,6 @@
       }
     },
     {
-      "id": "recipe:inserter:output:item:inserter",
       "source": "recipe:inserter",
       "target": "material:item:inserter",
       "value": 1.0,
@@ -5494,7 +5367,6 @@
       }
     },
     {
-      "id": "recipe:iron-plate:input:item:iron-ore",
       "source": "material:item:iron-ore",
       "target": "recipe:iron-plate",
       "value": 49.30288888888889,
@@ -5507,7 +5379,6 @@
       }
     },
     {
-      "id": "recipe:iron-plate:output:item:iron-plate",
       "source": "recipe:iron-plate",
       "target": "material:item:iron-plate",
       "value": 49.30288888888889,
@@ -5520,7 +5391,6 @@
       }
     },
     {
-      "id": "recipe:iron-stick:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:iron-stick",
       "value": 2.5,
@@ -5533,7 +5403,6 @@
       }
     },
     {
-      "id": "recipe:iron-stick:output:item:iron-stick",
       "source": "recipe:iron-stick",
       "target": "material:item:iron-stick",
       "value": 5.0,
@@ -5546,7 +5415,6 @@
       }
     },
     {
-      "id": "recipe:jellynut-processing:input:item:jellynut",
       "source": "material:item:jellynut",
       "target": "recipe:jellynut-processing",
       "value": 0.9679821470519145,
@@ -5559,7 +5427,6 @@
       }
     },
     {
-      "id": "recipe:jellynut-processing:output:item:jellynut-seed",
       "source": "recipe:jellynut-processing",
       "target": "material:item:jellynut-seed",
       "value": 0.01935964294103829,
@@ -5572,7 +5439,6 @@
       }
     },
     {
-      "id": "recipe:jellynut-processing:output:item:jelly",
       "source": "recipe:jellynut-processing",
       "target": "material:item:jelly",
       "value": 3.871928588207658,
@@ -5585,7 +5451,6 @@
       }
     },
     {
-      "id": "recipe:light-oil-cracking:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:light-oil-cracking",
       "value": 34.659819563152894,
@@ -5598,7 +5463,6 @@
       }
     },
     {
-      "id": "recipe:light-oil-cracking:input:fluid:light-oil",
       "source": "material:fluid:light-oil",
       "target": "recipe:light-oil-cracking",
       "value": 34.659819563152894,
@@ -5611,7 +5475,6 @@
       }
     },
     {
-      "id": "recipe:light-oil-cracking:output:fluid:petroleum-gas",
       "source": "recipe:light-oil-cracking",
       "target": "material:fluid:petroleum-gas",
       "value": 23.106546375435265,
@@ -5624,7 +5487,6 @@
       }
     },
     {
-      "id": "recipe:lithium:input:item:holmium-plate",
       "source": "material:item:holmium-plate",
       "target": "recipe:lithium",
       "value": 0.24,
@@ -5637,7 +5499,6 @@
       }
     },
     {
-      "id": "recipe:lithium:input:fluid:lithium-brine",
       "source": "material:fluid:lithium-brine",
       "target": "recipe:lithium",
       "value": 12.0,
@@ -5650,7 +5511,6 @@
       }
     },
     {
-      "id": "recipe:lithium:input:fluid:ammonia",
       "source": "material:fluid:ammonia",
       "target": "recipe:lithium",
       "value": 12.0,
@@ -5663,7 +5523,6 @@
       }
     },
     {
-      "id": "recipe:lithium:output:item:lithium",
       "source": "recipe:lithium",
       "target": "material:item:lithium",
       "value": 1.2,
@@ -5676,7 +5535,6 @@
       }
     },
     {
-      "id": "recipe:lithium-plate:input:item:lithium",
       "source": "material:item:lithium",
       "target": "recipe:lithium-plate",
       "value": 1.1333333333333333,
@@ -5689,7 +5547,6 @@
       }
     },
     {
-      "id": "recipe:lithium-plate:output:item:lithium-plate",
       "source": "recipe:lithium-plate",
       "target": "material:item:lithium-plate",
       "value": 1.1333333333333333,
@@ -5702,7 +5559,6 @@
       }
     },
     {
-      "id": "recipe:logistic-science-pack:input:item:inserter",
       "source": "material:item:inserter",
       "target": "recipe:logistic-science-pack",
       "value": 1.0,
@@ -5715,7 +5571,6 @@
       }
     },
     {
-      "id": "recipe:logistic-science-pack:input:item:transport-belt",
       "source": "material:item:transport-belt",
       "target": "recipe:logistic-science-pack",
       "value": 1.0,
@@ -5728,7 +5583,6 @@
       }
     },
     {
-      "id": "recipe:logistic-science-pack:output:item:logistic-science-pack",
       "source": "recipe:logistic-science-pack",
       "target": "material:item:logistic-science-pack",
       "value": 1.0,
@@ -5741,7 +5595,6 @@
       }
     },
     {
-      "id": "recipe:lubricant:input:fluid:heavy-oil",
       "source": "material:fluid:heavy-oil",
       "target": "recipe:lubricant",
       "value": 5.0,
@@ -5754,7 +5607,6 @@
       }
     },
     {
-      "id": "recipe:lubricant:output:fluid:lubricant",
       "source": "recipe:lubricant",
       "target": "material:fluid:lubricant",
       "value": 5.0,
@@ -5767,7 +5619,6 @@
       }
     },
     {
-      "id": "recipe:metallurgic-science-pack:input:item:tungsten-carbide",
       "source": "material:item:tungsten-carbide",
       "target": "recipe:metallurgic-science-pack",
       "value": 2.0,
@@ -5780,7 +5631,6 @@
       }
     },
     {
-      "id": "recipe:metallurgic-science-pack:input:item:tungsten-plate",
       "source": "material:item:tungsten-plate",
       "target": "recipe:metallurgic-science-pack",
       "value": 1.3333333333333333,
@@ -5793,7 +5643,6 @@
       }
     },
     {
-      "id": "recipe:metallurgic-science-pack:input:fluid:molten-copper",
       "source": "material:fluid:molten-copper",
       "target": "recipe:metallurgic-science-pack",
       "value": 133.33333333333334,
@@ -5806,7 +5655,6 @@
       }
     },
     {
-      "id": "recipe:metallurgic-science-pack:output:item:metallurgic-science-pack",
       "source": "recipe:metallurgic-science-pack",
       "target": "material:item:metallurgic-science-pack",
       "value": 1.0,
@@ -5819,7 +5667,6 @@
       }
     },
     {
-      "id": "recipe:military-science-pack:input:item:piercing-rounds-magazine",
       "source": "material:item:piercing-rounds-magazine",
       "target": "recipe:military-science-pack",
       "value": 0.5,
@@ -5832,7 +5679,6 @@
       }
     },
     {
-      "id": "recipe:military-science-pack:input:item:grenade",
       "source": "material:item:grenade",
       "target": "recipe:military-science-pack",
       "value": 0.5,
@@ -5845,7 +5691,6 @@
       }
     },
     {
-      "id": "recipe:military-science-pack:input:item:stone-wall",
       "source": "material:item:stone-wall",
       "target": "recipe:military-science-pack",
       "value": 1.0,
@@ -5858,7 +5703,6 @@
       }
     },
     {
-      "id": "recipe:military-science-pack:output:item:military-science-pack",
       "source": "recipe:military-science-pack",
       "target": "material:item:military-science-pack",
       "value": 1.0,
@@ -5871,7 +5715,6 @@
       }
     },
     {
-      "id": "recipe:molten-copper:input:item:copper-ore",
       "source": "material:item:copper-ore",
       "target": "recipe:molten-copper",
       "value": 8.88888888888889,
@@ -5884,7 +5727,6 @@
       }
     },
     {
-      "id": "recipe:molten-copper:input:item:calcite",
       "source": "material:item:calcite",
       "target": "recipe:molten-copper",
       "value": 0.17777777777777778,
@@ -5897,7 +5739,6 @@
       }
     },
     {
-      "id": "recipe:molten-copper:output:fluid:molten-copper",
       "source": "recipe:molten-copper",
       "target": "material:fluid:molten-copper",
       "value": 133.33333333333334,
@@ -5910,7 +5751,6 @@
       }
     },
     {
-      "id": "recipe:molten-iron:input:item:iron-ore",
       "source": "material:item:iron-ore",
       "target": "recipe:molten-iron",
       "value": 0.5925925925925926,
@@ -5923,7 +5763,6 @@
       }
     },
     {
-      "id": "recipe:molten-iron:input:item:calcite",
       "source": "material:item:calcite",
       "target": "recipe:molten-iron",
       "value": 0.011851851851851851,
@@ -5936,7 +5775,6 @@
       }
     },
     {
-      "id": "recipe:molten-iron:output:fluid:molten-iron",
       "source": "recipe:molten-iron",
       "target": "material:fluid:molten-iron",
       "value": 8.88888888888889,
@@ -5949,7 +5787,6 @@
       }
     },
     {
-      "id": "recipe:nutrients-from-bioflux:input:item:bioflux",
       "source": "material:item:bioflux",
       "target": "recipe:nutrients-from-bioflux",
       "value": 1.235964294103829,
@@ -5962,7 +5799,6 @@
       }
     },
     {
-      "id": "recipe:nutrients-from-bioflux:input:item:nutrients",
       "source": "material:item:nutrients",
       "target": "recipe:nutrients-from-bioflux",
       "value": 0.06179821470519145,
@@ -5975,7 +5811,6 @@
       }
     },
     {
-      "id": "recipe:nutrients-from-bioflux:output:item:nutrients",
       "source": "recipe:nutrients-from-bioflux",
       "target": "material:item:nutrients",
       "value": 14.831571529245949,
@@ -5989,7 +5824,6 @@
       }
     },
     {
-      "id": "recipe:pentapod-egg:input:item:pentapod-egg",
       "source": "material:item:pentapod-egg",
       "target": "recipe:pentapod-egg",
       "value": 0.4444444444444444,
@@ -6002,7 +5836,6 @@
       }
     },
     {
-      "id": "recipe:pentapod-egg:input:item:nutrients",
       "source": "material:item:nutrients",
       "target": "recipe:pentapod-egg",
       "value": 14.166666666666666,
@@ -6015,7 +5848,6 @@
       }
     },
     {
-      "id": "recipe:pentapod-egg:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:pentapod-egg",
       "value": 26.666666666666668,
@@ -6028,7 +5860,6 @@
       }
     },
     {
-      "id": "recipe:pentapod-egg:output:item:pentapod-egg",
       "source": "recipe:pentapod-egg",
       "target": "material:item:pentapod-egg",
       "value": 1.1111111111111112,
@@ -6042,7 +5873,6 @@
       }
     },
     {
-      "id": "recipe:piercing-rounds-magazine:input:item:firearm-magazine",
       "source": "material:item:firearm-magazine",
       "target": "recipe:piercing-rounds-magazine",
       "value": 0.5,
@@ -6055,7 +5885,6 @@
       }
     },
     {
-      "id": "recipe:piercing-rounds-magazine:input:item:steel-plate",
       "source": "material:item:steel-plate",
       "target": "recipe:piercing-rounds-magazine",
       "value": 0.25,
@@ -6068,7 +5897,6 @@
       }
     },
     {
-      "id": "recipe:piercing-rounds-magazine:input:item:copper-plate",
       "source": "material:item:copper-plate",
       "target": "recipe:piercing-rounds-magazine",
       "value": 0.5,
@@ -6081,7 +5909,6 @@
       }
     },
     {
-      "id": "recipe:piercing-rounds-magazine:output:item:piercing-rounds-magazine",
       "source": "recipe:piercing-rounds-magazine",
       "target": "material:item:piercing-rounds-magazine",
       "value": 0.5,
@@ -6094,7 +5921,6 @@
       }
     },
     {
-      "id": "recipe:pipe:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:pipe",
       "value": 2.6666666666666665,
@@ -6107,7 +5933,6 @@
       }
     },
     {
-      "id": "recipe:pipe:output:item:pipe",
       "source": "recipe:pipe",
       "target": "material:item:pipe",
       "value": 2.6666666666666665,
@@ -6120,7 +5945,6 @@
       }
     },
     {
-      "id": "recipe:plastic-bar:input:fluid:petroleum-gas",
       "source": "material:fluid:petroleum-gas",
       "target": "recipe:plastic-bar",
       "value": 28.225185185185186,
@@ -6133,7 +5957,6 @@
       }
     },
     {
-      "id": "recipe:plastic-bar:input:item:coal",
       "source": "material:item:coal",
       "target": "recipe:plastic-bar",
       "value": 1.4112592592592592,
@@ -6146,7 +5969,6 @@
       }
     },
     {
-      "id": "recipe:plastic-bar:output:item:plastic-bar",
       "source": "recipe:plastic-bar",
       "target": "material:item:plastic-bar",
       "value": 2.8225185185185184,
@@ -6159,7 +5981,6 @@
       }
     },
     {
-      "id": "recipe:production-science-pack:input:item:electric-furnace",
       "source": "material:item:electric-furnace",
       "target": "recipe:production-science-pack",
       "value": 0.3333333333333333,
@@ -6172,7 +5993,6 @@
       }
     },
     {
-      "id": "recipe:production-science-pack:input:item:productivity-module",
       "source": "material:item:productivity-module",
       "target": "recipe:production-science-pack",
       "value": 0.3333333333333333,
@@ -6185,7 +6005,6 @@
       }
     },
     {
-      "id": "recipe:production-science-pack:input:item:rail",
       "source": "material:item:rail",
       "target": "recipe:production-science-pack",
       "value": 10.0,
@@ -6198,7 +6017,6 @@
       }
     },
     {
-      "id": "recipe:production-science-pack:output:item:production-science-pack",
       "source": "recipe:production-science-pack",
       "target": "material:item:production-science-pack",
       "value": 1.0,
@@ -6211,7 +6029,6 @@
       }
     },
     {
-      "id": "recipe:productivity-module:input:item:advanced-circuit",
       "source": "material:item:advanced-circuit",
       "target": "recipe:productivity-module",
       "value": 1.6666666666666667,
@@ -6224,7 +6041,6 @@
       }
     },
     {
-      "id": "recipe:productivity-module:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:productivity-module",
       "value": 1.6666666666666667,
@@ -6237,7 +6053,6 @@
       }
     },
     {
-      "id": "recipe:productivity-module:output:item:productivity-module",
       "source": "recipe:productivity-module",
       "target": "material:item:productivity-module",
       "value": 0.3333333333333333,
@@ -6250,7 +6065,6 @@
       }
     },
     {
-      "id": "recipe:promethium-science-pack:input:item:promethium-asteroid-chunk",
       "source": "material:item:promethium-asteroid-chunk",
       "target": "recipe:promethium-science-pack",
       "value": 2.5,
@@ -6263,7 +6077,6 @@
       }
     },
     {
-      "id": "recipe:promethium-science-pack:input:item:quantum-processor",
       "source": "material:item:quantum-processor",
       "target": "recipe:promethium-science-pack",
       "value": 0.1,
@@ -6276,7 +6089,6 @@
       }
     },
     {
-      "id": "recipe:promethium-science-pack:input:item:biter-egg",
       "source": "material:item:biter-egg",
       "target": "recipe:promethium-science-pack",
       "value": 1.0,
@@ -6289,7 +6101,6 @@
       }
     },
     {
-      "id": "recipe:promethium-science-pack:output:item:promethium-science-pack",
       "source": "recipe:promethium-science-pack",
       "target": "material:item:promethium-science-pack",
       "value": 1.0,
@@ -6302,7 +6113,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:input:item:tungsten-carbide",
       "source": "material:item:tungsten-carbide",
       "target": "recipe:quantum-processor",
       "value": 0.06666666666666667,
@@ -6315,7 +6125,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:input:item:processing-unit",
       "source": "material:item:processing-unit",
       "target": "recipe:quantum-processor",
       "value": 0.06666666666666667,
@@ -6328,7 +6137,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:input:item:superconductor",
       "source": "material:item:superconductor",
       "target": "recipe:quantum-processor",
       "value": 0.06666666666666667,
@@ -6341,7 +6149,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:input:item:carbon-fiber",
       "source": "material:item:carbon-fiber",
       "target": "recipe:quantum-processor",
       "value": 0.06666666666666667,
@@ -6354,7 +6161,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:input:item:lithium-plate",
       "source": "material:item:lithium-plate",
       "target": "recipe:quantum-processor",
       "value": 0.13333333333333333,
@@ -6367,7 +6173,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:input:fluid:fluoroketone-cold",
       "source": "material:fluid:fluoroketone-cold",
       "target": "recipe:quantum-processor",
       "value": 0.6666666666666666,
@@ -6380,7 +6185,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:output:item:quantum-processor",
       "source": "recipe:quantum-processor",
       "target": "material:item:quantum-processor",
       "value": 0.1,
@@ -6393,7 +6197,6 @@
       }
     },
     {
-      "id": "recipe:quantum-processor:output:fluid:fluoroketone-hot",
       "source": "recipe:quantum-processor",
       "target": "material:fluid:fluoroketone-hot",
       "value": 0.3333333333333333,
@@ -6407,7 +6210,6 @@
       }
     },
     {
-      "id": "recipe:rail:input:item:stone",
       "source": "material:item:stone",
       "target": "recipe:rail",
       "value": 5.0,
@@ -6420,7 +6222,6 @@
       }
     },
     {
-      "id": "recipe:rail:input:item:iron-stick",
       "source": "material:item:iron-stick",
       "target": "recipe:rail",
       "value": 5.0,
@@ -6433,7 +6234,6 @@
       }
     },
     {
-      "id": "recipe:rail:input:item:steel-plate",
       "source": "material:item:steel-plate",
       "target": "recipe:rail",
       "value": 5.0,
@@ -6446,7 +6246,6 @@
       }
     },
     {
-      "id": "recipe:rail:output:item:rail",
       "source": "recipe:rail",
       "target": "material:item:rail",
       "value": 10.0,
@@ -6459,7 +6258,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:input:item:scrap",
       "source": "material:item:scrap",
       "target": "recipe:scrap-recycling",
       "value": 119.37777777777778,
@@ -6472,7 +6270,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:iron-gear-wheel",
       "source": "recipe:scrap-recycling",
       "target": "material:item:iron-gear-wheel",
       "value": 23.875555555555554,
@@ -6485,7 +6282,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:solid-fuel",
       "source": "recipe:scrap-recycling",
       "target": "material:item:solid-fuel",
       "value": 8.356444444444444,
@@ -6498,7 +6294,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:concrete",
       "source": "recipe:scrap-recycling",
       "target": "material:item:concrete",
       "value": 7.1626666666666665,
@@ -6511,7 +6306,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:ice",
       "source": "recipe:scrap-recycling",
       "target": "material:item:ice",
       "value": 5.9688888888888885,
@@ -6524,7 +6318,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:steel-plate",
       "source": "recipe:scrap-recycling",
       "target": "material:item:steel-plate",
       "value": 4.775111111111111,
@@ -6537,7 +6330,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:battery",
       "source": "recipe:scrap-recycling",
       "target": "material:item:battery",
       "value": 4.775111111111111,
@@ -6550,7 +6342,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:stone",
       "source": "recipe:scrap-recycling",
       "target": "material:item:stone",
       "value": 4.775111111111111,
@@ -6563,7 +6354,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:advanced-circuit",
       "source": "recipe:scrap-recycling",
       "target": "material:item:advanced-circuit",
       "value": 3.5813333333333333,
@@ -6576,7 +6366,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:copper-cable",
       "source": "recipe:scrap-recycling",
       "target": "material:item:copper-cable",
       "value": 3.5813333333333333,
@@ -6589,7 +6378,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:processing-unit",
       "source": "recipe:scrap-recycling",
       "target": "material:item:processing-unit",
       "value": 2.3875555555555557,
@@ -6602,7 +6390,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:low-density-structure",
       "source": "recipe:scrap-recycling",
       "target": "material:item:low-density-structure",
       "value": 1.1937777777777778,
@@ -6615,7 +6402,6 @@
       }
     },
     {
-      "id": "recipe:scrap-recycling:output:item:holmium-ore",
       "source": "recipe:scrap-recycling",
       "target": "material:item:holmium-ore",
       "value": 1.1937777777777778,
@@ -6628,7 +6414,6 @@
       }
     },
     {
-      "id": "recipe:space-science-pack:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:space-science-pack",
       "value": 0.4,
@@ -6641,7 +6426,6 @@
       }
     },
     {
-      "id": "recipe:space-science-pack:input:item:carbon",
       "source": "material:item:carbon",
       "target": "recipe:space-science-pack",
       "value": 0.2,
@@ -6654,7 +6438,6 @@
       }
     },
     {
-      "id": "recipe:space-science-pack:input:item:ice",
       "source": "material:item:ice",
       "target": "recipe:space-science-pack",
       "value": 0.2,
@@ -6667,7 +6450,6 @@
       }
     },
     {
-      "id": "recipe:space-science-pack:output:item:space-science-pack",
       "source": "recipe:space-science-pack",
       "target": "material:item:space-science-pack",
       "value": 1.0,
@@ -6680,7 +6462,6 @@
       }
     },
     {
-      "id": "recipe:steel-plate:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:steel-plate",
       "value": 27.374444444444446,
@@ -6693,7 +6474,6 @@
       }
     },
     {
-      "id": "recipe:steel-plate:output:item:steel-plate",
       "source": "recipe:steel-plate",
       "target": "material:item:steel-plate",
       "value": 5.474888888888889,
@@ -6706,7 +6486,6 @@
       }
     },
     {
-      "id": "recipe:stone-brick:input:item:stone",
       "source": "material:item:stone",
       "target": "recipe:stone-brick",
       "value": 16.666666666666668,
@@ -6719,7 +6498,6 @@
       }
     },
     {
-      "id": "recipe:stone-brick:output:item:stone-brick",
       "source": "recipe:stone-brick",
       "target": "material:item:stone-brick",
       "value": 8.333333333333334,
@@ -6732,7 +6510,6 @@
       }
     },
     {
-      "id": "recipe:stone-wall:input:item:stone-brick",
       "source": "material:item:stone-brick",
       "target": "recipe:stone-wall",
       "value": 5.0,
@@ -6745,7 +6522,6 @@
       }
     },
     {
-      "id": "recipe:stone-wall:output:item:stone-wall",
       "source": "recipe:stone-wall",
       "target": "material:item:stone-wall",
       "value": 1.0,
@@ -6758,7 +6534,6 @@
       }
     },
     {
-      "id": "recipe:sulfur:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:sulfur",
       "value": 38.5,
@@ -6771,7 +6546,6 @@
       }
     },
     {
-      "id": "recipe:sulfur:input:fluid:petroleum-gas",
       "source": "material:fluid:petroleum-gas",
       "target": "recipe:sulfur",
       "value": 38.5,
@@ -6784,7 +6558,6 @@
       }
     },
     {
-      "id": "recipe:sulfur:output:item:sulfur",
       "source": "recipe:sulfur",
       "target": "material:item:sulfur",
       "value": 2.566666666666667,
@@ -6797,7 +6570,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:input:item:sulfur",
       "source": "material:item:sulfur",
       "target": "recipe:sulfuric-acid",
       "value": 2.066666666666667,
@@ -6810,7 +6582,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:sulfuric-acid",
       "value": 0.41333333333333333,
@@ -6823,7 +6594,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:sulfuric-acid",
       "value": 41.333333333333336,
@@ -6836,7 +6606,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:output:fluid:sulfuric-acid",
       "source": "recipe:sulfuric-acid",
       "target": "material:fluid:sulfuric-acid",
       "value": 20.666666666666668,
@@ -6849,7 +6618,6 @@
       }
     },
     {
-      "id": "recipe:supercapacitor:input:item:holmium-plate",
       "source": "material:item:holmium-plate",
       "target": "recipe:supercapacitor",
       "value": 0.8888888888888888,
@@ -6862,7 +6630,6 @@
       }
     },
     {
-      "id": "recipe:supercapacitor:input:item:superconductor",
       "source": "material:item:superconductor",
       "target": "recipe:supercapacitor",
       "value": 0.8888888888888888,
@@ -6875,7 +6642,6 @@
       }
     },
     {
-      "id": "recipe:supercapacitor:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:supercapacitor",
       "value": 1.7777777777777777,
@@ -6888,7 +6654,6 @@
       }
     },
     {
-      "id": "recipe:supercapacitor:input:item:battery",
       "source": "material:item:battery",
       "target": "recipe:supercapacitor",
       "value": 0.4444444444444444,
@@ -6901,7 +6666,6 @@
       }
     },
     {
-      "id": "recipe:supercapacitor:input:fluid:electrolyte",
       "source": "material:fluid:electrolyte",
       "target": "recipe:supercapacitor",
       "value": 4.444444444444445,
@@ -6914,7 +6678,6 @@
       }
     },
     {
-      "id": "recipe:supercapacitor:output:item:supercapacitor",
       "source": "recipe:supercapacitor",
       "target": "material:item:supercapacitor",
       "value": 0.6666666666666666,
@@ -6927,7 +6690,6 @@
       }
     },
     {
-      "id": "recipe:superconductor:input:item:holmium-plate",
       "source": "material:item:holmium-plate",
       "target": "recipe:superconductor",
       "value": 0.31851851851851853,
@@ -6940,7 +6702,6 @@
       }
     },
     {
-      "id": "recipe:superconductor:input:item:copper-plate",
       "source": "material:item:copper-plate",
       "target": "recipe:superconductor",
       "value": 0.31851851851851853,
@@ -6953,7 +6714,6 @@
       }
     },
     {
-      "id": "recipe:superconductor:input:item:plastic-bar",
       "source": "material:item:plastic-bar",
       "target": "recipe:superconductor",
       "value": 0.31851851851851853,
@@ -6966,7 +6726,6 @@
       }
     },
     {
-      "id": "recipe:superconductor:input:fluid:light-oil",
       "source": "material:fluid:light-oil",
       "target": "recipe:superconductor",
       "value": 1.5925925925925926,
@@ -6979,7 +6738,6 @@
       }
     },
     {
-      "id": "recipe:superconductor:output:item:superconductor",
       "source": "recipe:superconductor",
       "target": "material:item:superconductor",
       "value": 0.9555555555555556,
@@ -6992,7 +6750,6 @@
       }
     },
     {
-      "id": "recipe:transport-belt:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:transport-belt",
       "value": 0.5,
@@ -7005,7 +6762,6 @@
       }
     },
     {
-      "id": "recipe:transport-belt:input:item:iron-gear-wheel",
       "source": "material:item:iron-gear-wheel",
       "target": "recipe:transport-belt",
       "value": 0.5,
@@ -7018,7 +6774,6 @@
       }
     },
     {
-      "id": "recipe:transport-belt:output:item:transport-belt",
       "source": "recipe:transport-belt",
       "target": "material:item:transport-belt",
       "value": 1.0,
@@ -7031,7 +6786,6 @@
       }
     },
     {
-      "id": "recipe:tungsten-carbide:input:item:tungsten-ore",
       "source": "material:item:tungsten-ore",
       "target": "recipe:tungsten-carbide",
       "value": 4.133333333333334,
@@ -7044,7 +6798,6 @@
       }
     },
     {
-      "id": "recipe:tungsten-carbide:input:fluid:sulfuric-acid",
       "source": "material:fluid:sulfuric-acid",
       "target": "recipe:tungsten-carbide",
       "value": 20.666666666666668,
@@ -7057,7 +6810,6 @@
       }
     },
     {
-      "id": "recipe:tungsten-carbide:input:item:carbon",
       "source": "material:item:carbon",
       "target": "recipe:tungsten-carbide",
       "value": 2.066666666666667,
@@ -7070,7 +6822,6 @@
       }
     },
     {
-      "id": "recipe:tungsten-carbide:output:item:tungsten-carbide",
       "source": "recipe:tungsten-carbide",
       "target": "material:item:tungsten-carbide",
       "value": 2.066666666666667,
@@ -7083,7 +6834,6 @@
       }
     },
     {
-      "id": "recipe:tungsten-plate:input:item:tungsten-ore",
       "source": "material:item:tungsten-ore",
       "target": "recipe:tungsten-plate",
       "value": 3.5555555555555554,
@@ -7096,7 +6846,6 @@
       }
     },
     {
-      "id": "recipe:tungsten-plate:input:fluid:molten-iron",
       "source": "material:fluid:molten-iron",
       "target": "recipe:tungsten-plate",
       "value": 8.88888888888889,
@@ -7109,7 +6858,6 @@
       }
     },
     {
-      "id": "recipe:tungsten-plate:output:item:tungsten-plate",
       "source": "recipe:tungsten-plate",
       "target": "material:item:tungsten-plate",
       "value": 1.3333333333333333,
@@ -7122,7 +6870,6 @@
       }
     },
     {
-      "id": "recipe:utility-science-pack:input:item:low-density-structure",
       "source": "material:item:low-density-structure",
       "target": "recipe:utility-science-pack",
       "value": 1.0,
@@ -7135,7 +6882,6 @@
       }
     },
     {
-      "id": "recipe:utility-science-pack:input:item:processing-unit",
       "source": "material:item:processing-unit",
       "target": "recipe:utility-science-pack",
       "value": 0.6666666666666666,
@@ -7148,7 +6894,6 @@
       }
     },
     {
-      "id": "recipe:utility-science-pack:input:item:flying-robot-frame",
       "source": "material:item:flying-robot-frame",
       "target": "recipe:utility-science-pack",
       "value": 0.3333333333333333,
@@ -7161,7 +6906,6 @@
       }
     },
     {
-      "id": "recipe:utility-science-pack:output:item:utility-science-pack",
       "source": "recipe:utility-science-pack",
       "target": "material:item:utility-science-pack",
       "value": 1.0,
@@ -7174,7 +6918,6 @@
       }
     },
     {
-      "id": "recipe:yumako-processing:input:item:yumako",
       "source": "material:item:yumako",
       "target": "recipe:yumako-processing",
       "value": 2.6421775898520083,
@@ -7187,7 +6930,6 @@
       }
     },
     {
-      "id": "recipe:yumako-processing:output:item:yumako-seed",
       "source": "recipe:yumako-processing",
       "target": "material:item:yumako-seed",
       "value": 0.05284355179704017,
@@ -7200,7 +6942,6 @@
       }
     },
     {
-      "id": "recipe:yumako-processing:output:item:yumako-mash",
       "source": "recipe:yumako-processing",
       "target": "material:item:yumako-mash",
       "value": 5.284355179704017,
@@ -7213,7 +6954,6 @@
       }
     },
     {
-      "id": "target:item:automation-science-pack",
       "source": "material:item:automation-science-pack",
       "target": "target:item:automation-science-pack",
       "value": 1.0,
@@ -7225,7 +6965,6 @@
       }
     },
     {
-      "id": "target:item:logistic-science-pack",
       "source": "material:item:logistic-science-pack",
       "target": "target:item:logistic-science-pack",
       "value": 1.0,
@@ -7237,7 +6976,6 @@
       }
     },
     {
-      "id": "target:item:military-science-pack",
       "source": "material:item:military-science-pack",
       "target": "target:item:military-science-pack",
       "value": 1.0,
@@ -7249,7 +6987,6 @@
       }
     },
     {
-      "id": "target:item:chemical-science-pack",
       "source": "material:item:chemical-science-pack",
       "target": "target:item:chemical-science-pack",
       "value": 1.0,
@@ -7261,7 +6998,6 @@
       }
     },
     {
-      "id": "target:item:production-science-pack",
       "source": "material:item:production-science-pack",
       "target": "target:item:production-science-pack",
       "value": 1.0,
@@ -7273,7 +7009,6 @@
       }
     },
     {
-      "id": "target:item:utility-science-pack",
       "source": "material:item:utility-science-pack",
       "target": "target:item:utility-science-pack",
       "value": 1.0,
@@ -7285,7 +7020,6 @@
       }
     },
     {
-      "id": "target:item:space-science-pack",
       "source": "material:item:space-science-pack",
       "target": "target:item:space-science-pack",
       "value": 1.0,
@@ -7297,7 +7031,6 @@
       }
     },
     {
-      "id": "target:item:metallurgic-science-pack",
       "source": "material:item:metallurgic-science-pack",
       "target": "target:item:metallurgic-science-pack",
       "value": 1.0,
@@ -7309,7 +7042,6 @@
       }
     },
     {
-      "id": "target:item:electromagnetic-science-pack",
       "source": "material:item:electromagnetic-science-pack",
       "target": "target:item:electromagnetic-science-pack",
       "value": 1.0,
@@ -7321,7 +7053,6 @@
       }
     },
     {
-      "id": "target:item:agricultural-science-pack",
       "source": "material:item:agricultural-science-pack",
       "target": "target:item:agricultural-science-pack",
       "value": 1.0,
@@ -7333,7 +7064,6 @@
       }
     },
     {
-      "id": "target:item:cryogenic-science-pack",
       "source": "material:item:cryogenic-science-pack",
       "target": "target:item:cryogenic-science-pack",
       "value": 1.0,
@@ -7345,7 +7075,6 @@
       }
     },
     {
-      "id": "target:item:promethium-science-pack",
       "source": "material:item:promethium-science-pack",
       "target": "target:item:promethium-science-pack",
       "value": 1.0,

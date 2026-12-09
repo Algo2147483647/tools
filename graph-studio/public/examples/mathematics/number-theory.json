@@ -329,7 +329,6 @@
   },
   "edges": [
     {
-      "id": "subject.number-theory--nt.divisibility",
       "source": "subject.number-theory",
       "target": "nt.divisibility",
       "value": "contains",
@@ -339,7 +338,6 @@
       }
     },
     {
-      "id": "subject.number-theory--nt.number-fields",
       "source": "subject.number-theory",
       "target": "nt.number-fields",
       "value": "contains",
@@ -349,7 +347,6 @@
       }
     },
     {
-      "id": "subject.number-theory--nt.elliptic",
       "source": "subject.number-theory",
       "target": "nt.elliptic",
       "value": "contains",
@@ -359,7 +356,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.crt",
       "source": "nt.divisibility",
       "target": "nt.crt",
       "value": "prerequisite",
@@ -369,7 +365,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.finite-fields",
       "source": "nt.divisibility",
       "target": "nt.finite-fields",
       "value": "prerequisite",
@@ -379,7 +374,6 @@
       }
     },
     {
-      "id": "nt.finite-fields--nt.reciprocity",
       "source": "nt.finite-fields",
       "target": "nt.reciprocity",
       "value": "prerequisite",
@@ -389,7 +383,6 @@
       }
     },
     {
-      "id": "nt.number-fields--nt.integers",
       "source": "nt.number-fields",
       "target": "nt.integers",
       "value": "prerequisite",
@@ -399,7 +392,6 @@
       }
     },
     {
-      "id": "nt.integers--nt.discriminant",
       "source": "nt.integers",
       "target": "nt.discriminant",
       "value": "prerequisite",
@@ -409,7 +401,6 @@
       }
     },
     {
-      "id": "nt.integers--nt.ideals",
       "source": "nt.integers",
       "target": "nt.ideals",
       "value": "prerequisite",
@@ -419,7 +410,6 @@
       }
     },
     {
-      "id": "nt.ideals--nt.class-group",
       "source": "nt.ideals",
       "target": "nt.class-group",
       "value": "prerequisite",
@@ -429,7 +419,6 @@
       }
     },
     {
-      "id": "nt.class-group--nt.minkowski",
       "source": "nt.class-group",
       "target": "nt.minkowski",
       "value": "prerequisite",
@@ -439,7 +428,6 @@
       }
     },
     {
-      "id": "nt.integers--nt.units",
       "source": "nt.integers",
       "target": "nt.units",
       "value": "prerequisite",
@@ -449,7 +437,6 @@
       }
     },
     {
-      "id": "nt.minkowski--nt.units",
       "source": "nt.minkowski",
       "target": "nt.units",
       "value": "prerequisite",
@@ -459,7 +446,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.padic",
       "source": "nt.divisibility",
       "target": "nt.padic",
       "value": "prerequisite",
@@ -469,7 +455,6 @@
       }
     },
     {
-      "id": "nt.ideals--nt.ramification",
       "source": "nt.ideals",
       "target": "nt.ramification",
       "value": "prerequisite",
@@ -479,7 +464,6 @@
       }
     },
     {
-      "id": "nt.discriminant--nt.ramification",
       "source": "nt.discriminant",
       "target": "nt.ramification",
       "value": "prerequisite",
@@ -489,7 +473,6 @@
       }
     },
     {
-      "id": "nt.finite-fields--nt.ramification",
       "source": "nt.finite-fields",
       "target": "nt.ramification",
       "value": "prerequisite",
@@ -499,7 +482,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.zeta",
       "source": "nt.divisibility",
       "target": "nt.zeta",
       "value": "prerequisite",
@@ -509,7 +491,6 @@
       }
     },
     {
-      "id": "nt.zeta--nt.dirichlet-characters",
       "source": "nt.zeta",
       "target": "nt.dirichlet-characters",
       "value": "prerequisite",
@@ -519,7 +500,6 @@
       }
     },
     {
-      "id": "nt.crt--nt.dirichlet-characters",
       "source": "nt.crt",
       "target": "nt.dirichlet-characters",
       "value": "prerequisite",
@@ -529,7 +509,6 @@
       }
     },
     {
-      "id": "nt.dirichlet-characters--nt.dirichlet",
       "source": "nt.dirichlet-characters",
       "target": "nt.dirichlet",
       "value": "prerequisite",
@@ -539,7 +518,6 @@
       }
     },
     {
-      "id": "nt.zeta--nt.pnt",
       "source": "nt.zeta",
       "target": "nt.pnt",
       "value": "prerequisite",
@@ -549,7 +527,6 @@
       }
     },
     {
-      "id": "nt.elliptic--nt.mordell-weil",
       "source": "nt.elliptic",
       "target": "nt.mordell-weil",
       "value": "prerequisite",
@@ -559,7 +536,6 @@
       }
     },
     {
-      "id": "nt.number-fields--nt.mordell-weil",
       "source": "nt.number-fields",
       "target": "nt.mordell-weil",
       "value": "prerequisite",
@@ -569,7 +545,6 @@
       }
     },
     {
-      "id": "nt.padic--nt.local-global",
       "source": "nt.padic",
       "target": "nt.local-global",
       "value": "prerequisite",
@@ -579,7 +554,6 @@
       }
     },
     {
-      "id": "nt.number-fields--nt.local-global",
       "source": "nt.number-fields",
       "target": "nt.local-global",
       "value": "prerequisite",

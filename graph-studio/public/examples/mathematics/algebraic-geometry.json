@@ -334,7 +334,6 @@
   },
   "edges": [
     {
-      "id": "subject.algebraic-geometry--ag.rings",
       "source": "subject.algebraic-geometry",
       "target": "ag.rings",
       "value": "contains",
@@ -344,7 +343,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.noetherian",
       "source": "ag.rings",
       "target": "ag.noetherian",
       "value": "prerequisite",
@@ -354,7 +352,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.localization",
       "source": "ag.rings",
       "target": "ag.localization",
       "value": "prerequisite",
@@ -364,7 +361,6 @@
       }
     },
     {
-      "id": "ag.noetherian--ag.nullstellensatz",
       "source": "ag.noetherian",
       "target": "ag.nullstellensatz",
       "value": "prerequisite",
@@ -374,7 +370,6 @@
       }
     },
     {
-      "id": "ag.nullstellensatz--ag.affine",
       "source": "ag.nullstellensatz",
       "target": "ag.affine",
       "value": "prerequisite",
@@ -384,7 +379,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.spec",
       "source": "ag.rings",
       "target": "ag.spec",
       "value": "prerequisite",
@@ -394,7 +388,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.sheaves",
       "source": "ag.rings",
       "target": "ag.sheaves",
       "value": "prerequisite",
@@ -404,7 +397,6 @@
       }
     },
     {
-      "id": "ag.spec--ag.schemes",
       "source": "ag.spec",
       "target": "ag.schemes",
       "value": "prerequisite",
@@ -414,7 +406,6 @@
       }
     },
     {
-      "id": "ag.sheaves--ag.schemes",
       "source": "ag.sheaves",
       "target": "ag.schemes",
       "value": "prerequisite",
@@ -424,7 +415,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.schemes",
       "source": "ag.localization",
       "target": "ag.schemes",
       "value": "prerequisite",
@@ -434,7 +424,6 @@
       }
     },
     {
-      "id": "ag.schemes--ag.morphisms",
       "source": "ag.schemes",
       "target": "ag.morphisms",
       "value": "prerequisite",
@@ -444,7 +433,6 @@
       }
     },
     {
-      "id": "ag.schemes--ag.projective",
       "source": "ag.schemes",
       "target": "ag.projective",
       "value": "prerequisite",
@@ -454,7 +442,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.projective",
       "source": "ag.localization",
       "target": "ag.projective",
       "value": "prerequisite",
@@ -464,7 +451,6 @@
       }
     },
     {
-      "id": "ag.noetherian--ag.dimension",
       "source": "ag.noetherian",
       "target": "ag.dimension",
       "value": "prerequisite",
@@ -474,7 +460,6 @@
       }
     },
     {
-      "id": "ag.affine--ag.dimension",
       "source": "ag.affine",
       "target": "ag.dimension",
       "value": "prerequisite",
@@ -484,7 +469,6 @@
       }
     },
     {
-      "id": "ag.dimension--ag.regular",
       "source": "ag.dimension",
       "target": "ag.regular",
       "value": "prerequisite",
@@ -494,7 +478,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.regular",
       "source": "ag.localization",
       "target": "ag.regular",
       "value": "prerequisite",
@@ -504,7 +487,6 @@
       }
     },
     {
-      "id": "ag.morphisms--ag.regular",
       "source": "ag.morphisms",
       "target": "ag.regular",
       "value": "prerequisite",
@@ -514,7 +496,6 @@
       }
     },
     {
-      "id": "ag.morphisms--ag.proper",
       "source": "ag.morphisms",
       "target": "ag.proper",
       "value": "prerequisite",
@@ -524,7 +505,6 @@
       }
     },
     {
-      "id": "ag.projective--ag.proper",
       "source": "ag.projective",
       "target": "ag.proper",
       "value": "prerequisite",
@@ -534,7 +514,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.flat",
       "source": "ag.localization",
       "target": "ag.flat",
       "value": "prerequisite",
@@ -544,7 +523,6 @@
       }
     },
     {
-      "id": "ag.morphisms--ag.flat",
       "source": "ag.morphisms",
       "target": "ag.flat",
       "value": "prerequisite",
@@ -554,7 +532,6 @@
       }
     },
     {
-      "id": "ag.regular--ag.etale",
       "source": "ag.regular",
       "target": "ag.etale",
       "value": "prerequisite",
@@ -564,7 +541,6 @@
       }
     },
     {
-      "id": "ag.flat--ag.etale",
       "source": "ag.flat",
       "target": "ag.etale",
       "value": "prerequisite",
@@ -574,7 +550,6 @@
       }
     },
     {
-      "id": "ag.regular--ag.divisors",
       "source": "ag.regular",
       "target": "ag.divisors",
       "value": "prerequisite",
@@ -584,7 +559,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.divisors",
       "source": "ag.localization",
       "target": "ag.divisors",
       "value": "prerequisite",
@@ -594,7 +568,6 @@
       }
     },
     {
-      "id": "ag.divisors--ag.line-bundles",
       "source": "ag.divisors",
       "target": "ag.line-bundles",
       "value": "prerequisite",
@@ -604,7 +577,6 @@
       }
     },
     {
-      "id": "ag.sheaves--ag.line-bundles",
       "source": "ag.sheaves",
       "target": "ag.line-bundles",
       "value": "prerequisite",
@@ -614,7 +586,6 @@
       }
     },
     {
-      "id": "ag.sheaves--ag.cohomology",
       "source": "ag.sheaves",
       "target": "ag.cohomology",
       "value": "prerequisite",
@@ -624,7 +595,6 @@
       }
     },
     {
-      "id": "ag.schemes--ag.cohomology",
       "source": "ag.schemes",
       "target": "ag.cohomology",
       "value": "prerequisite",
@@ -634,7 +604,6 @@
       }
     },
     {
-      "id": "ag.cohomology--ag.curves",
       "source": "ag.cohomology",
       "target": "ag.curves",
       "value": "prerequisite",
@@ -644,7 +613,6 @@
       }
     },
     {
-      "id": "ag.projective--ag.curves",
       "source": "ag.projective",
       "target": "ag.curves",
       "value": "prerequisite",
@@ -654,7 +622,6 @@
       }
     },
     {
-      "id": "ag.regular--ag.curves",
       "source": "ag.regular",
       "target": "ag.curves",
       "value": "prerequisite",
@@ -664,7 +631,6 @@
       }
     },
     {
-      "id": "ag.curves--ag.riemann-roch",
       "source": "ag.curves",
       "target": "ag.riemann-roch",
       "value": "prerequisite",
@@ -674,7 +640,6 @@
       }
     },
     {
-      "id": "ag.line-bundles--ag.riemann-roch",
       "source": "ag.line-bundles",
       "target": "ag.riemann-roch",
       "value": "prerequisite",
@@ -684,7 +649,6 @@
       }
     },
     {
-      "id": "ag.curves--ag.serre-duality",
       "source": "ag.curves",
       "target": "ag.serre-duality",
       "value": "prerequisite",
@@ -694,7 +658,6 @@
       }
     },
     {
-      "id": "ag.line-bundles--ag.serre-duality",
       "source": "ag.line-bundles",
       "target": "ag.serre-duality",
       "value": "prerequisite",

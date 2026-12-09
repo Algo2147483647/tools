@@ -1,3 +1,4 @@
+import { getEdgeKey } from "../../graph/edgeKeys";
 import { useMemo } from "react";
 import { getNodeTitle } from "../../graph/accessors";
 import { formatRelationValue } from "../../graph/relations";
@@ -33,7 +34,6 @@ export default function NodeRelationsPanel({ graph, nodeKey }: { graph: Normaliz
                   <tr>
                     <th scope="col">{nodeLabel}</th>
                     <th scope="col">Value</th>
-                    <th scope="col">Edge ID</th>
                     <th scope="col">Metadata</th>
                   </tr>
                 </thead>
@@ -47,7 +47,7 @@ export default function NodeRelationsPanel({ graph, nodeKey }: { graph: Normaliz
                         ? JSON.stringify(edge.metadata, null, 2)
                         : null;
                     return (
-                      <tr key={edge.id}>
+                      <tr key={getEdgeKey(edge)}>
                         <td title={relatedTitle}>
                           <span className="node-relations-node-title">{relatedTitle}</span>
                         </td>
@@ -57,9 +57,6 @@ export default function NodeRelationsPanel({ graph, nodeKey }: { graph: Normaliz
                           ) : (
                             <code>{value}</code>
                           )}
-                        </td>
-                        <td title={edge.id}>
-                          <code>{edge.id}</code>
                         </td>
                         <td>
                           {metadata ? (

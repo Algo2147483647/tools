@@ -331,7 +331,6 @@
   },
   "edges": [
     {
-      "id": "subject.complex-analysis--ca.holomorphic",
       "source": "subject.complex-analysis",
       "target": "ca.holomorphic",
       "value": "contains",
@@ -341,7 +340,6 @@
       }
     },
     {
-      "id": "ca.holomorphic--ca.cr",
       "source": "ca.holomorphic",
       "target": "ca.cr",
       "value": "prerequisite",
@@ -351,7 +349,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.series",
       "source": "ca.cauchy-formula",
       "target": "ca.series",
       "value": "prerequisite",
@@ -361,7 +358,6 @@
       }
     },
     {
-      "id": "ca.holomorphic--ca.contours",
       "source": "ca.holomorphic",
       "target": "ca.contours",
       "value": "prerequisite",
@@ -371,7 +367,6 @@
       }
     },
     {
-      "id": "ca.contours--ca.cauchy",
       "source": "ca.contours",
       "target": "ca.cauchy",
       "value": "prerequisite",
@@ -381,7 +376,6 @@
       }
     },
     {
-      "id": "ca.cauchy--ca.cauchy-formula",
       "source": "ca.cauchy",
       "target": "ca.cauchy-formula",
       "value": "prerequisite",
@@ -391,7 +385,6 @@
       }
     },
     {
-      "id": "ca.series--ca.identity",
       "source": "ca.series",
       "target": "ca.identity",
       "value": "prerequisite",
@@ -401,7 +394,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.liouville",
       "source": "ca.cauchy-formula",
       "target": "ca.liouville",
       "value": "prerequisite",
@@ -411,7 +403,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.maximum",
       "source": "ca.cauchy-formula",
       "target": "ca.maximum",
       "value": "prerequisite",
@@ -421,7 +412,6 @@
       }
     },
     {
-      "id": "ca.series--ca.singularities",
       "source": "ca.series",
       "target": "ca.singularities",
       "value": "prerequisite",
@@ -431,7 +421,6 @@
       }
     },
     {
-      "id": "ca.singularities--ca.residues",
       "source": "ca.singularities",
       "target": "ca.residues",
       "value": "prerequisite",
@@ -441,7 +430,6 @@
       }
     },
     {
-      "id": "ca.contours--ca.residues",
       "source": "ca.contours",
       "target": "ca.residues",
       "value": "prerequisite",
@@ -451,7 +439,6 @@
       }
     },
     {
-      "id": "ca.residues--ca.argument",
       "source": "ca.residues",
       "target": "ca.argument",
       "value": "prerequisite",
@@ -461,7 +448,6 @@
       }
     },
     {
-      "id": "ca.argument--ca.rouche",
       "source": "ca.argument",
       "target": "ca.rouche",
       "value": "prerequisite",
@@ -471,7 +457,6 @@
       }
     },
     {
-      "id": "ca.maximum--ca.schwarz",
       "source": "ca.maximum",
       "target": "ca.schwarz",
       "value": "prerequisite",
@@ -481,7 +466,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.normal",
       "source": "ca.cauchy-formula",
       "target": "ca.normal",
       "value": "prerequisite",
@@ -491,7 +475,6 @@
       }
     },
     {
-      "id": "ca.normal--ca.riemann-mapping",
       "source": "ca.normal",
       "target": "ca.riemann-mapping",
       "value": "prerequisite",
@@ -501,7 +484,6 @@
       }
     },
     {
-      "id": "ca.schwarz--ca.riemann-mapping",
       "source": "ca.schwarz",
       "target": "ca.riemann-mapping",
       "value": "prerequisite",
@@ -511,7 +493,6 @@
       }
     },
     {
-      "id": "ca.identity--ca.continuation",
       "source": "ca.identity",
       "target": "ca.continuation",
       "value": "prerequisite",
@@ -521,7 +502,6 @@
       }
     },
     {
-      "id": "ca.cr--ca.harmonic",
       "source": "ca.cr",
       "target": "ca.harmonic",
       "value": "prerequisite",
@@ -531,7 +511,6 @@
       }
     },
     {
-      "id": "ca.cauchy--ca.harmonic",
       "source": "ca.cauchy",
       "target": "ca.harmonic",
       "value": "prerequisite",
@@ -541,7 +520,6 @@
       }
     },
     {
-      "id": "ca.continuation--ca.riemann-surfaces",
       "source": "ca.continuation",
       "target": "ca.riemann-surfaces",
       "value": "prerequisite",
@@ -551,7 +529,6 @@
       }
     },
     {
-      "id": "ca.singularities--ca.mittag-leffler",
       "source": "ca.singularities",
       "target": "ca.mittag-leffler",
       "value": "prerequisite",
@@ -561,7 +538,6 @@
       }
     },
     {
-      "id": "ca.normal--ca.mittag-leffler",
       "source": "ca.normal",
       "target": "ca.mittag-leffler",
       "value": "prerequisite",

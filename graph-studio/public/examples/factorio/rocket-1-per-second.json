@@ -981,7 +981,6 @@
   },
   "edges": [
     {
-      "id": "supply:fluid:crude-oil",
       "source": "supply:fluid:crude-oil",
       "target": "material:fluid:crude-oil",
       "value": 8760.68376068376,
@@ -993,7 +992,6 @@
       }
     },
     {
-      "id": "supply:fluid:water",
       "source": "supply:fluid:water",
       "target": "material:fluid:water",
       "value": 6982.9059829059825,
@@ -1005,7 +1003,6 @@
       }
     },
     {
-      "id": "supply:item:coal",
       "source": "supply:item:coal",
       "target": "material:item:coal",
       "value": 225.0,
@@ -1017,7 +1014,6 @@
       }
     },
     {
-      "id": "supply:item:copper-ore",
       "source": "supply:item:copper-ore",
       "target": "material:item:copper-ore",
       "value": 3000.0,
@@ -1029,7 +1025,6 @@
       }
     },
     {
-      "id": "supply:item:iron-ore",
       "source": "supply:item:iron-ore",
       "target": "material:item:iron-ore",
       "value": 1705.0,
@@ -1041,7 +1036,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:advanced-circuit",
       "value": 200.0,
@@ -1054,7 +1048,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:input:item:plastic-bar",
       "source": "material:item:plastic-bar",
       "target": "recipe:advanced-circuit",
       "value": 200.0,
@@ -1067,7 +1060,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:input:item:copper-cable",
       "source": "material:item:copper-cable",
       "target": "recipe:advanced-circuit",
       "value": 400.0,
@@ -1080,7 +1072,6 @@
       }
     },
     {
-      "id": "recipe:advanced-circuit:output:item:advanced-circuit",
       "source": "recipe:advanced-circuit",
       "target": "material:item:advanced-circuit",
       "value": 100.0,
@@ -1093,7 +1084,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:advanced-oil-processing",
       "value": 4380.34188034188,
@@ -1106,7 +1096,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:input:fluid:crude-oil",
       "source": "material:fluid:crude-oil",
       "target": "recipe:advanced-oil-processing",
       "value": 8760.68376068376,
@@ -1119,7 +1108,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:output:fluid:heavy-oil",
       "source": "recipe:advanced-oil-processing",
       "target": "material:fluid:heavy-oil",
       "value": 2190.17094017094,
@@ -1132,7 +1120,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:output:fluid:light-oil",
       "source": "recipe:advanced-oil-processing",
       "target": "material:fluid:light-oil",
       "value": 3942.3076923076924,
@@ -1145,7 +1132,6 @@
       }
     },
     {
-      "id": "recipe:advanced-oil-processing:output:fluid:petroleum-gas",
       "source": "recipe:advanced-oil-processing",
       "target": "material:fluid:petroleum-gas",
       "value": 4818.376068376068,
@@ -1158,7 +1144,6 @@
       }
     },
     {
-      "id": "recipe:complete-rocket:input:item:rocket-part",
       "source": "material:item:rocket-part",
       "target": "recipe:complete-rocket",
       "value": 50.0,
@@ -1171,7 +1156,6 @@
       }
     },
     {
-      "id": "recipe:complete-rocket:output:item:launch-ready-rocket",
       "source": "recipe:complete-rocket",
       "target": "material:item:launch-ready-rocket",
       "value": 1.0,
@@ -1184,7 +1168,6 @@
       }
     },
     {
-      "id": "recipe:copper-cable:input:item:copper-plate",
       "source": "material:item:copper-plate",
       "target": "recipe:copper-cable",
       "value": 2000.0,
@@ -1197,7 +1180,6 @@
       }
     },
     {
-      "id": "recipe:copper-cable:output:item:copper-cable",
       "source": "recipe:copper-cable",
       "target": "material:item:copper-cable",
       "value": 4000.0,
@@ -1210,7 +1192,6 @@
       }
     },
     {
-      "id": "recipe:copper-plate:input:item:copper-ore",
       "source": "material:item:copper-ore",
       "target": "recipe:copper-plate",
       "value": 3000.0,
@@ -1223,7 +1204,6 @@
       }
     },
     {
-      "id": "recipe:copper-plate:output:item:copper-plate",
       "source": "recipe:copper-plate",
       "target": "material:item:copper-plate",
       "value": 3000.0,
@@ -1236,7 +1216,6 @@
       }
     },
     {
-      "id": "recipe:electronic-circuit:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:electronic-circuit",
       "value": 1200.0,
@@ -1249,7 +1228,6 @@
       }
     },
     {
-      "id": "recipe:electronic-circuit:input:item:copper-cable",
       "source": "material:item:copper-cable",
       "target": "recipe:electronic-circuit",
       "value": 3600.0,
@@ -1262,7 +1240,6 @@
       }
     },
     {
-      "id": "recipe:electronic-circuit:output:item:electronic-circuit",
       "source": "recipe:electronic-circuit",
       "target": "material:item:electronic-circuit",
       "value": 1200.0,
@@ -1275,7 +1252,6 @@
       }
     },
     {
-      "id": "recipe:heavy-oil-cracking:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:heavy-oil-cracking",
       "value": 1642.628205128205,
@@ -1288,7 +1264,6 @@
       }
     },
     {
-      "id": "recipe:heavy-oil-cracking:input:fluid:heavy-oil",
       "source": "material:fluid:heavy-oil",
       "target": "recipe:heavy-oil-cracking",
       "value": 2190.17094017094,
@@ -1301,7 +1276,6 @@
       }
     },
     {
-      "id": "recipe:heavy-oil-cracking:output:fluid:light-oil",
       "source": "recipe:heavy-oil-cracking",
       "target": "material:fluid:light-oil",
       "value": 1642.628205128205,
@@ -1314,7 +1288,6 @@
       }
     },
     {
-      "id": "recipe:iron-plate:input:item:iron-ore",
       "source": "material:item:iron-ore",
       "target": "recipe:iron-plate",
       "value": 1705.0,
@@ -1327,7 +1300,6 @@
       }
     },
     {
-      "id": "recipe:iron-plate:output:item:iron-plate",
       "source": "recipe:iron-plate",
       "target": "material:item:iron-plate",
       "value": 1705.0,
@@ -1340,7 +1312,6 @@
       }
     },
     {
-      "id": "recipe:light-oil-cracking:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:light-oil-cracking",
       "value": 84.93589743589743,
@@ -1353,7 +1324,6 @@
       }
     },
     {
-      "id": "recipe:light-oil-cracking:input:fluid:light-oil",
       "source": "material:fluid:light-oil",
       "target": "recipe:light-oil-cracking",
       "value": 84.93589743589743,
@@ -1366,7 +1336,6 @@
       }
     },
     {
-      "id": "recipe:light-oil-cracking:output:fluid:petroleum-gas",
       "source": "recipe:light-oil-cracking",
       "target": "material:fluid:petroleum-gas",
       "value": 56.623931623931625,
@@ -1379,7 +1348,6 @@
       }
     },
     {
-      "id": "recipe:low-density-structure:input:item:steel-plate",
       "source": "material:item:steel-plate",
       "target": "recipe:low-density-structure",
       "value": 100.0,
@@ -1392,7 +1360,6 @@
       }
     },
     {
-      "id": "recipe:low-density-structure:input:item:copper-plate",
       "source": "material:item:copper-plate",
       "target": "recipe:low-density-structure",
       "value": 1000.0,
@@ -1405,7 +1372,6 @@
       }
     },
     {
-      "id": "recipe:low-density-structure:input:item:plastic-bar",
       "source": "material:item:plastic-bar",
       "target": "recipe:low-density-structure",
       "value": 250.0,
@@ -1418,7 +1384,6 @@
       }
     },
     {
-      "id": "recipe:low-density-structure:output:item:low-density-structure",
       "source": "recipe:low-density-structure",
       "target": "material:item:low-density-structure",
       "value": 50.0,
@@ -1431,7 +1396,6 @@
       }
     },
     {
-      "id": "recipe:plastic-bar:input:fluid:petroleum-gas",
       "source": "material:fluid:petroleum-gas",
       "target": "recipe:plastic-bar",
       "value": 4500.0,
@@ -1444,7 +1408,6 @@
       }
     },
     {
-      "id": "recipe:plastic-bar:input:item:coal",
       "source": "material:item:coal",
       "target": "recipe:plastic-bar",
       "value": 225.0,
@@ -1457,7 +1420,6 @@
       }
     },
     {
-      "id": "recipe:plastic-bar:output:item:plastic-bar",
       "source": "recipe:plastic-bar",
       "target": "material:item:plastic-bar",
       "value": 450.0,
@@ -1470,7 +1432,6 @@
       }
     },
     {
-      "id": "recipe:processing-unit:input:item:electronic-circuit",
       "source": "material:item:electronic-circuit",
       "target": "recipe:processing-unit",
       "value": 1000.0,
@@ -1483,7 +1444,6 @@
       }
     },
     {
-      "id": "recipe:processing-unit:input:item:advanced-circuit",
       "source": "material:item:advanced-circuit",
       "target": "recipe:processing-unit",
       "value": 100.0,
@@ -1496,7 +1456,6 @@
       }
     },
     {
-      "id": "recipe:processing-unit:input:fluid:sulfuric-acid",
       "source": "material:fluid:sulfuric-acid",
       "target": "recipe:processing-unit",
       "value": 250.0,
@@ -1509,7 +1468,6 @@
       }
     },
     {
-      "id": "recipe:processing-unit:output:item:processing-unit",
       "source": "recipe:processing-unit",
       "target": "material:item:processing-unit",
       "value": 50.0,
@@ -1522,7 +1480,6 @@
       }
     },
     {
-      "id": "recipe:rocket-fuel:input:item:solid-fuel",
       "source": "material:item:solid-fuel",
       "target": "recipe:rocket-fuel",
       "value": 500.0,
@@ -1535,7 +1492,6 @@
       }
     },
     {
-      "id": "recipe:rocket-fuel:input:fluid:light-oil",
       "source": "material:fluid:light-oil",
       "target": "recipe:rocket-fuel",
       "value": 500.0,
@@ -1548,7 +1504,6 @@
       }
     },
     {
-      "id": "recipe:rocket-fuel:output:item:rocket-fuel",
       "source": "recipe:rocket-fuel",
       "target": "material:item:rocket-fuel",
       "value": 50.0,
@@ -1561,7 +1516,6 @@
       }
     },
     {
-      "id": "recipe:rocket-part:input:item:processing-unit",
       "source": "material:item:processing-unit",
       "target": "recipe:rocket-part",
       "value": 50.0,
@@ -1574,7 +1528,6 @@
       }
     },
     {
-      "id": "recipe:rocket-part:input:item:low-density-structure",
       "source": "material:item:low-density-structure",
       "target": "recipe:rocket-part",
       "value": 50.0,
@@ -1587,7 +1540,6 @@
       }
     },
     {
-      "id": "recipe:rocket-part:input:item:rocket-fuel",
       "source": "material:item:rocket-fuel",
       "target": "recipe:rocket-part",
       "value": 50.0,
@@ -1600,7 +1552,6 @@
       }
     },
     {
-      "id": "recipe:rocket-part:output:item:rocket-part",
       "source": "recipe:rocket-part",
       "target": "material:item:rocket-part",
       "value": 50.0,
@@ -1613,7 +1564,6 @@
       }
     },
     {
-      "id": "recipe:solid-fuel-from-light-oil:input:fluid:light-oil",
       "source": "material:fluid:light-oil",
       "target": "recipe:solid-fuel-from-light-oil",
       "value": 5000.0,
@@ -1626,7 +1576,6 @@
       }
     },
     {
-      "id": "recipe:solid-fuel-from-light-oil:output:item:solid-fuel",
       "source": "recipe:solid-fuel-from-light-oil",
       "target": "material:item:solid-fuel",
       "value": 500.0,
@@ -1639,7 +1588,6 @@
       }
     },
     {
-      "id": "recipe:steel-plate:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:steel-plate",
       "value": 500.0,
@@ -1652,7 +1600,6 @@
       }
     },
     {
-      "id": "recipe:steel-plate:output:item:steel-plate",
       "source": "recipe:steel-plate",
       "target": "material:item:steel-plate",
       "value": 100.0,
@@ -1665,7 +1612,6 @@
       }
     },
     {
-      "id": "recipe:sulfur:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:sulfur",
       "value": 375.0,
@@ -1678,7 +1624,6 @@
       }
     },
     {
-      "id": "recipe:sulfur:input:fluid:petroleum-gas",
       "source": "material:fluid:petroleum-gas",
       "target": "recipe:sulfur",
       "value": 375.0,
@@ -1691,7 +1636,6 @@
       }
     },
     {
-      "id": "recipe:sulfur:output:item:sulfur",
       "source": "recipe:sulfur",
       "target": "material:item:sulfur",
       "value": 25.0,
@@ -1704,7 +1648,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:input:item:sulfur",
       "source": "material:item:sulfur",
       "target": "recipe:sulfuric-acid",
       "value": 25.0,
@@ -1717,7 +1660,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:input:item:iron-plate",
       "source": "material:item:iron-plate",
       "target": "recipe:sulfuric-acid",
       "value": 5.0,
@@ -1730,7 +1672,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:input:fluid:water",
       "source": "material:fluid:water",
       "target": "recipe:sulfuric-acid",
       "value": 500.0,
@@ -1743,7 +1684,6 @@
       }
     },
     {
-      "id": "recipe:sulfuric-acid:output:fluid:sulfuric-acid",
       "source": "recipe:sulfuric-acid",
       "target": "material:fluid:sulfuric-acid",
       "value": 250.0,
@@ -1756,7 +1696,6 @@
       }
     },
     {
-      "id": "target:item:launch-ready-rocket",
       "source": "material:item:launch-ready-rocket",
       "target": "target:item:launch-ready-rocket",
       "value": 1.0,

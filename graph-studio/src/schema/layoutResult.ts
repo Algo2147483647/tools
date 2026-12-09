@@ -9,7 +9,7 @@ export interface LayoutResultDocument {
   geometry: {
     size: LayoutPoint;
     nodes: { id: string; position: LayoutPoint; label?: LayoutPoint }[];
-    edges: { id: string; points?: LayoutPoint[]; path?: string; label: LayoutPoint }[];
+    edges: { source: string; target: string; points?: LayoutPoint[]; path?: string; label: LayoutPoint }[];
     groups?: { id: string; position: LayoutPoint; size: LayoutPoint }[];
   };
 }
@@ -48,10 +48,8 @@ export function layoutResultSchema(chart: GraphChartType): Schema {
       ),
       edges: list(
         object({
-          id: {
-            type: "string",
-            description: "Visible connection ID in the current view (including aggregated connections).",
-          },
+          source: { type: "string", description: "Visible source node or group ID." },
+          target: { type: "string", description: "Visible target node or group ID." },
           ...(polyline
             ? {
                 points: {
@@ -129,7 +127,8 @@ export function createLayoutResult(stage: StageData | null, chart: GraphChartTyp
         })) ?? [],
       edges:
         stage?.edges.map((e) => ({
-          id: e.id,
+          source: e.source,
+          target: e.target,
           ...(polyline ? { points: (e.points ?? []).map((p) => [p.x, p.y] as LayoutPoint) } : { path: e.path }),
           label: [e.labelPosition.x, e.labelPosition.y],
         })) ?? [],

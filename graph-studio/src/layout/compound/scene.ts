@@ -85,17 +85,13 @@ export function assembleCompoundScene(prepared: PreparedCompound, solved: Layout
     }
   }
   const edges: StageData["edges"] = [];
-  const originalEdges = new Map(dag.edges.map((edge) => [edge.id, edge]));
   for (const original of projection.edges) {
     const route = result.routes.get(original.id)!;
     edges.push({
       ...original,
       weight: undefined,
-      description: original.originalEdgeIds
-        .map((id) => {
-          const source = originalEdges.get(id)!;
-          return `${id}: ${source.source} → ${source.target}${source.value === undefined ? "" : ` (${source.value})`}`;
-        })
+      description: original.originalEdges
+        .map(({ source, target, value }) => `${source} → ${target}${value === undefined ? "" : ` (${value})`}`)
         .join("\n"),
       points: route.points.map((point, order) => ({ ...point, layer: 0, order })),
       path: roundedPolylinePath(route.points),

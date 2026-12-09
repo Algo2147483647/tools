@@ -1,3 +1,4 @@
+import type { EdgeEndpoints } from "../types";
 import { isRecord } from "../../shared/json";
 
 export type LayoutDirection = "AUTO" | "RIGHT" | "DOWN";
@@ -5,14 +6,13 @@ export type LayoutDirection = "AUTO" | "RIGHT" | "DOWN";
 export type LayoutConstraint =
   | { type: "direction"; scopeId: string | null; value: LayoutDirection; strength: "soft" }
   | { type: "flow-order"; scopeId: string | null; nodeIds: string[]; strength: "soft" }
-  | { type: "prefer-outer-route"; edgeId: string; strength: "soft" }
-  | {
+  | (EdgeEndpoints & { type: "prefer-outer-route"; strength: "soft" })
+  | (EdgeEndpoints & {
       type: "port-side";
-      edgeId: string;
       end: "source" | "target";
       side: "east" | "south" | "west" | "north";
       strength: "soft";
-    };
+    });
 
 export interface LayoutIntent {
   scope: { groupId: string | null; includeDescendants: boolean };
@@ -99,13 +99,19 @@ export function parseLayoutConstraint(value: unknown): LayoutConstraint {
         strength: oneOf(c.strength, ["soft"], "strength"),
       };
     case "prefer-outer-route":
-      keys(c, ["type", "edgeId", "strength"], "outer route");
-      return { type: c.type, edgeId: id(c.edgeId, "edgeId"), strength: oneOf(c.strength, ["soft"], "strength") };
-    case "port-side":
-      keys(c, ["type", "edgeId", "end", "side", "strength"], "port side");
+      keys(c, ["type", "source", "target", "strength"], "outer route");
       return {
         type: c.type,
-        edgeId: id(c.edgeId, "edgeId"),
+        source: id(c.source, "source"),
+        target: id(c.target, "target"),
+        strength: oneOf(c.strength, ["soft"], "strength"),
+      };
+    case "port-side":
+      keys(c, ["type", "source", "target", "end", "side", "strength"], "port side");
+      return {
+        type: c.type,
+        source: id(c.source, "source"),
+        target: id(c.target, "target"),
         end: oneOf(c.end, ["source", "target"], "port end"),
         side: oneOf(c.side, ["east", "south", "west", "north"], "port side"),
         strength: oneOf(c.strength, ["soft"], "strength"),

@@ -1,3 +1,4 @@
+import { getEdgeKey } from "./edgeKeys";
 import type { GraphDocument, GraphEdge } from "./types";
 
 /** Validate without coercion: a relationship label must never become a flow of 1. */
@@ -5,7 +6,7 @@ export function getSankeyError(_nodes: GraphDocument["nodes"], edges: GraphEdge[
   const totals = new Map<string, number>();
   for (const edge of edges) {
     if (typeof edge.value !== "number" || !Number.isFinite(edge.value) || edge.value < 0) {
-      return `Sankey edge "${edge.id}" requires a finite, non-negative numeric value.`;
+      return `Sankey edge "${edge.source} → ${edge.target}" requires a finite, non-negative numeric value.`;
     }
     for (const key of [`out:${edge.source}`, `in:${edge.target}`]) {
       const total = (totals.get(key) ?? 0) + edge.value;
@@ -21,15 +22,15 @@ export function getSankeyError(_nodes: GraphDocument["nodes"], edges: GraphEdge[
  */
 export function findFeedbackEdges(keys: Iterable<string>, edges: GraphEdge[]): Set<string> {
   const nodeKeys = [...keys].sort();
-  const feedback = new Set(edges.filter((edge) => edge.metadata?.feedback === true).map((edge) => edge.id));
+  const feedback = new Set(edges.filter((edge) => edge.metadata?.feedback === true).map((edge) => getEdgeKey(edge)));
   const outgoing = new Map(nodeKeys.map((key) => [key, [] as GraphEdge[]]));
   const incoming = new Map(nodeKeys.map((key) => [key, 0]));
   for (const edge of edges) {
-    if (feedback.has(edge.id)) continue;
+    if (feedback.has(getEdgeKey(edge))) continue;
     outgoing.get(edge.source)!.push(edge);
     incoming.set(edge.target, incoming.get(edge.target)! + 1);
   }
-  outgoing.forEach((list) => list.sort((a, b) => a.target.localeCompare(b.target) || a.id.localeCompare(b.id)));
+  outgoing.forEach((list) => list.sort((a, b) => a.target.localeCompare(b.target)));
   const state = new Map<string, number>();
   for (const key of [...nodeKeys.filter((key) => incoming.get(key) === 0), ...nodeKeys]) {
     if (state.has(key)) continue;
@@ -43,7 +44,7 @@ export function findFeedbackEdges(keys: Iterable<string>, edges: GraphEdge[]): S
         stack.pop();
         continue;
       }
-      if (state.get(edge.target) === 1) feedback.add(edge.id);
+      if (state.get(edge.target) === 1) feedback.add(getEdgeKey(edge));
       else if (!state.has(edge.target)) {
         state.set(edge.target, 1);
         stack.push({ key: edge.target, index: 0 });

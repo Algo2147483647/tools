@@ -8,21 +8,17 @@ export function validateHierarchyEdges(
   nodes: GraphDocument["nodes"],
 ): asserts value is HierarchyEdge[] {
   if (!Array.isArray(value)) throw new Error("/hierarchy_edges must be an array.");
-  const ids = new Set<string>();
   const parents = new Map<string, string>();
   for (const [i, edge] of value.entries()) {
     if (
       !edge ||
       typeof edge !== "object" ||
       Array.isArray(edge) ||
-      Object.keys(edge).some((key) => !["id", "source", "target"].includes(key)) ||
-      !validId(edge.id) ||
+      Object.keys(edge).some((key) => !["source", "target"].includes(key)) ||
       !validId(edge.source) ||
       !validId(edge.target)
     )
-      throw new Error(`/hierarchy_edges/${i} requires id, source and target only.`);
-    if (ids.has(edge.id)) throw new Error(`Duplicate hierarchy edge ID "${edge.id}".`);
-    ids.add(edge.id);
+      throw new Error(`/hierarchy_edges/${i} requires source and target only.`);
     if (!has(nodes, edge.source) || !has(nodes, edge.target))
       throw new Error("Hierarchy edge endpoints must exist in nodes.");
     if (parents.has(edge.target)) throw new Error(`Node "${edge.target}" has more than one hierarchy parent.`);
@@ -125,14 +121,8 @@ export function applyHierarchyCommand(doc: GraphDocument, command: HierarchyComm
   doc.hierarchy_edges ??= [];
   const index = indexHierarchy(doc);
   const setParent = (id: string, parent: string | null) => {
-    const previous = doc.hierarchy_edges!.find((edge) => edge.target === id);
     doc.hierarchy_edges = doc.hierarchy_edges!.filter((edge) => edge.target !== id);
-    if (parent !== null) {
-      let edgeId = previous?.id ?? `hierarchy:${id}`;
-      let n = 1;
-      while (doc.hierarchy_edges.some((edge) => edge.id === edgeId)) edgeId = `hierarchy:${id}:${n++}`;
-      doc.hierarchy_edges.push({ id: edgeId, source: parent, target: id });
-    }
+    if (parent !== null) doc.hierarchy_edges.push({ source: parent, target: id });
   };
   if (command.type === "groupRename" || command.type === "groupDissolve") {
     if (!index.groups.has(command.id)) throw new Error(`Group "${command.id}" does not exist.`);

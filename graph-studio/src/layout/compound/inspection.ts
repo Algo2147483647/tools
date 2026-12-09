@@ -1,3 +1,4 @@
+import type { CompoundEdge } from "../../graph/compound/projection";
 import { routingHotspots } from "./diagnostics";
 import type { LayoutProblem } from "./layout-plan";
 import { measureLayout, validateLayoutGeometry } from "./layout-quality";
@@ -30,6 +31,7 @@ export function inspectCompoundLayout(problem: LayoutProblem, scopeId: string | 
   ].slice(0, 80);
   const ids = new Set(items.map((i) => i.id));
   const edges = problem.projection.edges.filter((e) => ids.has(e.source) || ids.has(e.target));
+  const endpoints = (edge: CompoundEdge) => edge.originalEdges.map(({ source, target }) => ({ source, target }));
   return {
     scopeId,
     totalVisibleItems: problem.projection.items.length,
@@ -41,13 +43,13 @@ export function inspectCompoundLayout(problem: LayoutProblem, scopeId: string | 
       title: i.title,
       containmentParentId: i.parentId ?? (i.external ? null : problem.projection.focusGroupId),
       containmentChildIds: problem.projection.items.filter((child) => child.parentId === i.id).map((child) => child.id),
-      incomingEdgeIds: edges.filter((e) => e.target === i.id).flatMap((e) => e.originalEdgeIds),
-      outgoingEdgeIds: edges.filter((e) => e.source === i.id).flatMap((e) => e.originalEdgeIds),
+      incomingEdges: edges.filter((e) => e.target === i.id).flatMap(endpoints),
+      outgoingEdges: edges.filter((e) => e.source === i.id).flatMap(endpoints),
       collapsed: i.collapsed,
       external: i.external,
       box: problem.baseline.boxes[i.id],
     })),
-    edges: edges.slice(0, 120),
+    edges: edges.slice(0, 120).map(({ source, target, label, originalEdges }) => ({ source, target, label, originalEdges })),
   };
 }
 export function diagnoseCompoundLayout(problem: LayoutProblem) {

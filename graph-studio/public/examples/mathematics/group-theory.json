@@ -325,7 +325,6 @@
   },
   "edges": [
     {
-      "id": "subject.group-theory--gt.groups",
       "source": "subject.group-theory",
       "target": "gt.groups",
       "value": "contains",
@@ -335,7 +334,6 @@
       }
     },
     {
-      "id": "gt.groups--gt.subgroups",
       "source": "gt.groups",
       "target": "gt.subgroups",
       "value": "prerequisite",
@@ -345,7 +343,6 @@
       }
     },
     {
-      "id": "gt.subgroups--gt.lagrange",
       "source": "gt.subgroups",
       "target": "gt.lagrange",
       "value": "prerequisite",
@@ -355,7 +352,6 @@
       }
     },
     {
-      "id": "gt.lagrange--gt.quotients",
       "source": "gt.lagrange",
       "target": "gt.quotients",
       "value": "prerequisite",
@@ -365,7 +361,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.isomorphism",
       "source": "gt.quotients",
       "target": "gt.isomorphism",
       "value": "prerequisite",
@@ -375,7 +370,6 @@
       }
     },
     {
-      "id": "gt.groups--gt.actions",
       "source": "gt.groups",
       "target": "gt.actions",
       "value": "prerequisite",
@@ -385,7 +379,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.orbit-stabilizer",
       "source": "gt.actions",
       "target": "gt.orbit-stabilizer",
       "value": "prerequisite",
@@ -395,7 +388,6 @@
       }
     },
     {
-      "id": "gt.lagrange--gt.orbit-stabilizer",
       "source": "gt.lagrange",
       "target": "gt.orbit-stabilizer",
       "value": "prerequisite",
@@ -405,7 +397,6 @@
       }
     },
     {
-      "id": "gt.orbit-stabilizer--gt.class-equation",
       "source": "gt.orbit-stabilizer",
       "target": "gt.class-equation",
       "value": "prerequisite",
@@ -415,7 +406,6 @@
       }
     },
     {
-      "id": "gt.orbit-stabilizer--gt.sylow",
       "source": "gt.orbit-stabilizer",
       "target": "gt.sylow",
       "value": "prerequisite",
@@ -425,7 +415,6 @@
       }
     },
     {
-      "id": "gt.class-equation--gt.sylow",
       "source": "gt.class-equation",
       "target": "gt.sylow",
       "value": "prerequisite",
@@ -435,7 +424,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.products",
       "source": "gt.quotients",
       "target": "gt.products",
       "value": "prerequisite",
@@ -445,7 +433,6 @@
       }
     },
     {
-      "id": "gt.products--gt.semidirect",
       "source": "gt.products",
       "target": "gt.semidirect",
       "value": "prerequisite",
@@ -455,7 +442,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.semidirect",
       "source": "gt.actions",
       "target": "gt.semidirect",
       "value": "prerequisite",
@@ -465,7 +451,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.presentations",
       "source": "gt.quotients",
       "target": "gt.presentations",
       "value": "prerequisite",
@@ -475,7 +460,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.solvable",
       "source": "gt.quotients",
       "target": "gt.solvable",
       "value": "prerequisite",
@@ -485,7 +469,6 @@
       }
     },
     {
-      "id": "gt.class-equation--gt.nilpotent",
       "source": "gt.class-equation",
       "target": "gt.nilpotent",
       "value": "prerequisite",
@@ -495,7 +478,6 @@
       }
     },
     {
-      "id": "gt.solvable--gt.nilpotent",
       "source": "gt.solvable",
       "target": "gt.nilpotent",
       "value": "prerequisite",
@@ -505,7 +487,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.jordan-holder",
       "source": "gt.quotients",
       "target": "gt.jordan-holder",
       "value": "prerequisite",
@@ -515,7 +496,6 @@
       }
     },
     {
-      "id": "gt.solvable--gt.jordan-holder",
       "source": "gt.solvable",
       "target": "gt.jordan-holder",
       "value": "prerequisite",
@@ -525,7 +505,6 @@
       }
     },
     {
-      "id": "gt.products--gt.abelian-structure",
       "source": "gt.products",
       "target": "gt.abelian-structure",
       "value": "prerequisite",
@@ -535,7 +514,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.representations",
       "source": "gt.actions",
       "target": "gt.representations",
       "value": "prerequisite",
@@ -545,7 +523,6 @@
       }
     },
     {
-      "id": "gt.representations--gt.maschke",
       "source": "gt.representations",
       "target": "gt.maschke",
       "value": "prerequisite",
@@ -555,7 +532,6 @@
       }
     },
     {
-      "id": "gt.maschke--gt.characters",
       "source": "gt.maschke",
       "target": "gt.characters",
       "value": "prerequisite",
@@ -565,7 +541,6 @@
       }
     },
     {
-      "id": "gt.class-equation--gt.characters",
       "source": "gt.class-equation",
       "target": "gt.characters",
       "value": "prerequisite",
@@ -575,7 +550,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.galois",
       "source": "gt.quotients",
       "target": "gt.galois",
       "value": "prerequisite",
@@ -585,7 +559,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.galois",
       "source": "gt.actions",
       "target": "gt.galois",
       "value": "prerequisite",

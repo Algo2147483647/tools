@@ -1,3 +1,4 @@
+import { edgePairKey, getEdgeKey } from "../../graph/edgeKeys";
 import { sankey } from "d3-sankey";
 import { buildCategoryColorMap } from "../../graph/categoryColors";
 import { findFeedbackEdges, formatFlow } from "../../graph/sankey";
@@ -33,8 +34,8 @@ export function buildSankeyStage(
     totals.get(edge.target)!.incoming += Number(edge.value);
   });
   const feedback = findFeedbackEdges(activeKeys, positiveEdges);
-  const forwardEdges = positiveEdges.filter((edge) => !feedback.has(edge.id));
-  const returnEdges = positiveEdges.filter((edge) => feedback.has(edge.id));
+  const forwardEdges = positiveEdges.filter((edge) => !feedback.has(getEdgeKey(edge)));
+  const returnEdges = positiveEdges.filter((edge) => feedback.has(getEdgeKey(edge)));
 
   // Position only the acyclic backbone. Every original edge still contributes to
   // node size, port allocation and the common width scale, including returns.
@@ -128,7 +129,7 @@ export function buildSankeyStage(
       ])({
       nodes: [...activeKeys].map((id) => ({ id, fixedValue: normalizedTotal(id) })),
       links: forwardEdges.map((edge) => ({
-        id: edge.id,
+        id: getEdgeKey(edge),
         source: edge.source,
         target: edge.target,
         value: Number(edge.value) / maximum,
@@ -182,7 +183,7 @@ export function buildSankeyStage(
     .sort(
       (a, b) =>
         Math.min(nodeMap[a.source].x, nodeMap[a.target].x) - Math.min(nodeMap[b.source].x, nodeMap[b.target].x) ||
-        a.id.localeCompare(b.id),
+        edgePairKey(a).localeCompare(edgePairKey(b)),
     )
     .forEach((edge) => {
       const minX = Math.min(nodeMap[edge.source].x, nodeMap[edge.target].x) - gutter - nodeWidth;
@@ -194,7 +195,7 @@ export function buildSankeyStage(
       }
       lanes[index].right = maxX;
       lanes[index].width = Math.max(lanes[index].width, widthOf(edge));
-      laneByEdge.set(edge.id, index);
+      laneByEdge.set(getEdgeKey(edge), index);
     });
   let laneBottom = bottom + 40;
   lanes.forEach((lane) => {
@@ -202,7 +203,7 @@ export function buildSankeyStage(
     laneBottom += lane.width + 28;
   });
 
-  const ports = new Map(positiveEdges.map((edge) => [edge.id, { source: 0, target: 0 }]));
+  const ports = new Map(positiveEdges.map((edge) => [getEdgeKey(edge), { source: 0, target: 0 }]));
   for (const end of ["source", "target"] as const) {
     const grouped = new Map<string, GraphEdge[]>();
     positiveEdges.forEach((edge) => grouped.set(edge[end], [...(grouped.get(edge[end]) ?? []), edge]));
@@ -210,14 +211,14 @@ export function buildSankeyStage(
       const other = end === "source" ? "target" : "source";
       list.sort(
         (a, b) =>
-          Number(feedback.has(a.id)) - Number(feedback.has(b.id)) ||
+          Number(feedback.has(getEdgeKey(a))) - Number(feedback.has(getEdgeKey(b))) ||
           nodeMap[a[other]].y - nodeMap[b[other]].y ||
-          a.id.localeCompare(b.id),
+          edgePairKey(a).localeCompare(edgePairKey(b)),
       );
       let y = nodeMap[key].y - nodeMap[key].height / 2;
       list.forEach((edge) => {
         const width = widthOf(edge);
-        ports.get(edge.id)![end] = y + width / 2;
+        ports.get(getEdgeKey(edge))![end] = y + width / 2;
         y += width;
       });
     });
@@ -227,13 +228,13 @@ export function buildSankeyStage(
       target = nodeMap[edge.target];
     const sx = source.x + nodeWidth / 2,
       tx = target.x - nodeWidth / 2;
-    const sy = ports.get(edge.id)!.source,
-      ty = ports.get(edge.id)!.target;
+    const sy = ports.get(getEdgeKey(edge))!.source,
+      ty = ports.get(getEdgeKey(edge))!.target;
     const mx = (sx + tx) / 2;
     const valueLabel = formatFlow(Number(edge.value));
     const label = typeof edge.metadata?.label === "string" ? `${edge.metadata.label} · ${valueLabel}` : valueLabel;
     const result: StageData["edges"][number] = {
-      id: edge.id,
+      id: getEdgeKey(edge),
       source: edge.source,
       target: edge.target,
       weight: edge.value,
@@ -242,8 +243,8 @@ export function buildSankeyStage(
       labelPosition: { x: mx, y: (sy + ty) / 2 },
       flow: { width: widthOf(edge), color: source.flow!.color },
     };
-    if (feedback.has(edge.id)) {
-      const y = lanes[laneByEdge.get(edge.id)!].y;
+    if (feedback.has(getEdgeKey(edge))) {
+      const y = lanes[laneByEdge.get(getEdgeKey(edge))!].y;
       const outX = sx + gutter,
         inX = tx - gutter;
       const direction = Math.sign(inX - outX) || -1;

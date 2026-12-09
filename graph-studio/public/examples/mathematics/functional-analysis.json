@@ -328,7 +328,6 @@
   },
   "edges": [
     {
-      "id": "subject.functional-analysis--fa.banach",
       "source": "subject.functional-analysis",
       "target": "fa.banach",
       "value": "contains",
@@ -338,7 +337,6 @@
       }
     },
     {
-      "id": "subject.functional-analysis--fa.baire",
       "source": "subject.functional-analysis",
       "target": "fa.baire",
       "value": "contains",
@@ -348,7 +346,6 @@
       }
     },
     {
-      "id": "fa.banach--fa.hilbert",
       "source": "fa.banach",
       "target": "fa.hilbert",
       "value": "prerequisite",
@@ -358,7 +355,6 @@
       }
     },
     {
-      "id": "fa.banach--fa.operators",
       "source": "fa.banach",
       "target": "fa.operators",
       "value": "prerequisite",
@@ -368,7 +364,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.dual",
       "source": "fa.operators",
       "target": "fa.dual",
       "value": "prerequisite",
@@ -378,7 +373,6 @@
       }
     },
     {
-      "id": "fa.dual--fa.hahn-banach",
       "source": "fa.dual",
       "target": "fa.hahn-banach",
       "value": "prerequisite",
@@ -388,7 +382,6 @@
       }
     },
     {
-      "id": "fa.baire--fa.uniform-boundedness",
       "source": "fa.baire",
       "target": "fa.uniform-boundedness",
       "value": "prerequisite",
@@ -398,7 +391,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.uniform-boundedness",
       "source": "fa.operators",
       "target": "fa.uniform-boundedness",
       "value": "prerequisite",
@@ -408,7 +400,6 @@
       }
     },
     {
-      "id": "fa.baire--fa.open-mapping",
       "source": "fa.baire",
       "target": "fa.open-mapping",
       "value": "prerequisite",
@@ -418,7 +409,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.open-mapping",
       "source": "fa.operators",
       "target": "fa.open-mapping",
       "value": "prerequisite",
@@ -428,7 +418,6 @@
       }
     },
     {
-      "id": "fa.open-mapping--fa.closed-graph",
       "source": "fa.open-mapping",
       "target": "fa.closed-graph",
       "value": "prerequisite",
@@ -438,7 +427,6 @@
       }
     },
     {
-      "id": "fa.dual--fa.weak",
       "source": "fa.dual",
       "target": "fa.weak",
       "value": "prerequisite",
@@ -448,7 +436,6 @@
       }
     },
     {
-      "id": "fa.weak--fa.alaoglu",
       "source": "fa.weak",
       "target": "fa.alaoglu",
       "value": "prerequisite",
@@ -458,7 +445,6 @@
       }
     },
     {
-      "id": "fa.alaoglu--fa.reflexive",
       "source": "fa.alaoglu",
       "target": "fa.reflexive",
       "value": "prerequisite",
@@ -468,7 +454,6 @@
       }
     },
     {
-      "id": "fa.hahn-banach--fa.reflexive",
       "source": "fa.hahn-banach",
       "target": "fa.reflexive",
       "value": "prerequisite",
@@ -478,7 +463,6 @@
       }
     },
     {
-      "id": "fa.hilbert--fa.riesz",
       "source": "fa.hilbert",
       "target": "fa.riesz",
       "value": "prerequisite",
@@ -488,7 +472,6 @@
       }
     },
     {
-      "id": "fa.dual--fa.riesz",
       "source": "fa.dual",
       "target": "fa.riesz",
       "value": "prerequisite",
@@ -498,7 +481,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.compact",
       "source": "fa.operators",
       "target": "fa.compact",
       "value": "prerequisite",
@@ -508,7 +490,6 @@
       }
     },
     {
-      "id": "fa.compact--fa.fredholm",
       "source": "fa.compact",
       "target": "fa.fredholm",
       "value": "prerequisite",
@@ -518,7 +499,6 @@
       }
     },
     {
-      "id": "fa.open-mapping--fa.fredholm",
       "source": "fa.open-mapping",
       "target": "fa.fredholm",
       "value": "prerequisite",
@@ -528,7 +508,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.spectrum",
       "source": "fa.operators",
       "target": "fa.spectrum",
       "value": "prerequisite",
@@ -538,7 +517,6 @@
       }
     },
     {
-      "id": "fa.compact--fa.compact-spectral",
       "source": "fa.compact",
       "target": "fa.compact-spectral",
       "value": "prerequisite",
@@ -548,7 +526,6 @@
       }
     },
     {
-      "id": "fa.hilbert--fa.compact-spectral",
       "source": "fa.hilbert",
       "target": "fa.compact-spectral",
       "value": "prerequisite",
@@ -558,7 +535,6 @@
       }
     },
     {
-      "id": "fa.spectrum--fa.compact-spectral",
       "source": "fa.spectrum",
       "target": "fa.compact-spectral",
       "value": "prerequisite",
@@ -568,7 +544,6 @@
       }
     },
     {
-      "id": "fa.riesz--fa.spectral-measure",
       "source": "fa.riesz",
       "target": "fa.spectral-measure",
       "value": "prerequisite",
@@ -578,7 +553,6 @@
       }
     },
     {
-      "id": "fa.spectrum--fa.spectral-measure",
       "source": "fa.spectrum",
       "target": "fa.spectral-measure",
       "value": "prerequisite",
@@ -588,7 +562,6 @@
       }
     },
     {
-      "id": "fa.spectral-measure--fa.unbounded",
       "source": "fa.spectral-measure",
       "target": "fa.unbounded",
       "value": "prerequisite",
@@ -598,7 +571,6 @@
       }
     },
     {
-      "id": "fa.riesz--fa.lax-milgram",
       "source": "fa.riesz",
       "target": "fa.lax-milgram",
       "value": "prerequisite",

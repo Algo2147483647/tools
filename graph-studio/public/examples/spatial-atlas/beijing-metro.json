@@ -11949,7 +11949,6 @@
   },
   "edges": [
     {
-      "id": "rail:01:0",
       "source": "station:苹果园",
       "target": "station:古城",
       "value": "1号线八通线",
@@ -11965,7 +11964,6 @@
       }
     },
     {
-      "id": "rail:01:1",
       "source": "station:古城",
       "target": "station:八宝山",
       "value": "1号线八通线",
@@ -11981,7 +11979,6 @@
       }
     },
     {
-      "id": "rail:01:2",
       "source": "station:八宝山",
       "target": "station:玉泉路",
       "value": "1号线八通线",
@@ -11997,7 +11994,6 @@
       }
     },
     {
-      "id": "rail:01:3",
       "source": "station:玉泉路",
       "target": "station:五棵松",
       "value": "1号线八通线",
@@ -12013,7 +12009,6 @@
       }
     },
     {
-      "id": "rail:01:4",
       "source": "station:五棵松",
       "target": "station:万寿路",
       "value": "1号线八通线",
@@ -12029,7 +12024,6 @@
       }
     },
     {
-      "id": "rail:01:5",
       "source": "station:万寿路",
       "target": "station:公主坟",
       "value": "1号线八通线",
@@ -12045,7 +12039,6 @@
       }
     },
     {
-      "id": "rail:01:6",
       "source": "station:公主坟",
       "target": "station:军事博物馆",
       "value": "1号线八通线",
@@ -12061,7 +12054,6 @@
       }
     },
     {
-      "id": "rail:01:7",
       "source": "station:军事博物馆",
       "target": "station:木樨地",
       "value": "1号线八通线",
@@ -12077,7 +12069,6 @@
       }
     },
     {
-      "id": "rail:01:8",
       "source": "station:木樨地",
       "target": "station:南礼士路",
       "value": "1号线八通线",
@@ -12093,7 +12084,6 @@
       }
     },
     {
-      "id": "rail:01:9",
       "source": "station:南礼士路",
       "target": "station:复兴门",
       "value": "1号线八通线",
@@ -12109,7 +12099,6 @@
       }
     },
     {
-      "id": "rail:01:10",
       "source": "station:复兴门",
       "target": "station:西单",
       "value": "1号线八通线",
@@ -12125,7 +12114,6 @@
       }
     },
     {
-      "id": "rail:01:11",
       "source": "station:西单",
       "target": "station:天安门西",
       "value": "1号线八通线",
@@ -12141,7 +12129,6 @@
       }
     },
     {
-      "id": "rail:01:12",
       "source": "station:天安门西",
       "target": "station:天安门东",
       "value": "1号线八通线",
@@ -12157,7 +12144,6 @@
       }
     },
     {
-      "id": "rail:01:13",
       "source": "station:天安门东",
       "target": "station:王府井",
       "value": "1号线八通线",
@@ -12173,7 +12159,6 @@
       }
     },
     {
-      "id": "rail:01:14",
       "source": "station:王府井",
       "target": "station:东单",
       "value": "1号线八通线",
@@ -12189,7 +12174,6 @@
       }
     },
     {
-      "id": "rail:01:15",
       "source": "station:东单",
       "target": "station:建国门",
       "value": "1号线八通线",
@@ -12205,7 +12189,6 @@
       }
     },
     {
-      "id": "rail:01:16",
       "source": "station:建国门",
       "target": "station:永安里",
       "value": "1号线八通线",
@@ -12221,7 +12204,6 @@
       }
     },
     {
-      "id": "rail:01:17",
       "source": "station:永安里",
       "target": "station:国贸",
       "value": "1号线八通线",
@@ -12237,7 +12219,6 @@
       }
     },
     {
-      "id": "rail:01:18",
       "source": "station:国贸",
       "target": "station:大望路",
       "value": "1号线八通线",
@@ -12253,7 +12234,6 @@
       }
     },
     {
-      "id": "rail:01:19",
       "source": "station:大望路",
       "target": "station:四惠",
       "value": "1号线八通线",
@@ -12269,7 +12249,6 @@
       }
     },
     {
-      "id": "rail:01:20",
       "source": "station:四惠",
       "target": "station:四惠东",
       "value": "1号线八通线",
@@ -12285,7 +12264,6 @@
       }
     },
     {
-      "id": "rail:01:21",
       "source": "station:四惠东",
       "target": "station:高碑店",
       "value": "1号线八通线",
@@ -12301,7 +12279,6 @@
       }
     },
     {
-      "id": "rail:01:22",
       "source": "station:高碑店",
       "target": "station:传媒大学",
       "value": "1号线八通线",
@@ -12317,7 +12294,6 @@
       }
     },
     {
-      "id": "rail:01:23",
       "source": "station:传媒大学",
       "target": "station:双桥",
       "value": "1号线八通线",
@@ -12333,7 +12309,6 @@
       }
     },
     {
-      "id": "rail:01:24",
       "source": "station:双桥",
       "target": "station:管庄",
       "value": "1号线八通线",
@@ -12349,7 +12324,6 @@
       }
     },
     {
-      "id": "rail:01:25",
       "source": "station:管庄",
       "target": "station:八里桥",
       "value": "1号线八通线",
@@ -12365,7 +12339,6 @@
       }
     },
     {
-      "id": "rail:01:26",
       "source": "station:八里桥",
       "target": "station:通州北苑",
       "value": "1号线八通线",
@@ -12381,7 +12354,6 @@
       }
     },
     {
-      "id": "rail:01:27",
       "source": "station:通州北苑",
       "target": "station:果园",
       "value": "1号线八通线",
@@ -12397,7 +12369,6 @@
       }
     },
     {
-      "id": "rail:01:28",
       "source": "station:果园",
       "target": "station:九棵树",
       "value": "1号线八通线",
@@ -12413,7 +12384,6 @@
       }
     },
     {
-      "id": "rail:01:29",
       "source": "station:九棵树",
       "target": "station:梨园",
       "value": "1号线八通线",
@@ -12429,7 +12399,6 @@
       }
     },
     {
-      "id": "rail:01:30",
       "source": "station:梨园",
       "target": "station:临河里",
       "value": "1号线八通线",
@@ -12445,7 +12414,6 @@
       }
     },
     {
-      "id": "rail:01:31",
       "source": "station:临河里",
       "target": "station:土桥",
       "value": "1号线八通线",
@@ -12461,7 +12429,6 @@
       }
     },
     {
-      "id": "rail:01:32",
       "source": "station:土桥",
       "target": "station:花庄",
       "value": "1号线八通线",
@@ -12477,7 +12444,6 @@
       }
     },
     {
-      "id": "rail:01:33",
       "source": "station:花庄",
       "target": "station:环球度假区",
       "value": "1号线八通线",
@@ -12493,7 +12459,6 @@
       }
     },
     {
-      "id": "rail:02:0",
       "source": "station:西直门",
       "target": "station:积水潭",
       "value": "2号线",
@@ -12509,7 +12474,6 @@
       }
     },
     {
-      "id": "rail:02:1",
       "source": "station:积水潭",
       "target": "station:鼓楼大街",
       "value": "2号线",
@@ -12525,7 +12489,6 @@
       }
     },
     {
-      "id": "rail:02:2",
       "source": "station:鼓楼大街",
       "target": "station:安定门",
       "value": "2号线",
@@ -12541,7 +12504,6 @@
       }
     },
     {
-      "id": "rail:02:3",
       "source": "station:安定门",
       "target": "station:雍和宫",
       "value": "2号线",
@@ -12557,7 +12519,6 @@
       }
     },
     {
-      "id": "rail:02:4",
       "source": "station:雍和宫",
       "target": "station:东直门",
       "value": "2号线",
@@ -12573,7 +12534,6 @@
       }
     },
     {
-      "id": "rail:02:5",
       "source": "station:东直门",
       "target": "station:东四十条",
       "value": "2号线",
@@ -12589,7 +12549,6 @@
       }
     },
     {
-      "id": "rail:02:6",
       "source": "station:东四十条",
       "target": "station:朝阳门",
       "value": "2号线",
@@ -12605,7 +12564,6 @@
       }
     },
     {
-      "id": "rail:02:7",
       "source": "station:朝阳门",
       "target": "station:建国门",
       "value": "2号线",
@@ -12621,7 +12579,6 @@
       }
     },
     {
-      "id": "rail:02:8",
       "source": "station:建国门",
       "target": "station:北京站",
       "value": "2号线",
@@ -12637,7 +12594,6 @@
       }
     },
     {
-      "id": "rail:02:9",
       "source": "station:北京站",
       "target": "station:崇文门",
       "value": "2号线",
@@ -12653,7 +12609,6 @@
       }
     },
     {
-      "id": "rail:02:10",
       "source": "station:崇文门",
       "target": "station:前门",
       "value": "2号线",
@@ -12669,7 +12624,6 @@
       }
     },
     {
-      "id": "rail:02:11",
       "source": "station:前门",
       "target": "station:和平门",
       "value": "2号线",
@@ -12685,7 +12639,6 @@
       }
     },
     {
-      "id": "rail:02:12",
       "source": "station:和平门",
       "target": "station:宣武门",
       "value": "2号线",
@@ -12701,7 +12654,6 @@
       }
     },
     {
-      "id": "rail:02:13",
       "source": "station:宣武门",
       "target": "station:长椿街",
       "value": "2号线",
@@ -12717,7 +12669,6 @@
       }
     },
     {
-      "id": "rail:02:14",
       "source": "station:长椿街",
       "target": "station:复兴门",
       "value": "2号线",
@@ -12733,7 +12684,6 @@
       }
     },
     {
-      "id": "rail:02:15",
       "source": "station:复兴门",
       "target": "station:阜成门",
       "value": "2号线",
@@ -12749,7 +12699,6 @@
       }
     },
     {
-      "id": "rail:02:16",
       "source": "station:阜成门",
       "target": "station:车公庄",
       "value": "2号线",
@@ -12765,7 +12714,6 @@
       }
     },
     {
-      "id": "rail:02:17",
       "source": "station:车公庄",
       "target": "station:西直门",
       "value": "2号线",
@@ -12781,7 +12729,6 @@
       }
     },
     {
-      "id": "rail:03:0",
       "source": "station:东四十条",
       "target": "station:工人体育场",
       "value": "3号线",
@@ -12797,7 +12744,6 @@
       }
     },
     {
-      "id": "rail:03:1",
       "source": "station:工人体育场",
       "target": "station:团结湖",
       "value": "3号线",
@@ -12813,7 +12759,6 @@
       }
     },
     {
-      "id": "rail:03:2",
       "source": "station:团结湖",
       "target": "station:朝阳公园",
       "value": "3号线",
@@ -12829,7 +12774,6 @@
       }
     },
     {
-      "id": "rail:03:3",
       "source": "station:朝阳公园",
       "target": "station:石佛营",
       "value": "3号线",
@@ -12845,7 +12789,6 @@
       }
     },
     {
-      "id": "rail:03:4",
       "source": "station:石佛营",
       "target": "station:朝阳站",
       "value": "3号线",
@@ -12861,7 +12804,6 @@
       }
     },
     {
-      "id": "rail:03:5",
       "source": "station:朝阳站",
       "target": "station:姚家园",
       "value": "3号线",
@@ -12877,7 +12819,6 @@
       }
     },
     {
-      "id": "rail:03:6",
       "source": "station:姚家园",
       "target": "station:东坝南",
       "value": "3号线",
@@ -12893,7 +12834,6 @@
       }
     },
     {
-      "id": "rail:03:7",
       "source": "station:东坝南",
       "target": "station:东坝",
       "value": "3号线",
@@ -12909,7 +12849,6 @@
       }
     },
     {
-      "id": "rail:03:8",
       "source": "station:东坝",
       "target": "station:东坝北",
       "value": "3号线",
@@ -12925,7 +12864,6 @@
       }
     },
     {
-      "id": "rail:04:0",
       "source": "station:安河桥北",
       "target": "station:北宫门",
       "value": "4号线大兴线",
@@ -12941,7 +12879,6 @@
       }
     },
     {
-      "id": "rail:04:1",
       "source": "station:北宫门",
       "target": "station:西苑",
       "value": "4号线大兴线",
@@ -12957,7 +12894,6 @@
       }
     },
     {
-      "id": "rail:04:2",
       "source": "station:西苑",
       "target": "station:圆明园",
       "value": "4号线大兴线",
@@ -12973,7 +12909,6 @@
       }
     },
     {
-      "id": "rail:04:3",
       "source": "station:圆明园",
       "target": "station:北京大学东门",
       "value": "4号线大兴线",
@@ -12989,7 +12924,6 @@
       }
     },
     {
-      "id": "rail:04:4",
       "source": "station:北京大学东门",
       "target": "station:中关村",
       "value": "4号线大兴线",
@@ -13005,7 +12939,6 @@
       }
     },
     {
-      "id": "rail:04:5",
       "source": "station:中关村",
       "target": "station:海淀黄庄",
       "value": "4号线大兴线",
@@ -13021,7 +12954,6 @@
       }
     },
     {
-      "id": "rail:04:6",
       "source": "station:海淀黄庄",
       "target": "station:人民大学",
       "value": "4号线大兴线",
@@ -13037,7 +12969,6 @@
       }
     },
     {
-      "id": "rail:04:7",
       "source": "station:人民大学",
       "target": "station:魏公村",
       "value": "4号线大兴线",
@@ -13053,7 +12984,6 @@
       }
     },
     {
-      "id": "rail:04:8",
       "source": "station:魏公村",
       "target": "station:国家图书馆",
       "value": "4号线大兴线",
@@ -13069,7 +12999,6 @@
       }
     },
     {
-      "id": "rail:04:9",
       "source": "station:国家图书馆",
       "target": "station:动物园",
       "value": "4号线大兴线",
@@ -13085,7 +13014,6 @@
       }
     },
     {
-      "id": "rail:04:10",
       "source": "station:动物园",
       "target": "station:西直门",
       "value": "4号线大兴线",
@@ -13101,7 +13029,6 @@
       }
     },
     {
-      "id": "rail:04:11",
       "source": "station:西直门",
       "target": "station:新街口",
       "value": "4号线大兴线",
@@ -13117,7 +13044,6 @@
       }
     },
     {
-      "id": "rail:04:12",
       "source": "station:新街口",
       "target": "station:平安里",
       "value": "4号线大兴线",
@@ -13133,7 +13059,6 @@
       }
     },
     {
-      "id": "rail:04:13",
       "source": "station:平安里",
       "target": "station:西四",
       "value": "4号线大兴线",
@@ -13149,7 +13074,6 @@
       }
     },
     {
-      "id": "rail:04:14",
       "source": "station:西四",
       "target": "station:灵境胡同",
       "value": "4号线大兴线",
@@ -13165,7 +13089,6 @@
       }
     },
     {
-      "id": "rail:04:15",
       "source": "station:灵境胡同",
       "target": "station:西单",
       "value": "4号线大兴线",
@@ -13181,7 +13104,6 @@
       }
     },
     {
-      "id": "rail:04:16",
       "source": "station:西单",
       "target": "station:宣武门",
       "value": "4号线大兴线",
@@ -13197,7 +13119,6 @@
       }
     },
     {
-      "id": "rail:04:17",
       "source": "station:宣武门",
       "target": "station:菜市口",
       "value": "4号线大兴线",
@@ -13213,7 +13134,6 @@
       }
     },
     {
-      "id": "rail:04:18",
       "source": "station:菜市口",
       "target": "station:陶然亭",
       "value": "4号线大兴线",
@@ -13229,7 +13149,6 @@
       }
     },
     {
-      "id": "rail:04:19",
       "source": "station:陶然亭",
       "target": "station:北京南站",
       "value": "4号线大兴线",
@@ -13245,7 +13164,6 @@
       }
     },
     {
-      "id": "rail:04:20",
       "source": "station:北京南站",
       "target": "station:马家堡",
       "value": "4号线大兴线",
@@ -13261,7 +13179,6 @@
       }
     },
     {
-      "id": "rail:04:21",
       "source": "station:马家堡",
       "target": "station:角门西",
       "value": "4号线大兴线",
@@ -13277,7 +13194,6 @@
       }
     },
     {
-      "id": "rail:04:22",
       "source": "station:角门西",
       "target": "station:公益西桥",
       "value": "4号线大兴线",
@@ -13293,7 +13209,6 @@
       }
     },
     {
-      "id": "rail:04:23",
       "source": "station:公益西桥",
       "target": "station:新宫",
       "value": "4号线大兴线",
@@ -13309,7 +13224,6 @@
       }
     },
     {
-      "id": "rail:04:24",
       "source": "station:新宫",
       "target": "station:西红门",
       "value": "4号线大兴线",
@@ -13325,7 +13239,6 @@
       }
     },
     {
-      "id": "rail:04:25",
       "source": "station:西红门",
       "target": "station:高米店北",
       "value": "4号线大兴线",
@@ -13341,7 +13254,6 @@
       }
     },
     {
-      "id": "rail:04:26",
       "source": "station:高米店北",
       "target": "station:高米店南",
       "value": "4号线大兴线",
@@ -13357,7 +13269,6 @@
       }
     },
     {
-      "id": "rail:04:27",
       "source": "station:高米店南",
       "target": "station:枣园",
       "value": "4号线大兴线",
@@ -13373,7 +13284,6 @@
       }
     },
     {
-      "id": "rail:04:28",
       "source": "station:枣园",
       "target": "station:清源路",
       "value": "4号线大兴线",
@@ -13389,7 +13299,6 @@
       }
     },
     {
-      "id": "rail:04:29",
       "source": "station:清源路",
       "target": "station:黄村西大街",
       "value": "4号线大兴线",
@@ -13405,7 +13314,6 @@
       }
     },
     {
-      "id": "rail:04:30",
       "source": "station:黄村西大街",
       "target": "station:黄村火车站",
       "value": "4号线大兴线",
@@ -13421,7 +13329,6 @@
       }
     },
     {
-      "id": "rail:04:31",
       "source": "station:黄村火车站",
       "target": "station:义和庄",
       "value": "4号线大兴线",
@@ -13437,7 +13344,6 @@
       }
     },
     {
-      "id": "rail:04:32",
       "source": "station:义和庄",
       "target": "station:生物医药基地",
       "value": "4号线大兴线",
@@ -13453,7 +13359,6 @@
       }
     },
     {
-      "id": "rail:04:33",
       "source": "station:生物医药基地",
       "target": "station:天宫院",
       "value": "4号线大兴线",
@@ -13469,7 +13374,6 @@
       }
     },
     {
-      "id": "rail:05:0",
       "source": "station:天通苑北",
       "target": "station:天通苑",
       "value": "5号线",
@@ -13485,7 +13389,6 @@
       }
     },
     {
-      "id": "rail:05:1",
       "source": "station:天通苑",
       "target": "station:天通苑南",
       "value": "5号线",
@@ -13501,7 +13404,6 @@
       }
     },
     {
-      "id": "rail:05:2",
       "source": "station:天通苑南",
       "target": "station:立水桥",
       "value": "5号线",
@@ -13517,7 +13419,6 @@
       }
     },
     {
-      "id": "rail:05:3",
       "source": "station:立水桥",
       "target": "station:立水桥南",
       "value": "5号线",
@@ -13533,7 +13434,6 @@
       }
     },
     {
-      "id": "rail:05:4",
       "source": "station:立水桥南",
       "target": "station:北苑路北",
       "value": "5号线",
@@ -13549,7 +13449,6 @@
       }
     },
     {
-      "id": "rail:05:5",
       "source": "station:北苑路北",
       "target": "station:大屯路东",
       "value": "5号线",
@@ -13565,7 +13464,6 @@
       }
     },
     {
-      "id": "rail:05:6",
       "source": "station:大屯路东",
       "target": "station:惠新西街北口",
       "value": "5号线",
@@ -13581,7 +13479,6 @@
       }
     },
     {
-      "id": "rail:05:7",
       "source": "station:惠新西街北口",
       "target": "station:惠新西街南口",
       "value": "5号线",
@@ -13597,7 +13494,6 @@
       }
     },
     {
-      "id": "rail:05:8",
       "source": "station:惠新西街南口",
       "target": "station:和平西桥",
       "value": "5号线",
@@ -13613,7 +13509,6 @@
       }
     },
     {
-      "id": "rail:05:9",
       "source": "station:和平西桥",
       "target": "station:和平里北街",
       "value": "5号线",
@@ -13629,7 +13524,6 @@
       }
     },
     {
-      "id": "rail:05:10",
       "source": "station:和平里北街",
       "target": "station:雍和宫",
       "value": "5号线",
@@ -13645,7 +13539,6 @@
       }
     },
     {
-      "id": "rail:05:11",
       "source": "station:雍和宫",
       "target": "station:北新桥",
       "value": "5号线",
@@ -13661,7 +13554,6 @@
       }
     },
     {
-      "id": "rail:05:12",
       "source": "station:北新桥",
       "target": "station:张自忠路",
       "value": "5号线",
@@ -13677,7 +13569,6 @@
       }
     },
     {
-      "id": "rail:05:13",
       "source": "station:张自忠路",
       "target": "station:东四",
       "value": "5号线",
@@ -13693,7 +13584,6 @@
       }
     },
     {
-      "id": "rail:05:14",
       "source": "station:东四",
       "target": "station:灯市口",
       "value": "5号线",
@@ -13709,7 +13599,6 @@
       }
     },
     {
-      "id": "rail:05:15",
       "source": "station:灯市口",
       "target": "station:东单",
       "value": "5号线",
@@ -13725,7 +13614,6 @@
       }
     },
     {
-      "id": "rail:05:16",
       "source": "station:东单",
       "target": "station:崇文门",
       "value": "5号线",
@@ -13741,7 +13629,6 @@
       }
     },
     {
-      "id": "rail:05:17",
       "source": "station:崇文门",
       "target": "station:磁器口",
       "value": "5号线",
@@ -13757,7 +13644,6 @@
       }
     },
     {
-      "id": "rail:05:18",
       "source": "station:磁器口",
       "target": "station:天坛东门",
       "value": "5号线",
@@ -13773,7 +13659,6 @@
       }
     },
     {
-      "id": "rail:05:19",
       "source": "station:天坛东门",
       "target": "station:蒲黄榆",
       "value": "5号线",
@@ -13789,7 +13674,6 @@
       }
     },
     {
-      "id": "rail:05:20",
       "source": "station:蒲黄榆",
       "target": "station:刘家窑",
       "value": "5号线",
@@ -13805,7 +13689,6 @@
       }
     },
     {
-      "id": "rail:05:21",
       "source": "station:刘家窑",
       "target": "station:宋家庄",
       "value": "5号线",
@@ -13821,7 +13704,6 @@
       }
     },
     {
-      "id": "rail:06:0",
       "source": "station:金安桥",
       "target": "station:苹果园",
       "value": "6号线",
@@ -13837,7 +13719,6 @@
       }
     },
     {
-      "id": "rail:06:1",
       "source": "station:苹果园",
       "target": "station:杨庄",
       "value": "6号线",
@@ -13853,7 +13734,6 @@
       }
     },
     {
-      "id": "rail:06:2",
       "source": "station:杨庄",
       "target": "station:西黄村",
       "value": "6号线",
@@ -13869,7 +13749,6 @@
       }
     },
     {
-      "id": "rail:06:3",
       "source": "station:西黄村",
       "target": "station:廖公庄",
       "value": "6号线",
@@ -13885,7 +13764,6 @@
       }
     },
     {
-      "id": "rail:06:4",
       "source": "station:廖公庄",
       "target": "station:田村",
       "value": "6号线",
@@ -13901,7 +13779,6 @@
       }
     },
     {
-      "id": "rail:06:5",
       "source": "station:田村",
       "target": "station:海淀五路居",
       "value": "6号线",
@@ -13917,7 +13794,6 @@
       }
     },
     {
-      "id": "rail:06:6",
       "source": "station:海淀五路居",
       "target": "station:慈寿寺",
       "value": "6号线",
@@ -13933,7 +13809,6 @@
       }
     },
     {
-      "id": "rail:06:7",
       "source": "station:慈寿寺",
       "target": "station:花园桥",
       "value": "6号线",
@@ -13949,7 +13824,6 @@
       }
     },
     {
-      "id": "rail:06:8",
       "source": "station:花园桥",
       "target": "station:白石桥南",
       "value": "6号线",
@@ -13965,7 +13839,6 @@
       }
     },
     {
-      "id": "rail:06:9",
       "source": "station:白石桥南",
       "target": "station:二里沟",
       "value": "6号线",
@@ -13981,7 +13854,6 @@
       }
     },
     {
-      "id": "rail:06:10",
       "source": "station:二里沟",
       "target": "station:车公庄西",
       "value": "6号线",
@@ -13997,7 +13869,6 @@
       }
     },
     {
-      "id": "rail:06:11",
       "source": "station:车公庄西",
       "target": "station:车公庄",
       "value": "6号线",
@@ -14013,7 +13884,6 @@
       }
     },
     {
-      "id": "rail:06:12",
       "source": "station:车公庄",
       "target": "station:平安里",
       "value": "6号线",
@@ -14029,7 +13899,6 @@
       }
     },
     {
-      "id": "rail:06:13",
       "source": "station:平安里",
       "target": "station:北海北",
       "value": "6号线",
@@ -14045,7 +13914,6 @@
       }
     },
     {
-      "id": "rail:06:14",
       "source": "station:北海北",
       "target": "station:南锣鼓巷",
       "value": "6号线",
@@ -14061,7 +13929,6 @@
       }
     },
     {
-      "id": "rail:06:15",
       "source": "station:南锣鼓巷",
       "target": "station:东四",
       "value": "6号线",
@@ -14077,7 +13944,6 @@
       }
     },
     {
-      "id": "rail:06:16",
       "source": "station:东四",
       "target": "station:朝阳门",
       "value": "6号线",
@@ -14093,7 +13959,6 @@
       }
     },
     {
-      "id": "rail:06:17",
       "source": "station:朝阳门",
       "target": "station:东大桥",
       "value": "6号线",
@@ -14109,7 +13974,6 @@
       }
     },
     {
-      "id": "rail:06:18",
       "source": "station:东大桥",
       "target": "station:呼家楼",
       "value": "6号线",
@@ -14125,7 +13989,6 @@
       }
     },
     {
-      "id": "rail:06:19",
       "source": "station:呼家楼",
       "target": "station:金台路",
       "value": "6号线",
@@ -14141,7 +14004,6 @@
       }
     },
     {
-      "id": "rail:06:20",
       "source": "station:金台路",
       "target": "station:十里堡",
       "value": "6号线",
@@ -14157,7 +14019,6 @@
       }
     },
     {
-      "id": "rail:06:21",
       "source": "station:十里堡",
       "target": "station:青年路",
       "value": "6号线",
@@ -14173,7 +14034,6 @@
       }
     },
     {
-      "id": "rail:06:22",
       "source": "station:青年路",
       "target": "station:褡裢坡",
       "value": "6号线",
@@ -14189,7 +14049,6 @@
       }
     },
     {
-      "id": "rail:06:23",
       "source": "station:褡裢坡",
       "target": "station:黄渠",
       "value": "6号线",
@@ -14205,7 +14064,6 @@
       }
     },
     {
-      "id": "rail:06:24",
       "source": "station:黄渠",
       "target": "station:常营",
       "value": "6号线",
@@ -14221,7 +14079,6 @@
       }
     },
     {
-      "id": "rail:06:25",
       "source": "station:常营",
       "target": "station:草房",
       "value": "6号线",
@@ -14237,7 +14094,6 @@
       }
     },
     {
-      "id": "rail:06:26",
       "source": "station:草房",
       "target": "station:物资学院路",
       "value": "6号线",
@@ -14253,7 +14109,6 @@
       }
     },
     {
-      "id": "rail:06:27",
       "source": "station:物资学院路",
       "target": "station:通州北关",
       "value": "6号线",
@@ -14269,7 +14124,6 @@
       }
     },
     {
-      "id": "rail:06:28",
       "source": "station:通州北关",
       "target": "station:通运门",
       "value": "6号线",
@@ -14285,7 +14139,6 @@
       }
     },
     {
-      "id": "rail:06:29",
       "source": "station:通运门",
       "target": "station:北运河西",
       "value": "6号线",
@@ -14301,7 +14154,6 @@
       }
     },
     {
-      "id": "rail:06:30",
       "source": "station:北运河西",
       "target": "station:北运河东",
       "value": "6号线",
@@ -14317,7 +14169,6 @@
       }
     },
     {
-      "id": "rail:06:31",
       "source": "station:北运河东",
       "target": "station:郝家府",
       "value": "6号线",
@@ -14333,7 +14184,6 @@
       }
     },
     {
-      "id": "rail:06:32",
       "source": "station:郝家府",
       "target": "station:东夏园",
       "value": "6号线",
@@ -14349,7 +14199,6 @@
       }
     },
     {
-      "id": "rail:06:33",
       "source": "station:东夏园",
       "target": "station:潞城",
       "value": "6号线",
@@ -14365,7 +14214,6 @@
       }
     },
     {
-      "id": "rail:06:34",
       "source": "station:潞城",
       "target": "station:潞阳",
       "value": "6号线",
@@ -14381,7 +14229,6 @@
       }
     },
     {
-      "id": "rail:07:0",
       "source": "station:北京西站",
       "target": "station:湾子",
       "value": "7号线",
@@ -14397,7 +14244,6 @@
       }
     },
     {
-      "id": "rail:07:1",
       "source": "station:湾子",
       "target": "station:达官营",
       "value": "7号线",
@@ -14413,7 +14259,6 @@
       }
     },
     {
-      "id": "rail:07:2",
       "source": "station:达官营",
       "target": "station:广安门内",
       "value": "7号线",
@@ -14429,7 +14274,6 @@
       }
     },
     {
-      "id": "rail:07:3",
       "source": "station:广安门内",
       "target": "station:菜市口",
       "value": "7号线",
@@ -14445,7 +14289,6 @@
       }
     },
     {
-      "id": "rail:07:4",
       "source": "station:菜市口",
       "target": "station:虎坊桥",
       "value": "7号线",
@@ -14461,7 +14304,6 @@
       }
     },
     {
-      "id": "rail:07:5",
       "source": "station:虎坊桥",
       "target": "station:珠市口",
       "value": "7号线",
@@ -14477,7 +14319,6 @@
       }
     },
     {
-      "id": "rail:07:6",
       "source": "station:珠市口",
       "target": "station:桥湾",
       "value": "7号线",
@@ -14493,7 +14334,6 @@
       }
     },
     {
-      "id": "rail:07:7",
       "source": "station:桥湾",
       "target": "station:磁器口",
       "value": "7号线",
@@ -14509,7 +14349,6 @@
       }
     },
     {
-      "id": "rail:07:8",
       "source": "station:磁器口",
       "target": "station:广渠门内",
       "value": "7号线",
@@ -14525,7 +14364,6 @@
       }
     },
     {
-      "id": "rail:07:9",
       "source": "station:广渠门内",
       "target": "station:广渠门外",
       "value": "7号线",
@@ -14541,7 +14379,6 @@
       }
     },
     {
-      "id": "rail:07:10",
       "source": "station:广渠门外",
       "target": "station:双井",
       "value": "7号线",
@@ -14557,7 +14394,6 @@
       }
     },
     {
-      "id": "rail:07:11",
       "source": "station:双井",
       "target": "station:九龙山",
       "value": "7号线",
@@ -14573,7 +14409,6 @@
       }
     },
     {
-      "id": "rail:07:12",
       "source": "station:九龙山",
       "target": "station:大郊亭",
       "value": "7号线",
@@ -14589,7 +14424,6 @@
       }
     },
     {
-      "id": "rail:07:13",
       "source": "station:大郊亭",
       "target": "station:百子湾",
       "value": "7号线",
@@ -14605,7 +14439,6 @@
       }
     },
     {
-      "id": "rail:07:14",
       "source": "station:百子湾",
       "target": "station:化工",
       "value": "7号线",
@@ -14621,7 +14454,6 @@
       }
     },
     {
-      "id": "rail:07:15",
       "source": "station:化工",
       "target": "station:南楼梓庄",
       "value": "7号线",
@@ -14637,7 +14469,6 @@
       }
     },
     {
-      "id": "rail:07:16",
       "source": "station:南楼梓庄",
       "target": "station:欢乐谷景区",
       "value": "7号线",
@@ -14653,7 +14484,6 @@
       }
     },
     {
-      "id": "rail:07:17",
       "source": "station:欢乐谷景区",
       "target": "station:垡头",
       "value": "7号线",
@@ -14669,7 +14499,6 @@
       }
     },
     {
-      "id": "rail:07:18",
       "source": "station:垡头",
       "target": "station:双合",
       "value": "7号线",
@@ -14685,7 +14514,6 @@
       }
     },
     {
-      "id": "rail:07:19",
       "source": "station:双合",
       "target": "station:焦化厂",
       "value": "7号线",
@@ -14701,7 +14529,6 @@
       }
     },
     {
-      "id": "rail:07:20",
       "source": "station:焦化厂",
       "target": "station:黄厂",
       "value": "7号线",
@@ -14717,7 +14544,6 @@
       }
     },
     {
-      "id": "rail:07:21",
       "source": "station:黄厂",
       "target": "station:郎辛庄",
       "value": "7号线",
@@ -14733,7 +14559,6 @@
       }
     },
     {
-      "id": "rail:07:22",
       "source": "station:郎辛庄",
       "target": "station:黑庄户",
       "value": "7号线",
@@ -14749,7 +14574,6 @@
       }
     },
     {
-      "id": "rail:07:23",
       "source": "station:黑庄户",
       "target": "station:万盛西",
       "value": "7号线",
@@ -14765,7 +14589,6 @@
       }
     },
     {
-      "id": "rail:07:24",
       "source": "station:万盛西",
       "target": "station:万盛东",
       "value": "7号线",
@@ -14781,7 +14604,6 @@
       }
     },
     {
-      "id": "rail:07:25",
       "source": "station:万盛东",
       "target": "station:群芳",
       "value": "7号线",
@@ -14797,7 +14619,6 @@
       }
     },
     {
-      "id": "rail:07:26",
       "source": "station:群芳",
       "target": "station:高楼金",
       "value": "7号线",
@@ -14813,7 +14634,6 @@
       }
     },
     {
-      "id": "rail:07:27",
       "source": "station:高楼金",
       "target": "station:花庄",
       "value": "7号线",
@@ -14829,7 +14649,6 @@
       }
     },
     {
-      "id": "rail:07:28",
       "source": "station:环球度假区",
       "target": "station:花庄",
       "value": "7号线",
@@ -14845,7 +14664,6 @@
       }
     },
     {
-      "id": "rail:08:0",
       "source": "station:朱辛庄",
       "target": "station:育知路",
       "value": "8号线",
@@ -14861,7 +14679,6 @@
       }
     },
     {
-      "id": "rail:08:1",
       "source": "station:育知路",
       "target": "station:平西府",
       "value": "8号线",
@@ -14877,7 +14694,6 @@
       }
     },
     {
-      "id": "rail:08:2",
       "source": "station:平西府",
       "target": "station:回龙观东大街",
       "value": "8号线",
@@ -14893,7 +14709,6 @@
       }
     },
     {
-      "id": "rail:08:3",
       "source": "station:回龙观东大街",
       "target": "station:霍营",
       "value": "8号线",
@@ -14909,7 +14724,6 @@
       }
     },
     {
-      "id": "rail:08:4",
       "source": "station:霍营",
       "target": "station:育新",
       "value": "8号线",
@@ -14925,7 +14739,6 @@
       }
     },
     {
-      "id": "rail:08:5",
       "source": "station:育新",
       "target": "station:西小口",
       "value": "8号线",
@@ -14941,7 +14754,6 @@
       }
     },
     {
-      "id": "rail:08:6",
       "source": "station:西小口",
       "target": "station:永泰庄",
       "value": "8号线",
@@ -14957,7 +14769,6 @@
       }
     },
     {
-      "id": "rail:08:7",
       "source": "station:永泰庄",
       "target": "station:林萃桥",
       "value": "8号线",
@@ -14973,7 +14784,6 @@
       }
     },
     {
-      "id": "rail:08:8",
       "source": "station:林萃桥",
       "target": "station:森林公园南门",
       "value": "8号线",
@@ -14989,7 +14799,6 @@
       }
     },
     {
-      "id": "rail:08:9",
       "source": "station:森林公园南门",
       "target": "station:奥林匹克公园",
       "value": "8号线",
@@ -15005,7 +14814,6 @@
       }
     },
     {
-      "id": "rail:08:10",
       "source": "station:奥林匹克公园",
       "target": "station:奥体中心",
       "value": "8号线",
@@ -15021,7 +14829,6 @@
       }
     },
     {
-      "id": "rail:08:11",
       "source": "station:奥体中心",
       "target": "station:北土城",
       "value": "8号线",
@@ -15037,7 +14844,6 @@
       }
     },
     {
-      "id": "rail:08:12",
       "source": "station:北土城",
       "target": "station:安华桥",
       "value": "8号线",
@@ -15053,7 +14859,6 @@
       }
     },
     {
-      "id": "rail:08:13",
       "source": "station:安华桥",
       "target": "station:安德里北街",
       "value": "8号线",
@@ -15069,7 +14874,6 @@
       }
     },
     {
-      "id": "rail:08:14",
       "source": "station:安德里北街",
       "target": "station:鼓楼大街",
       "value": "8号线",
@@ -15085,7 +14889,6 @@
       }
     },
     {
-      "id": "rail:08:15",
       "source": "station:鼓楼大街",
       "target": "station:什刹海",
       "value": "8号线",
@@ -15101,7 +14904,6 @@
       }
     },
     {
-      "id": "rail:08:16",
       "source": "station:什刹海",
       "target": "station:南锣鼓巷",
       "value": "8号线",
@@ -15117,7 +14919,6 @@
       }
     },
     {
-      "id": "rail:08:17",
       "source": "station:南锣鼓巷",
       "target": "station:中国美术馆",
       "value": "8号线",
@@ -15133,7 +14934,6 @@
       }
     },
     {
-      "id": "rail:08:18",
       "source": "station:中国美术馆",
       "target": "station:金鱼胡同",
       "value": "8号线",
@@ -15149,7 +14949,6 @@
       }
     },
     {
-      "id": "rail:08:19",
       "source": "station:金鱼胡同",
       "target": "station:王府井",
       "value": "8号线",
@@ -15165,7 +14964,6 @@
       }
     },
     {
-      "id": "rail:08:20",
       "source": "station:王府井",
       "target": "station:前门",
       "value": "8号线",
@@ -15181,7 +14979,6 @@
       }
     },
     {
-      "id": "rail:08:21",
       "source": "station:前门",
       "target": "station:珠市口",
       "value": "8号线",
@@ -15197,7 +14994,6 @@
       }
     },
     {
-      "id": "rail:08:22",
       "source": "station:珠市口",
       "target": "station:天桥",
       "value": "8号线",
@@ -15213,7 +15009,6 @@
       }
     },
     {
-      "id": "rail:08:23",
       "source": "station:天桥",
       "target": "station:永定门外",
       "value": "8号线",
@@ -15229,7 +15024,6 @@
       }
     },
     {
-      "id": "rail:08:24",
       "source": "station:永定门外",
       "target": "station:木樨园",
       "value": "8号线",
@@ -15245,7 +15039,6 @@
       }
     },
     {
-      "id": "rail:08:25",
       "source": "station:木樨园",
       "target": "station:海户屯",
       "value": "8号线",
@@ -15261,7 +15054,6 @@
       }
     },
     {
-      "id": "rail:08:26",
       "source": "station:海户屯",
       "target": "station:大红门",
       "value": "8号线",
@@ -15277,7 +15069,6 @@
       }
     },
     {
-      "id": "rail:08:27",
       "source": "station:大红门",
       "target": "station:大红门南",
       "value": "8号线",
@@ -15293,7 +15084,6 @@
       }
     },
     {
-      "id": "rail:08:28",
       "source": "station:大红门南",
       "target": "station:和义",
       "value": "8号线",
@@ -15309,7 +15099,6 @@
       }
     },
     {
-      "id": "rail:08:29",
       "source": "station:和义",
       "target": "station:东高地",
       "value": "8号线",
@@ -15325,7 +15114,6 @@
       }
     },
     {
-      "id": "rail:08:30",
       "source": "station:东高地",
       "target": "station:火箭万源",
       "value": "8号线",
@@ -15341,7 +15129,6 @@
       }
     },
     {
-      "id": "rail:08:31",
       "source": "station:火箭万源",
       "target": "station:五福堂",
       "value": "8号线",
@@ -15357,7 +15144,6 @@
       }
     },
     {
-      "id": "rail:08:32",
       "source": "station:五福堂",
       "target": "station:德茂",
       "value": "8号线",
@@ -15373,7 +15159,6 @@
       }
     },
     {
-      "id": "rail:08:33",
       "source": "station:德茂",
       "target": "station:瀛海",
       "value": "8号线",
@@ -15389,7 +15174,6 @@
       }
     },
     {
-      "id": "rail:09:0",
       "source": "station:国家图书馆",
       "target": "station:白石桥南",
       "value": "9号线",
@@ -15405,7 +15189,6 @@
       }
     },
     {
-      "id": "rail:09:1",
       "source": "station:白石桥南",
       "target": "station:白堆子",
       "value": "9号线",
@@ -15421,7 +15204,6 @@
       }
     },
     {
-      "id": "rail:09:2",
       "source": "station:白堆子",
       "target": "station:军事博物馆",
       "value": "9号线",
@@ -15437,7 +15219,6 @@
       }
     },
     {
-      "id": "rail:09:3",
       "source": "station:军事博物馆",
       "target": "station:北京西站",
       "value": "9号线",
@@ -15453,7 +15234,6 @@
       }
     },
     {
-      "id": "rail:09:4",
       "source": "station:北京西站",
       "target": "station:六里桥东",
       "value": "9号线",
@@ -15469,7 +15249,6 @@
       }
     },
     {
-      "id": "rail:09:5",
       "source": "station:六里桥东",
       "target": "station:六里桥",
       "value": "9号线",
@@ -15485,7 +15264,6 @@
       }
     },
     {
-      "id": "rail:09:6",
       "source": "station:六里桥",
       "target": "station:七里庄",
       "value": "9号线",
@@ -15501,7 +15279,6 @@
       }
     },
     {
-      "id": "rail:09:7",
       "source": "station:七里庄",
       "target": "station:丰台东大街",
       "value": "9号线",
@@ -15517,7 +15294,6 @@
       }
     },
     {
-      "id": "rail:09:8",
       "source": "station:丰台东大街",
       "target": "station:丰台南路",
       "value": "9号线",
@@ -15533,7 +15309,6 @@
       }
     },
     {
-      "id": "rail:09:9",
       "source": "station:丰台南路",
       "target": "station:科怡路",
       "value": "9号线",
@@ -15549,7 +15324,6 @@
       }
     },
     {
-      "id": "rail:09:10",
       "source": "station:科怡路",
       "target": "station:丰台科技园",
       "value": "9号线",
@@ -15565,7 +15339,6 @@
       }
     },
     {
-      "id": "rail:09:11",
       "source": "station:丰台科技园",
       "target": "station:郭公庄",
       "value": "9号线",
@@ -15581,7 +15354,6 @@
       }
     },
     {
-      "id": "rail:10:0",
       "source": "station:丰台站",
       "target": "station:泥洼",
       "value": "10号线",
@@ -15597,7 +15369,6 @@
       }
     },
     {
-      "id": "rail:10:1",
       "source": "station:泥洼",
       "target": "station:西局",
       "value": "10号线",
@@ -15613,7 +15384,6 @@
       }
     },
     {
-      "id": "rail:10:2",
       "source": "station:西局",
       "target": "station:六里桥",
       "value": "10号线",
@@ -15629,7 +15399,6 @@
       }
     },
     {
-      "id": "rail:10:3",
       "source": "station:六里桥",
       "target": "station:莲花桥",
       "value": "10号线",
@@ -15645,7 +15414,6 @@
       }
     },
     {
-      "id": "rail:10:4",
       "source": "station:莲花桥",
       "target": "station:公主坟",
       "value": "10号线",
@@ -15661,7 +15429,6 @@
       }
     },
     {
-      "id": "rail:10:5",
       "source": "station:公主坟",
       "target": "station:西钓鱼台",
       "value": "10号线",
@@ -15677,7 +15444,6 @@
       }
     },
     {
-      "id": "rail:10:6",
       "source": "station:西钓鱼台",
       "target": "station:慈寿寺",
       "value": "10号线",
@@ -15693,7 +15459,6 @@
       }
     },
     {
-      "id": "rail:10:7",
       "source": "station:慈寿寺",
       "target": "station:车道沟",
       "value": "10号线",
@@ -15709,7 +15474,6 @@
       }
     },
     {
-      "id": "rail:10:8",
       "source": "station:车道沟",
       "target": "station:长春桥",
       "value": "10号线",
@@ -15725,7 +15489,6 @@
       }
     },
     {
-      "id": "rail:10:9",
       "source": "station:长春桥",
       "target": "station:火器营",
       "value": "10号线",
@@ -15741,7 +15504,6 @@
       }
     },
     {
-      "id": "rail:10:10",
       "source": "station:火器营",
       "target": "station:巴沟",
       "value": "10号线",
@@ -15757,7 +15519,6 @@
       }
     },
     {
-      "id": "rail:10:11",
       "source": "station:巴沟",
       "target": "station:苏州街",
       "value": "10号线",
@@ -15773,7 +15534,6 @@
       }
     },
     {
-      "id": "rail:10:12",
       "source": "station:苏州街",
       "target": "station:海淀黄庄",
       "value": "10号线",
@@ -15789,7 +15549,6 @@
       }
     },
     {
-      "id": "rail:10:13",
       "source": "station:海淀黄庄",
       "target": "station:知春里",
       "value": "10号线",
@@ -15805,7 +15564,6 @@
       }
     },
     {
-      "id": "rail:10:14",
       "source": "station:知春里",
       "target": "station:知春路",
       "value": "10号线",
@@ -15821,7 +15579,6 @@
       }
     },
     {
-      "id": "rail:10:15",
       "source": "station:知春路",
       "target": "station:西土城",
       "value": "10号线",
@@ -15837,7 +15594,6 @@
       }
     },
     {
-      "id": "rail:10:16",
       "source": "station:西土城",
       "target": "station:牡丹园",
       "value": "10号线",
@@ -15853,7 +15609,6 @@
       }
     },
     {
-      "id": "rail:10:17",
       "source": "station:牡丹园",
       "target": "station:健德门",
       "value": "10号线",
@@ -15869,7 +15624,6 @@
       }
     },
     {
-      "id": "rail:10:18",
       "source": "station:健德门",
       "target": "station:北土城",
       "value": "10号线",
@@ -15885,7 +15639,6 @@
       }
     },
     {
-      "id": "rail:10:19",
       "source": "station:北土城",
       "target": "station:安贞门",
       "value": "10号线",
@@ -15901,7 +15654,6 @@
       }
     },
     {
-      "id": "rail:10:20",
       "source": "station:安贞门",
       "target": "station:惠新西街南口",
       "value": "10号线",
@@ -15917,7 +15669,6 @@
       }
     },
     {
-      "id": "rail:10:21",
       "source": "station:惠新西街南口",
       "target": "station:芍药居",
       "value": "10号线",
@@ -15933,7 +15684,6 @@
       }
     },
     {
-      "id": "rail:10:22",
       "source": "station:芍药居",
       "target": "station:太阳宫",
       "value": "10号线",
@@ -15949,7 +15699,6 @@
       }
     },
     {
-      "id": "rail:10:23",
       "source": "station:太阳宫",
       "target": "station:三元桥",
       "value": "10号线",
@@ -15965,7 +15714,6 @@
       }
     },
     {
-      "id": "rail:10:24",
       "source": "station:三元桥",
       "target": "station:亮马桥",
       "value": "10号线",
@@ -15981,7 +15729,6 @@
       }
     },
     {
-      "id": "rail:10:25",
       "source": "station:亮马桥",
       "target": "station:农业展览馆",
       "value": "10号线",
@@ -15997,7 +15744,6 @@
       }
     },
     {
-      "id": "rail:10:26",
       "source": "station:农业展览馆",
       "target": "station:团结湖",
       "value": "10号线",
@@ -16013,7 +15759,6 @@
       }
     },
     {
-      "id": "rail:10:27",
       "source": "station:团结湖",
       "target": "station:呼家楼",
       "value": "10号线",
@@ -16029,7 +15774,6 @@
       }
     },
     {
-      "id": "rail:10:28",
       "source": "station:呼家楼",
       "target": "station:金台夕照",
       "value": "10号线",
@@ -16045,7 +15789,6 @@
       }
     },
     {
-      "id": "rail:10:29",
       "source": "station:金台夕照",
       "target": "station:国贸",
       "value": "10号线",
@@ -16061,7 +15804,6 @@
       }
     },
     {
-      "id": "rail:10:30",
       "source": "station:国贸",
       "target": "station:双井",
       "value": "10号线",
@@ -16077,7 +15819,6 @@
       }
     },
     {
-      "id": "rail:10:31",
       "source": "station:双井",
       "target": "station:劲松",
       "value": "10号线",
@@ -16093,7 +15834,6 @@
       }
     },
     {
-      "id": "rail:10:32",
       "source": "station:劲松",
       "target": "station:潘家园",
       "value": "10号线",
@@ -16109,7 +15849,6 @@
       }
     },
     {
-      "id": "rail:10:33",
       "source": "station:潘家园",
       "target": "station:十里河",
       "value": "10号线",
@@ -16125,7 +15864,6 @@
       }
     },
     {
-      "id": "rail:10:34",
       "source": "station:十里河",
       "target": "station:分钟寺",
       "value": "10号线",
@@ -16141,7 +15879,6 @@
       }
     },
     {
-      "id": "rail:10:35",
       "source": "station:分钟寺",
       "target": "station:成寿寺",
       "value": "10号线",
@@ -16157,7 +15894,6 @@
       }
     },
     {
-      "id": "rail:10:36",
       "source": "station:成寿寺",
       "target": "station:宋家庄",
       "value": "10号线",
@@ -16173,7 +15909,6 @@
       }
     },
     {
-      "id": "rail:10:37",
       "source": "station:宋家庄",
       "target": "station:石榴庄",
       "value": "10号线",
@@ -16189,7 +15924,6 @@
       }
     },
     {
-      "id": "rail:10:38",
       "source": "station:石榴庄",
       "target": "station:大红门",
       "value": "10号线",
@@ -16205,7 +15939,6 @@
       }
     },
     {
-      "id": "rail:10:39",
       "source": "station:大红门",
       "target": "station:角门东",
       "value": "10号线",
@@ -16221,7 +15954,6 @@
       }
     },
     {
-      "id": "rail:10:40",
       "source": "station:角门东",
       "target": "station:角门西",
       "value": "10号线",
@@ -16237,7 +15969,6 @@
       }
     },
     {
-      "id": "rail:10:41",
       "source": "station:角门西",
       "target": "station:草桥",
       "value": "10号线",
@@ -16253,7 +15984,6 @@
       }
     },
     {
-      "id": "rail:10:42",
       "source": "station:草桥",
       "target": "station:纪家庙",
       "value": "10号线",
@@ -16269,7 +15999,6 @@
       }
     },
     {
-      "id": "rail:10:43",
       "source": "station:纪家庙",
       "target": "station:首经贸",
       "value": "10号线",
@@ -16285,7 +16014,6 @@
       }
     },
     {
-      "id": "rail:10:44",
       "source": "station:首经贸",
       "target": "station:丰台站",
       "value": "10号线",
@@ -16301,7 +16029,6 @@
       }
     },
     {
-      "id": "rail:11:0",
       "source": "station:模式口",
       "target": "station:金安桥",
       "value": "11号线",
@@ -16317,7 +16044,6 @@
       }
     },
     {
-      "id": "rail:11:1",
       "source": "station:金安桥",
       "target": "station:北辛安",
       "value": "11号线",
@@ -16333,7 +16059,6 @@
       }
     },
     {
-      "id": "rail:11:2",
       "source": "station:北辛安",
       "target": "station:新首钢",
       "value": "11号线",
@@ -16349,7 +16074,6 @@
       }
     },
     {
-      "id": "rail:12:0",
       "source": "station:四季青桥",
       "target": "station:蓝靛厂",
       "value": "12号线",
@@ -16365,7 +16089,6 @@
       }
     },
     {
-      "id": "rail:12:1",
       "source": "station:蓝靛厂",
       "target": "station:长春桥",
       "value": "12号线",
@@ -16381,7 +16104,6 @@
       }
     },
     {
-      "id": "rail:12:2",
       "source": "station:长春桥",
       "target": "station:苏州桥",
       "value": "12号线",
@@ -16397,7 +16119,6 @@
       }
     },
     {
-      "id": "rail:12:3",
       "source": "station:苏州桥",
       "target": "station:人民大学",
       "value": "12号线",
@@ -16413,7 +16134,6 @@
       }
     },
     {
-      "id": "rail:12:4",
       "source": "station:人民大学",
       "target": "station:大钟寺",
       "value": "12号线",
@@ -16429,7 +16149,6 @@
       }
     },
     {
-      "id": "rail:12:5",
       "source": "station:大钟寺",
       "target": "station:蓟门桥",
       "value": "12号线",
@@ -16445,7 +16164,6 @@
       }
     },
     {
-      "id": "rail:12:6",
       "source": "station:蓟门桥",
       "target": "station:北太平庄",
       "value": "12号线",
@@ -16461,7 +16179,6 @@
       }
     },
     {
-      "id": "rail:12:7",
       "source": "station:北太平庄",
       "target": "station:马甸桥",
       "value": "12号线",
@@ -16477,7 +16194,6 @@
       }
     },
     {
-      "id": "rail:12:8",
       "source": "station:马甸桥",
       "target": "station:安华桥",
       "value": "12号线",
@@ -16493,7 +16209,6 @@
       }
     },
     {
-      "id": "rail:12:9",
       "source": "station:安华桥",
       "target": "station:安贞桥",
       "value": "12号线",
@@ -16509,7 +16224,6 @@
       }
     },
     {
-      "id": "rail:12:10",
       "source": "station:安贞桥",
       "target": "station:和平西桥",
       "value": "12号线",
@@ -16525,7 +16239,6 @@
       }
     },
     {
-      "id": "rail:12:11",
       "source": "station:和平西桥",
       "target": "station:光熙门",
       "value": "12号线",
@@ -16541,7 +16254,6 @@
       }
     },
     {
-      "id": "rail:12:12",
       "source": "station:光熙门",
       "target": "station:西坝河",
       "value": "12号线",
@@ -16557,7 +16269,6 @@
       }
     },
     {
-      "id": "rail:12:13",
       "source": "station:西坝河",
       "target": "station:三元桥",
       "value": "12号线",
@@ -16573,7 +16284,6 @@
       }
     },
     {
-      "id": "rail:12:14",
       "source": "station:三元桥",
       "target": "station:将台西",
       "value": "12号线",
@@ -16589,7 +16299,6 @@
       }
     },
     {
-      "id": "rail:12:15",
       "source": "station:将台西",
       "target": "station:高家园",
       "value": "12号线",
@@ -16605,7 +16314,6 @@
       }
     },
     {
-      "id": "rail:12:16",
       "source": "station:高家园",
       "target": "station:驼房营",
       "value": "12号线",
@@ -16621,7 +16329,6 @@
       }
     },
     {
-      "id": "rail:12:17",
       "source": "station:驼房营",
       "target": "station:东坝西",
       "value": "12号线",
@@ -16637,7 +16344,6 @@
       }
     },
     {
-      "id": "rail:12:18",
       "source": "station:东坝西",
       "target": "station:东坝北",
       "value": "12号线",
@@ -16653,7 +16359,6 @@
       }
     },
     {
-      "id": "rail:13:0",
       "source": "station:西直门",
       "target": "station:大钟寺",
       "value": "13号线",
@@ -16669,7 +16374,6 @@
       }
     },
     {
-      "id": "rail:13:1",
       "source": "station:大钟寺",
       "target": "station:知春路",
       "value": "13号线",
@@ -16685,7 +16389,6 @@
       }
     },
     {
-      "id": "rail:13:2",
       "source": "station:知春路",
       "target": "station:五道口",
       "value": "13号线",
@@ -16701,7 +16404,6 @@
       }
     },
     {
-      "id": "rail:13:3",
       "source": "station:五道口",
       "target": "station:上地",
       "value": "13号线",
@@ -16717,7 +16419,6 @@
       }
     },
     {
-      "id": "rail:13:4",
       "source": "station:上地",
       "target": "station:清河站",
       "value": "13号线",
@@ -16733,7 +16434,6 @@
       }
     },
     {
-      "id": "rail:13:5",
       "source": "station:清河站",
       "target": "station:西二旗",
       "value": "13号线",
@@ -16749,7 +16449,6 @@
       }
     },
     {
-      "id": "rail:13:6",
       "source": "station:西二旗",
       "target": "station:龙泽",
       "value": "13号线",
@@ -16765,7 +16464,6 @@
       }
     },
     {
-      "id": "rail:13:7",
       "source": "station:龙泽",
       "target": "station:回龙观",
       "value": "13号线",
@@ -16781,7 +16479,6 @@
       }
     },
     {
-      "id": "rail:13:8",
       "source": "station:回龙观",
       "target": "station:霍营",
       "value": "13号线",
@@ -16797,7 +16494,6 @@
       }
     },
     {
-      "id": "rail:13:9",
       "source": "station:霍营",
       "target": "station:立水桥",
       "value": "13号线",
@@ -16813,7 +16509,6 @@
       }
     },
     {
-      "id": "rail:13:10",
       "source": "station:立水桥",
       "target": "station:北苑",
       "value": "13号线",
@@ -16829,7 +16524,6 @@
       }
     },
     {
-      "id": "rail:13:11",
       "source": "station:北苑",
       "target": "station:望京西",
       "value": "13号线",
@@ -16845,7 +16539,6 @@
       }
     },
     {
-      "id": "rail:13:12",
       "source": "station:望京西",
       "target": "station:芍药居",
       "value": "13号线",
@@ -16861,7 +16554,6 @@
       }
     },
     {
-      "id": "rail:13:13",
       "source": "station:芍药居",
       "target": "station:光熙门",
       "value": "13号线",
@@ -16877,7 +16569,6 @@
       }
     },
     {
-      "id": "rail:13:14",
       "source": "station:光熙门",
       "target": "station:柳芳",
       "value": "13号线",
@@ -16893,7 +16584,6 @@
       }
     },
     {
-      "id": "rail:13:15",
       "source": "station:柳芳",
       "target": "station:东直门",
       "value": "13号线",
@@ -16909,7 +16599,6 @@
       }
     },
     {
-      "id": "rail:14:0",
       "source": "station:善各庄",
       "target": "station:来广营",
       "value": "14号线",
@@ -16925,7 +16614,6 @@
       }
     },
     {
-      "id": "rail:14:1",
       "source": "station:来广营",
       "target": "station:东湖渠",
       "value": "14号线",
@@ -16941,7 +16629,6 @@
       }
     },
     {
-      "id": "rail:14:2",
       "source": "station:东湖渠",
       "target": "station:望京",
       "value": "14号线",
@@ -16957,7 +16644,6 @@
       }
     },
     {
-      "id": "rail:14:3",
       "source": "station:望京",
       "target": "station:阜通",
       "value": "14号线",
@@ -16973,7 +16659,6 @@
       }
     },
     {
-      "id": "rail:14:4",
       "source": "station:阜通",
       "target": "station:望京南",
       "value": "14号线",
@@ -16989,7 +16674,6 @@
       }
     },
     {
-      "id": "rail:14:5",
       "source": "station:望京南",
       "target": "station:将台",
       "value": "14号线",
@@ -17005,7 +16689,6 @@
       }
     },
     {
-      "id": "rail:14:6",
       "source": "station:将台",
       "target": "station:东风北桥",
       "value": "14号线",
@@ -17021,7 +16704,6 @@
       }
     },
     {
-      "id": "rail:14:7",
       "source": "station:东风北桥",
       "target": "station:枣营",
       "value": "14号线",
@@ -17037,7 +16719,6 @@
       }
     },
     {
-      "id": "rail:14:8",
       "source": "station:枣营",
       "target": "station:朝阳公园",
       "value": "14号线",
@@ -17053,7 +16734,6 @@
       }
     },
     {
-      "id": "rail:14:9",
       "source": "station:朝阳公园",
       "target": "station:金台路",
       "value": "14号线",
@@ -17069,7 +16749,6 @@
       }
     },
     {
-      "id": "rail:14:10",
       "source": "station:金台路",
       "target": "station:大望路",
       "value": "14号线",
@@ -17085,7 +16764,6 @@
       }
     },
     {
-      "id": "rail:14:11",
       "source": "station:大望路",
       "target": "station:九龙山",
       "value": "14号线",
@@ -17101,7 +16779,6 @@
       }
     },
     {
-      "id": "rail:14:12",
       "source": "station:九龙山",
       "target": "station:平乐园",
       "value": "14号线",
@@ -17117,7 +16794,6 @@
       }
     },
     {
-      "id": "rail:14:13",
       "source": "station:平乐园",
       "target": "station:北工大西门",
       "value": "14号线",
@@ -17133,7 +16809,6 @@
       }
     },
     {
-      "id": "rail:14:14",
       "source": "station:北工大西门",
       "target": "station:十里河",
       "value": "14号线",
@@ -17149,7 +16824,6 @@
       }
     },
     {
-      "id": "rail:14:15",
       "source": "station:十里河",
       "target": "station:方庄",
       "value": "14号线",
@@ -17165,7 +16839,6 @@
       }
     },
     {
-      "id": "rail:14:16",
       "source": "station:方庄",
       "target": "station:蒲黄榆",
       "value": "14号线",
@@ -17181,7 +16854,6 @@
       }
     },
     {
-      "id": "rail:14:17",
       "source": "station:蒲黄榆",
       "target": "station:景泰",
       "value": "14号线",
@@ -17197,7 +16869,6 @@
       }
     },
     {
-      "id": "rail:14:18",
       "source": "station:景泰",
       "target": "station:永定门外",
       "value": "14号线",
@@ -17213,7 +16884,6 @@
       }
     },
     {
-      "id": "rail:14:19",
       "source": "station:永定门外",
       "target": "station:北京南站",
       "value": "14号线",
@@ -17229,7 +16899,6 @@
       }
     },
     {
-      "id": "rail:14:20",
       "source": "station:北京南站",
       "target": "station:景风门",
       "value": "14号线",
@@ -17245,7 +16914,6 @@
       }
     },
     {
-      "id": "rail:14:21",
       "source": "station:景风门",
       "target": "station:西铁营",
       "value": "14号线",
@@ -17261,7 +16929,6 @@
       }
     },
     {
-      "id": "rail:14:22",
       "source": "station:西铁营",
       "target": "station:菜户营",
       "value": "14号线",
@@ -17277,7 +16944,6 @@
       }
     },
     {
-      "id": "rail:14:23",
       "source": "station:菜户营",
       "target": "station:丽泽商务区",
       "value": "14号线",
@@ -17293,7 +16959,6 @@
       }
     },
     {
-      "id": "rail:14:24",
       "source": "station:丽泽商务区",
       "target": "station:东管头",
       "value": "14号线",
@@ -17309,7 +16974,6 @@
       }
     },
     {
-      "id": "rail:14:25",
       "source": "station:东管头",
       "target": "station:西局",
       "value": "14号线",
@@ -17325,7 +16989,6 @@
       }
     },
     {
-      "id": "rail:14:26",
       "source": "station:西局",
       "target": "station:七里庄",
       "value": "14号线",
@@ -17341,7 +17004,6 @@
       }
     },
     {
-      "id": "rail:14:27",
       "source": "station:七里庄",
       "target": "station:大井",
       "value": "14号线",
@@ -17357,7 +17019,6 @@
       }
     },
     {
-      "id": "rail:14:28",
       "source": "station:大井",
       "target": "station:郭庄子",
       "value": "14号线",
@@ -17373,7 +17034,6 @@
       }
     },
     {
-      "id": "rail:14:29",
       "source": "station:郭庄子",
       "target": "station:大瓦窑",
       "value": "14号线",
@@ -17389,7 +17049,6 @@
       }
     },
     {
-      "id": "rail:14:30",
       "source": "station:大瓦窑",
       "target": "station:园博园",
       "value": "14号线",
@@ -17405,7 +17064,6 @@
       }
     },
     {
-      "id": "rail:14:31",
       "source": "station:园博园",
       "target": "station:张郭庄",
       "value": "14号线",
@@ -17421,7 +17079,6 @@
       }
     },
     {
-      "id": "rail:15:0",
       "source": "station:清华东路西口",
       "target": "station:六道口",
       "value": "15号线",
@@ -17437,7 +17094,6 @@
       }
     },
     {
-      "id": "rail:15:1",
       "source": "station:六道口",
       "target": "station:北沙滩",
       "value": "15号线",
@@ -17453,7 +17109,6 @@
       }
     },
     {
-      "id": "rail:15:2",
       "source": "station:北沙滩",
       "target": "station:奥林匹克公园",
       "value": "15号线",
@@ -17469,7 +17124,6 @@
       }
     },
     {
-      "id": "rail:15:3",
       "source": "station:奥林匹克公园",
       "target": "station:安立路",
       "value": "15号线",
@@ -17485,7 +17139,6 @@
       }
     },
     {
-      "id": "rail:15:4",
       "source": "station:安立路",
       "target": "station:大屯路东",
       "value": "15号线",
@@ -17501,7 +17154,6 @@
       }
     },
     {
-      "id": "rail:15:5",
       "source": "station:大屯路东",
       "target": "station:关庄",
       "value": "15号线",
@@ -17517,7 +17169,6 @@
       }
     },
     {
-      "id": "rail:15:6",
       "source": "station:关庄",
       "target": "station:望京西",
       "value": "15号线",
@@ -17533,7 +17184,6 @@
       }
     },
     {
-      "id": "rail:15:7",
       "source": "station:望京西",
       "target": "station:望京",
       "value": "15号线",
@@ -17549,7 +17199,6 @@
       }
     },
     {
-      "id": "rail:15:8",
       "source": "station:望京",
       "target": "station:望京东",
       "value": "15号线",
@@ -17565,7 +17214,6 @@
       }
     },
     {
-      "id": "rail:15:9",
       "source": "station:望京东",
       "target": "station:崔各庄",
       "value": "15号线",
@@ -17581,7 +17229,6 @@
       }
     },
     {
-      "id": "rail:15:10",
       "source": "station:崔各庄",
       "target": "station:马泉营",
       "value": "15号线",
@@ -17597,7 +17244,6 @@
       }
     },
     {
-      "id": "rail:15:11",
       "source": "station:马泉营",
       "target": "station:孙河",
       "value": "15号线",
@@ -17613,7 +17259,6 @@
       }
     },
     {
-      "id": "rail:15:12",
       "source": "station:孙河",
       "target": "station:国展",
       "value": "15号线",
@@ -17629,7 +17274,6 @@
       }
     },
     {
-      "id": "rail:15:13",
       "source": "station:国展",
       "target": "station:花梨坎",
       "value": "15号线",
@@ -17645,7 +17289,6 @@
       }
     },
     {
-      "id": "rail:15:14",
       "source": "station:花梨坎",
       "target": "station:后沙峪",
       "value": "15号线",
@@ -17661,7 +17304,6 @@
       }
     },
     {
-      "id": "rail:15:15",
       "source": "station:后沙峪",
       "target": "station:南法信",
       "value": "15号线",
@@ -17677,7 +17319,6 @@
       }
     },
     {
-      "id": "rail:15:16",
       "source": "station:南法信",
       "target": "station:石门",
       "value": "15号线",
@@ -17693,7 +17334,6 @@
       }
     },
     {
-      "id": "rail:15:17",
       "source": "station:石门",
       "target": "station:顺义",
       "value": "15号线",
@@ -17709,7 +17349,6 @@
       }
     },
     {
-      "id": "rail:15:18",
       "source": "station:顺义",
       "target": "station:俸伯",
       "value": "15号线",
@@ -17725,7 +17364,6 @@
       }
     },
     {
-      "id": "rail:16:0",
       "source": "station:宛平城",
       "target": "station:洪泰庄",
       "value": "16号线",
@@ -17741,7 +17379,6 @@
       }
     },
     {
-      "id": "rail:16:1",
       "source": "station:洪泰庄",
       "target": "station:榆树庄",
       "value": "16号线",
@@ -17757,7 +17394,6 @@
       }
     },
     {
-      "id": "rail:16:2",
       "source": "station:榆树庄",
       "target": "station:看丹",
       "value": "16号线",
@@ -17773,7 +17409,6 @@
       }
     },
     {
-      "id": "rail:16:3",
       "source": "station:看丹",
       "target": "station:富丰桥",
       "value": "16号线",
@@ -17789,7 +17424,6 @@
       }
     },
     {
-      "id": "rail:16:4",
       "source": "station:富丰桥",
       "target": "station:丰台南路",
       "value": "16号线",
@@ -17805,7 +17439,6 @@
       }
     },
     {
-      "id": "rail:16:5",
       "source": "station:丰台南路",
       "target": "station:丰台站",
       "value": "16号线",
@@ -17821,7 +17454,6 @@
       }
     },
     {
-      "id": "rail:16:6",
       "source": "station:丰台站",
       "target": "station:东管头南",
       "value": "16号线",
@@ -17837,7 +17469,6 @@
       }
     },
     {
-      "id": "rail:16:7",
       "source": "station:东管头南",
       "target": "station:丽泽商务区",
       "value": "16号线",
@@ -17853,7 +17484,6 @@
       }
     },
     {
-      "id": "rail:16:8",
       "source": "station:丽泽商务区",
       "target": "station:红莲南路",
       "value": "16号线",
@@ -17869,7 +17499,6 @@
       }
     },
     {
-      "id": "rail:16:9",
       "source": "station:红莲南路",
       "target": "station:达官营",
       "value": "16号线",
@@ -17885,7 +17514,6 @@
       }
     },
     {
-      "id": "rail:16:10",
       "source": "station:达官营",
       "target": "station:木樨地",
       "value": "16号线",
@@ -17901,7 +17529,6 @@
       }
     },
     {
-      "id": "rail:16:11",
       "source": "station:木樨地",
       "target": "station:玉渊潭东门",
       "value": "16号线",
@@ -17917,7 +17544,6 @@
       }
     },
     {
-      "id": "rail:16:12",
       "source": "station:玉渊潭东门",
       "target": "station:甘家口",
       "value": "16号线",
@@ -17933,7 +17559,6 @@
       }
     },
     {
-      "id": "rail:16:13",
       "source": "station:甘家口",
       "target": "station:二里沟",
       "value": "16号线",
@@ -17949,7 +17574,6 @@
       }
     },
     {
-      "id": "rail:16:14",
       "source": "station:二里沟",
       "target": "station:国家图书馆",
       "value": "16号线",
@@ -17965,7 +17589,6 @@
       }
     },
     {
-      "id": "rail:16:15",
       "source": "station:国家图书馆",
       "target": "station:万寿寺",
       "value": "16号线",
@@ -17981,7 +17604,6 @@
       }
     },
     {
-      "id": "rail:16:16",
       "source": "station:万寿寺",
       "target": "station:苏州桥",
       "value": "16号线",
@@ -17997,7 +17619,6 @@
       }
     },
     {
-      "id": "rail:16:17",
       "source": "station:苏州桥",
       "target": "station:苏州街",
       "value": "16号线",
@@ -18013,7 +17634,6 @@
       }
     },
     {
-      "id": "rail:16:18",
       "source": "station:苏州街",
       "target": "station:万泉河桥",
       "value": "16号线",
@@ -18029,7 +17649,6 @@
       }
     },
     {
-      "id": "rail:16:19",
       "source": "station:万泉河桥",
       "target": "station:西苑",
       "value": "16号线",
@@ -18045,7 +17664,6 @@
       }
     },
     {
-      "id": "rail:16:20",
       "source": "station:西苑",
       "target": "station:农大南路",
       "value": "16号线",
@@ -18061,7 +17679,6 @@
       }
     },
     {
-      "id": "rail:16:21",
       "source": "station:农大南路",
       "target": "station:马连洼",
       "value": "16号线",
@@ -18077,7 +17694,6 @@
       }
     },
     {
-      "id": "rail:16:22",
       "source": "station:马连洼",
       "target": "station:西北旺",
       "value": "16号线",
@@ -18093,7 +17709,6 @@
       }
     },
     {
-      "id": "rail:16:23",
       "source": "station:西北旺",
       "target": "station:永丰南",
       "value": "16号线",
@@ -18109,7 +17724,6 @@
       }
     },
     {
-      "id": "rail:16:24",
       "source": "station:永丰南",
       "target": "station:永丰",
       "value": "16号线",
@@ -18125,7 +17739,6 @@
       }
     },
     {
-      "id": "rail:16:25",
       "source": "station:永丰",
       "target": "station:屯佃",
       "value": "16号线",
@@ -18141,7 +17754,6 @@
       }
     },
     {
-      "id": "rail:16:26",
       "source": "station:屯佃",
       "target": "station:稻香湖路",
       "value": "16号线",
@@ -18157,7 +17769,6 @@
       }
     },
     {
-      "id": "rail:16:27",
       "source": "station:稻香湖路",
       "target": "station:温阳路",
       "value": "16号线",
@@ -18173,7 +17784,6 @@
       }
     },
     {
-      "id": "rail:16:28",
       "source": "station:温阳路",
       "target": "station:北安河",
       "value": "16号线",
@@ -18189,7 +17799,6 @@
       }
     },
     {
-      "id": "rail:17:0",
       "source": "station:未来科学城北",
       "target": "station:未来科学城",
       "value": "17号线",
@@ -18205,7 +17814,6 @@
       }
     },
     {
-      "id": "rail:17:1",
       "source": "station:未来科学城",
       "target": "station:天通苑东",
       "value": "17号线",
@@ -18221,7 +17829,6 @@
       }
     },
     {
-      "id": "rail:17:2",
       "source": "station:天通苑东",
       "target": "station:清河营",
       "value": "17号线",
@@ -18237,7 +17844,6 @@
       }
     },
     {
-      "id": "rail:17:3",
       "source": "station:清河营",
       "target": "station:红军营",
       "value": "17号线",
@@ -18253,7 +17859,6 @@
       }
     },
     {
-      "id": "rail:17:4",
       "source": "station:红军营",
       "target": "station:望京西",
       "value": "17号线",
@@ -18269,7 +17874,6 @@
       }
     },
     {
-      "id": "rail:17:5",
       "source": "station:望京西",
       "target": "station:太阳宫",
       "value": "17号线",
@@ -18285,7 +17889,6 @@
       }
     },
     {
-      "id": "rail:17:6",
       "source": "station:太阳宫",
       "target": "station:西坝河",
       "value": "17号线",
@@ -18301,7 +17904,6 @@
       }
     },
     {
-      "id": "rail:17:7",
       "source": "station:西坝河",
       "target": "station:左家庄",
       "value": "17号线",
@@ -18317,7 +17919,6 @@
       }
     },
     {
-      "id": "rail:17:8",
       "source": "station:左家庄",
       "target": "station:工人体育场",
       "value": "17号线",
@@ -18333,7 +17934,6 @@
       }
     },
     {
-      "id": "rail:17:9",
       "source": "station:工人体育场",
       "target": "station:东大桥",
       "value": "17号线",
@@ -18349,7 +17949,6 @@
       }
     },
     {
-      "id": "rail:17:10",
       "source": "station:东大桥",
       "target": "station:永安里",
       "value": "17号线",
@@ -18365,7 +17964,6 @@
       }
     },
     {
-      "id": "rail:17:11",
       "source": "station:永安里",
       "target": "station:潘家园西",
       "value": "17号线",
@@ -18381,7 +17979,6 @@
       }
     },
     {
-      "id": "rail:17:12",
       "source": "station:潘家园西",
       "target": "station:十里河",
       "value": "17号线",
@@ -18397,7 +17994,6 @@
       }
     },
     {
-      "id": "rail:17:13",
       "source": "station:十里河",
       "target": "station:周家庄",
       "value": "17号线",
@@ -18413,7 +18009,6 @@
       }
     },
     {
-      "id": "rail:17:14",
       "source": "station:周家庄",
       "target": "station:十八里店",
       "value": "17号线",
@@ -18429,7 +18024,6 @@
       }
     },
     {
-      "id": "rail:17:15",
       "source": "station:十八里店",
       "target": "station:北神树",
       "value": "17号线",
@@ -18445,7 +18039,6 @@
       }
     },
     {
-      "id": "rail:17:16",
       "source": "station:北神树",
       "target": "station:次渠北",
       "value": "17号线",
@@ -18461,7 +18054,6 @@
       }
     },
     {
-      "id": "rail:17:17",
       "source": "station:次渠北",
       "target": "station:次渠",
       "value": "17号线",
@@ -18477,7 +18069,6 @@
       }
     },
     {
-      "id": "rail:17:18",
       "source": "station:次渠",
       "target": "station:嘉会湖",
       "value": "17号线",
@@ -18493,7 +18084,6 @@
       }
     },
     {
-      "id": "rail:73:0",
       "source": "station:马连洼",
       "target": "station:上地软件园",
       "value": "18号线",
@@ -18509,7 +18099,6 @@
       }
     },
     {
-      "id": "rail:73:1",
       "source": "station:上地软件园",
       "target": "station:东北旺",
       "value": "18号线",
@@ -18525,7 +18114,6 @@
       }
     },
     {
-      "id": "rail:73:2",
       "source": "station:东北旺",
       "target": "station:龙泽西",
       "value": "18号线",
@@ -18541,7 +18129,6 @@
       }
     },
     {
-      "id": "rail:73:3",
       "source": "station:龙泽西",
       "target": "station:回龙观西大街",
       "value": "18号线",
@@ -18557,7 +18144,6 @@
       }
     },
     {
-      "id": "rail:73:4",
       "source": "station:回龙观西大街",
       "target": "station:文华路",
       "value": "18号线",
@@ -18573,7 +18159,6 @@
       }
     },
     {
-      "id": "rail:73:5",
       "source": "station:文华路",
       "target": "station:回龙观东大街",
       "value": "18号线",
@@ -18589,7 +18174,6 @@
       }
     },
     {
-      "id": "rail:73:6",
       "source": "station:回龙观东大街",
       "target": "station:霍营东",
       "value": "18号线",
@@ -18605,7 +18189,6 @@
       }
     },
     {
-      "id": "rail:73:7",
       "source": "station:霍营东",
       "target": "station:天通苑",
       "value": "18号线",
@@ -18621,7 +18204,6 @@
       }
     },
     {
-      "id": "rail:73:8",
       "source": "station:天通苑",
       "target": "station:太平庄",
       "value": "18号线",
@@ -18637,7 +18219,6 @@
       }
     },
     {
-      "id": "rail:73:9",
       "source": "station:太平庄",
       "target": "station:天通苑东",
       "value": "18号线",
@@ -18653,7 +18234,6 @@
       }
     },
     {
-      "id": "rail:19:0",
       "source": "station:牡丹园",
       "target": "station:北太平庄",
       "value": "19号线",
@@ -18669,7 +18249,6 @@
       }
     },
     {
-      "id": "rail:19:1",
       "source": "station:北太平庄",
       "target": "station:积水潭",
       "value": "19号线",
@@ -18685,7 +18264,6 @@
       }
     },
     {
-      "id": "rail:19:2",
       "source": "station:积水潭",
       "target": "station:平安里",
       "value": "19号线",
@@ -18701,7 +18279,6 @@
       }
     },
     {
-      "id": "rail:19:3",
       "source": "station:平安里",
       "target": "station:太平桥",
       "value": "19号线",
@@ -18717,7 +18294,6 @@
       }
     },
     {
-      "id": "rail:19:4",
       "source": "station:太平桥",
       "target": "station:牛街",
       "value": "19号线",
@@ -18733,7 +18309,6 @@
       }
     },
     {
-      "id": "rail:19:5",
       "source": "station:牛街",
       "target": "station:景风门",
       "value": "19号线",
@@ -18749,7 +18324,6 @@
       }
     },
     {
-      "id": "rail:19:6",
       "source": "station:景风门",
       "target": "station:草桥",
       "value": "19号线",
@@ -18765,7 +18339,6 @@
       }
     },
     {
-      "id": "rail:19:7",
       "source": "station:草桥",
       "target": "station:新发地",
       "value": "19号线",
@@ -18781,7 +18354,6 @@
       }
     },
     {
-      "id": "rail:19:8",
       "source": "station:新发地",
       "target": "station:新宫",
       "value": "19号线",
@@ -18797,7 +18369,6 @@
       }
     },
     {
-      "id": "rail:91:0",
       "source": "station:石厂",
       "target": "station:小园",
       "value": "S1线",
@@ -18813,7 +18384,6 @@
       }
     },
     {
-      "id": "rail:91:1",
       "source": "station:小园",
       "target": "station:栗园庄",
       "value": "S1线",
@@ -18829,7 +18399,6 @@
       }
     },
     {
-      "id": "rail:91:2",
       "source": "station:栗园庄",
       "target": "station:上岸",
       "value": "S1线",
@@ -18845,7 +18414,6 @@
       }
     },
     {
-      "id": "rail:91:3",
       "source": "station:上岸",
       "target": "station:桥户营",
       "value": "S1线",
@@ -18861,7 +18429,6 @@
       }
     },
     {
-      "id": "rail:91:4",
       "source": "station:桥户营",
       "target": "station:四道桥",
       "value": "S1线",
@@ -18877,7 +18444,6 @@
       }
     },
     {
-      "id": "rail:91:5",
       "source": "station:四道桥",
       "target": "station:金安桥",
       "value": "S1线",
@@ -18893,7 +18459,6 @@
       }
     },
     {
-      "id": "rail:91:6",
       "source": "station:苹果园",
       "target": "station:金安桥",
       "value": "S1线",
@@ -18909,7 +18474,6 @@
       }
     },
     {
-      "id": "rail:89:0",
       "source": "station:香山",
       "target": "station:国家植物园",
       "value": "西郊线",
@@ -18925,7 +18489,6 @@
       }
     },
     {
-      "id": "rail:89:1",
       "source": "station:国家植物园",
       "target": "station:万安",
       "value": "西郊线",
@@ -18941,7 +18504,6 @@
       }
     },
     {
-      "id": "rail:89:2",
       "source": "station:万安",
       "target": "station:茶棚",
       "value": "西郊线",
@@ -18957,7 +18519,6 @@
       }
     },
     {
-      "id": "rail:89:3",
       "source": "station:茶棚",
       "target": "station:颐和园西门",
       "value": "西郊线",
@@ -18973,7 +18534,6 @@
       }
     },
     {
-      "id": "rail:89:4",
       "source": "station:颐和园西门",
       "target": "station:巴沟",
       "value": "西郊线",
@@ -18989,7 +18549,6 @@
       }
     },
     {
-      "id": "rail:95:0",
       "source": "station:东管头南",
       "target": "station:首经贸",
       "value": "房山线",
@@ -19005,7 +18564,6 @@
       }
     },
     {
-      "id": "rail:95:1",
       "source": "station:首经贸",
       "target": "station:花乡东桥",
       "value": "房山线",
@@ -19021,7 +18579,6 @@
       }
     },
     {
-      "id": "rail:95:2",
       "source": "station:花乡东桥",
       "target": "station:白盆窑",
       "value": "房山线",
@@ -19037,7 +18594,6 @@
       }
     },
     {
-      "id": "rail:95:3",
       "source": "station:白盆窑",
       "target": "station:郭公庄",
       "value": "房山线",
@@ -19053,7 +18609,6 @@
       }
     },
     {
-      "id": "rail:95:4",
       "source": "station:郭公庄",
       "target": "station:大葆台",
       "value": "房山线",
@@ -19069,7 +18624,6 @@
       }
     },
     {
-      "id": "rail:95:5",
       "source": "station:大葆台",
       "target": "station:稻田",
       "value": "房山线",
@@ -19085,7 +18639,6 @@
       }
     },
     {
-      "id": "rail:95:6",
       "source": "station:稻田",
       "target": "station:长阳",
       "value": "房山线",
@@ -19101,7 +18654,6 @@
       }
     },
     {
-      "id": "rail:95:7",
       "source": "station:长阳",
       "target": "station:篱笆房",
       "value": "房山线",
@@ -19117,7 +18669,6 @@
       }
     },
     {
-      "id": "rail:95:8",
       "source": "station:篱笆房",
       "target": "station:广阳城",
       "value": "房山线",
@@ -19133,7 +18684,6 @@
       }
     },
     {
-      "id": "rail:95:9",
       "source": "station:广阳城",
       "target": "station:良乡大学城北",
       "value": "房山线",
@@ -19149,7 +18699,6 @@
       }
     },
     {
-      "id": "rail:95:10",
       "source": "station:良乡大学城北",
       "target": "station:良乡大学城",
       "value": "房山线",
@@ -19165,7 +18714,6 @@
       }
     },
     {
-      "id": "rail:95:11",
       "source": "station:良乡大学城",
       "target": "station:良乡大学城西",
       "value": "房山线",
@@ -19181,7 +18729,6 @@
       }
     },
     {
-      "id": "rail:95:12",
       "source": "station:良乡大学城西",
       "target": "station:良乡南关",
       "value": "房山线",
@@ -19197,7 +18744,6 @@
       }
     },
     {
-      "id": "rail:95:13",
       "source": "station:良乡南关",
       "target": "station:苏庄",
       "value": "房山线",
@@ -19213,7 +18759,6 @@
       }
     },
     {
-      "id": "rail:95:14",
       "source": "station:苏庄",
       "target": "station:阎村东",
       "value": "房山线",
@@ -19229,7 +18774,6 @@
       }
     },
     {
-      "id": "rail:94:0",
       "source": "station:蓟门桥",
       "target": "station:西土城",
       "value": "昌平线",
@@ -19245,7 +18789,6 @@
       }
     },
     {
-      "id": "rail:94:1",
       "source": "station:西土城",
       "target": "station:学院桥",
       "value": "昌平线",
@@ -19261,7 +18804,6 @@
       }
     },
     {
-      "id": "rail:94:2",
       "source": "station:学院桥",
       "target": "station:六道口",
       "value": "昌平线",
@@ -19277,7 +18819,6 @@
       }
     },
     {
-      "id": "rail:94:3",
       "source": "station:六道口",
       "target": "station:学知园",
       "value": "昌平线",
@@ -19293,7 +18834,6 @@
       }
     },
     {
-      "id": "rail:94:4",
       "source": "station:学知园",
       "target": "station:清河小营桥",
       "value": "昌平线",
@@ -19309,7 +18849,6 @@
       }
     },
     {
-      "id": "rail:94:5",
       "source": "station:清河小营桥",
       "target": "station:朱房北",
       "value": "昌平线",
@@ -19325,7 +18864,6 @@
       }
     },
     {
-      "id": "rail:94:6",
       "source": "station:朱房北",
       "target": "station:清河站",
       "value": "昌平线",
@@ -19341,7 +18879,6 @@
       }
     },
     {
-      "id": "rail:94:7",
       "source": "station:西二旗",
       "target": "station:清河站",
       "value": "昌平线",
@@ -19357,7 +18894,6 @@
       }
     },
     {
-      "id": "rail:94:8",
       "source": "station:西二旗",
       "target": "station:生命科学园",
       "value": "昌平线",
@@ -19373,7 +18909,6 @@
       }
     },
     {
-      "id": "rail:94:9",
       "source": "station:生命科学园",
       "target": "station:朱辛庄",
       "value": "昌平线",
@@ -19389,7 +18924,6 @@
       }
     },
     {
-      "id": "rail:94:10",
       "source": "station:朱辛庄",
       "target": "station:巩华城",
       "value": "昌平线",
@@ -19405,7 +18939,6 @@
       }
     },
     {
-      "id": "rail:94:11",
       "source": "station:巩华城",
       "target": "station:沙河",
       "value": "昌平线",
@@ -19421,7 +18954,6 @@
       }
     },
     {
-      "id": "rail:94:12",
       "source": "station:沙河",
       "target": "station:沙河高教园",
       "value": "昌平线",
@@ -19437,7 +18969,6 @@
       }
     },
     {
-      "id": "rail:94:13",
       "source": "station:沙河高教园",
       "target": "station:南邵",
       "value": "昌平线",
@@ -19453,7 +18984,6 @@
       }
     },
     {
-      "id": "rail:94:14",
       "source": "station:南邵",
       "target": "station:北邵洼",
       "value": "昌平线",
@@ -19469,7 +18999,6 @@
       }
     },
     {
-      "id": "rail:94:15",
       "source": "station:北邵洼",
       "target": "station:昌平东关",
       "value": "昌平线",
@@ -19485,7 +19014,6 @@
       }
     },
     {
-      "id": "rail:94:16",
       "source": "station:昌平东关",
       "target": "station:昌平",
       "value": "昌平线",
@@ -19501,7 +19029,6 @@
       }
     },
     {
-      "id": "rail:94:17",
       "source": "station:昌平",
       "target": "station:十三陵景区",
       "value": "昌平线",
@@ -19517,7 +19044,6 @@
       }
     },
     {
-      "id": "rail:94:18",
       "source": "station:十三陵景区",
       "target": "station:昌平西山口",
       "value": "昌平线",
@@ -19533,7 +19059,6 @@
       }
     },
     {
-      "id": "rail:96:0",
       "source": "station:宋家庄",
       "target": "station:肖村",
       "value": "亦庄线",
@@ -19549,7 +19074,6 @@
       }
     },
     {
-      "id": "rail:96:1",
       "source": "station:肖村",
       "target": "station:小红门",
       "value": "亦庄线",
@@ -19565,7 +19089,6 @@
       }
     },
     {
-      "id": "rail:96:2",
       "source": "station:小红门",
       "target": "station:旧宫",
       "value": "亦庄线",
@@ -19581,7 +19104,6 @@
       }
     },
     {
-      "id": "rail:96:3",
       "source": "station:旧宫",
       "target": "station:亦庄桥",
       "value": "亦庄线",
@@ -19597,7 +19119,6 @@
       }
     },
     {
-      "id": "rail:96:4",
       "source": "station:亦庄桥",
       "target": "station:亦庄文化园",
       "value": "亦庄线",
@@ -19613,7 +19134,6 @@
       }
     },
     {
-      "id": "rail:96:5",
       "source": "station:亦庄文化园",
       "target": "station:万源街",
       "value": "亦庄线",
@@ -19629,7 +19149,6 @@
       }
     },
     {
-      "id": "rail:96:6",
       "source": "station:万源街",
       "target": "station:荣京东街",
       "value": "亦庄线",
@@ -19645,7 +19164,6 @@
       }
     },
     {
-      "id": "rail:96:7",
       "source": "station:荣京东街",
       "target": "station:荣昌东街",
       "value": "亦庄线",
@@ -19661,7 +19179,6 @@
       }
     },
     {
-      "id": "rail:96:8",
       "source": "station:荣昌东街",
       "target": "station:同济南路",
       "value": "亦庄线",
@@ -19677,7 +19194,6 @@
       }
     },
     {
-      "id": "rail:96:9",
       "source": "station:同济南路",
       "target": "station:经海路",
       "value": "亦庄线",
@@ -19693,7 +19209,6 @@
       }
     },
     {
-      "id": "rail:96:10",
       "source": "station:经海路",
       "target": "station:次渠南",
       "value": "亦庄线",
@@ -19709,7 +19224,6 @@
       }
     },
     {
-      "id": "rail:96:11",
       "source": "station:次渠南",
       "target": "station:次渠",
       "value": "亦庄线",
@@ -19725,7 +19239,6 @@
       }
     },
     {
-      "id": "rail:96:12",
       "source": "station:次渠",
       "target": "station:亦庄火车站",
       "value": "亦庄线",
@@ -19741,7 +19254,6 @@
       }
     },
     {
-      "id": "rail:92:0",
       "source": "station:燕山",
       "target": "station:房山城关",
       "value": "燕房线",
@@ -19757,7 +19269,6 @@
       }
     },
     {
-      "id": "rail:92:1",
       "source": "station:房山城关",
       "target": "station:饶乐府",
       "value": "燕房线",
@@ -19773,7 +19284,6 @@
       }
     },
     {
-      "id": "rail:92:2",
       "source": "station:饶乐府",
       "target": "station:马各庄",
       "value": "燕房线",
@@ -19789,7 +19299,6 @@
       }
     },
     {
-      "id": "rail:92:3",
       "source": "station:马各庄",
       "target": "station:大石河东",
       "value": "燕房线",
@@ -19805,7 +19314,6 @@
       }
     },
     {
-      "id": "rail:92:4",
       "source": "station:大石河东",
       "target": "station:星城",
       "value": "燕房线",
@@ -19821,7 +19329,6 @@
       }
     },
     {
-      "id": "rail:92:5",
       "source": "station:星城",
       "target": "station:阎村",
       "value": "燕房线",
@@ -19837,7 +19344,6 @@
       }
     },
     {
-      "id": "rail:92:6",
       "source": "station:阎村",
       "target": "station:紫草坞",
       "value": "燕房线",
@@ -19853,7 +19359,6 @@
       }
     },
     {
-      "id": "rail:92:7",
       "source": "station:紫草坞",
       "target": "station:阎村东",
       "value": "燕房线",
@@ -19869,7 +19374,6 @@
       }
     },
     {
-      "id": "rail:98:0",
       "source": "station:北新桥",
       "target": "station:东直门",
       "value": "首都机场线",
@@ -19885,7 +19389,6 @@
       }
     },
     {
-      "id": "rail:98:1",
       "source": "station:东直门",
       "target": "station:三元桥",
       "value": "首都机场线",
@@ -19901,7 +19404,6 @@
       }
     },
     {
-      "id": "rail:98:2",
       "source": "station:三元桥",
       "target": "station:3号航站楼",
       "value": "首都机场线",
@@ -19917,7 +19419,6 @@
       }
     },
     {
-      "id": "rail:98:3",
       "source": "station:3号航站楼",
       "target": "station:2号航站楼",
       "value": "首都机场线",
@@ -19933,7 +19434,6 @@
       }
     },
     {
-      "id": "rail:98:4",
       "source": "station:2号航站楼",
       "target": "station:三元桥",
       "value": "首都机场线",
@@ -19949,7 +19449,6 @@
       }
     },
     {
-      "id": "rail:88:0",
       "source": "station:草桥",
       "target": "station:大兴新城",
       "value": "大兴机场线",
@@ -19965,7 +19464,6 @@
       }
     },
     {
-      "id": "rail:88:1",
       "source": "station:大兴新城",
       "target": "station:大兴机场",
       "value": "大兴机场线",
@@ -19981,7 +19479,6 @@
       }
     },
     {
-      "id": "rail:79:0",
       "source": "station:定海园",
       "target": "station:定海园西",
       "value": "亦庄T1线",
@@ -19997,7 +19494,6 @@
       }
     },
     {
-      "id": "rail:79:1",
       "source": "station:定海园西",
       "target": "station:经海一路",
       "value": "亦庄T1线",
@@ -20013,7 +19509,6 @@
       }
     },
     {
-      "id": "rail:79:2",
       "source": "station:经海一路",
       "target": "station:亦创会展中心",
       "value": "亦庄T1线",
@@ -20029,7 +19524,6 @@
       }
     },
     {
-      "id": "rail:79:3",
       "source": "station:亦创会展中心",
       "target": "station:荣昌东街",
       "value": "亦庄T1线",
@@ -20045,7 +19539,6 @@
       }
     },
     {
-      "id": "rail:79:4",
       "source": "station:荣昌东街",
       "target": "station:亦庄同仁",
       "value": "亦庄T1线",
@@ -20061,7 +19554,6 @@
       }
     },
     {
-      "id": "rail:79:5",
       "source": "station:亦庄同仁",
       "target": "station:鹿圈东",
       "value": "亦庄T1线",
@@ -20077,7 +19569,6 @@
       }
     },
     {
-      "id": "rail:79:6",
       "source": "station:鹿圈东",
       "target": "station:泰河路",
       "value": "亦庄T1线",
@@ -20093,7 +19584,6 @@
       }
     },
     {
-      "id": "rail:79:7",
       "source": "station:泰河路",
       "target": "station:九号村",
       "value": "亦庄T1线",
@@ -20109,7 +19599,6 @@
       }
     },
     {
-      "id": "rail:79:8",
       "source": "station:九号村",
       "target": "station:四海庄",
       "value": "亦庄T1线",
@@ -20125,7 +19614,6 @@
       }
     },
     {
-      "id": "rail:79:9",
       "source": "station:四海庄",
       "target": "station:太和桥北",
       "value": "亦庄T1线",
@@ -20141,7 +19629,6 @@
       }
     },
     {
-      "id": "rail:79:10",
       "source": "station:太和桥北",
       "target": "station:瑞合庄",
       "value": "亦庄T1线",
@@ -20157,7 +19644,6 @@
       }
     },
     {
-      "id": "rail:79:11",
       "source": "station:瑞合庄",
       "target": "station:融兴街",
       "value": "亦庄T1线",
@@ -20173,7 +19659,6 @@
       }
     },
     {
-      "id": "rail:79:12",
       "source": "station:融兴街",
       "target": "station:屈庄",
       "value": "亦庄T1线",

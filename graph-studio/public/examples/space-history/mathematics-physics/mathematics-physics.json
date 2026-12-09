@@ -5943,7 +5943,6 @@
   },
   "edges": [
     {
-      "id": "e-eudoxus--archimedes-circle",
       "source": "eudoxus",
       "target": "archimedes-circle",
       "value": 1,
@@ -5957,7 +5956,6 @@
       }
     },
     {
-      "id": "e-euclid--archimedes-statics",
       "source": "euclid",
       "target": "archimedes-statics",
       "value": 1,
@@ -5971,7 +5969,6 @@
       }
     },
     {
-      "id": "e-archimedes-circle--liu-hui",
       "source": "archimedes-circle",
       "target": "liu-hui",
       "value": 1,
@@ -5985,7 +5982,6 @@
       }
     },
     {
-      "id": "e-apollonius--kepler-orbits",
       "source": "apollonius",
       "target": "kepler-orbits",
       "value": 1,
@@ -5999,7 +5995,6 @@
       }
     },
     {
-      "id": "e-ptolemy--al-battani",
       "source": "ptolemy",
       "target": "al-battani",
       "value": 1,
@@ -6013,7 +6008,6 @@
       }
     },
     {
-      "id": "e-aryabhata--nilakantha",
       "source": "aryabhata",
       "target": "nilakantha",
       "value": 1,
@@ -6027,7 +6021,6 @@
       }
     },
     {
-      "id": "e-khwarizmi-algebra--latin-translations",
       "source": "khwarizmi-algebra",
       "target": "latin-translations",
       "value": 1,
@@ -6041,7 +6034,6 @@
       }
     },
     {
-      "id": "e-ibn-haytham--kepler-orbits",
       "source": "ibn-haytham",
       "target": "kepler-orbits",
       "value": 1,
@@ -6055,7 +6047,6 @@
       }
     },
     {
-      "id": "e-khayyam--descartes",
       "source": "khayyam",
       "target": "descartes",
       "value": 1,
@@ -6069,7 +6060,6 @@
       }
     },
     {
-      "id": "e-qin--zhu",
       "source": "qin",
       "target": "zhu",
       "value": 1,
@@ -6083,7 +6073,6 @@
       }
     },
     {
-      "id": "e-madhava--jyesthadeva",
       "source": "madhava",
       "target": "jyesthadeva",
       "value": 1,
@@ -6097,7 +6086,6 @@
       }
     },
     {
-      "id": "e-oresme--galileo-motion",
       "source": "oresme",
       "target": "galileo-motion",
       "value": 1,
@@ -6111,7 +6099,6 @@
       }
     },
     {
-      "id": "e-cardano--bombelli",
       "source": "cardano",
       "target": "bombelli",
       "value": 1,
@@ -6125,7 +6112,6 @@
       }
     },
     {
-      "id": "e-kepler-orbits--newton-principia",
       "source": "kepler-orbits",
       "target": "newton-principia",
       "value": 1,
@@ -6139,7 +6125,6 @@
       }
     },
     {
-      "id": "e-kepler-harmonic--newton-principia",
       "source": "kepler-harmonic",
       "target": "newton-principia",
       "value": 1,
@@ -6153,7 +6138,6 @@
       }
     },
     {
-      "id": "e-galileo-motion--newton-principia",
       "source": "galileo-motion",
       "target": "newton-principia",
       "value": 1,
@@ -6167,7 +6151,6 @@
       }
     },
     {
-      "id": "e-newton-fluxions--newton-principia",
       "source": "newton-fluxions",
       "target": "newton-principia",
       "value": 1,
@@ -6181,7 +6164,6 @@
       }
     },
     {
-      "id": "e-leibniz-calculus--bernoulli-brachistochrone",
       "source": "leibniz-calculus",
       "target": "bernoulli-brachistochrone",
       "value": 1,
@@ -6195,7 +6177,6 @@
       }
     },
     {
-      "id": "e-huygens-light--young-interference",
       "source": "huygens-light",
       "target": "young-interference",
       "value": 1,
@@ -6209,7 +6190,6 @@
       }
     },
     {
-      "id": "e-pascal-fermat--bernoulli-large",
       "source": "pascal-fermat",
       "target": "bernoulli-large",
       "value": 1,
@@ -6223,7 +6203,6 @@
       }
     },
     {
-      "id": "e-bernoulli-brachistochrone--lagrange-variation",
       "source": "bernoulli-brachistochrone",
       "target": "lagrange-variation",
       "value": 1,
@@ -6237,7 +6216,6 @@
       }
     },
     {
-      "id": "e-lagrange-variation--lagrange-mechanics",
       "source": "lagrange-variation",
       "target": "lagrange-mechanics",
       "value": 1,
@@ -6251,7 +6229,6 @@
       }
     },
     {
-      "id": "e-dalembert-wave--fourier-memoir",
       "source": "dalembert-wave",
       "target": "fourier-memoir",
       "value": 1,
@@ -6265,7 +6242,6 @@
       }
     },
     {
-      "id": "e-fourier-memoir--fourier-book",
       "source": "fourier-memoir",
       "target": "fourier-book",
       "value": 1,
@@ -6279,7 +6255,6 @@
       }
     },
     {
-      "id": "e-fourier-book--dirichlet-series",
       "source": "fourier-book",
       "target": "dirichlet-series",
       "value": 1,
@@ -6293,7 +6268,6 @@
       }
     },
     {
-      "id": "e-fourier-book--lebesgue",
       "source": "fourier-book",
       "target": "lebesgue",
       "value": 1,
@@ -6307,7 +6281,6 @@
       }
     },
     {
-      "id": "e-gauss-orbits--laplace-probability",
       "source": "gauss-orbits",
       "target": "laplace-probability",
       "value": 1,
@@ -6321,7 +6294,6 @@
       }
     },
     {
-      "id": "e-green--maxwell-field",
       "source": "green",
       "target": "maxwell-field",
       "value": 1,
@@ -6335,7 +6307,6 @@
       }
     },
     {
-      "id": "e-faraday-induction--maxwell-field",
       "source": "faraday-induction",
       "target": "maxwell-field",
       "value": 1,
@@ -6349,7 +6320,6 @@
       }
     },
     {
-      "id": "e-maxwell-field--hertz-waves",
       "source": "maxwell-field",
       "target": "hertz-waves",
       "value": 1,
@@ -6363,7 +6333,6 @@
       }
     },
     {
-      "id": "e-maxwell-field--einstein-relativity",
       "source": "maxwell-field",
       "target": "einstein-relativity",
       "value": 1,
@@ -6377,7 +6346,6 @@
       }
     },
     {
-      "id": "e-gauss-number--dirichlet-primes",
       "source": "gauss-number",
       "target": "dirichlet-primes",
       "value": 1,
@@ -6391,7 +6359,6 @@
       }
     },
     {
-      "id": "e-riemann-complex--riemann-zeta",
       "source": "riemann-complex",
       "target": "riemann-zeta",
       "value": 1,
@@ -6405,7 +6372,6 @@
       }
     },
     {
-      "id": "e-riemann-zeta--prime-number-theorem",
       "source": "riemann-zeta",
       "target": "prime-number-theorem",
       "value": 1,
@@ -6419,7 +6385,6 @@
       }
     },
     {
-      "id": "e-lobachevsky--riemann-geometry",
       "source": "lobachevsky",
       "target": "riemann-geometry",
       "value": 1,
@@ -6433,7 +6398,6 @@
       }
     },
     {
-      "id": "e-riemann-geometry--general-relativity",
       "source": "riemann-geometry",
       "target": "general-relativity",
       "value": 1,
@@ -6447,7 +6411,6 @@
       }
     },
     {
-      "id": "e-hamilton-mechanics--matrix-mechanics",
       "source": "hamilton-mechanics",
       "target": "matrix-mechanics",
       "value": 1,
@@ -6461,7 +6424,6 @@
       }
     },
     {
-      "id": "e-cayley-matrices--matrix-mechanics",
       "source": "cayley-matrices",
       "target": "matrix-mechanics",
       "value": 1,
@@ -6475,7 +6437,6 @@
       }
     },
     {
-      "id": "e-fredholm--von-neumann-quantum",
       "source": "fredholm",
       "target": "von-neumann-quantum",
       "value": 1,
@@ -6489,7 +6450,6 @@
       }
     },
     {
-      "id": "e-banach--von-neumann-quantum",
       "source": "banach",
       "target": "von-neumann-quantum",
       "value": 1,
@@ -6503,7 +6463,6 @@
       }
     },
     {
-      "id": "e-carnot--clausius-thermo",
       "source": "carnot",
       "target": "clausius-thermo",
       "value": 1,
@@ -6517,7 +6476,6 @@
       }
     },
     {
-      "id": "e-joule--clausius-thermo",
       "source": "joule",
       "target": "clausius-thermo",
       "value": 1,
@@ -6531,7 +6489,6 @@
       }
     },
     {
-      "id": "e-maxwell-distribution--boltzmann-h",
       "source": "maxwell-distribution",
       "target": "boltzmann-h",
       "value": 1,
@@ -6545,7 +6502,6 @@
       }
     },
     {
-      "id": "e-clausius-entropy--boltzmann-entropy",
       "source": "clausius-entropy",
       "target": "boltzmann-entropy",
       "value": 1,
@@ -6559,7 +6515,6 @@
       }
     },
     {
-      "id": "e-boltzmann-entropy--gibbs-statistical",
       "source": "boltzmann-entropy",
       "target": "gibbs-statistical",
       "value": 1,
@@ -6573,7 +6528,6 @@
       }
     },
     {
-      "id": "e-gibbs-statistical--shannon",
       "source": "gibbs-statistical",
       "target": "shannon",
       "value": 1,
@@ -6587,7 +6541,6 @@
       }
     },
     {
-      "id": "e-stokes--einstein-brownian",
       "source": "stokes",
       "target": "einstein-brownian",
       "value": 1,
@@ -6601,7 +6554,6 @@
       }
     },
     {
-      "id": "e-einstein-brownian--perrin",
       "source": "einstein-brownian",
       "target": "perrin",
       "value": 1,
@@ -6615,7 +6567,6 @@
       }
     },
     {
-      "id": "e-markov--kolmogorov",
       "source": "markov",
       "target": "kolmogorov",
       "value": 1,
@@ -6629,7 +6580,6 @@
       }
     },
     {
-      "id": "e-lebesgue--kolmogorov",
       "source": "lebesgue",
       "target": "kolmogorov",
       "value": 1,
@@ -6643,7 +6593,6 @@
       }
     },
     {
-      "id": "e-kolmogorov--ito",
       "source": "kolmogorov",
       "target": "ito",
       "value": 1,
@@ -6657,7 +6606,6 @@
       }
     },
     {
-      "id": "e-planck--einstein-light",
       "source": "planck",
       "target": "einstein-light",
       "value": 1,
@@ -6671,7 +6619,6 @@
       }
     },
     {
-      "id": "e-einstein-light--compton",
       "source": "einstein-light",
       "target": "compton",
       "value": 1,
@@ -6685,7 +6632,6 @@
       }
     },
     {
-      "id": "e-bose--bec",
       "source": "bose",
       "target": "bec",
       "value": 1,
@@ -6699,7 +6645,6 @@
       }
     },
     {
-      "id": "e-de-broglie--matter-diffraction",
       "source": "de-broglie",
       "target": "matter-diffraction",
       "value": 1,
@@ -6713,7 +6658,6 @@
       }
     },
     {
-      "id": "e-de-broglie--schrodinger",
       "source": "de-broglie",
       "target": "schrodinger",
       "value": 1,
@@ -6727,7 +6671,6 @@
       }
     },
     {
-      "id": "e-matrix-mechanics--von-neumann-quantum",
       "source": "matrix-mechanics",
       "target": "von-neumann-quantum",
       "value": 1,
@@ -6741,7 +6684,6 @@
       }
     },
     {
-      "id": "e-schrodinger--born-rule",
       "source": "schrodinger",
       "target": "born-rule",
       "value": 1,
@@ -6755,7 +6697,6 @@
       }
     },
     {
-      "id": "e-pauli--fermi-dirac",
       "source": "pauli",
       "target": "fermi-dirac",
       "value": 1,
@@ -6769,7 +6710,6 @@
       }
     },
     {
-      "id": "e-einstein-relativity--minkowski",
       "source": "einstein-relativity",
       "target": "minkowski",
       "value": 1,
@@ -6783,7 +6723,6 @@
       }
     },
     {
-      "id": "e-general-relativity--noether-symmetry",
       "source": "general-relativity",
       "target": "noether-symmetry",
       "value": 1,
@@ -6797,7 +6736,6 @@
       }
     },
     {
-      "id": "e-lagrange-mechanics--noether-symmetry",
       "source": "lagrange-mechanics",
       "target": "noether-symmetry",
       "value": 1,
@@ -6811,7 +6749,6 @@
       }
     },
     {
-      "id": "e-general-relativity--eclipse",
       "source": "general-relativity",
       "target": "eclipse",
       "value": 1,
@@ -6825,7 +6762,6 @@
       }
     },
     {
-      "id": "e-general-relativity--friedmann",
       "source": "general-relativity",
       "target": "friedmann",
       "value": 1,
@@ -6839,7 +6775,6 @@
       }
     },
     {
-      "id": "e-friedmann--lemaitre",
       "source": "friedmann",
       "target": "lemaitre",
       "value": 1,
@@ -6853,7 +6788,6 @@
       }
     },
     {
-      "id": "e-lemaitre--hub-related",
       "source": "lemaitre",
       "target": "hub-related",
       "value": 1,
@@ -6867,7 +6801,6 @@
       }
     },
     {
-      "id": "e-schwarzschild--singularity",
       "source": "schwarzschild",
       "target": "singularity",
       "value": 1,
@@ -6881,7 +6814,6 @@
       }
     },
     {
-      "id": "e-singularity--hawking",
       "source": "singularity",
       "target": "hawking",
       "value": 1,
@@ -6895,7 +6827,6 @@
       }
     },
     {
-      "id": "e-cantor-diagonal--godel",
       "source": "cantor-diagonal",
       "target": "godel",
       "value": 1,
@@ -6909,7 +6840,6 @@
       }
     },
     {
-      "id": "e-godel--church-turing",
       "source": "godel",
       "target": "church-turing",
       "value": 1,
@@ -6923,7 +6853,6 @@
       }
     },
     {
-      "id": "e-boole--shannon",
       "source": "boole",
       "target": "shannon",
       "value": 1,
@@ -6937,7 +6866,6 @@
       }
     },
     {
-      "id": "e-rutherford-nucleus--bohr",
       "source": "rutherford-nucleus",
       "target": "bohr",
       "value": 1,
@@ -6951,7 +6879,6 @@
       }
     },
     {
-      "id": "e-neutron--fission-observation",
       "source": "neutron",
       "target": "fission-observation",
       "value": 1,
@@ -6965,7 +6892,6 @@
       }
     },
     {
-      "id": "e-fission-observation--fission-explanation",
       "source": "fission-observation",
       "target": "fission-explanation",
       "value": 1,
@@ -6979,7 +6905,6 @@
       }
     },
     {
-      "id": "e-fission-explanation--manhattan-impact",
       "source": "fission-explanation",
       "target": "manhattan-impact",
       "value": 1,
@@ -6993,7 +6918,6 @@
       }
     },
     {
-      "id": "e-parity-proposal--parity-test",
       "source": "parity-proposal",
       "target": "parity-test",
       "value": 1,
@@ -7007,7 +6931,6 @@
       }
     },
     {
-      "id": "e-superconductivity--bcs",
       "source": "superconductivity",
       "target": "bcs",
       "value": 1,
@@ -7021,7 +6944,6 @@
       }
     },
     {
-      "id": "e-yang-mills--electroweak",
       "source": "yang-mills",
       "target": "electroweak",
       "value": 1,
@@ -7035,7 +6957,6 @@
       }
     },
     {
-      "id": "e-yang-mills--qcd",
       "source": "yang-mills",
       "target": "qcd",
       "value": 1,
@@ -7049,7 +6970,6 @@
       }
     },
     {
-      "id": "e-yang-mills--donaldson",
       "source": "yang-mills",
       "target": "donaldson",
       "value": 1,
@@ -7063,7 +6983,6 @@
       }
     },
     {
-      "id": "e-symmetry-breaking--standard-renormalization",
       "source": "symmetry-breaking",
       "target": "standard-renormalization",
       "value": 1,
@@ -7077,7 +6996,6 @@
       }
     },
     {
-      "id": "e-symmetry-breaking--higgs-observation",
       "source": "symmetry-breaking",
       "target": "higgs-observation",
       "value": 1,
@@ -7091,7 +7009,6 @@
       }
     },
     {
-      "id": "e-quarks--qcd",
       "source": "quarks",
       "target": "qcd",
       "value": 1,
@@ -7105,7 +7022,6 @@
       }
     },
     {
-      "id": "e-epr--bell",
       "source": "epr",
       "target": "bell",
       "value": 1,
@@ -7119,7 +7035,6 @@
       }
     },
     {
-      "id": "e-bell--aspect",
       "source": "bell",
       "target": "aspect",
       "value": 1,
@@ -7133,7 +7048,6 @@
       }
     },
     {
-      "id": "e-aspect--bell-loopholes",
       "source": "aspect",
       "target": "bell-loopholes",
       "value": 1,
@@ -7147,7 +7061,6 @@
       }
     },
     {
-      "id": "e-bell-loopholes--top-entanglement",
       "source": "bell-loopholes",
       "target": "top-entanglement",
       "value": 1,
@@ -7161,7 +7074,6 @@
       }
     },
     {
-      "id": "e-riemann-geometry--atiyah-singer",
       "source": "riemann-geometry",
       "target": "atiyah-singer",
       "value": 1,
@@ -7175,7 +7087,6 @@
       }
     },
     {
-      "id": "e-atiyah-singer--donaldson",
       "source": "atiyah-singer",
       "target": "donaldson",
       "value": 1,
@@ -7189,7 +7100,6 @@
       }
     },
     {
-      "id": "e-quantum-hall--tknn",
       "source": "quantum-hall",
       "target": "tknn",
       "value": 1,
@@ -7203,7 +7113,6 @@
       }
     },
     {
-      "id": "e-tknn--jones-witten",
       "source": "tknn",
       "target": "jones-witten",
       "value": 1,
@@ -7217,7 +7126,6 @@
       }
     },
     {
-      "id": "e-grothendieck--mirror-symmetry",
       "source": "grothendieck",
       "target": "mirror-symmetry",
       "value": 1,
@@ -7231,7 +7139,6 @@
       }
     },
     {
-      "id": "e-string-anomalies--mirror-symmetry",
       "source": "string-anomalies",
       "target": "mirror-symmetry",
       "value": 1,
@@ -7245,7 +7152,6 @@
       }
     },
     {
-      "id": "e-feynman-simulation--shor",
       "source": "feynman-simulation",
       "target": "shor",
       "value": 1,
@@ -7259,7 +7165,6 @@
       }
     },
     {
-      "id": "e-rsa--shor",
       "source": "rsa",
       "target": "shor",
       "value": 1,
@@ -7273,7 +7178,6 @@
       }
     },
     {
-      "id": "e-four-color--formal-four-color",
       "source": "four-color",
       "target": "formal-four-color",
       "value": 1,
@@ -7287,7 +7191,6 @@
       }
     },
     {
-      "id": "e-formal-four-color--flyspeck",
       "source": "formal-four-color",
       "target": "flyspeck",
       "value": 1,
@@ -7301,7 +7204,6 @@
       }
     },
     {
-      "id": "e-fermat-margin--wiles",
       "source": "fermat-margin",
       "target": "wiles",
       "value": 1,
@@ -7315,7 +7217,6 @@
       }
     },
     {
-      "id": "e-general-relativity--gw-detection",
       "source": "general-relativity",
       "target": "gw-detection",
       "value": 1,
@@ -7329,7 +7230,6 @@
       }
     },
     {
-      "id": "e-gw-detection--gw-announcement",
       "source": "gw-detection",
       "target": "gw-announcement",
       "value": 1,
@@ -7343,7 +7243,6 @@
       }
     },
     {
-      "id": "e-gw-announcement--multimessenger",
       "source": "gw-announcement",
       "target": "multimessenger",
       "value": 1,
@@ -7357,7 +7256,6 @@
       }
     },
     {
-      "id": "e-sphere-eight--sphere-twentyfour",
       "source": "sphere-eight",
       "target": "sphere-twentyfour",
       "value": 1,
@@ -7371,7 +7269,6 @@
       }
     },
     {
-      "id": "e-quantum-hall--si-redefinition",
       "source": "quantum-hall",
       "target": "si-redefinition",
       "value": 1,
@@ -7385,7 +7282,6 @@
       }
     },
     {
-      "id": "e-laser-cooling--bec",
       "source": "laser-cooling",
       "target": "bec",
       "value": 1,
@@ -7399,7 +7295,6 @@
       }
     },
     {
-      "id": "e-old-babylonian--rhind-papyrus",
       "source": "old-babylonian",
       "target": "rhind-papyrus",
       "value": 1,
@@ -7413,7 +7308,6 @@
       }
     },
     {
-      "id": "e-rhind-papyrus--nine-chapters",
       "source": "rhind-papyrus",
       "target": "nine-chapters",
       "value": 1,
@@ -7427,7 +7321,6 @@
       }
     },
     {
-      "id": "e-nine-chapters--diophantus",
       "source": "nine-chapters",
       "target": "diophantus",
       "value": 1,
@@ -7441,7 +7334,6 @@
       }
     },
     {
-      "id": "e-diophantus--brahmagupta",
       "source": "diophantus",
       "target": "brahmagupta",
       "value": 1,
@@ -7455,7 +7347,6 @@
       }
     },
     {
-      "id": "e-brahmagupta--khwarizmi-algebra",
       "source": "brahmagupta",
       "target": "khwarizmi-algebra",
       "value": 1,
@@ -7469,7 +7360,6 @@
       }
     },
     {
-      "id": "e-khwarizmi-algebra--khwarizmi-numerals",
       "source": "khwarizmi-algebra",
       "target": "khwarizmi-numerals",
       "value": 1,
@@ -7483,7 +7373,6 @@
       }
     },
     {
-      "id": "e-khwarizmi-numerals--khayyam",
       "source": "khwarizmi-numerals",
       "target": "khayyam",
       "value": 1,
@@ -7497,7 +7386,6 @@
       }
     },
     {
-      "id": "e-khayyam--latin-translations",
       "source": "khayyam",
       "target": "latin-translations",
       "value": 1,
@@ -7511,7 +7399,6 @@
       }
     },
     {
-      "id": "e-latin-translations--fibonacci",
       "source": "latin-translations",
       "target": "fibonacci",
       "value": 1,
@@ -7525,7 +7412,6 @@
       }
     },
     {
-      "id": "e-fibonacci--qin",
       "source": "fibonacci",
       "target": "qin",
       "value": 1,
@@ -7539,7 +7425,6 @@
       }
     },
     {
-      "id": "e-qin--li-ye",
       "source": "qin",
       "target": "li-ye",
       "value": 1,
@@ -7553,7 +7438,6 @@
       }
     },
     {
-      "id": "e-li-ye--zhu",
       "source": "li-ye",
       "target": "zhu",
       "value": 1,
@@ -7567,7 +7451,6 @@
       }
     },
     {
-      "id": "e-zhu--cardano",
       "source": "zhu",
       "target": "cardano",
       "value": 1,
@@ -7581,7 +7464,6 @@
       }
     },
     {
-      "id": "e-bombelli--viete",
       "source": "bombelli",
       "target": "viete",
       "value": 1,
@@ -7595,7 +7477,6 @@
       }
     },
     {
-      "id": "e-viete--harriot",
       "source": "viete",
       "target": "harriot",
       "value": 1,
@@ -7609,7 +7490,6 @@
       }
     },
     {
-      "id": "e-harriot--fermat-margin",
       "source": "harriot",
       "target": "fermat-margin",
       "value": 1,
@@ -7623,7 +7503,6 @@
       }
     },
     {
-      "id": "e-fermat-margin--seki",
       "source": "fermat-margin",
       "target": "seki",
       "value": 1,
@@ -7637,7 +7516,6 @@
       }
     },
     {
-      "id": "e-seki--gauss-algebra",
       "source": "seki",
       "target": "gauss-algebra",
       "value": 1,
@@ -7651,7 +7529,6 @@
       }
     },
     {
-      "id": "e-gauss-algebra--gauss-number",
       "source": "gauss-algebra",
       "target": "gauss-number",
       "value": 1,
@@ -7665,7 +7542,6 @@
       }
     },
     {
-      "id": "e-gauss-number--abel-quintic",
       "source": "gauss-number",
       "target": "abel-quintic",
       "value": 1,
@@ -7679,7 +7555,6 @@
       }
     },
     {
-      "id": "e-abel-quintic--galois",
       "source": "abel-quintic",
       "target": "galois",
       "value": 1,
@@ -7693,7 +7568,6 @@
       }
     },
     {
-      "id": "e-galois--dirichlet-primes",
       "source": "galois",
       "target": "dirichlet-primes",
       "value": 1,
@@ -7707,7 +7581,6 @@
       }
     },
     {
-      "id": "e-dirichlet-primes--hamilton-quaternions",
       "source": "dirichlet-primes",
       "target": "hamilton-quaternions",
       "value": 1,
@@ -7721,7 +7594,6 @@
       }
     },
     {
-      "id": "e-hamilton-quaternions--grassmann",
       "source": "hamilton-quaternions",
       "target": "grassmann",
       "value": 1,
@@ -7735,7 +7607,6 @@
       }
     },
     {
-      "id": "e-grassmann--cayley-matrices",
       "source": "grassmann",
       "target": "cayley-matrices",
       "value": 1,
@@ -7749,7 +7620,6 @@
       }
     },
     {
-      "id": "e-cayley-matrices--riemann-zeta",
       "source": "cayley-matrices",
       "target": "riemann-zeta",
       "value": 1,
@@ -7763,7 +7633,6 @@
       }
     },
     {
-      "id": "e-riemann-zeta--noether-rings-precursor",
       "source": "riemann-zeta",
       "target": "noether-rings-precursor",
       "value": 1,
@@ -7777,7 +7646,6 @@
       }
     },
     {
-      "id": "e-noether-rings-precursor--prime-number-theorem",
       "source": "noether-rings-precursor",
       "target": "prime-number-theorem",
       "value": 1,
@@ -7791,7 +7659,6 @@
       }
     },
     {
-      "id": "e-prime-number-theorem--ramanujan",
       "source": "prime-number-theorem",
       "target": "ramanujan",
       "value": 1,
@@ -7805,7 +7672,6 @@
       }
     },
     {
-      "id": "e-ramanujan--noether-rings",
       "source": "ramanujan",
       "target": "noether-rings",
       "value": 1,
@@ -7819,7 +7685,6 @@
       }
     },
     {
-      "id": "e-noether-rings--grothendieck",
       "source": "noether-rings",
       "target": "grothendieck",
       "value": 1,
@@ -7833,7 +7698,6 @@
       }
     },
     {
-      "id": "e-grothendieck--rsa",
       "source": "grothendieck",
       "target": "rsa",
       "value": 1,
@@ -7847,7 +7711,6 @@
       }
     },
     {
-      "id": "e-rsa--wiles",
       "source": "rsa",
       "target": "wiles",
       "value": 1,
@@ -7861,7 +7724,6 @@
       }
     },
     {
-      "id": "e-wiles--green-tao",
       "source": "wiles",
       "target": "green-tao",
       "value": 1,
@@ -7875,7 +7737,6 @@
       }
     },
     {
-      "id": "e-green-tao--zhang-gaps",
       "source": "green-tao",
       "target": "zhang-gaps",
       "value": 1,
@@ -7889,7 +7750,6 @@
       }
     },
     {
-      "id": "e-moscow-papyrus--plimpton",
       "source": "moscow-papyrus",
       "target": "plimpton",
       "value": 1,
@@ -7903,7 +7763,6 @@
       }
     },
     {
-      "id": "e-plimpton--thales",
       "source": "plimpton",
       "target": "thales",
       "value": 1,
@@ -7917,7 +7776,6 @@
       }
     },
     {
-      "id": "e-thales--pythagorean",
       "source": "thales",
       "target": "pythagorean",
       "value": 1,
@@ -7931,7 +7789,6 @@
       }
     },
     {
-      "id": "e-pythagorean--hippocrates",
       "source": "pythagorean",
       "target": "hippocrates",
       "value": 1,
@@ -7945,7 +7802,6 @@
       }
     },
     {
-      "id": "e-hippocrates--eudoxus",
       "source": "hippocrates",
       "target": "eudoxus",
       "value": 1,
@@ -7959,7 +7815,6 @@
       }
     },
     {
-      "id": "e-eudoxus--euclid",
       "source": "eudoxus",
       "target": "euclid",
       "value": 1,
@@ -7973,7 +7828,6 @@
       }
     },
     {
-      "id": "e-euclid--apollonius",
       "source": "euclid",
       "target": "apollonius",
       "value": 1,
@@ -7987,7 +7841,6 @@
       }
     },
     {
-      "id": "e-apollonius--liu-hui",
       "source": "apollonius",
       "target": "liu-hui",
       "value": 1,
@@ -8001,7 +7854,6 @@
       }
     },
     {
-      "id": "e-liu-hui--pappus",
       "source": "liu-hui",
       "target": "pappus",
       "value": 1,
@@ -8015,7 +7867,6 @@
       }
     },
     {
-      "id": "e-pappus--thabit",
       "source": "pappus",
       "target": "thabit",
       "value": 1,
@@ -8029,7 +7880,6 @@
       }
     },
     {
-      "id": "e-thabit--descartes",
       "source": "thabit",
       "target": "descartes",
       "value": 1,
@@ -8043,7 +7893,6 @@
       }
     },
     {
-      "id": "e-descartes--lobachevsky",
       "source": "descartes",
       "target": "lobachevsky",
       "value": 1,
@@ -8057,7 +7906,6 @@
       }
     },
     {
-      "id": "e-lobachevsky--bolyai",
       "source": "lobachevsky",
       "target": "bolyai",
       "value": 1,
@@ -8071,7 +7919,6 @@
       }
     },
     {
-      "id": "e-bolyai--riemann-geometry",
       "source": "bolyai",
       "target": "riemann-geometry",
       "value": 1,
@@ -8085,7 +7932,6 @@
       }
     },
     {
-      "id": "e-riemann-geometry--minkowski",
       "source": "riemann-geometry",
       "target": "minkowski",
       "value": 1,
@@ -8099,7 +7945,6 @@
       }
     },
     {
-      "id": "e-minkowski--atiyah-singer",
       "source": "minkowski",
       "target": "atiyah-singer",
       "value": 1,
@@ -8113,7 +7958,6 @@
       }
     },
     {
-      "id": "e-atiyah-singer--tknn",
       "source": "atiyah-singer",
       "target": "tknn",
       "value": 1,
@@ -8127,7 +7971,6 @@
       }
     },
     {
-      "id": "e-tknn--donaldson",
       "source": "tknn",
       "target": "donaldson",
       "value": 1,
@@ -8141,7 +7984,6 @@
       }
     },
     {
-      "id": "e-donaldson--jones-witten",
       "source": "donaldson",
       "target": "jones-witten",
       "value": 1,
@@ -8155,7 +7997,6 @@
       }
     },
     {
-      "id": "e-jones-witten--mirror-symmetry",
       "source": "jones-witten",
       "target": "mirror-symmetry",
       "value": 1,
@@ -8169,7 +8010,6 @@
       }
     },
     {
-      "id": "e-mirror-symmetry--perelman",
       "source": "mirror-symmetry",
       "target": "perelman",
       "value": 1,
@@ -8183,7 +8023,6 @@
       }
     },
     {
-      "id": "e-perelman--sphere-eight",
       "source": "perelman",
       "target": "sphere-eight",
       "value": 1,
@@ -8197,7 +8036,6 @@
       }
     },
     {
-      "id": "e-sphere-twentyfour--einstein-tile",
       "source": "sphere-twentyfour",
       "target": "einstein-tile",
       "value": 1,
@@ -8211,7 +8049,6 @@
       }
     },
     {
-      "id": "e-archimedes-circle--zu-pi",
       "source": "archimedes-circle",
       "target": "zu-pi",
       "value": 1,
@@ -8225,7 +8062,6 @@
       }
     },
     {
-      "id": "e-zu-pi--aryabhata",
       "source": "zu-pi",
       "target": "aryabhata",
       "value": 1,
@@ -8239,7 +8075,6 @@
       }
     },
     {
-      "id": "e-aryabhata--bhaskara",
       "source": "aryabhata",
       "target": "bhaskara",
       "value": 1,
@@ -8253,7 +8088,6 @@
       }
     },
     {
-      "id": "e-bhaskara--madhava",
       "source": "bhaskara",
       "target": "madhava",
       "value": 1,
@@ -8267,7 +8101,6 @@
       }
     },
     {
-      "id": "e-madhava--kashi",
       "source": "madhava",
       "target": "kashi",
       "value": 1,
@@ -8281,7 +8114,6 @@
       }
     },
     {
-      "id": "e-kashi--jyesthadeva",
       "source": "kashi",
       "target": "jyesthadeva",
       "value": 1,
@@ -8295,7 +8127,6 @@
       }
     },
     {
-      "id": "e-jyesthadeva--napier",
       "source": "jyesthadeva",
       "target": "napier",
       "value": 1,
@@ -8309,7 +8140,6 @@
       }
     },
     {
-      "id": "e-napier--cavalieri",
       "source": "napier",
       "target": "cavalieri",
       "value": 1,
@@ -8323,7 +8153,6 @@
       }
     },
     {
-      "id": "e-cavalieri--newton-fluxions",
       "source": "cavalieri",
       "target": "newton-fluxions",
       "value": 1,
@@ -8337,7 +8166,6 @@
       }
     },
     {
-      "id": "e-newton-fluxions--leibniz-calculus",
       "source": "newton-fluxions",
       "target": "leibniz-calculus",
       "value": 1,
@@ -8351,7 +8179,6 @@
       }
     },
     {
-      "id": "e-bernoulli-brachistochrone--taylor",
       "source": "bernoulli-brachistochrone",
       "target": "taylor",
       "value": 1,
@@ -8365,7 +8192,6 @@
       }
     },
     {
-      "id": "e-taylor--dalembert-wave",
       "source": "taylor",
       "target": "dalembert-wave",
       "value": 1,
@@ -8379,7 +8205,6 @@
       }
     },
     {
-      "id": "e-dalembert-wave--euler-analysis",
       "source": "dalembert-wave",
       "target": "euler-analysis",
       "value": 1,
@@ -8393,7 +8218,6 @@
       }
     },
     {
-      "id": "e-euler-analysis--lagrange-variation",
       "source": "euler-analysis",
       "target": "lagrange-variation",
       "value": 1,
@@ -8407,7 +8231,6 @@
       }
     },
     {
-      "id": "e-lagrange-variation--fourier-memoir",
       "source": "lagrange-variation",
       "target": "fourier-memoir",
       "value": 1,
@@ -8421,7 +8244,6 @@
       }
     },
     {
-      "id": "e-fourier-memoir--cauchy-analysis",
       "source": "fourier-memoir",
       "target": "cauchy-analysis",
       "value": 1,
@@ -8435,7 +8257,6 @@
       }
     },
     {
-      "id": "e-cauchy-analysis--fourier-book",
       "source": "cauchy-analysis",
       "target": "fourier-book",
       "value": 1,
@@ -8449,7 +8270,6 @@
       }
     },
     {
-      "id": "e-fourier-book--green",
       "source": "fourier-book",
       "target": "green",
       "value": 1,
@@ -8463,7 +8283,6 @@
       }
     },
     {
-      "id": "e-green--dirichlet-series",
       "source": "green",
       "target": "dirichlet-series",
       "value": 1,
@@ -8477,7 +8296,6 @@
       }
     },
     {
-      "id": "e-dirichlet-series--riemann-complex",
       "source": "dirichlet-series",
       "target": "riemann-complex",
       "value": 1,
@@ -8491,7 +8309,6 @@
       }
     },
     {
-      "id": "e-riemann-complex--dedekind-real",
       "source": "riemann-complex",
       "target": "dedekind-real",
       "value": 1,
@@ -8505,7 +8322,6 @@
       }
     },
     {
-      "id": "e-dedekind-real--lebesgue",
       "source": "dedekind-real",
       "target": "lebesgue",
       "value": 1,
@@ -8519,7 +8335,6 @@
       }
     },
     {
-      "id": "e-lebesgue--fredholm",
       "source": "lebesgue",
       "target": "fredholm",
       "value": 1,
@@ -8533,7 +8348,6 @@
       }
     },
     {
-      "id": "e-fredholm--banach",
       "source": "fredholm",
       "target": "banach",
       "value": 1,
@@ -8547,7 +8361,6 @@
       }
     },
     {
-      "id": "e-von-neumann-quantum--distribution",
       "source": "von-neumann-quantum",
       "target": "distribution",
       "value": 1,
@@ -8561,7 +8374,6 @@
       }
     },
     {
-      "id": "e-pascal-fermat--huygens-probability",
       "source": "pascal-fermat",
       "target": "huygens-probability",
       "value": 1,
@@ -8575,7 +8387,6 @@
       }
     },
     {
-      "id": "e-huygens-probability--bernoulli-large",
       "source": "huygens-probability",
       "target": "bernoulli-large",
       "value": 1,
@@ -8589,7 +8400,6 @@
       }
     },
     {
-      "id": "e-bernoulli-large--bayes",
       "source": "bernoulli-large",
       "target": "bayes",
       "value": 1,
@@ -8603,7 +8413,6 @@
       }
     },
     {
-      "id": "e-bayes--gauss-orbits",
       "source": "bayes",
       "target": "gauss-orbits",
       "value": 1,
@@ -8617,7 +8426,6 @@
       }
     },
     {
-      "id": "e-laplace-probability--markov",
       "source": "laplace-probability",
       "target": "markov",
       "value": 1,
@@ -8631,7 +8439,6 @@
       }
     },
     {
-      "id": "e-ito--game-theory",
       "source": "ito",
       "target": "game-theory",
       "value": 1,
@@ -8645,7 +8452,6 @@
       }
     },
     {
-      "id": "e-euler-graphs--boole",
       "source": "euler-graphs",
       "target": "boole",
       "value": 1,
@@ -8659,7 +8465,6 @@
       }
     },
     {
-      "id": "e-boole--cantor-uncountable",
       "source": "boole",
       "target": "cantor-uncountable",
       "value": 1,
@@ -8673,7 +8478,6 @@
       }
     },
     {
-      "id": "e-cantor-uncountable--frege",
       "source": "cantor-uncountable",
       "target": "frege",
       "value": 1,
@@ -8687,7 +8491,6 @@
       }
     },
     {
-      "id": "e-frege--peano",
       "source": "frege",
       "target": "peano",
       "value": 1,
@@ -8701,7 +8504,6 @@
       }
     },
     {
-      "id": "e-peano--cantor-diagonal",
       "source": "peano",
       "target": "cantor-diagonal",
       "value": 1,
@@ -8715,7 +8517,6 @@
       }
     },
     {
-      "id": "e-cantor-diagonal--hilbert-problems",
       "source": "cantor-diagonal",
       "target": "hilbert-problems",
       "value": 1,
@@ -8729,7 +8530,6 @@
       }
     },
     {
-      "id": "e-hilbert-problems--russell",
       "source": "hilbert-problems",
       "target": "russell",
       "value": 1,
@@ -8743,7 +8543,6 @@
       }
     },
     {
-      "id": "e-russell--zermelo",
       "source": "russell",
       "target": "zermelo",
       "value": 1,
@@ -8757,7 +8556,6 @@
       }
     },
     {
-      "id": "e-zermelo--godel",
       "source": "zermelo",
       "target": "godel",
       "value": 1,
@@ -8771,7 +8569,6 @@
       }
     },
     {
-      "id": "e-church-turing--shannon",
       "source": "church-turing",
       "target": "shannon",
       "value": 1,
@@ -8785,7 +8582,6 @@
       }
     },
     {
-      "id": "e-shannon--four-color",
       "source": "shannon",
       "target": "four-color",
       "value": 1,
@@ -8799,7 +8595,6 @@
       }
     },
     {
-      "id": "e-four-color--feynman-simulation",
       "source": "four-color",
       "target": "feynman-simulation",
       "value": 1,
@@ -8813,7 +8608,6 @@
       }
     },
     {
-      "id": "e-shor--formal-four-color",
       "source": "shor",
       "target": "formal-four-color",
       "value": 1,
@@ -8827,7 +8621,6 @@
       }
     },
     {
-      "id": "e-aristotle--archimedes-statics",
       "source": "aristotle",
       "target": "archimedes-statics",
       "value": 1,
@@ -8841,7 +8634,6 @@
       }
     },
     {
-      "id": "e-archimedes-statics--archimedes-buoyancy",
       "source": "archimedes-statics",
       "target": "archimedes-buoyancy",
       "value": 1,
@@ -8855,7 +8647,6 @@
       }
     },
     {
-      "id": "e-archimedes-buoyancy--oresme",
       "source": "archimedes-buoyancy",
       "target": "oresme",
       "value": 1,
@@ -8869,7 +8660,6 @@
       }
     },
     {
-      "id": "e-newton-principia--euler-mechanics",
       "source": "newton-principia",
       "target": "euler-mechanics",
       "value": 1,
@@ -8883,7 +8673,6 @@
       }
     },
     {
-      "id": "e-euler-mechanics--dalembert",
       "source": "euler-mechanics",
       "target": "dalembert",
       "value": 1,
@@ -8897,7 +8686,6 @@
       }
     },
     {
-      "id": "e-dalembert--lagrange-mechanics",
       "source": "dalembert",
       "target": "lagrange-mechanics",
       "value": 1,
@@ -8911,7 +8699,6 @@
       }
     },
     {
-      "id": "e-lagrange-mechanics--hamilton-mechanics",
       "source": "lagrange-mechanics",
       "target": "hamilton-mechanics",
       "value": 1,
@@ -8925,7 +8712,6 @@
       }
     },
     {
-      "id": "e-hamilton-mechanics--stokes",
       "source": "hamilton-mechanics",
       "target": "stokes",
       "value": 1,
@@ -8939,7 +8725,6 @@
       }
     },
     {
-      "id": "e-stokes--poincare-chaos",
       "source": "stokes",
       "target": "poincare-chaos",
       "value": 1,
@@ -8953,7 +8738,6 @@
       }
     },
     {
-      "id": "e-poincare-chaos--einstein-relativity",
       "source": "poincare-chaos",
       "target": "einstein-relativity",
       "value": 1,
@@ -8967,7 +8751,6 @@
       }
     },
     {
-      "id": "e-einstein-relativity--einstein-mass-energy",
       "source": "einstein-relativity",
       "target": "einstein-mass-energy",
       "value": 1,
@@ -8981,7 +8764,6 @@
       }
     },
     {
-      "id": "e-einstein-mass-energy--general-relativity",
       "source": "einstein-mass-energy",
       "target": "general-relativity",
       "value": 1,
@@ -8995,7 +8777,6 @@
       }
     },
     {
-      "id": "e-noether-symmetry--lorenz",
       "source": "noether-symmetry",
       "target": "lorenz",
       "value": 1,
@@ -9009,7 +8790,6 @@
       }
     },
     {
-      "id": "e-ibn-haytham--gilbert",
       "source": "ibn-haytham",
       "target": "gilbert",
       "value": 1,
@@ -9023,7 +8803,6 @@
       }
     },
     {
-      "id": "e-gilbert--snell",
       "source": "gilbert",
       "target": "snell",
       "value": 1,
@@ -9037,7 +8816,6 @@
       }
     },
     {
-      "id": "e-snell--hooke-cells",
       "source": "snell",
       "target": "hooke-cells",
       "value": 1,
@@ -9051,7 +8829,6 @@
       }
     },
     {
-      "id": "e-hooke-cells--newton-light",
       "source": "hooke-cells",
       "target": "newton-light",
       "value": 1,
@@ -9065,7 +8842,6 @@
       }
     },
     {
-      "id": "e-newton-light--roemer",
       "source": "newton-light",
       "target": "roemer",
       "value": 1,
@@ -9079,7 +8855,6 @@
       }
     },
     {
-      "id": "e-roemer--huygens-light",
       "source": "roemer",
       "target": "huygens-light",
       "value": 1,
@@ -9093,7 +8868,6 @@
       }
     },
     {
-      "id": "e-huygens-light--coulomb",
       "source": "huygens-light",
       "target": "coulomb",
       "value": 1,
@@ -9107,7 +8881,6 @@
       }
     },
     {
-      "id": "e-coulomb--young-interference",
       "source": "coulomb",
       "target": "young-interference",
       "value": 1,
@@ -9121,7 +8894,6 @@
       }
     },
     {
-      "id": "e-young-interference--fresnel",
       "source": "young-interference",
       "target": "fresnel",
       "value": 1,
@@ -9135,7 +8907,6 @@
       }
     },
     {
-      "id": "e-fresnel--oersted",
       "source": "fresnel",
       "target": "oersted",
       "value": 1,
@@ -9149,7 +8920,6 @@
       }
     },
     {
-      "id": "e-oersted--ampere",
       "source": "oersted",
       "target": "ampere",
       "value": 1,
@@ -9163,7 +8933,6 @@
       }
     },
     {
-      "id": "e-ampere--ohm",
       "source": "ampere",
       "target": "ohm",
       "value": 1,
@@ -9177,7 +8946,6 @@
       }
     },
     {
-      "id": "e-ohm--faraday-induction",
       "source": "ohm",
       "target": "faraday-induction",
       "value": 1,
@@ -9191,7 +8959,6 @@
       }
     },
     {
-      "id": "e-faraday-induction--gauss-weber",
       "source": "faraday-induction",
       "target": "gauss-weber",
       "value": 1,
@@ -9205,7 +8972,6 @@
       }
     },
     {
-      "id": "e-gauss-weber--maxwell-field",
       "source": "gauss-weber",
       "target": "maxwell-field",
       "value": 1,
@@ -9219,7 +8985,6 @@
       }
     },
     {
-      "id": "e-maxwell-field--michelson-morley",
       "source": "maxwell-field",
       "target": "michelson-morley",
       "value": 1,
@@ -9233,7 +8998,6 @@
       }
     },
     {
-      "id": "e-michelson-morley--hertz-waves",
       "source": "michelson-morley",
       "target": "hertz-waves",
       "value": 1,
@@ -9247,7 +9011,6 @@
       }
     },
     {
-      "id": "e-hertz-waves--yang-mills",
       "source": "hertz-waves",
       "target": "yang-mills",
       "value": 1,
@@ -9261,7 +9024,6 @@
       }
     },
     {
-      "id": "e-yang-mills--laser",
       "source": "yang-mills",
       "target": "laser",
       "value": 1,
@@ -9275,7 +9037,6 @@
       }
     },
     {
-      "id": "e-laser--symmetry-breaking",
       "source": "laser",
       "target": "symmetry-breaking",
       "value": 1,
@@ -9289,7 +9050,6 @@
       }
     },
     {
-      "id": "e-symmetry-breaking--electroweak",
       "source": "symmetry-breaking",
       "target": "electroweak",
       "value": 1,
@@ -9303,7 +9063,6 @@
       }
     },
     {
-      "id": "e-electroweak--standard-renormalization",
       "source": "electroweak",
       "target": "standard-renormalization",
       "value": 1,
@@ -9317,7 +9076,6 @@
       }
     },
     {
-      "id": "e-standard-renormalization--qcd",
       "source": "standard-renormalization",
       "target": "qcd",
       "value": 1,
@@ -9331,7 +9089,6 @@
       }
     },
     {
-      "id": "e-qcd--string-anomalies",
       "source": "qcd",
       "target": "string-anomalies",
       "value": 1,
@@ -9345,7 +9102,6 @@
       }
     },
     {
-      "id": "e-string-anomalies--si-redefinition",
       "source": "string-anomalies",
       "target": "si-redefinition",
       "value": 1,
@@ -9359,7 +9115,6 @@
       }
     },
     {
-      "id": "e-torricelli--boyle",
       "source": "torricelli",
       "target": "boyle",
       "value": 1,
@@ -9373,7 +9128,6 @@
       }
     },
     {
-      "id": "e-boyle--bernoulli-gases",
       "source": "boyle",
       "target": "bernoulli-gases",
       "value": 1,
@@ -9387,7 +9141,6 @@
       }
     },
     {
-      "id": "e-bernoulli-gases--carnot",
       "source": "bernoulli-gases",
       "target": "carnot",
       "value": 1,
@@ -9401,7 +9154,6 @@
       }
     },
     {
-      "id": "e-carnot--brownian",
       "source": "carnot",
       "target": "brownian",
       "value": 1,
@@ -9415,7 +9167,6 @@
       }
     },
     {
-      "id": "e-brownian--joule",
       "source": "brownian",
       "target": "joule",
       "value": 1,
@@ -9429,7 +9180,6 @@
       }
     },
     {
-      "id": "e-joule--helmholtz-energy",
       "source": "joule",
       "target": "helmholtz-energy",
       "value": 1,
@@ -9443,7 +9193,6 @@
       }
     },
     {
-      "id": "e-helmholtz-energy--kelvin-scale",
       "source": "helmholtz-energy",
       "target": "kelvin-scale",
       "value": 1,
@@ -9457,7 +9206,6 @@
       }
     },
     {
-      "id": "e-kelvin-scale--clausius-thermo",
       "source": "kelvin-scale",
       "target": "clausius-thermo",
       "value": 1,
@@ -9471,7 +9219,6 @@
       }
     },
     {
-      "id": "e-clausius-thermo--maxwell-distribution",
       "source": "clausius-thermo",
       "target": "maxwell-distribution",
       "value": 1,
@@ -9485,7 +9232,6 @@
       }
     },
     {
-      "id": "e-maxwell-distribution--clausius-entropy",
       "source": "maxwell-distribution",
       "target": "clausius-entropy",
       "value": 1,
@@ -9499,7 +9245,6 @@
       }
     },
     {
-      "id": "e-clausius-entropy--boltzmann-h",
       "source": "clausius-entropy",
       "target": "boltzmann-h",
       "value": 1,
@@ -9513,7 +9258,6 @@
       }
     },
     {
-      "id": "e-boltzmann-h--gibbs-equilibrium",
       "source": "boltzmann-h",
       "target": "gibbs-equilibrium",
       "value": 1,
@@ -9527,7 +9271,6 @@
       }
     },
     {
-      "id": "e-gibbs-equilibrium--boltzmann-entropy",
       "source": "gibbs-equilibrium",
       "target": "boltzmann-entropy",
       "value": 1,
@@ -9541,7 +9284,6 @@
       }
     },
     {
-      "id": "e-gibbs-statistical--einstein-brownian",
       "source": "gibbs-statistical",
       "target": "einstein-brownian",
       "value": 1,
@@ -9555,7 +9297,6 @@
       }
     },
     {
-      "id": "e-perrin--fermi-dirac",
       "source": "perrin",
       "target": "fermi-dirac",
       "value": 1,
@@ -9569,7 +9310,6 @@
       }
     },
     {
-      "id": "e-fermi-dirac--renormalization-group",
       "source": "fermi-dirac",
       "target": "renormalization-group",
       "value": 1,
@@ -9583,7 +9323,6 @@
       }
     },
     {
-      "id": "e-einstein-light--bohr",
       "source": "einstein-light",
       "target": "bohr",
       "value": 1,
@@ -9597,7 +9336,6 @@
       }
     },
     {
-      "id": "e-bohr--stern-gerlach",
       "source": "bohr",
       "target": "stern-gerlach",
       "value": 1,
@@ -9611,7 +9349,6 @@
       }
     },
     {
-      "id": "e-stern-gerlach--compton",
       "source": "stern-gerlach",
       "target": "compton",
       "value": 1,
@@ -9625,7 +9362,6 @@
       }
     },
     {
-      "id": "e-compton--bose",
       "source": "compton",
       "target": "bose",
       "value": 1,
@@ -9639,7 +9375,6 @@
       }
     },
     {
-      "id": "e-bose--de-broglie",
       "source": "bose",
       "target": "de-broglie",
       "value": 1,
@@ -9653,7 +9388,6 @@
       }
     },
     {
-      "id": "e-de-broglie--pauli",
       "source": "de-broglie",
       "target": "pauli",
       "value": 1,
@@ -9667,7 +9401,6 @@
       }
     },
     {
-      "id": "e-pauli--matrix-mechanics",
       "source": "pauli",
       "target": "matrix-mechanics",
       "value": 1,
@@ -9681,7 +9414,6 @@
       }
     },
     {
-      "id": "e-matrix-mechanics--schrodinger",
       "source": "matrix-mechanics",
       "target": "schrodinger",
       "value": 1,
@@ -9695,7 +9427,6 @@
       }
     },
     {
-      "id": "e-born-rule--uncertainty",
       "source": "born-rule",
       "target": "uncertainty",
       "value": 1,
@@ -9709,7 +9440,6 @@
       }
     },
     {
-      "id": "e-uncertainty--matter-diffraction",
       "source": "uncertainty",
       "target": "matter-diffraction",
       "value": 1,
@@ -9723,7 +9453,6 @@
       }
     },
     {
-      "id": "e-matter-diffraction--dirac-electron",
       "source": "matter-diffraction",
       "target": "dirac-electron",
       "value": 1,
@@ -9737,7 +9466,6 @@
       }
     },
     {
-      "id": "e-dirac-electron--raman",
       "source": "dirac-electron",
       "target": "raman",
       "value": 1,
@@ -9751,7 +9479,6 @@
       }
     },
     {
-      "id": "e-raman--epr",
       "source": "raman",
       "target": "epr",
       "value": 1,
@@ -9765,7 +9492,6 @@
       }
     },
     {
-      "id": "e-epr--qed",
       "source": "epr",
       "target": "qed",
       "value": 1,
@@ -9779,7 +9505,6 @@
       }
     },
     {
-      "id": "e-qed--bell",
       "source": "qed",
       "target": "bell",
       "value": 1,
@@ -9793,7 +9518,6 @@
       }
     },
     {
-      "id": "e-aspect--laser-cooling",
       "source": "aspect",
       "target": "laser-cooling",
       "value": 1,
@@ -9807,7 +9531,6 @@
       }
     },
     {
-      "id": "e-laser-cooling--bell-loopholes",
       "source": "laser-cooling",
       "target": "bell-loopholes",
       "value": 1,
@@ -9821,7 +9544,6 @@
       }
     },
     {
-      "id": "e-rontgen--becquerel",
       "source": "rontgen",
       "target": "becquerel",
       "value": 1,
@@ -9835,7 +9557,6 @@
       }
     },
     {
-      "id": "e-becquerel--electron",
       "source": "becquerel",
       "target": "electron",
       "value": 1,
@@ -9849,7 +9570,6 @@
       }
     },
     {
-      "id": "e-electron--curies",
       "source": "electron",
       "target": "curies",
       "value": 1,
@@ -9863,7 +9583,6 @@
       }
     },
     {
-      "id": "e-curies--rutherford-nucleus",
       "source": "curies",
       "target": "rutherford-nucleus",
       "value": 1,
@@ -9877,7 +9596,6 @@
       }
     },
     {
-      "id": "e-rutherford-nucleus--superconductivity",
       "source": "rutherford-nucleus",
       "target": "superconductivity",
       "value": 1,
@@ -9891,7 +9609,6 @@
       }
     },
     {
-      "id": "e-superconductivity--neutron",
       "source": "superconductivity",
       "target": "neutron",
       "value": 1,
@@ -9905,7 +9622,6 @@
       }
     },
     {
-      "id": "e-neutron--positron",
       "source": "neutron",
       "target": "positron",
       "value": 1,
@@ -9919,7 +9635,6 @@
       }
     },
     {
-      "id": "e-positron--yukawa",
       "source": "positron",
       "target": "yukawa",
       "value": 1,
@@ -9933,7 +9648,6 @@
       }
     },
     {
-      "id": "e-yukawa--fission-observation",
       "source": "yukawa",
       "target": "fission-observation",
       "value": 1,
@@ -9947,7 +9661,6 @@
       }
     },
     {
-      "id": "e-manhattan-impact--parity-proposal",
       "source": "manhattan-impact",
       "target": "parity-proposal",
       "value": 1,
@@ -9961,7 +9674,6 @@
       }
     },
     {
-      "id": "e-parity-test--bcs",
       "source": "parity-test",
       "target": "bcs",
       "value": 1,
@@ -9975,7 +9687,6 @@
       }
     },
     {
-      "id": "e-bcs--quarks",
       "source": "bcs",
       "target": "quarks",
       "value": 1,
@@ -9989,7 +9700,6 @@
       }
     },
     {
-      "id": "e-quarks--bkt",
       "source": "quarks",
       "target": "bkt",
       "value": 1,
@@ -10003,7 +9713,6 @@
       }
     },
     {
-      "id": "e-bkt--quantum-hall",
       "source": "bkt",
       "target": "quantum-hall",
       "value": 1,
@@ -10017,7 +9726,6 @@
       }
     },
     {
-      "id": "e-quantum-hall--fractional-hall",
       "source": "quantum-hall",
       "target": "fractional-hall",
       "value": 1,
@@ -10031,7 +9739,6 @@
       }
     },
     {
-      "id": "e-fractional-hall--high-tc",
       "source": "fractional-hall",
       "target": "high-tc",
       "value": 1,
@@ -10045,7 +9752,6 @@
       }
     },
     {
-      "id": "e-high-tc--bec",
       "source": "high-tc",
       "target": "bec",
       "value": 1,
@@ -10059,7 +9765,6 @@
       }
     },
     {
-      "id": "e-bec--neutrino-oscillation",
       "source": "bec",
       "target": "neutrino-oscillation",
       "value": 1,
@@ -10073,7 +9778,6 @@
       }
     },
     {
-      "id": "e-neutrino-oscillation--graphene",
       "source": "neutrino-oscillation",
       "target": "graphene",
       "value": 1,
@@ -10087,7 +9791,6 @@
       }
     },
     {
-      "id": "e-graphene--higgs-observation",
       "source": "graphene",
       "target": "higgs-observation",
       "value": 1,
@@ -10101,7 +9804,6 @@
       }
     },
     {
-      "id": "e-higgs-observation--top-entanglement",
       "source": "higgs-observation",
       "target": "top-entanglement",
       "value": 1,
@@ -10115,7 +9817,6 @@
       }
     },
     {
-      "id": "e-eratosthenes--hipparchus",
       "source": "eratosthenes",
       "target": "hipparchus",
       "value": 1,
@@ -10129,7 +9830,6 @@
       }
     },
     {
-      "id": "e-hipparchus--ptolemy",
       "source": "hipparchus",
       "target": "ptolemy",
       "value": 1,
@@ -10143,7 +9843,6 @@
       }
     },
     {
-      "id": "e-al-battani--nilakantha",
       "source": "al-battani",
       "target": "nilakantha",
       "value": 1,
@@ -10157,7 +9856,6 @@
       }
     },
     {
-      "id": "e-nilakantha--copernicus",
       "source": "nilakantha",
       "target": "copernicus",
       "value": 1,
@@ -10171,7 +9869,6 @@
       }
     },
     {
-      "id": "e-copernicus--kepler-orbits",
       "source": "copernicus",
       "target": "kepler-orbits",
       "value": 1,
@@ -10185,7 +9882,6 @@
       }
     },
     {
-      "id": "e-kepler-orbits--galileo-telescope",
       "source": "kepler-orbits",
       "target": "galileo-telescope",
       "value": 1,
@@ -10199,7 +9895,6 @@
       }
     },
     {
-      "id": "e-galileo-telescope--kepler-harmonic",
       "source": "galileo-telescope",
       "target": "kepler-harmonic",
       "value": 1,
@@ -10213,7 +9908,6 @@
       }
     },
     {
-      "id": "e-kepler-harmonic--galileo-dialogue",
       "source": "kepler-harmonic",
       "target": "galileo-dialogue",
       "value": 1,
@@ -10227,7 +9921,6 @@
       }
     },
     {
-      "id": "e-galileo-dialogue--neptune",
       "source": "galileo-dialogue",
       "target": "neptune",
       "value": 1,
@@ -10241,7 +9934,6 @@
       }
     },
     {
-      "id": "e-neptune--schwarzschild",
       "source": "neptune",
       "target": "schwarzschild",
       "value": 1,
@@ -10255,7 +9947,6 @@
       }
     },
     {
-      "id": "e-schwarzschild--eclipse",
       "source": "schwarzschild",
       "target": "eclipse",
       "value": 1,
@@ -10269,7 +9960,6 @@
       }
     },
     {
-      "id": "e-eclipse--friedmann",
       "source": "eclipse",
       "target": "friedmann",
       "value": 1,
@@ -10283,7 +9973,6 @@
       }
     },
     {
-      "id": "e-hub-related--singularity",
       "source": "hub-related",
       "target": "singularity",
       "value": 1,
@@ -10297,7 +9986,6 @@
       }
     },
     {
-      "id": "e-singularity--cmb",
       "source": "singularity",
       "target": "cmb",
       "value": 1,
@@ -10311,7 +9999,6 @@
       }
     },
     {
-      "id": "e-cmb--pulsars",
       "source": "cmb",
       "target": "pulsars",
       "value": 1,
@@ -10325,7 +10012,6 @@
       }
     },
     {
-      "id": "e-pulsars--hawking",
       "source": "pulsars",
       "target": "hawking",
       "value": 1,
@@ -10339,7 +10025,6 @@
       }
     },
     {
-      "id": "e-hawking--acceleration",
       "source": "hawking",
       "target": "acceleration",
       "value": 1,
@@ -10353,7 +10038,6 @@
       }
     },
     {
-      "id": "e-acceleration--gw-detection",
       "source": "acceleration",
       "target": "gw-detection",
       "value": 1,
@@ -10367,7 +10051,6 @@
       }
     },
     {
-      "id": "e-multimessenger--black-hole-image",
       "source": "multimessenger",
       "target": "black-hole-image",
       "value": 1,

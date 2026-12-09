@@ -94,7 +94,7 @@ export function prepareTimeline(input: TimelineLayoutInput) {
   const included = new Set(keys);
   const sourceEdges = dag.edges
     .filter((edge) => included.has(edge.source) && included.has(edge.target))
-    .sort((a, b) => compareKeys(a.id, b.id));
+    .sort((a, b) => compareKeys(a.source, b.source) || compareKeys(a.target, b.target));
   const warnings = entries
     .filter((entry) => entry.time.status === "invalid")
     .map((entry) => `${entry.key}: ${entry.time.status === "invalid" ? entry.time.message : ""}`);

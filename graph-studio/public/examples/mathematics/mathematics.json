@@ -159,7 +159,6 @@
   },
   "edges": [
     {
-      "id": "mathematics--subject.complex-analysis",
       "source": "mathematics",
       "target": "subject.complex-analysis",
       "value": "contains",
@@ -169,7 +168,6 @@
       }
     },
     {
-      "id": "mathematics--subject.real-analysis",
       "source": "mathematics",
       "target": "subject.real-analysis",
       "value": "contains",
@@ -179,7 +177,6 @@
       }
     },
     {
-      "id": "mathematics--subject.functional-analysis",
       "source": "mathematics",
       "target": "subject.functional-analysis",
       "value": "contains",
@@ -189,7 +186,6 @@
       }
     },
     {
-      "id": "mathematics--subject.group-theory",
       "source": "mathematics",
       "target": "subject.group-theory",
       "value": "contains",
@@ -199,7 +195,6 @@
       }
     },
     {
-      "id": "mathematics--subject.number-theory",
       "source": "mathematics",
       "target": "subject.number-theory",
       "value": "contains",
@@ -209,7 +204,6 @@
       }
     },
     {
-      "id": "mathematics--subject.probability-theory",
       "source": "mathematics",
       "target": "subject.probability-theory",
       "value": "contains",
@@ -219,7 +213,6 @@
       }
     },
     {
-      "id": "mathematics--subject.set-theory-logic",
       "source": "mathematics",
       "target": "subject.set-theory-logic",
       "value": "contains",
@@ -229,7 +222,6 @@
       }
     },
     {
-      "id": "mathematics--subject.topology",
       "source": "mathematics",
       "target": "subject.topology",
       "value": "contains",
@@ -239,7 +231,6 @@
       }
     },
     {
-      "id": "mathematics--subject.differential-geometry",
       "source": "mathematics",
       "target": "subject.differential-geometry",
       "value": "contains",
@@ -249,7 +240,6 @@
       }
     },
     {
-      "id": "mathematics--subject.algebraic-geometry",
       "source": "mathematics",
       "target": "subject.algebraic-geometry",
       "value": "contains",
@@ -259,7 +249,6 @@
       }
     },
     {
-      "id": "subject.real-analysis--subject.complex-analysis",
       "source": "subject.real-analysis",
       "target": "subject.complex-analysis",
       "value": "bridge",
@@ -269,7 +258,6 @@
       }
     },
     {
-      "id": "subject.real-analysis--subject.functional-analysis",
       "source": "subject.real-analysis",
       "target": "subject.functional-analysis",
       "value": "bridge",
@@ -279,7 +267,6 @@
       }
     },
     {
-      "id": "subject.real-analysis--subject.probability-theory",
       "source": "subject.real-analysis",
       "target": "subject.probability-theory",
       "value": "bridge",
@@ -289,7 +276,6 @@
       }
     },
     {
-      "id": "subject.topology--subject.differential-geometry",
       "source": "subject.topology",
       "target": "subject.differential-geometry",
       "value": "bridge",
@@ -299,7 +285,6 @@
       }
     },
     {
-      "id": "subject.group-theory--subject.number-theory",
       "source": "subject.group-theory",
       "target": "subject.number-theory",
       "value": "bridge",
@@ -309,7 +294,6 @@
       }
     },
     {
-      "id": "subject.group-theory--subject.algebraic-geometry",
       "source": "subject.group-theory",
       "target": "subject.algebraic-geometry",
       "value": "bridge",
@@ -319,7 +303,6 @@
       }
     },
     {
-      "id": "subject.complex-analysis--subject.algebraic-geometry",
       "source": "subject.complex-analysis",
       "target": "subject.algebraic-geometry",
       "value": "bridge",
@@ -329,7 +312,6 @@
       }
     },
     {
-      "id": "subject.functional-analysis--subject.differential-geometry",
       "source": "subject.functional-analysis",
       "target": "subject.differential-geometry",
       "value": "bridge",

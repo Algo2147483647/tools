@@ -24,13 +24,11 @@ Use Timeline when the time of an event carries meaning. Relationships remain exp
   },
   "edges": [
     {
-      "id": "kickoff-build",
       "source": "kickoff",
       "target": "build",
       "metadata": { "timeline": { "kind": "sequence" } }
     },
     {
-      "id": "build-support",
       "source": "build",
       "target": "support",
       "metadata": { "timeline": { "kind": "dependency" } }
@@ -82,8 +80,8 @@ Missing or invalid imported time remains inspectable in the undated region with 
     "review": { "title": "Review", "time": { "at": 10 }, "space": 3 }
   },
   "edges": [
-    { "id": "warmup-run", "source": "warmup", "target": "run", "metadata": { "timeline": { "kind": "dependency" } } },
-    { "id": "run-review", "source": "run", "target": "review", "metadata": { "timeline": { "sourceTime": 10 } } }
+    { "source": "warmup", "target": "run", "metadata": { "timeline": { "kind": "dependency" } } },
+    { "source": "run", "target": "review", "metadata": { "timeline": { "sourceTime": 10 } } }
   ]
 }
 ```

@@ -61,7 +61,6 @@ export interface StageNode {
 export interface StageEdge {
   spatial?: { color: string; width: number; dashed: boolean; directed: boolean };
   timeline?: StageTimelineEdge;
-  originalEdgeIds?: string[];
   description?: string;
   id: string;
   source: NodeKey;

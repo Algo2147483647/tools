@@ -1,3 +1,4 @@
+import { edgePairKey } from "../../graph/edgeKeys";
 import { compileConstraints, layoutScopeMembers, validateLayoutConstraints } from "./constraints";
 import {
   layoutFingerprint,
@@ -99,9 +100,9 @@ export function solveCompoundLayout(
         metrics,
         validation,
         changedNodeIds,
-        changedEdgeIds: problem.projection.edges
+        changedEdges: problem.projection.edges
           .filter((e) => JSON.stringify(problem.baseline.routes[e.id]) !== JSON.stringify(geometry.routes[e.id]))
-          .flatMap((e) => e.originalEdgeIds),
+          .flatMap((e) => e.originalEdges.map(({ source, target }) => ({ source, target }))),
         expandedGroupIds: problem.projection.items
           .filter(
             (i) =>
@@ -133,14 +134,14 @@ export function routingPreferences(problem: LayoutProblem, data: LayoutProblem["
   const aggregatedPreferenceWarnings: string[] = [];
   for (const c of data.constraints) {
     if (c.type === "direction" || c.type === "flow-order") continue;
-    for (const edge of problem.projection.edges.filter((e) => e.originalEdgeIds.includes(c.edgeId))) {
+    for (const edge of problem.projection.edges.filter((e) => e.originalEdges.some((edge) => edge.source === c.source && edge.target === c.target))) {
       if (c.type === "prefer-outer-route") outerEdges.add(edge.id);
       else {
         const side = ["east", "south", "west", "north"].indexOf(c.side),
           previous = portSides.get(edge.id)?.[c.end];
         if (previous !== undefined && previous !== side)
           aggregatedPreferenceWarnings.push(
-            `Aggregated connection ${edge.originalEdgeIds.join(", ")} has conflicting ${c.end} port preferences; the first preference was retained.`,
+            `Aggregated connection ${edge.originalEdges.map(edgePairKey).join(", ")} has conflicting ${c.end} port preferences; the first preference was retained.`,
           );
         else portSides.set(edge.id, { ...portSides.get(edge.id), [c.end]: side });
       }
@@ -164,7 +165,7 @@ export function portWarnings(
         points = geometry.routes[edgeId].points,
         point = end === "source" ? points[0] : points.at(-1)!;
       if (!onPortSide(point, box, side))
-        unmetPreferences.push(`Preferred ${end} port was unavailable for ${edge.originalEdgeIds.join(", ")}.`);
+        unmetPreferences.push(`Preferred ${end} port was unavailable for ${edge.originalEdges.map(edgePairKey).join(", ")}.`);
     }
   }
   return unmetPreferences;

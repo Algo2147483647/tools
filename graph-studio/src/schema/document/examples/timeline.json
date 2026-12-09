@@ -52,7 +52,6 @@
   },
   "edges": [
     {
-      "id": "kickoff-build",
       "source": "kickoff",
       "target": "build",
       "value": "starts",
@@ -65,7 +64,6 @@
       }
     },
     {
-      "id": "build-review",
       "source": "build",
       "target": "review",
       "value": "review at checkpoint",
@@ -78,7 +76,6 @@
       }
     },
     {
-      "id": "build-support",
       "source": "build",
       "target": "support",
       "value": "handover",

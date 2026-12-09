@@ -32,7 +32,7 @@ The following is a complete graph file:
     "request": { "title": "Request", "type": "Input" },
     "build": { "title": "Build", "type": "Process", "define": "Prepare the result." }
   },
-  "edges": [{ "id": "request-build", "source": "request", "target": "build", "value": "starts" }]
+  "edges": [{ "source": "request", "target": "build", "value": "starts" }]
 }
 ```
 
@@ -49,13 +49,12 @@ The following is a complete graph file:
 | `nodes[id].type`           | String                                  | Optional category for filtering and coloring.                                          |
 | Other node fields          | JSON values                             | Preserved custom data, subject to reserved-field and chart-specific checks.            |
 | `edges`                    | Array                                   | Required ordinary relationships; may be empty.                                         |
-| `edges[].id`               | String                                  | Required, unique within ordinary edges.                                                |
 | `edges[].source`, `target` | Node IDs                                | Required, existing, distinct endpoints. Direction is significant.                      |
 | `edges[].value`            | String, finite number, boolean, or null | Optional relation value. Sankey requires a nonnegative number.                         |
 | `edges[].metadata`         | Object                                  | Optional edge extensions.                                                              |
 | `hierarchy_edges`          | Array of `{ id, source, target }`       | Optional parent-to-child membership; see [Compound](charts/compound.md).               |
 
-IDs must be nonempty, have no surrounding whitespace, and contain no commas or line breaks. Use unique JSON object keys; duplicate keys may be overwritten by JSON parsing before validation can inspect them.
+Node IDs must be nonempty, have no surrounding whitespace, and contain no commas or line breaks. Use unique JSON object keys; duplicate keys may be overwritten by JSON parsing before validation can inspect them.
 
 ## Structural validation
 

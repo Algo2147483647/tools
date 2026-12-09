@@ -31,10 +31,10 @@ Use the [shared v3 envelope](../chart-types.md). No Node-link-specific metadata 
     "result": { "title": "Result", "type": "Output" }
   },
   "edges": [
-    { "id": "source-parse", "source": "source", "target": "parse", "value": "text" },
-    { "id": "parse-validate", "source": "parse", "target": "validate", "value": "structure" },
-    { "id": "validate-result", "source": "validate", "target": "result", "value": "accepted" },
-    { "id": "validate-parse", "source": "validate", "target": "parse", "value": "retry" }
+    { "source": "source", "target": "parse", "value": "text" },
+    { "source": "parse", "target": "validate", "value": "structure" },
+    { "source": "validate", "target": "result", "value": "accepted" },
+    { "source": "validate", "target": "parse", "value": "retry" }
   ]
 }
 ```

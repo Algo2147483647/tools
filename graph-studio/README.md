@@ -148,7 +148,7 @@ Graph documents use the strict Graph Studio v3 envelope: `format`, `version`, `n
     "A": { "title": "Root", "type": "Concept" },
     "B": { "title": "Child", "type": "Theorem" }
   },
-  "edges": [{ "id": "edge-ab", "source": "A", "target": "B", "value": "supports" }]
+  "edges": [{ "source": "A", "target": "B", "value": "supports" }]
 }
 ```
 

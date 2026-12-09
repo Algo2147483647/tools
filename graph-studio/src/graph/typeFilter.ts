@@ -1,5 +1,4 @@
 import { getNodeType } from "./accessors";
-import { nextEdgeId } from "./relations";
 import { indexGraphDocument } from "./graphIndex";
 import { projectGraphDocument } from "./serialize";
 import type { GraphChartType, NormalizedDag } from "./types";
@@ -76,7 +75,6 @@ export function projectGraphByType(
     if (targets) targets.push(edge.target);
     else outgoing.set(edge.source, [edge.target]);
   }
-  const usedIds = new Set(doc.edges.map((edge) => edge.id));
   for (const sourceKey of visible) {
     const connected = new Set((outgoing.get(sourceKey) ?? []).filter((key) => visible.has(key)));
     const seen = new Set<string>([sourceKey]);
@@ -87,11 +85,8 @@ export function projectGraphByType(
       seen.add(key);
       if (visible.has(key)) {
         if (!connected.has(key)) {
-          const id = nextEdgeId(usedIds, doc.edges.length + 1);
-          usedIds.add(id);
           connected.add(key);
           doc.edges.push({
-            id,
             source: sourceKey,
             target: key,
             value: TYPE_FILTER_SHORTCUT_RELATION,

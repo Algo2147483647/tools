@@ -155,121 +155,101 @@
   },
   "edges": [
     {
-      "id": "relationship-1",
       "source": "web",
       "target": "gateway",
       "value": "request"
     },
     {
-      "id": "relationship-5",
       "source": "gateway",
       "target": "orders",
       "value": "request"
     },
     {
-      "id": "relationship-7",
       "source": "orders",
       "target": "order-db",
       "value": "write"
     },
     {
-      "id": "relationship-28",
       "source": "orders",
       "target": "events",
       "value": "publish"
     },
     {
-      "id": "relationship-30",
       "source": "events",
       "target": "notifications",
       "value": "event"
     },
     {
-      "id": "relationship-31",
       "source": "notifications",
       "target": "email",
       "value": "send"
     },
     {
-      "id": "relationship-32",
       "source": "events",
       "target": "audit",
       "value": "record"
     },
     {
-      "id": "relationship-33",
       "source": "orders",
       "target": "metrics",
       "value": "telemetry"
     },
     {
-      "id": "relationship-34",
       "source": "gateway",
       "target": "return-case",
       "value": "request"
     },
     {
-      "id": "relationship-35",
       "source": "return-case",
       "target": "orders",
       "value": "lookup"
     },
     {
-      "id": "relationship-36",
       "source": "return-case",
       "target": "case-db",
       "value": "write"
     },
     {
-      "id": "relationship-37",
       "source": "return-case",
       "target": "inspection",
       "value": "review"
     },
     {
-      "id": "relationship-38",
       "source": "inspection",
       "target": "restock",
       "value": "accepted"
     },
     {
-      "id": "relationship-39",
       "source": "restock",
       "target": "stock-db",
       "value": "write"
     },
     {
-      "id": "relationship-40",
       "source": "inspection",
       "target": "refund",
       "value": "approved"
     },
     {
-      "id": "relationship-41",
       "source": "refund",
       "target": "bank",
       "value": "request"
     },
     {
-      "id": "relationship-42",
       "source": "refund",
       "target": "payment-ledger",
       "value": "write"
     },
     {
-      "id": "relationship-43",
       "source": "refund",
       "target": "return-case",
       "value": "refunded"
     },
     {
-      "id": "relationship-44",
       "source": "return-case",
       "target": "events",
       "value": "publish"
     },
     {
-      "id": "relationship-45",
       "source": "refund",
       "target": "metrics",
       "value": "telemetry"
@@ -277,132 +257,106 @@
   ],
   "hierarchy_edges": [
     {
-      "id": "hierarchy:checkout",
       "source": "commerce",
       "target": "checkout"
     },
     {
-      "id": "hierarchy:payments",
       "source": "commerce",
       "target": "payments"
     },
     {
-      "id": "hierarchy:settlement",
       "source": "payments",
       "target": "settlement"
     },
     {
-      "id": "hierarchy:fulfillment",
       "source": "commerce",
       "target": "fulfillment"
     },
     {
-      "id": "hierarchy:warehouse",
       "source": "fulfillment",
       "target": "warehouse"
     },
     {
-      "id": "hierarchy:aftersales",
       "source": "commerce",
       "target": "aftersales"
     },
     {
-      "id": "hierarchy:messaging",
       "source": "platform",
       "target": "messaging"
     },
     {
-      "id": "hierarchy:observability",
       "source": "platform",
       "target": "observability"
     },
     {
-      "id": "hierarchy:web",
       "source": "experience",
       "target": "web"
     },
     {
-      "id": "hierarchy:gateway",
       "source": "experience",
       "target": "gateway"
     },
     {
-      "id": "hierarchy:orders",
       "source": "checkout",
       "target": "orders"
     },
     {
-      "id": "hierarchy:order-db",
       "source": "checkout",
       "target": "order-db"
     },
     {
-      "id": "hierarchy:refund",
       "source": "settlement",
       "target": "refund"
     },
     {
-      "id": "hierarchy:payment-ledger",
       "source": "settlement",
       "target": "payment-ledger"
     },
     {
-      "id": "hierarchy:stock-db",
       "source": "warehouse",
       "target": "stock-db"
     },
     {
-      "id": "hierarchy:restock",
       "source": "warehouse",
       "target": "restock"
     },
     {
-      "id": "hierarchy:return-case",
       "source": "aftersales",
       "target": "return-case"
     },
     {
-      "id": "hierarchy:inspection",
       "source": "aftersales",
       "target": "inspection"
     },
     {
-      "id": "hierarchy:case-db",
       "source": "aftersales",
       "target": "case-db"
     },
     {
-      "id": "hierarchy:events",
       "source": "messaging",
       "target": "events"
     },
     {
-      "id": "hierarchy:notifications",
       "source": "messaging",
       "target": "notifications"
     },
     {
-      "id": "hierarchy:email",
       "source": "messaging",
       "target": "email"
     },
     {
-      "id": "hierarchy:audit",
       "source": "observability",
       "target": "audit"
     },
     {
-      "id": "hierarchy:metrics",
       "source": "observability",
       "target": "metrics"
     },
     {
-      "id": "hierarchy:synthetic-monitor",
       "source": "observability",
       "target": "synthetic-monitor"
     },
     {
-      "id": "hierarchy:bank",
       "source": "partners",
       "target": "bank"
     }

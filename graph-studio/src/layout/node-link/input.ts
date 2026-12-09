@@ -1,3 +1,4 @@
+import { getEdgeKey } from "../../graph/edgeKeys";
 import { getNodeType } from "../../graph/accessors";
 import { DEFAULT_GRAPH_APPEARANCE, type GraphGeometryAppearance } from "../../schema/appearance/defaults";
 import { buildCategoryColorMap } from "../../graph/categoryColors";
@@ -45,7 +46,7 @@ export function prepareNodeLinkInput(input: NodeLinkLayoutInput) {
       ? new Set(Object.keys(sourceDag.nodes))
       : new Set(collectDescendantKeys(layoutDag, layoutRoots));
   const typeColorMap = buildCategoryColorMap(Object.values((input.colorSourceDag ?? sourceDag).nodes).map(getNodeType));
-  const edgeIds = new Map(sourceDag.edges.map((edge) => [JSON.stringify([edge.source, edge.target]), edge.id]));
+  const edgeIds = new Map(sourceDag.edges.map((edge) => [JSON.stringify([edge.source, edge.target]), getEdgeKey(edge)]));
   const visualByKey = buildNodeVisualMap(
     layoutDag,
     reachable,

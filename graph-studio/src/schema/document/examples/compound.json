@@ -32,19 +32,16 @@
   },
   "edges": [
     {
-      "id": "request-validate",
       "source": "request",
       "target": "validate",
       "value": "submit"
     },
     {
-      "id": "validate-database",
       "source": "validate",
       "target": "database",
       "value": "writes"
     },
     {
-      "id": "api-database",
       "source": "api",
       "target": "database",
       "value": "owns access"
@@ -52,17 +49,14 @@
   ],
   "hierarchy_edges": [
     {
-      "id": "platform-api",
       "source": "platform",
       "target": "api"
     },
     {
-      "id": "api-request",
       "source": "api",
       "target": "request"
     },
     {
-      "id": "api-validate",
       "source": "api",
       "target": "validate"
     }

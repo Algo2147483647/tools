@@ -1,3 +1,4 @@
+import { getEdgeKey } from "../../graph/edgeKeys";
 import { getTimelineRelation } from "../../graph/timeline/time";
 import type { TimelineViewSettings } from "../../schema/appearance/types";
 import type { GraphEdge } from "../../graph/types";
@@ -11,17 +12,7 @@ export function routeTimelineEdge(
   axis?: TimelineAxisMap,
   warnings: string[] = [],
   routing: TimelineViewSettings["edgeRouting"] = "avoid",
-): StageEdge {
-  return routeEdge(edge, index, nodes, axis, warnings, routing);
-}
-
-function routeEdge(
-  edge: GraphEdge,
-  index: number,
-  nodes: Record<string, StageNode>,
-  axis?: TimelineAxisMap,
-  warnings: string[] = [],
-  routing: TimelineViewSettings["edgeRouting"] = "avoid",
+  id = getEdgeKey(edge),
 ): StageEdge {
   const source = nodes[edge.source];
   const target = nodes[edge.target];
@@ -40,7 +31,7 @@ function routeEdge(
       if (!data.ports?.some((port) => port.time === time)) (data.ports ??= []).push({ time, y });
       return { time, y };
     }
-    if (time !== undefined) warnings.push(`${edge.id}: time anchor outside ${node.key}; using ${position}.`);
+    if (time !== undefined) warnings.push(`${edge.source} → ${edge.target}: time anchor outside ${node.key}; using ${position}.`);
     return { time: position === "end" ? data.end : data.start, y: position === "end" ? data.endY : data.startY };
   }
   const { time: sourceTime, y: sourceY } = anchor(source, relation.sourceAnchor, relation.sourceTime);
@@ -97,8 +88,7 @@ function routeEdge(
       ? { x: (points[0].x + points[1].x) / 2, y: (points[0].y + points[1].y) / 2 }
       : points[Math.floor(points.length / 2)];
   return {
-    id: edge.id,
-    originalEdgeIds: [edge.id],
+    id,
     source: edge.source,
     target: edge.target,
     weight: edge.value,

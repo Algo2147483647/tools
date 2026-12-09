@@ -9,10 +9,12 @@ export interface RawGraphNode {
   [field: string]: unknown;
 }
 
-export interface GraphEdge {
-  id: string;
+export interface EdgeEndpoints {
   source: NodeKey;
   target: NodeKey;
+}
+
+export interface GraphEdge extends EdgeEndpoints {
   value?: RelationValue;
   metadata?: Record<string, unknown>;
 }
@@ -30,11 +32,7 @@ export interface GraphDocument {
 }
 
 /** Containment only: source is the parent node, target is its direct child. */
-export interface HierarchyEdge {
-  id: string;
-  source: NodeKey;
-  target: NodeKey;
-}
+export type HierarchyEdge = EdgeEndpoints;
 
 export interface CompoundView {
   collapsedGroupIds: string[];

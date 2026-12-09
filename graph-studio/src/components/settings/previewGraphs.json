@@ -25,31 +25,26 @@
     },
     "edges": [
       {
-        "id": "request-validate",
         "source": "request",
         "target": "validate",
         "value": "submit"
       },
       {
-        "id": "request-store",
         "source": "request",
         "target": "store",
         "value": "cached"
       },
       {
-        "id": "validate-reply",
         "source": "validate",
         "target": "reply",
         "value": "valid"
       },
       {
-        "id": "store-reply",
         "source": "store",
         "target": "reply",
         "value": "saved"
       },
       {
-        "id": "reply-validate",
         "source": "reply",
         "target": "validate",
         "value": "retry"
@@ -61,27 +56,22 @@
     "version": 3,
     "hierarchy_edges": [
       {
-        "id": "hierarchy:web",
         "source": "app",
         "target": "web"
       },
       {
-        "id": "hierarchy:api",
         "source": "app",
         "target": "api"
       },
       {
-        "id": "hierarchy:storage",
         "source": "app",
         "target": "storage"
       },
       {
-        "id": "hierarchy:cache",
         "source": "storage",
         "target": "cache"
       },
       {
-        "id": "hierarchy:database",
         "source": "storage",
         "target": "database"
       }
@@ -120,37 +110,31 @@
     },
     "edges": [
       {
-        "id": "web-api",
         "source": "web",
         "target": "api",
         "value": "request"
       },
       {
-        "id": "api-cache",
         "source": "api",
         "target": "cache",
         "value": "read"
       },
       {
-        "id": "api-database",
         "source": "api",
         "target": "database",
         "value": "write"
       },
       {
-        "id": "cache-database",
         "source": "cache",
         "target": "database",
         "value": "refresh"
       },
       {
-        "id": "api-partner",
         "source": "api",
         "target": "partner",
         "value": "notify"
       },
       {
-        "id": "partner-api",
         "source": "partner",
         "target": "api",
         "value": "ack"
@@ -185,31 +169,26 @@
     },
     "edges": [
       {
-        "id": "input-process",
         "source": "input",
         "target": "process",
         "value": 80
       },
       {
-        "id": "input-waste",
         "source": "input",
         "target": "waste",
         "value": 20
       },
       {
-        "id": "process-output",
         "source": "process",
         "target": "output",
         "value": 80
       },
       {
-        "id": "output-process",
         "source": "output",
         "target": "process",
         "value": 10
       },
       {
-        "id": "process-waste",
         "source": "process",
         "target": "waste",
         "value": 10
@@ -270,31 +249,26 @@
     },
     "edges": [
       {
-        "id": "launch-build",
         "source": "launch",
         "target": "build",
         "value": "starts"
       },
       {
-        "id": "build-review",
         "source": "build",
         "target": "review",
         "value": "review"
       },
       {
-        "id": "review-ship",
         "source": "review",
         "target": "ship",
         "value": "approve"
       },
       {
-        "id": "launch-verify",
         "source": "launch",
         "target": "verify",
         "value": "test"
       },
       {
-        "id": "verify-review",
         "source": "verify",
         "target": "review",
         "value": "report"
@@ -379,13 +353,11 @@
     },
     "edges": [
       {
-        "id": "origin-sample",
         "source": "origin",
         "target": "sample",
         "value": "measure"
       },
       {
-        "id": "origin-review",
         "source": "origin",
         "target": "review",
         "value": "estimate",
@@ -398,13 +370,11 @@
         }
       },
       {
-        "id": "sample-output",
         "source": "sample",
         "target": "output",
         "value": "project"
       },
       {
-        "id": "review-output",
         "source": "review",
         "target": "output",
         "value": "compare"

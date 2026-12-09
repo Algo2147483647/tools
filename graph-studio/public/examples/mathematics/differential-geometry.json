@@ -324,7 +324,6 @@
   },
   "edges": [
     {
-      "id": "subject.differential-geometry--dg.smooth",
       "source": "subject.differential-geometry",
       "target": "dg.smooth",
       "value": "contains",
@@ -334,7 +333,6 @@
       }
     },
     {
-      "id": "dg.smooth--dg.tangent",
       "source": "dg.smooth",
       "target": "dg.tangent",
       "value": "prerequisite",
@@ -344,7 +342,6 @@
       }
     },
     {
-      "id": "dg.tangent--dg.rank",
       "source": "dg.tangent",
       "target": "dg.rank",
       "value": "prerequisite",
@@ -354,7 +351,6 @@
       }
     },
     {
-      "id": "dg.tangent--dg.cotangent",
       "source": "dg.tangent",
       "target": "dg.cotangent",
       "value": "prerequisite",
@@ -364,7 +360,6 @@
       }
     },
     {
-      "id": "dg.tangent--dg.flows",
       "source": "dg.tangent",
       "target": "dg.flows",
       "value": "prerequisite",
@@ -374,7 +369,6 @@
       }
     },
     {
-      "id": "dg.cotangent--dg.forms",
       "source": "dg.cotangent",
       "target": "dg.forms",
       "value": "prerequisite",
@@ -384,7 +378,6 @@
       }
     },
     {
-      "id": "dg.forms--dg.orientation",
       "source": "dg.forms",
       "target": "dg.orientation",
       "value": "prerequisite",
@@ -394,7 +387,6 @@
       }
     },
     {
-      "id": "dg.orientation--dg.stokes",
       "source": "dg.orientation",
       "target": "dg.stokes",
       "value": "prerequisite",
@@ -404,7 +396,6 @@
       }
     },
     {
-      "id": "dg.stokes--dg.derham",
       "source": "dg.stokes",
       "target": "dg.derham",
       "value": "prerequisite",
@@ -414,7 +405,6 @@
       }
     },
     {
-      "id": "dg.cotangent--dg.metric",
       "source": "dg.cotangent",
       "target": "dg.metric",
       "value": "prerequisite",
@@ -424,7 +414,6 @@
       }
     },
     {
-      "id": "dg.metric--dg.levi-civita",
       "source": "dg.metric",
       "target": "dg.levi-civita",
       "value": "prerequisite",
@@ -434,7 +423,6 @@
       }
     },
     {
-      "id": "dg.flows--dg.levi-civita",
       "source": "dg.flows",
       "target": "dg.levi-civita",
       "value": "prerequisite",
@@ -444,7 +432,6 @@
       }
     },
     {
-      "id": "dg.levi-civita--dg.geodesics",
       "source": "dg.levi-civita",
       "target": "dg.geodesics",
       "value": "prerequisite",
@@ -454,7 +441,6 @@
       }
     },
     {
-      "id": "dg.levi-civita--dg.curvature",
       "source": "dg.levi-civita",
       "target": "dg.curvature",
       "value": "prerequisite",
@@ -464,7 +450,6 @@
       }
     },
     {
-      "id": "dg.curvature--dg.jacobi",
       "source": "dg.curvature",
       "target": "dg.jacobi",
       "value": "prerequisite",
@@ -474,7 +459,6 @@
       }
     },
     {
-      "id": "dg.geodesics--dg.jacobi",
       "source": "dg.geodesics",
       "target": "dg.jacobi",
       "value": "prerequisite",
@@ -484,7 +468,6 @@
       }
     },
     {
-      "id": "dg.geodesics--dg.hopf-rinow",
       "source": "dg.geodesics",
       "target": "dg.hopf-rinow",
       "value": "prerequisite",
@@ -494,7 +477,6 @@
       }
     },
     {
-      "id": "dg.curvature--dg.gauss-bonnet",
       "source": "dg.curvature",
       "target": "dg.gauss-bonnet",
       "value": "prerequisite",
@@ -504,7 +486,6 @@
       }
     },
     {
-      "id": "dg.stokes--dg.gauss-bonnet",
       "source": "dg.stokes",
       "target": "dg.gauss-bonnet",
       "value": "prerequisite",
@@ -514,7 +495,6 @@
       }
     },
     {
-      "id": "dg.flows--dg.lie",
       "source": "dg.flows",
       "target": "dg.lie",
       "value": "prerequisite",
@@ -524,7 +504,6 @@
       }
     },
     {
-      "id": "dg.cotangent--dg.bundles",
       "source": "dg.cotangent",
       "target": "dg.bundles",
       "value": "prerequisite",
@@ -534,7 +513,6 @@
       }
     },
     {
-      "id": "dg.forms--dg.bundles",
       "source": "dg.forms",
       "target": "dg.bundles",
       "value": "prerequisite",
@@ -544,7 +522,6 @@
       }
     },
     {
-      "id": "dg.rank--dg.sard",
       "source": "dg.rank",
       "target": "dg.sard",
       "value": "prerequisite",
@@ -554,7 +531,6 @@
       }
     },
     {
-      "id": "dg.derham--dg.hodge",
       "source": "dg.derham",
       "target": "dg.hodge",
       "value": "prerequisite",
@@ -564,7 +540,6 @@
       }
     },
     {
-      "id": "dg.metric--dg.hodge",
       "source": "dg.metric",
       "target": "dg.hodge",
       "value": "prerequisite",

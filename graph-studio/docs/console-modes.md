@@ -14,7 +14,7 @@ The single source is `src/ai/tools/catalog.ts`. `schema.ts` validates its JSON S
 | Nodes and edges | Create, copy, rename, delete, fields, ordinary relation sets, edge weights and metadata |
 | Nested | Inspect containment, create/move/rename/dissolve/delete groups, focus and collapse |
 | Timeline | Inspect events, ranges and overlaps; set times, shift with explicit clock units |
-| Sankey | Inspect flows/imbalance/feedback; set and scale numeric flows by edge ID |
+| Sankey | Inspect flows/imbalance/feedback; set and scale numeric flows by source and target node IDs |
 | Spatial | Inspect coordinates and units; set coordinates; translate Cartesian coordinates; change camera |
 | Style | Inspect schema paths, set values, custom CSS/variables, reset and chart-specific presets |
 | View | Inspect scope, type filters, time range, camera, selection and zoom; navigate and switch chart |

@@ -18,9 +18,9 @@ Declare `diagram: "sankey"` to make flow semantics explicit and open the chart a
     "loss": { "title": "Loss" }
   },
   "edges": [
-    { "id": "input", "source": "supply", "target": "process", "value": 100 },
-    { "id": "output", "source": "process", "target": "product", "value": 80 },
-    { "id": "waste", "source": "process", "target": "loss", "value": 20 }
+    { "source": "supply", "target": "process", "value": 100 },
+    { "source": "process", "target": "product", "value": 80 },
+    { "source": "process", "target": "loss", "value": 20 }
   ]
 }
 ```

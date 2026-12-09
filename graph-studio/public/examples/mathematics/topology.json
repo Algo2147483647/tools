@@ -324,7 +324,6 @@
   },
   "edges": [
     {
-      "id": "subject.topology--tp.spaces",
       "source": "subject.topology",
       "target": "tp.spaces",
       "value": "contains",
@@ -334,7 +333,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.metric",
       "source": "tp.spaces",
       "target": "tp.metric",
       "value": "prerequisite",
@@ -344,7 +342,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.subspace",
       "source": "tp.spaces",
       "target": "tp.subspace",
       "value": "prerequisite",
@@ -354,7 +351,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.separation",
       "source": "tp.spaces",
       "target": "tp.separation",
       "value": "prerequisite",
@@ -364,7 +360,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.compact",
       "source": "tp.spaces",
       "target": "tp.compact",
       "value": "prerequisite",
@@ -374,7 +369,6 @@
       }
     },
     {
-      "id": "tp.separation--tp.compact",
       "source": "tp.separation",
       "target": "tp.compact",
       "value": "prerequisite",
@@ -384,7 +378,6 @@
       }
     },
     {
-      "id": "tp.compact--tp.tychonoff",
       "source": "tp.compact",
       "target": "tp.tychonoff",
       "value": "prerequisite",
@@ -394,7 +387,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.tychonoff",
       "source": "tp.subspace",
       "target": "tp.tychonoff",
       "value": "prerequisite",
@@ -404,7 +396,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.connected",
       "source": "tp.spaces",
       "target": "tp.connected",
       "value": "prerequisite",
@@ -414,7 +405,6 @@
       }
     },
     {
-      "id": "tp.separation--tp.metrization",
       "source": "tp.separation",
       "target": "tp.metrization",
       "value": "prerequisite",
@@ -424,7 +414,6 @@
       }
     },
     {
-      "id": "tp.metric--tp.metrization",
       "source": "tp.metric",
       "target": "tp.metrization",
       "value": "prerequisite",
@@ -434,7 +423,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.homotopy",
       "source": "tp.subspace",
       "target": "tp.homotopy",
       "value": "prerequisite",
@@ -444,7 +432,6 @@
       }
     },
     {
-      "id": "tp.homotopy--tp.fundamental",
       "source": "tp.homotopy",
       "target": "tp.fundamental",
       "value": "prerequisite",
@@ -454,7 +441,6 @@
       }
     },
     {
-      "id": "tp.fundamental--tp.van-kampen",
       "source": "tp.fundamental",
       "target": "tp.van-kampen",
       "value": "prerequisite",
@@ -464,7 +450,6 @@
       }
     },
     {
-      "id": "tp.fundamental--tp.coverings",
       "source": "tp.fundamental",
       "target": "tp.coverings",
       "value": "prerequisite",
@@ -474,7 +459,6 @@
       }
     },
     {
-      "id": "tp.separation--tp.manifolds",
       "source": "tp.separation",
       "target": "tp.manifolds",
       "value": "prerequisite",
@@ -484,7 +468,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.manifolds",
       "source": "tp.subspace",
       "target": "tp.manifolds",
       "value": "prerequisite",
@@ -494,7 +477,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.cw",
       "source": "tp.subspace",
       "target": "tp.cw",
       "value": "prerequisite",
@@ -504,7 +486,6 @@
       }
     },
     {
-      "id": "tp.homotopy--tp.cw",
       "source": "tp.homotopy",
       "target": "tp.cw",
       "value": "prerequisite",
@@ -514,7 +495,6 @@
       }
     },
     {
-      "id": "tp.homotopy--tp.homology",
       "source": "tp.homotopy",
       "target": "tp.homology",
       "value": "prerequisite",
@@ -524,7 +504,6 @@
       }
     },
     {
-      "id": "tp.homology--tp.exact",
       "source": "tp.homology",
       "target": "tp.exact",
       "value": "prerequisite",
@@ -534,7 +513,6 @@
       }
     },
     {
-      "id": "tp.exact--tp.excision",
       "source": "tp.exact",
       "target": "tp.excision",
       "value": "prerequisite",
@@ -544,7 +522,6 @@
       }
     },
     {
-      "id": "tp.excision--tp.mayer-vietoris",
       "source": "tp.excision",
       "target": "tp.mayer-vietoris",
       "value": "prerequisite",
@@ -554,7 +531,6 @@
       }
     },
     {
-      "id": "tp.homology--tp.cohomology",
       "source": "tp.homology",
       "target": "tp.cohomology",
       "value": "prerequisite",
@@ -564,7 +540,6 @@
       }
     },
     {
-      "id": "tp.manifolds--tp.poincare",
       "source": "tp.manifolds",
       "target": "tp.poincare",
       "value": "prerequisite",
@@ -574,7 +549,6 @@
       }
     },
     {
-      "id": "tp.cohomology--tp.poincare",
       "source": "tp.cohomology",
       "target": "tp.poincare",
       "value": "prerequisite",
@@ -584,7 +558,6 @@
       }
     },
     {
-      "id": "tp.exact--tp.poincare",
       "source": "tp.exact",
       "target": "tp.poincare",
       "value": "prerequisite",

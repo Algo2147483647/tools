@@ -89,15 +89,16 @@ export function compileConstraints(
       data.constraints = data.constraints.filter((old) => old.type !== c.type || old.scopeId !== c.scopeId);
       data.constraints.push(c);
     } else {
-      const edge = problem.projection.edges.find((e) => e.originalEdgeIds.includes(c.edgeId));
+      const edge = problem.projection.edges.find((e) => e.originalEdges.some((edge) => edge.source === c.source && edge.target === c.target));
       if (!edge || (!members.has(edge.source) && !members.has(edge.target)))
-        throw new Error(`Edge is not visible in the layout scope: ${c.edgeId}.`);
+        throw new Error(`Edge is not visible in the layout scope: ${c.source} → ${c.target}.`);
       data.constraints = data.constraints.filter(
         (old) =>
           !(
             old.type === c.type &&
-            "edgeId" in old &&
-            old.edgeId === c.edgeId &&
+            "source" in old &&
+            old.source === c.source &&
+            old.target === c.target &&
             (c.type !== "port-side" || (old.type === "port-side" && old.end === c.end))
           ),
       );

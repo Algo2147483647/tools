@@ -342,7 +342,6 @@
   },
   "edges": [
     {
-      "id": "subject.real-analysis--ra.completeness",
       "source": "subject.real-analysis",
       "target": "ra.completeness",
       "value": "contains",
@@ -352,7 +351,6 @@
       }
     },
     {
-      "id": "subject.real-analysis--ra.measure",
       "source": "subject.real-analysis",
       "target": "ra.measure",
       "value": "contains",
@@ -362,7 +360,6 @@
       }
     },
     {
-      "id": "ra.completeness--ra.metric",
       "source": "ra.completeness",
       "target": "ra.metric",
       "value": "prerequisite",
@@ -372,7 +369,6 @@
       }
     },
     {
-      "id": "ra.metric--ra.uniform",
       "source": "ra.metric",
       "target": "ra.uniform",
       "value": "prerequisite",
@@ -382,7 +378,6 @@
       }
     },
     {
-      "id": "ra.uniform--ra.ascoli",
       "source": "ra.uniform",
       "target": "ra.ascoli",
       "value": "prerequisite",
@@ -392,7 +387,6 @@
       }
     },
     {
-      "id": "ra.measure--ra.outer",
       "source": "ra.measure",
       "target": "ra.outer",
       "value": "prerequisite",
@@ -402,7 +396,6 @@
       }
     },
     {
-      "id": "ra.outer--ra.integral",
       "source": "ra.outer",
       "target": "ra.integral",
       "value": "prerequisite",
@@ -412,7 +405,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.mct",
       "source": "ra.integral",
       "target": "ra.mct",
       "value": "prerequisite",
@@ -422,7 +414,6 @@
       }
     },
     {
-      "id": "ra.mct--ra.fatou",
       "source": "ra.mct",
       "target": "ra.fatou",
       "value": "prerequisite",
@@ -432,7 +423,6 @@
       }
     },
     {
-      "id": "ra.fatou--ra.dct",
       "source": "ra.fatou",
       "target": "ra.dct",
       "value": "prerequisite",
@@ -442,7 +432,6 @@
       }
     },
     {
-      "id": "ra.mct--ra.fubini",
       "source": "ra.mct",
       "target": "ra.fubini",
       "value": "prerequisite",
@@ -452,7 +441,6 @@
       }
     },
     {
-      "id": "ra.dct--ra.fubini",
       "source": "ra.dct",
       "target": "ra.fubini",
       "value": "prerequisite",
@@ -462,7 +450,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.lp",
       "source": "ra.integral",
       "target": "ra.lp",
       "value": "prerequisite",
@@ -472,7 +459,6 @@
       }
     },
     {
-      "id": "ra.lp--ra.holder",
       "source": "ra.lp",
       "target": "ra.holder",
       "value": "prerequisite",
@@ -482,7 +468,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.rn",
       "source": "ra.integral",
       "target": "ra.rn",
       "value": "prerequisite",
@@ -492,7 +477,6 @@
       }
     },
     {
-      "id": "ra.measure--ra.signed",
       "source": "ra.measure",
       "target": "ra.signed",
       "value": "prerequisite",
@@ -502,7 +486,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.signed",
       "source": "ra.integral",
       "target": "ra.signed",
       "value": "prerequisite",
@@ -512,7 +495,6 @@
       }
     },
     {
-      "id": "ra.measure--ra.egorov",
       "source": "ra.measure",
       "target": "ra.egorov",
       "value": "prerequisite",
@@ -522,7 +504,6 @@
       }
     },
     {
-      "id": "ra.uniform--ra.egorov",
       "source": "ra.uniform",
       "target": "ra.egorov",
       "value": "prerequisite",
@@ -532,7 +513,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.differentiation",
       "source": "ra.integral",
       "target": "ra.differentiation",
       "value": "prerequisite",
@@ -542,7 +522,6 @@
       }
     },
     {
-      "id": "ra.differentiation--ra.absolute-continuity",
       "source": "ra.differentiation",
       "target": "ra.absolute-continuity",
       "value": "prerequisite",
@@ -552,7 +531,6 @@
       }
     },
     {
-      "id": "ra.lp--ra.fourier",
       "source": "ra.lp",
       "target": "ra.fourier",
       "value": "prerequisite",
@@ -562,7 +540,6 @@
       }
     },
     {
-      "id": "ra.dct--ra.fourier",
       "source": "ra.dct",
       "target": "ra.fourier",
       "value": "prerequisite",
@@ -572,7 +549,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.distributions",
       "source": "ra.integral",
       "target": "ra.distributions",
       "value": "prerequisite",
@@ -582,7 +558,6 @@
       }
     },
     {
-      "id": "ra.distributions--ra.sobolev",
       "source": "ra.distributions",
       "target": "ra.sobolev",
       "value": "prerequisite",
@@ -592,7 +567,6 @@
       }
     },
     {
-      "id": "ra.lp--ra.sobolev",
       "source": "ra.lp",
       "target": "ra.sobolev",
       "value": "prerequisite",

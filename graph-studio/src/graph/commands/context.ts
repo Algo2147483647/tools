@@ -1,5 +1,4 @@
 import { validateNodeFields, validateNodeKey } from "../normalize";
-import { nextEdgeId } from "../relations";
 import { DEFAULT_RELATION_VALUE, type NormalizedDag, type RelationValue } from "../types";
 
 import type { GraphDocument } from "../types";
@@ -43,10 +42,7 @@ export function createCommandContext(source: NormalizedDag, document: GraphDocum
     if (source === target) throw new Error("A node cannot reference itself.");
     const edge = document.edges.find((edge) => edge.source === source && edge.target === target);
     if (edge) edge.value = value;
-    else {
-      const id = nextEdgeId(new Set(document.edges.map((edge) => edge.id)), document.edges.length + 1);
-      document.edges.push({ id, source, target, value });
-    }
+    else document.edges.push({ source, target, value });
   };
 
   return {

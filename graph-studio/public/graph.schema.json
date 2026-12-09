@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Graph Studio document v3",
-  "description": "Runtime validation also checks unique edge IDs and directed endpoint pairs, endpoint existence, and no self-loops. Sankey diagrams additionally require finite non-negative flow values, finite node totals. Cycles are supported as return flows.",
+  "description": "Runtime validation also checks unique directed endpoint pairs, endpoint existence, and no self-loops. Sankey diagrams additionally require finite non-negative flow values, finite node totals. Cycles are supported as return flows.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -204,15 +204,10 @@
         "type": "object",
         "additionalProperties": false,
         "required": [
-          "id",
           "source",
           "target"
         ],
         "properties": {
-          "id": {
-            "type": "string",
-            "minLength": 1
-          },
           "source": {
             "type": "string",
             "minLength": 1
@@ -352,14 +347,10 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "id",
         "source",
         "target"
       ],
       "properties": {
-        "id": {
-          "$ref": "#/$defs/id"
-        },
         "source": {
           "$ref": "#/$defs/id"
         },

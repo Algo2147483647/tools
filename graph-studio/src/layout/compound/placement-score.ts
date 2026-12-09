@@ -1,3 +1,4 @@
+import { getEdgeKey } from "../../graph/edgeKeys";
 import type { CompoundBox } from "../../graph/compound/geometry";
 import type { CompoundProjection } from "../../graph/compound/projection";
 import type { RectangleArrangement } from "./rectangle-packing";
@@ -32,6 +33,14 @@ export function createPlacementScore(
   },
 ): PlacementScore {
   const cache = new Map<string, number>();
+  const localEdges = context
+    ? []
+    : edges
+        .filter(([source, target]) => source !== target)
+        .map(([source, target]) => {
+          const endpoints = { source, target };
+          return { ...endpoints, id: getEdgeKey(endpoints), label: "", originalEdges: [endpoints] };
+        });
   const score: PlacementScore = (input) => {
     const layout = normalizePlacement(input);
     const signature = JSON.stringify([...layout.boxes].sort(([a], [b]) => a.localeCompare(b)));
@@ -61,11 +70,9 @@ export function createPlacementScore(
             external: false,
             depth: 0,
             leafCount: 1,
-            internalEdgeIds: [],
+            internalEdgeCount: 0,
           })),
-          edges: edges
-            .filter(([a, b]) => a !== b && boxes.has(a) && boxes.has(b))
-            .map(([source, target], i) => ({ id: String(i), source, target, label: "", originalEdgeIds: [String(i)] })),
+          edges: localEdges.filter(({ source, target }) => boxes.has(source) && boxes.has(target)),
           representative: new Map(),
           focusGroupId: null,
         };

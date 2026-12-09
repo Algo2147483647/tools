@@ -23,7 +23,7 @@ Select **Settings > Chart type > Spatial**, or provide `metadata.space` to open 
     "sample": { "title": "Sample", "type": "Measurement", "space": [1, 2, 3] },
     "pending": { "title": "Unpositioned", "type": "Measurement" }
   },
-  "edges": [{ "id": "origin-sample", "source": "origin", "target": "sample" }]
+  "edges": [{ "source": "origin", "target": "sample" }]
 }
 ```
 

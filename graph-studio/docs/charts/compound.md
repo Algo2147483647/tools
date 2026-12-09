@@ -19,31 +19,30 @@ Use the [shared v3 envelope](../chart-types.md) and add `hierarchy_edges`:
     "database": { "title": "Database", "type": "Storage" }
   },
   "hierarchy_edges": [
-    { "id": "platform-api", "source": "platform", "target": "api" },
-    { "id": "platform-worker", "source": "platform", "target": "worker" }
+    { "source": "platform", "target": "api" },
+    { "source": "platform", "target": "worker" }
   ],
   "edges": [
-    { "id": "api-worker", "source": "api", "target": "worker", "value": "dispatches" },
-    { "id": "worker-database", "source": "worker", "target": "database", "value": "writes" },
-    { "id": "platform-database", "source": "platform", "target": "database", "value": "owns access" }
+    { "source": "api", "target": "worker", "value": "dispatches" },
+    { "source": "worker", "target": "database", "value": "writes" },
+    { "source": "platform", "target": "database", "value": "owns access" }
   ]
 }
 ```
 
 | Membership field        | Rule                                                      |
 | ----------------------- | --------------------------------------------------------- |
-| `hierarchy_edges[].id`  | Required string, unique within the membership collection. |
 | `source`                | Existing parent node ID.                                  |
 | `target`                | Existing direct child node ID.                            |
 | Other membership fields | Not accepted.                                             |
 
-Each child has at most one parent. Missing endpoints, self-containment, duplicate membership IDs, multiple parents, and containment cycles are rejected. Nodes without parents belong to an implicit root. The old `hierarchy` object is rejected.
+Each child has at most one parent. Missing endpoints, self-containment, multiple parents, and containment cycles are rejected. Nodes without parents belong to an implicit root. The old `hierarchy` object is rejected.
 
 Ordinary edges can cross group boundaries or connect a group to its descendant. Ordinary cycles remain valid. Membership is not an ordinary incoming/outgoing relationship and does not imply a dependency.
 
 ## Expanded, collapsed, and focused views
 
-An expanded group draws a container around its visible descendants. A collapsed group draws a card representing the group and its hidden descendants. Edges are projected onto visible representatives and aggregated by directed endpoint pair while retaining their underlying edge IDs and values. Internal relationships remain in the document and can contribute to group statistics.
+An expanded group draws a container around its visible descendants. A collapsed group draws a card representing the group and its hidden descendants. Edges are projected onto visible representatives and aggregated by directed endpoint pair while retaining their underlying endpoints and values. Internal relationships remain in the document and can contribute to group statistics.
 
 Entering a group shows only its descendants and relationships between them. Outside nodes, boundary relationships and relationships attached to the focused container itself are hidden. Type filtering retains ancestor containers needed to represent visible members. Collapse and focus are view preferences, not membership edits.
 
@@ -76,7 +75,7 @@ Settings files use `graph-studio-layout-settings` version 1. The association is 
 }
 ```
 
-`method` is `automatic`, and direction is `AUTO`, `RIGHT` or `DOWN`. At most 500 declarative constraints are supported: `direction` with nullable `scopeId`; `flow-order` with `scopeId` and at least two sibling `nodeIds`; `prefer-outer-route` with `edgeId`; and `port-side` with `edgeId`, `end` and `side`. All use `strength: "soft"`. Flow order adds precedence between the named siblings and may leave other siblings unlisted. Real relationships remain part of placement and routing, including branches and feedback. Outer routing prefers a nearby corridor only when its detour is bounded; it does not force a canvas-wide loop.
+`method` is `automatic`, and direction is `AUTO`, `RIGHT` or `DOWN`. At most 500 declarative constraints are supported: `direction` with nullable `scopeId`; `flow-order` with `scopeId` and at least two sibling `nodeIds`; `prefer-outer-route` with `source` and `target`; and `port-side` with `source` and `target`, plus `end` and `side` for the port. All use `strength: "soft"`. Flow order adds precedence between the named siblings and may leave other siblings unlisted. Real relationships remain part of placement and routing, including branches and feedback. Outer routing prefers a nearby corridor only when its detour is bounded; it does not force a canvas-wide loop.
 
 Chart configuration is independent of graph data. `metadata.layout` links a chart-specific settings JSON. **Update current layout**, beside the title, saves only method, direction and port mode. No positions, routing plans or geometry are persisted. Retired file formats are rejected. A new association is saved through normal graph Save.
 

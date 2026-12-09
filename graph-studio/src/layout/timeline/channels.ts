@@ -18,7 +18,6 @@ interface Connection {
   source: ChannelEvent;
   target: ChannelEvent;
   priority: number;
-  id: string;
 }
 
 const compareKeys = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
@@ -47,7 +46,7 @@ export function assignTimelineChannels(input: {
     if (!source || !target || source === target) continue;
     const kind = getTimelineRelation(edge.metadata).kind;
     const priority = kind === "sequence" ? 0 : kind === "dependency" ? 1 : kind === "rendezvous" ? 2 : 3;
-    const connection = { source, target, priority, id: edge.id };
+    const connection = { source, target, priority };
     connections.push(connection);
     // Same-time and backward edges retain their routes, but cannot become vertical continuations.
     if (priority > 1 || source.start >= target.start) continue;
@@ -56,7 +55,7 @@ export function assignTimelineChannels(input: {
   }
   const primary = new Map<string, Connection>();
   for (const [key, links] of outgoing) {
-    links.sort((a, b) => a.priority - b.priority || compareEvents(a.target, b.target) || compareKeys(a.id, b.id));
+    links.sort((a, b) => a.priority - b.priority || compareEvents(a.target, b.target));
     primary.set(key, links[0]);
   }
 
@@ -83,7 +82,7 @@ export function assignTimelineChannels(input: {
       (a, b) =>
         a.priority - b.priority ||
         compareEvents(chainByKey.get(a.source.key)!.events[0], chainByKey.get(b.source.key)!.events[0]) ||
-        compareKeys(a.id, b.id),
+        compareKeys(a.source.key, b.source.key),
     );
     let chain = candidates.length ? chainByKey.get(candidates[0].source.key)! : undefined;
     if (chain) {

@@ -57,7 +57,7 @@ export function prepareCompound(input: CompoundInput) {
     detailLineHeight = Math.ceil(detailFont.size * 1.2);
   const visuals = new Map<string, { title: string; detail: string; width: number }>();
   for (const item of projection.items) {
-    const internalEdgeCount = item.internalEdgeIds.length;
+    const internalEdgeCount = item.internalEdgeCount;
     const detail = `${item.leafCount} node${item.leafCount === 1 ? "" : "s"} · ${internalEdgeCount} internal edge${internalEdgeCount === 1 ? "" : "s"}`;
     const visual = getNodeVisual(
       item.id,

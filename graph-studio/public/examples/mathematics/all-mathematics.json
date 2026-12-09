@@ -3100,7 +3100,6 @@
   },
   "edges": [
     {
-      "id": "mathematics--subject.complex-analysis",
       "source": "mathematics",
       "target": "subject.complex-analysis",
       "value": "contains",
@@ -3110,7 +3109,6 @@
       }
     },
     {
-      "id": "mathematics--subject.real-analysis",
       "source": "mathematics",
       "target": "subject.real-analysis",
       "value": "contains",
@@ -3120,7 +3118,6 @@
       }
     },
     {
-      "id": "mathematics--subject.functional-analysis",
       "source": "mathematics",
       "target": "subject.functional-analysis",
       "value": "contains",
@@ -3130,7 +3127,6 @@
       }
     },
     {
-      "id": "mathematics--subject.group-theory",
       "source": "mathematics",
       "target": "subject.group-theory",
       "value": "contains",
@@ -3140,7 +3136,6 @@
       }
     },
     {
-      "id": "mathematics--subject.number-theory",
       "source": "mathematics",
       "target": "subject.number-theory",
       "value": "contains",
@@ -3150,7 +3145,6 @@
       }
     },
     {
-      "id": "mathematics--subject.probability-theory",
       "source": "mathematics",
       "target": "subject.probability-theory",
       "value": "contains",
@@ -3160,7 +3154,6 @@
       }
     },
     {
-      "id": "mathematics--subject.set-theory-logic",
       "source": "mathematics",
       "target": "subject.set-theory-logic",
       "value": "contains",
@@ -3170,7 +3163,6 @@
       }
     },
     {
-      "id": "mathematics--subject.topology",
       "source": "mathematics",
       "target": "subject.topology",
       "value": "contains",
@@ -3180,7 +3172,6 @@
       }
     },
     {
-      "id": "mathematics--subject.differential-geometry",
       "source": "mathematics",
       "target": "subject.differential-geometry",
       "value": "contains",
@@ -3190,7 +3181,6 @@
       }
     },
     {
-      "id": "mathematics--subject.algebraic-geometry",
       "source": "mathematics",
       "target": "subject.algebraic-geometry",
       "value": "contains",
@@ -3200,7 +3190,6 @@
       }
     },
     {
-      "id": "subject.complex-analysis--ca.holomorphic",
       "source": "subject.complex-analysis",
       "target": "ca.holomorphic",
       "value": "contains",
@@ -3210,7 +3199,6 @@
       }
     },
     {
-      "id": "subject.real-analysis--ra.completeness",
       "source": "subject.real-analysis",
       "target": "ra.completeness",
       "value": "contains",
@@ -3220,7 +3208,6 @@
       }
     },
     {
-      "id": "subject.real-analysis--ra.measure",
       "source": "subject.real-analysis",
       "target": "ra.measure",
       "value": "contains",
@@ -3230,7 +3217,6 @@
       }
     },
     {
-      "id": "subject.functional-analysis--fa.banach",
       "source": "subject.functional-analysis",
       "target": "fa.banach",
       "value": "contains",
@@ -3240,7 +3226,6 @@
       }
     },
     {
-      "id": "subject.functional-analysis--fa.baire",
       "source": "subject.functional-analysis",
       "target": "fa.baire",
       "value": "contains",
@@ -3250,7 +3235,6 @@
       }
     },
     {
-      "id": "subject.group-theory--gt.groups",
       "source": "subject.group-theory",
       "target": "gt.groups",
       "value": "contains",
@@ -3260,7 +3244,6 @@
       }
     },
     {
-      "id": "subject.number-theory--nt.divisibility",
       "source": "subject.number-theory",
       "target": "nt.divisibility",
       "value": "contains",
@@ -3270,7 +3253,6 @@
       }
     },
     {
-      "id": "subject.number-theory--nt.number-fields",
       "source": "subject.number-theory",
       "target": "nt.number-fields",
       "value": "contains",
@@ -3280,7 +3262,6 @@
       }
     },
     {
-      "id": "subject.number-theory--nt.elliptic",
       "source": "subject.number-theory",
       "target": "nt.elliptic",
       "value": "contains",
@@ -3290,7 +3271,6 @@
       }
     },
     {
-      "id": "subject.probability-theory--pr.space",
       "source": "subject.probability-theory",
       "target": "pr.space",
       "value": "contains",
@@ -3300,7 +3280,6 @@
       }
     },
     {
-      "id": "subject.set-theory-logic--sl.sets",
       "source": "subject.set-theory-logic",
       "target": "sl.sets",
       "value": "contains",
@@ -3310,7 +3289,6 @@
       }
     },
     {
-      "id": "subject.topology--tp.spaces",
       "source": "subject.topology",
       "target": "tp.spaces",
       "value": "contains",
@@ -3320,7 +3298,6 @@
       }
     },
     {
-      "id": "subject.differential-geometry--dg.smooth",
       "source": "subject.differential-geometry",
       "target": "dg.smooth",
       "value": "contains",
@@ -3330,7 +3307,6 @@
       }
     },
     {
-      "id": "subject.algebraic-geometry--ag.rings",
       "source": "subject.algebraic-geometry",
       "target": "ag.rings",
       "value": "contains",
@@ -3340,7 +3316,6 @@
       }
     },
     {
-      "id": "ra.metric--ca.holomorphic",
       "source": "ra.metric",
       "target": "ca.holomorphic",
       "value": "prerequisite",
@@ -3350,7 +3325,6 @@
       }
     },
     {
-      "id": "ca.holomorphic--ca.cr",
       "source": "ca.holomorphic",
       "target": "ca.cr",
       "value": "prerequisite",
@@ -3360,7 +3334,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.series",
       "source": "ca.cauchy-formula",
       "target": "ca.series",
       "value": "prerequisite",
@@ -3370,7 +3343,6 @@
       }
     },
     {
-      "id": "ra.uniform--ca.series",
       "source": "ra.uniform",
       "target": "ca.series",
       "value": "prerequisite",
@@ -3380,7 +3352,6 @@
       }
     },
     {
-      "id": "ca.holomorphic--ca.contours",
       "source": "ca.holomorphic",
       "target": "ca.contours",
       "value": "prerequisite",
@@ -3390,7 +3361,6 @@
       }
     },
     {
-      "id": "ca.contours--ca.cauchy",
       "source": "ca.contours",
       "target": "ca.cauchy",
       "value": "prerequisite",
@@ -3400,7 +3370,6 @@
       }
     },
     {
-      "id": "ca.cauchy--ca.cauchy-formula",
       "source": "ca.cauchy",
       "target": "ca.cauchy-formula",
       "value": "prerequisite",
@@ -3410,7 +3379,6 @@
       }
     },
     {
-      "id": "ca.series--ca.identity",
       "source": "ca.series",
       "target": "ca.identity",
       "value": "prerequisite",
@@ -3420,7 +3388,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.liouville",
       "source": "ca.cauchy-formula",
       "target": "ca.liouville",
       "value": "prerequisite",
@@ -3430,7 +3397,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.maximum",
       "source": "ca.cauchy-formula",
       "target": "ca.maximum",
       "value": "prerequisite",
@@ -3440,7 +3406,6 @@
       }
     },
     {
-      "id": "ca.series--ca.singularities",
       "source": "ca.series",
       "target": "ca.singularities",
       "value": "prerequisite",
@@ -3450,7 +3415,6 @@
       }
     },
     {
-      "id": "ca.singularities--ca.residues",
       "source": "ca.singularities",
       "target": "ca.residues",
       "value": "prerequisite",
@@ -3460,7 +3424,6 @@
       }
     },
     {
-      "id": "ca.contours--ca.residues",
       "source": "ca.contours",
       "target": "ca.residues",
       "value": "prerequisite",
@@ -3470,7 +3433,6 @@
       }
     },
     {
-      "id": "ca.residues--ca.argument",
       "source": "ca.residues",
       "target": "ca.argument",
       "value": "prerequisite",
@@ -3480,7 +3442,6 @@
       }
     },
     {
-      "id": "ca.argument--ca.rouche",
       "source": "ca.argument",
       "target": "ca.rouche",
       "value": "prerequisite",
@@ -3490,7 +3451,6 @@
       }
     },
     {
-      "id": "ca.maximum--ca.schwarz",
       "source": "ca.maximum",
       "target": "ca.schwarz",
       "value": "prerequisite",
@@ -3500,7 +3460,6 @@
       }
     },
     {
-      "id": "ca.cauchy-formula--ca.normal",
       "source": "ca.cauchy-formula",
       "target": "ca.normal",
       "value": "prerequisite",
@@ -3510,7 +3469,6 @@
       }
     },
     {
-      "id": "ra.ascoli--ca.normal",
       "source": "ra.ascoli",
       "target": "ca.normal",
       "value": "prerequisite",
@@ -3520,7 +3478,6 @@
       }
     },
     {
-      "id": "ca.normal--ca.riemann-mapping",
       "source": "ca.normal",
       "target": "ca.riemann-mapping",
       "value": "prerequisite",
@@ -3530,7 +3487,6 @@
       }
     },
     {
-      "id": "ca.schwarz--ca.riemann-mapping",
       "source": "ca.schwarz",
       "target": "ca.riemann-mapping",
       "value": "prerequisite",
@@ -3540,7 +3496,6 @@
       }
     },
     {
-      "id": "ca.identity--ca.continuation",
       "source": "ca.identity",
       "target": "ca.continuation",
       "value": "prerequisite",
@@ -3550,7 +3505,6 @@
       }
     },
     {
-      "id": "tp.homotopy--ca.continuation",
       "source": "tp.homotopy",
       "target": "ca.continuation",
       "value": "prerequisite",
@@ -3560,7 +3514,6 @@
       }
     },
     {
-      "id": "ca.cr--ca.harmonic",
       "source": "ca.cr",
       "target": "ca.harmonic",
       "value": "prerequisite",
@@ -3570,7 +3523,6 @@
       }
     },
     {
-      "id": "ca.cauchy--ca.harmonic",
       "source": "ca.cauchy",
       "target": "ca.harmonic",
       "value": "prerequisite",
@@ -3580,7 +3532,6 @@
       }
     },
     {
-      "id": "ca.continuation--ca.riemann-surfaces",
       "source": "ca.continuation",
       "target": "ca.riemann-surfaces",
       "value": "prerequisite",
@@ -3590,7 +3541,6 @@
       }
     },
     {
-      "id": "tp.manifolds--ca.riemann-surfaces",
       "source": "tp.manifolds",
       "target": "ca.riemann-surfaces",
       "value": "prerequisite",
@@ -3600,7 +3550,6 @@
       }
     },
     {
-      "id": "ca.singularities--ca.mittag-leffler",
       "source": "ca.singularities",
       "target": "ca.mittag-leffler",
       "value": "prerequisite",
@@ -3610,7 +3559,6 @@
       }
     },
     {
-      "id": "ca.normal--ca.mittag-leffler",
       "source": "ca.normal",
       "target": "ca.mittag-leffler",
       "value": "prerequisite",
@@ -3620,7 +3568,6 @@
       }
     },
     {
-      "id": "sl.sets--ra.completeness",
       "source": "sl.sets",
       "target": "ra.completeness",
       "value": "prerequisite",
@@ -3630,7 +3577,6 @@
       }
     },
     {
-      "id": "ra.completeness--ra.metric",
       "source": "ra.completeness",
       "target": "ra.metric",
       "value": "prerequisite",
@@ -3640,7 +3586,6 @@
       }
     },
     {
-      "id": "ra.metric--ra.uniform",
       "source": "ra.metric",
       "target": "ra.uniform",
       "value": "prerequisite",
@@ -3650,7 +3595,6 @@
       }
     },
     {
-      "id": "ra.uniform--ra.ascoli",
       "source": "ra.uniform",
       "target": "ra.ascoli",
       "value": "prerequisite",
@@ -3660,7 +3604,6 @@
       }
     },
     {
-      "id": "tp.compact--ra.ascoli",
       "source": "tp.compact",
       "target": "ra.ascoli",
       "value": "prerequisite",
@@ -3670,7 +3613,6 @@
       }
     },
     {
-      "id": "sl.sets--ra.measure",
       "source": "sl.sets",
       "target": "ra.measure",
       "value": "prerequisite",
@@ -3680,7 +3622,6 @@
       }
     },
     {
-      "id": "ra.measure--ra.outer",
       "source": "ra.measure",
       "target": "ra.outer",
       "value": "prerequisite",
@@ -3690,7 +3631,6 @@
       }
     },
     {
-      "id": "ra.outer--ra.integral",
       "source": "ra.outer",
       "target": "ra.integral",
       "value": "prerequisite",
@@ -3700,7 +3640,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.mct",
       "source": "ra.integral",
       "target": "ra.mct",
       "value": "prerequisite",
@@ -3710,7 +3649,6 @@
       }
     },
     {
-      "id": "ra.mct--ra.fatou",
       "source": "ra.mct",
       "target": "ra.fatou",
       "value": "prerequisite",
@@ -3720,7 +3658,6 @@
       }
     },
     {
-      "id": "ra.fatou--ra.dct",
       "source": "ra.fatou",
       "target": "ra.dct",
       "value": "prerequisite",
@@ -3730,7 +3667,6 @@
       }
     },
     {
-      "id": "ra.mct--ra.fubini",
       "source": "ra.mct",
       "target": "ra.fubini",
       "value": "prerequisite",
@@ -3740,7 +3676,6 @@
       }
     },
     {
-      "id": "ra.dct--ra.fubini",
       "source": "ra.dct",
       "target": "ra.fubini",
       "value": "prerequisite",
@@ -3750,7 +3685,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.lp",
       "source": "ra.integral",
       "target": "ra.lp",
       "value": "prerequisite",
@@ -3760,7 +3694,6 @@
       }
     },
     {
-      "id": "ra.lp--ra.holder",
       "source": "ra.lp",
       "target": "ra.holder",
       "value": "prerequisite",
@@ -3770,7 +3703,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.rn",
       "source": "ra.integral",
       "target": "ra.rn",
       "value": "prerequisite",
@@ -3780,7 +3712,6 @@
       }
     },
     {
-      "id": "ra.measure--ra.signed",
       "source": "ra.measure",
       "target": "ra.signed",
       "value": "prerequisite",
@@ -3790,7 +3721,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.signed",
       "source": "ra.integral",
       "target": "ra.signed",
       "value": "prerequisite",
@@ -3800,7 +3730,6 @@
       }
     },
     {
-      "id": "ra.measure--ra.egorov",
       "source": "ra.measure",
       "target": "ra.egorov",
       "value": "prerequisite",
@@ -3810,7 +3739,6 @@
       }
     },
     {
-      "id": "ra.uniform--ra.egorov",
       "source": "ra.uniform",
       "target": "ra.egorov",
       "value": "prerequisite",
@@ -3820,7 +3748,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.differentiation",
       "source": "ra.integral",
       "target": "ra.differentiation",
       "value": "prerequisite",
@@ -3830,7 +3757,6 @@
       }
     },
     {
-      "id": "ra.differentiation--ra.absolute-continuity",
       "source": "ra.differentiation",
       "target": "ra.absolute-continuity",
       "value": "prerequisite",
@@ -3840,7 +3766,6 @@
       }
     },
     {
-      "id": "ra.lp--ra.fourier",
       "source": "ra.lp",
       "target": "ra.fourier",
       "value": "prerequisite",
@@ -3850,7 +3775,6 @@
       }
     },
     {
-      "id": "ra.dct--ra.fourier",
       "source": "ra.dct",
       "target": "ra.fourier",
       "value": "prerequisite",
@@ -3860,7 +3784,6 @@
       }
     },
     {
-      "id": "ra.integral--ra.distributions",
       "source": "ra.integral",
       "target": "ra.distributions",
       "value": "prerequisite",
@@ -3870,7 +3793,6 @@
       }
     },
     {
-      "id": "ra.distributions--ra.sobolev",
       "source": "ra.distributions",
       "target": "ra.sobolev",
       "value": "prerequisite",
@@ -3880,7 +3802,6 @@
       }
     },
     {
-      "id": "ra.lp--ra.sobolev",
       "source": "ra.lp",
       "target": "ra.sobolev",
       "value": "prerequisite",
@@ -3890,7 +3811,6 @@
       }
     },
     {
-      "id": "ra.lp--fa.banach",
       "source": "ra.lp",
       "target": "fa.banach",
       "value": "prerequisite",
@@ -3900,7 +3820,6 @@
       }
     },
     {
-      "id": "ra.metric--fa.banach",
       "source": "ra.metric",
       "target": "fa.banach",
       "value": "prerequisite",
@@ -3910,7 +3829,6 @@
       }
     },
     {
-      "id": "fa.banach--fa.hilbert",
       "source": "fa.banach",
       "target": "fa.hilbert",
       "value": "prerequisite",
@@ -3920,7 +3838,6 @@
       }
     },
     {
-      "id": "fa.banach--fa.operators",
       "source": "fa.banach",
       "target": "fa.operators",
       "value": "prerequisite",
@@ -3930,7 +3847,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.dual",
       "source": "fa.operators",
       "target": "fa.dual",
       "value": "prerequisite",
@@ -3940,7 +3856,6 @@
       }
     },
     {
-      "id": "ra.holder--fa.dual",
       "source": "ra.holder",
       "target": "fa.dual",
       "value": "prerequisite",
@@ -3950,7 +3865,6 @@
       }
     },
     {
-      "id": "fa.dual--fa.hahn-banach",
       "source": "fa.dual",
       "target": "fa.hahn-banach",
       "value": "prerequisite",
@@ -3960,7 +3874,6 @@
       }
     },
     {
-      "id": "sl.choice--fa.hahn-banach",
       "source": "sl.choice",
       "target": "fa.hahn-banach",
       "value": "prerequisite",
@@ -3970,7 +3883,6 @@
       }
     },
     {
-      "id": "ra.metric--fa.baire",
       "source": "ra.metric",
       "target": "fa.baire",
       "value": "prerequisite",
@@ -3980,7 +3892,6 @@
       }
     },
     {
-      "id": "fa.baire--fa.uniform-boundedness",
       "source": "fa.baire",
       "target": "fa.uniform-boundedness",
       "value": "prerequisite",
@@ -3990,7 +3901,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.uniform-boundedness",
       "source": "fa.operators",
       "target": "fa.uniform-boundedness",
       "value": "prerequisite",
@@ -4000,7 +3910,6 @@
       }
     },
     {
-      "id": "fa.baire--fa.open-mapping",
       "source": "fa.baire",
       "target": "fa.open-mapping",
       "value": "prerequisite",
@@ -4010,7 +3919,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.open-mapping",
       "source": "fa.operators",
       "target": "fa.open-mapping",
       "value": "prerequisite",
@@ -4020,7 +3928,6 @@
       }
     },
     {
-      "id": "fa.open-mapping--fa.closed-graph",
       "source": "fa.open-mapping",
       "target": "fa.closed-graph",
       "value": "prerequisite",
@@ -4030,7 +3937,6 @@
       }
     },
     {
-      "id": "fa.dual--fa.weak",
       "source": "fa.dual",
       "target": "fa.weak",
       "value": "prerequisite",
@@ -4040,7 +3946,6 @@
       }
     },
     {
-      "id": "fa.weak--fa.alaoglu",
       "source": "fa.weak",
       "target": "fa.alaoglu",
       "value": "prerequisite",
@@ -4050,7 +3955,6 @@
       }
     },
     {
-      "id": "tp.tychonoff--fa.alaoglu",
       "source": "tp.tychonoff",
       "target": "fa.alaoglu",
       "value": "prerequisite",
@@ -4060,7 +3964,6 @@
       }
     },
     {
-      "id": "fa.alaoglu--fa.reflexive",
       "source": "fa.alaoglu",
       "target": "fa.reflexive",
       "value": "prerequisite",
@@ -4070,7 +3973,6 @@
       }
     },
     {
-      "id": "fa.hahn-banach--fa.reflexive",
       "source": "fa.hahn-banach",
       "target": "fa.reflexive",
       "value": "prerequisite",
@@ -4080,7 +3982,6 @@
       }
     },
     {
-      "id": "fa.hilbert--fa.riesz",
       "source": "fa.hilbert",
       "target": "fa.riesz",
       "value": "prerequisite",
@@ -4090,7 +3991,6 @@
       }
     },
     {
-      "id": "fa.dual--fa.riesz",
       "source": "fa.dual",
       "target": "fa.riesz",
       "value": "prerequisite",
@@ -4100,7 +4000,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.compact",
       "source": "fa.operators",
       "target": "fa.compact",
       "value": "prerequisite",
@@ -4110,7 +4009,6 @@
       }
     },
     {
-      "id": "ra.ascoli--fa.compact",
       "source": "ra.ascoli",
       "target": "fa.compact",
       "value": "prerequisite",
@@ -4120,7 +4018,6 @@
       }
     },
     {
-      "id": "fa.compact--fa.fredholm",
       "source": "fa.compact",
       "target": "fa.fredholm",
       "value": "prerequisite",
@@ -4130,7 +4027,6 @@
       }
     },
     {
-      "id": "fa.open-mapping--fa.fredholm",
       "source": "fa.open-mapping",
       "target": "fa.fredholm",
       "value": "prerequisite",
@@ -4140,7 +4036,6 @@
       }
     },
     {
-      "id": "fa.operators--fa.spectrum",
       "source": "fa.operators",
       "target": "fa.spectrum",
       "value": "prerequisite",
@@ -4150,7 +4045,6 @@
       }
     },
     {
-      "id": "ca.liouville--fa.spectrum",
       "source": "ca.liouville",
       "target": "fa.spectrum",
       "value": "prerequisite",
@@ -4160,7 +4054,6 @@
       }
     },
     {
-      "id": "fa.compact--fa.compact-spectral",
       "source": "fa.compact",
       "target": "fa.compact-spectral",
       "value": "prerequisite",
@@ -4170,7 +4063,6 @@
       }
     },
     {
-      "id": "fa.hilbert--fa.compact-spectral",
       "source": "fa.hilbert",
       "target": "fa.compact-spectral",
       "value": "prerequisite",
@@ -4180,7 +4072,6 @@
       }
     },
     {
-      "id": "fa.spectrum--fa.compact-spectral",
       "source": "fa.spectrum",
       "target": "fa.compact-spectral",
       "value": "prerequisite",
@@ -4190,7 +4081,6 @@
       }
     },
     {
-      "id": "fa.riesz--fa.spectral-measure",
       "source": "fa.riesz",
       "target": "fa.spectral-measure",
       "value": "prerequisite",
@@ -4200,7 +4090,6 @@
       }
     },
     {
-      "id": "fa.spectrum--fa.spectral-measure",
       "source": "fa.spectrum",
       "target": "fa.spectral-measure",
       "value": "prerequisite",
@@ -4210,7 +4099,6 @@
       }
     },
     {
-      "id": "ra.measure--fa.spectral-measure",
       "source": "ra.measure",
       "target": "fa.spectral-measure",
       "value": "prerequisite",
@@ -4220,7 +4108,6 @@
       }
     },
     {
-      "id": "fa.spectral-measure--fa.unbounded",
       "source": "fa.spectral-measure",
       "target": "fa.unbounded",
       "value": "prerequisite",
@@ -4230,7 +4117,6 @@
       }
     },
     {
-      "id": "fa.riesz--fa.lax-milgram",
       "source": "fa.riesz",
       "target": "fa.lax-milgram",
       "value": "prerequisite",
@@ -4240,7 +4126,6 @@
       }
     },
     {
-      "id": "ra.sobolev--fa.lax-milgram",
       "source": "ra.sobolev",
       "target": "fa.lax-milgram",
       "value": "prerequisite",
@@ -4250,7 +4135,6 @@
       }
     },
     {
-      "id": "sl.sets--gt.groups",
       "source": "sl.sets",
       "target": "gt.groups",
       "value": "prerequisite",
@@ -4260,7 +4144,6 @@
       }
     },
     {
-      "id": "gt.groups--gt.subgroups",
       "source": "gt.groups",
       "target": "gt.subgroups",
       "value": "prerequisite",
@@ -4270,7 +4153,6 @@
       }
     },
     {
-      "id": "gt.subgroups--gt.lagrange",
       "source": "gt.subgroups",
       "target": "gt.lagrange",
       "value": "prerequisite",
@@ -4280,7 +4162,6 @@
       }
     },
     {
-      "id": "gt.lagrange--gt.quotients",
       "source": "gt.lagrange",
       "target": "gt.quotients",
       "value": "prerequisite",
@@ -4290,7 +4171,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.isomorphism",
       "source": "gt.quotients",
       "target": "gt.isomorphism",
       "value": "prerequisite",
@@ -4300,7 +4180,6 @@
       }
     },
     {
-      "id": "gt.groups--gt.actions",
       "source": "gt.groups",
       "target": "gt.actions",
       "value": "prerequisite",
@@ -4310,7 +4189,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.orbit-stabilizer",
       "source": "gt.actions",
       "target": "gt.orbit-stabilizer",
       "value": "prerequisite",
@@ -4320,7 +4198,6 @@
       }
     },
     {
-      "id": "gt.lagrange--gt.orbit-stabilizer",
       "source": "gt.lagrange",
       "target": "gt.orbit-stabilizer",
       "value": "prerequisite",
@@ -4330,7 +4207,6 @@
       }
     },
     {
-      "id": "gt.orbit-stabilizer--gt.class-equation",
       "source": "gt.orbit-stabilizer",
       "target": "gt.class-equation",
       "value": "prerequisite",
@@ -4340,7 +4216,6 @@
       }
     },
     {
-      "id": "gt.orbit-stabilizer--gt.sylow",
       "source": "gt.orbit-stabilizer",
       "target": "gt.sylow",
       "value": "prerequisite",
@@ -4350,7 +4225,6 @@
       }
     },
     {
-      "id": "gt.class-equation--gt.sylow",
       "source": "gt.class-equation",
       "target": "gt.sylow",
       "value": "prerequisite",
@@ -4360,7 +4234,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.products",
       "source": "gt.quotients",
       "target": "gt.products",
       "value": "prerequisite",
@@ -4370,7 +4243,6 @@
       }
     },
     {
-      "id": "gt.products--gt.semidirect",
       "source": "gt.products",
       "target": "gt.semidirect",
       "value": "prerequisite",
@@ -4380,7 +4252,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.semidirect",
       "source": "gt.actions",
       "target": "gt.semidirect",
       "value": "prerequisite",
@@ -4390,7 +4261,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.presentations",
       "source": "gt.quotients",
       "target": "gt.presentations",
       "value": "prerequisite",
@@ -4400,7 +4270,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.solvable",
       "source": "gt.quotients",
       "target": "gt.solvable",
       "value": "prerequisite",
@@ -4410,7 +4279,6 @@
       }
     },
     {
-      "id": "gt.class-equation--gt.nilpotent",
       "source": "gt.class-equation",
       "target": "gt.nilpotent",
       "value": "prerequisite",
@@ -4420,7 +4288,6 @@
       }
     },
     {
-      "id": "gt.solvable--gt.nilpotent",
       "source": "gt.solvable",
       "target": "gt.nilpotent",
       "value": "prerequisite",
@@ -4430,7 +4297,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.jordan-holder",
       "source": "gt.quotients",
       "target": "gt.jordan-holder",
       "value": "prerequisite",
@@ -4440,7 +4306,6 @@
       }
     },
     {
-      "id": "gt.solvable--gt.jordan-holder",
       "source": "gt.solvable",
       "target": "gt.jordan-holder",
       "value": "prerequisite",
@@ -4450,7 +4315,6 @@
       }
     },
     {
-      "id": "gt.products--gt.abelian-structure",
       "source": "gt.products",
       "target": "gt.abelian-structure",
       "value": "prerequisite",
@@ -4460,7 +4324,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.representations",
       "source": "gt.actions",
       "target": "gt.representations",
       "value": "prerequisite",
@@ -4470,7 +4333,6 @@
       }
     },
     {
-      "id": "gt.representations--gt.maschke",
       "source": "gt.representations",
       "target": "gt.maschke",
       "value": "prerequisite",
@@ -4480,7 +4342,6 @@
       }
     },
     {
-      "id": "gt.maschke--gt.characters",
       "source": "gt.maschke",
       "target": "gt.characters",
       "value": "prerequisite",
@@ -4490,7 +4351,6 @@
       }
     },
     {
-      "id": "gt.class-equation--gt.characters",
       "source": "gt.class-equation",
       "target": "gt.characters",
       "value": "prerequisite",
@@ -4500,7 +4360,6 @@
       }
     },
     {
-      "id": "gt.quotients--gt.galois",
       "source": "gt.quotients",
       "target": "gt.galois",
       "value": "prerequisite",
@@ -4510,7 +4369,6 @@
       }
     },
     {
-      "id": "gt.actions--gt.galois",
       "source": "gt.actions",
       "target": "gt.galois",
       "value": "prerequisite",
@@ -4520,7 +4378,6 @@
       }
     },
     {
-      "id": "sl.sets--nt.divisibility",
       "source": "sl.sets",
       "target": "nt.divisibility",
       "value": "prerequisite",
@@ -4530,7 +4387,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.crt",
       "source": "nt.divisibility",
       "target": "nt.crt",
       "value": "prerequisite",
@@ -4540,7 +4396,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.finite-fields",
       "source": "nt.divisibility",
       "target": "nt.finite-fields",
       "value": "prerequisite",
@@ -4550,7 +4405,6 @@
       }
     },
     {
-      "id": "gt.groups--nt.finite-fields",
       "source": "gt.groups",
       "target": "nt.finite-fields",
       "value": "prerequisite",
@@ -4560,7 +4414,6 @@
       }
     },
     {
-      "id": "nt.finite-fields--nt.reciprocity",
       "source": "nt.finite-fields",
       "target": "nt.reciprocity",
       "value": "prerequisite",
@@ -4570,7 +4423,6 @@
       }
     },
     {
-      "id": "gt.galois--nt.number-fields",
       "source": "gt.galois",
       "target": "nt.number-fields",
       "value": "prerequisite",
@@ -4580,7 +4432,6 @@
       }
     },
     {
-      "id": "nt.number-fields--nt.integers",
       "source": "nt.number-fields",
       "target": "nt.integers",
       "value": "prerequisite",
@@ -4590,7 +4441,6 @@
       }
     },
     {
-      "id": "nt.integers--nt.discriminant",
       "source": "nt.integers",
       "target": "nt.discriminant",
       "value": "prerequisite",
@@ -4600,7 +4450,6 @@
       }
     },
     {
-      "id": "nt.integers--nt.ideals",
       "source": "nt.integers",
       "target": "nt.ideals",
       "value": "prerequisite",
@@ -4610,7 +4459,6 @@
       }
     },
     {
-      "id": "ag.noetherian--nt.ideals",
       "source": "ag.noetherian",
       "target": "nt.ideals",
       "value": "prerequisite",
@@ -4620,7 +4468,6 @@
       }
     },
     {
-      "id": "nt.ideals--nt.class-group",
       "source": "nt.ideals",
       "target": "nt.class-group",
       "value": "prerequisite",
@@ -4630,7 +4477,6 @@
       }
     },
     {
-      "id": "gt.quotients--nt.class-group",
       "source": "gt.quotients",
       "target": "nt.class-group",
       "value": "prerequisite",
@@ -4640,7 +4486,6 @@
       }
     },
     {
-      "id": "nt.class-group--nt.minkowski",
       "source": "nt.class-group",
       "target": "nt.minkowski",
       "value": "prerequisite",
@@ -4650,7 +4495,6 @@
       }
     },
     {
-      "id": "ra.measure--nt.minkowski",
       "source": "ra.measure",
       "target": "nt.minkowski",
       "value": "prerequisite",
@@ -4660,7 +4504,6 @@
       }
     },
     {
-      "id": "nt.integers--nt.units",
       "source": "nt.integers",
       "target": "nt.units",
       "value": "prerequisite",
@@ -4670,7 +4513,6 @@
       }
     },
     {
-      "id": "nt.minkowski--nt.units",
       "source": "nt.minkowski",
       "target": "nt.units",
       "value": "prerequisite",
@@ -4680,7 +4522,6 @@
       }
     },
     {
-      "id": "gt.abelian-structure--nt.units",
       "source": "gt.abelian-structure",
       "target": "nt.units",
       "value": "prerequisite",
@@ -4690,7 +4531,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.padic",
       "source": "nt.divisibility",
       "target": "nt.padic",
       "value": "prerequisite",
@@ -4700,7 +4540,6 @@
       }
     },
     {
-      "id": "ra.metric--nt.padic",
       "source": "ra.metric",
       "target": "nt.padic",
       "value": "prerequisite",
@@ -4710,7 +4549,6 @@
       }
     },
     {
-      "id": "nt.ideals--nt.ramification",
       "source": "nt.ideals",
       "target": "nt.ramification",
       "value": "prerequisite",
@@ -4720,7 +4558,6 @@
       }
     },
     {
-      "id": "nt.discriminant--nt.ramification",
       "source": "nt.discriminant",
       "target": "nt.ramification",
       "value": "prerequisite",
@@ -4730,7 +4567,6 @@
       }
     },
     {
-      "id": "nt.finite-fields--nt.ramification",
       "source": "nt.finite-fields",
       "target": "nt.ramification",
       "value": "prerequisite",
@@ -4740,7 +4576,6 @@
       }
     },
     {
-      "id": "nt.divisibility--nt.zeta",
       "source": "nt.divisibility",
       "target": "nt.zeta",
       "value": "prerequisite",
@@ -4750,7 +4585,6 @@
       }
     },
     {
-      "id": "ca.continuation--nt.zeta",
       "source": "ca.continuation",
       "target": "nt.zeta",
       "value": "prerequisite",
@@ -4760,7 +4594,6 @@
       }
     },
     {
-      "id": "gt.characters--nt.dirichlet-characters",
       "source": "gt.characters",
       "target": "nt.dirichlet-characters",
       "value": "prerequisite",
@@ -4770,7 +4603,6 @@
       }
     },
     {
-      "id": "nt.zeta--nt.dirichlet-characters",
       "source": "nt.zeta",
       "target": "nt.dirichlet-characters",
       "value": "prerequisite",
@@ -4780,7 +4612,6 @@
       }
     },
     {
-      "id": "nt.crt--nt.dirichlet-characters",
       "source": "nt.crt",
       "target": "nt.dirichlet-characters",
       "value": "prerequisite",
@@ -4790,7 +4621,6 @@
       }
     },
     {
-      "id": "nt.dirichlet-characters--nt.dirichlet",
       "source": "nt.dirichlet-characters",
       "target": "nt.dirichlet",
       "value": "prerequisite",
@@ -4800,7 +4630,6 @@
       }
     },
     {
-      "id": "nt.zeta--nt.pnt",
       "source": "nt.zeta",
       "target": "nt.pnt",
       "value": "prerequisite",
@@ -4810,7 +4639,6 @@
       }
     },
     {
-      "id": "ca.residues--nt.pnt",
       "source": "ca.residues",
       "target": "nt.pnt",
       "value": "prerequisite",
@@ -4820,7 +4648,6 @@
       }
     },
     {
-      "id": "ag.curves--nt.elliptic",
       "source": "ag.curves",
       "target": "nt.elliptic",
       "value": "prerequisite",
@@ -4830,7 +4657,6 @@
       }
     },
     {
-      "id": "gt.groups--nt.elliptic",
       "source": "gt.groups",
       "target": "nt.elliptic",
       "value": "prerequisite",
@@ -4840,7 +4666,6 @@
       }
     },
     {
-      "id": "nt.elliptic--nt.mordell-weil",
       "source": "nt.elliptic",
       "target": "nt.mordell-weil",
       "value": "prerequisite",
@@ -4850,7 +4675,6 @@
       }
     },
     {
-      "id": "gt.abelian-structure--nt.mordell-weil",
       "source": "gt.abelian-structure",
       "target": "nt.mordell-weil",
       "value": "prerequisite",
@@ -4860,7 +4684,6 @@
       }
     },
     {
-      "id": "nt.number-fields--nt.mordell-weil",
       "source": "nt.number-fields",
       "target": "nt.mordell-weil",
       "value": "prerequisite",
@@ -4870,7 +4693,6 @@
       }
     },
     {
-      "id": "nt.padic--nt.local-global",
       "source": "nt.padic",
       "target": "nt.local-global",
       "value": "prerequisite",
@@ -4880,7 +4702,6 @@
       }
     },
     {
-      "id": "nt.number-fields--nt.local-global",
       "source": "nt.number-fields",
       "target": "nt.local-global",
       "value": "prerequisite",
@@ -4890,7 +4711,6 @@
       }
     },
     {
-      "id": "ra.measure--pr.space",
       "source": "ra.measure",
       "target": "pr.space",
       "value": "prerequisite",
@@ -4900,7 +4720,6 @@
       }
     },
     {
-      "id": "pr.space--pr.independence",
       "source": "pr.space",
       "target": "pr.independence",
       "value": "prerequisite",
@@ -4910,7 +4729,6 @@
       }
     },
     {
-      "id": "ra.fubini--pr.independence",
       "source": "ra.fubini",
       "target": "pr.independence",
       "value": "prerequisite",
@@ -4920,7 +4738,6 @@
       }
     },
     {
-      "id": "pr.space--pr.convergence",
       "source": "pr.space",
       "target": "pr.convergence",
       "value": "prerequisite",
@@ -4930,7 +4747,6 @@
       }
     },
     {
-      "id": "ra.lp--pr.convergence",
       "source": "ra.lp",
       "target": "pr.convergence",
       "value": "prerequisite",
@@ -4940,7 +4756,6 @@
       }
     },
     {
-      "id": "pr.independence--pr.borel-cantelli",
       "source": "pr.independence",
       "target": "pr.borel-cantelli",
       "value": "prerequisite",
@@ -4950,7 +4765,6 @@
       }
     },
     {
-      "id": "pr.borel-cantelli--pr.slln",
       "source": "pr.borel-cantelli",
       "target": "pr.slln",
       "value": "prerequisite",
@@ -4960,7 +4774,6 @@
       }
     },
     {
-      "id": "ra.integral--pr.slln",
       "source": "ra.integral",
       "target": "pr.slln",
       "value": "prerequisite",
@@ -4970,7 +4783,6 @@
       }
     },
     {
-      "id": "pr.independence--pr.characteristic",
       "source": "pr.independence",
       "target": "pr.characteristic",
       "value": "prerequisite",
@@ -4980,7 +4792,6 @@
       }
     },
     {
-      "id": "ra.fourier--pr.characteristic",
       "source": "ra.fourier",
       "target": "pr.characteristic",
       "value": "prerequisite",
@@ -4990,7 +4801,6 @@
       }
     },
     {
-      "id": "pr.convergence--pr.weak",
       "source": "pr.convergence",
       "target": "pr.weak",
       "value": "prerequisite",
@@ -5000,7 +4810,6 @@
       }
     },
     {
-      "id": "tp.spaces--pr.weak",
       "source": "tp.spaces",
       "target": "pr.weak",
       "value": "prerequisite",
@@ -5010,7 +4819,6 @@
       }
     },
     {
-      "id": "pr.characteristic--pr.clt",
       "source": "pr.characteristic",
       "target": "pr.clt",
       "value": "prerequisite",
@@ -5020,7 +4828,6 @@
       }
     },
     {
-      "id": "pr.weak--pr.clt",
       "source": "pr.weak",
       "target": "pr.clt",
       "value": "prerequisite",
@@ -5030,7 +4837,6 @@
       }
     },
     {
-      "id": "pr.space--pr.conditional",
       "source": "pr.space",
       "target": "pr.conditional",
       "value": "prerequisite",
@@ -5040,7 +4846,6 @@
       }
     },
     {
-      "id": "ra.rn--pr.conditional",
       "source": "ra.rn",
       "target": "pr.conditional",
       "value": "prerequisite",
@@ -5050,7 +4855,6 @@
       }
     },
     {
-      "id": "pr.conditional--pr.regular",
       "source": "pr.conditional",
       "target": "pr.regular",
       "value": "prerequisite",
@@ -5060,7 +4864,6 @@
       }
     },
     {
-      "id": "tp.metric--pr.regular",
       "source": "tp.metric",
       "target": "pr.regular",
       "value": "prerequisite",
@@ -5070,7 +4873,6 @@
       }
     },
     {
-      "id": "pr.convergence--pr.ui",
       "source": "pr.convergence",
       "target": "pr.ui",
       "value": "prerequisite",
@@ -5080,7 +4882,6 @@
       }
     },
     {
-      "id": "ra.lp--pr.ui",
       "source": "ra.lp",
       "target": "pr.ui",
       "value": "prerequisite",
@@ -5090,7 +4891,6 @@
       }
     },
     {
-      "id": "pr.conditional--pr.martingale",
       "source": "pr.conditional",
       "target": "pr.martingale",
       "value": "prerequisite",
@@ -5100,7 +4900,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.doob",
       "source": "pr.martingale",
       "target": "pr.doob",
       "value": "prerequisite",
@@ -5110,7 +4909,6 @@
       }
     },
     {
-      "id": "ra.holder--pr.doob",
       "source": "ra.holder",
       "target": "pr.doob",
       "value": "prerequisite",
@@ -5120,7 +4918,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.stopping",
       "source": "pr.martingale",
       "target": "pr.stopping",
       "value": "prerequisite",
@@ -5130,7 +4927,6 @@
       }
     },
     {
-      "id": "pr.ui--pr.stopping",
       "source": "pr.ui",
       "target": "pr.stopping",
       "value": "prerequisite",
@@ -5140,7 +4936,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.martingale-limit",
       "source": "pr.martingale",
       "target": "pr.martingale-limit",
       "value": "prerequisite",
@@ -5150,7 +4945,6 @@
       }
     },
     {
-      "id": "pr.ui--pr.martingale-limit",
       "source": "pr.ui",
       "target": "pr.martingale-limit",
       "value": "prerequisite",
@@ -5160,7 +4954,6 @@
       }
     },
     {
-      "id": "pr.conditional--pr.markov",
       "source": "pr.conditional",
       "target": "pr.markov",
       "value": "prerequisite",
@@ -5170,7 +4963,6 @@
       }
     },
     {
-      "id": "pr.space--pr.extension",
       "source": "pr.space",
       "target": "pr.extension",
       "value": "prerequisite",
@@ -5180,7 +4972,6 @@
       }
     },
     {
-      "id": "ra.measure--pr.extension",
       "source": "ra.measure",
       "target": "pr.extension",
       "value": "prerequisite",
@@ -5190,7 +4981,6 @@
       }
     },
     {
-      "id": "pr.extension--pr.brownian",
       "source": "pr.extension",
       "target": "pr.brownian",
       "value": "prerequisite",
@@ -5200,7 +4990,6 @@
       }
     },
     {
-      "id": "pr.independence--pr.brownian",
       "source": "pr.independence",
       "target": "pr.brownian",
       "value": "prerequisite",
@@ -5210,7 +4999,6 @@
       }
     },
     {
-      "id": "pr.brownian--pr.ito-integral",
       "source": "pr.brownian",
       "target": "pr.ito-integral",
       "value": "prerequisite",
@@ -5220,7 +5008,6 @@
       }
     },
     {
-      "id": "fa.hilbert--pr.ito-integral",
       "source": "fa.hilbert",
       "target": "pr.ito-integral",
       "value": "prerequisite",
@@ -5230,7 +5017,6 @@
       }
     },
     {
-      "id": "pr.martingale--pr.ito-integral",
       "source": "pr.martingale",
       "target": "pr.ito-integral",
       "value": "prerequisite",
@@ -5240,7 +5026,6 @@
       }
     },
     {
-      "id": "pr.ito-integral--pr.ito-formula",
       "source": "pr.ito-integral",
       "target": "pr.ito-formula",
       "value": "prerequisite",
@@ -5250,7 +5035,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.syntax",
       "source": "sl.sets",
       "target": "sl.syntax",
       "value": "prerequisite",
@@ -5260,7 +5044,6 @@
       }
     },
     {
-      "id": "sl.syntax--sl.semantics",
       "source": "sl.syntax",
       "target": "sl.semantics",
       "value": "prerequisite",
@@ -5270,7 +5053,6 @@
       }
     },
     {
-      "id": "sl.semantics--sl.soundness",
       "source": "sl.semantics",
       "target": "sl.soundness",
       "value": "prerequisite",
@@ -5280,7 +5062,6 @@
       }
     },
     {
-      "id": "sl.soundness--sl.completeness",
       "source": "sl.soundness",
       "target": "sl.completeness",
       "value": "prerequisite",
@@ -5290,7 +5071,6 @@
       }
     },
     {
-      "id": "sl.completeness--sl.compactness",
       "source": "sl.completeness",
       "target": "sl.compactness",
       "value": "prerequisite",
@@ -5300,7 +5080,6 @@
       }
     },
     {
-      "id": "sl.semantics--sl.lowenheim-skolem",
       "source": "sl.semantics",
       "target": "sl.lowenheim-skolem",
       "value": "prerequisite",
@@ -5310,7 +5089,6 @@
       }
     },
     {
-      "id": "sl.choice--sl.lowenheim-skolem",
       "source": "sl.choice",
       "target": "sl.lowenheim-skolem",
       "value": "prerequisite",
@@ -5320,7 +5098,6 @@
       }
     },
     {
-      "id": "sl.syntax--sl.computability",
       "source": "sl.syntax",
       "target": "sl.computability",
       "value": "prerequisite",
@@ -5330,7 +5107,6 @@
       }
     },
     {
-      "id": "sl.computability--sl.halting",
       "source": "sl.computability",
       "target": "sl.halting",
       "value": "prerequisite",
@@ -5340,7 +5116,6 @@
       }
     },
     {
-      "id": "sl.computability--sl.incompleteness-one",
       "source": "sl.computability",
       "target": "sl.incompleteness-one",
       "value": "prerequisite",
@@ -5350,7 +5125,6 @@
       }
     },
     {
-      "id": "sl.semantics--sl.incompleteness-one",
       "source": "sl.semantics",
       "target": "sl.incompleteness-one",
       "value": "prerequisite",
@@ -5360,7 +5134,6 @@
       }
     },
     {
-      "id": "sl.incompleteness-one--sl.incompleteness-two",
       "source": "sl.incompleteness-one",
       "target": "sl.incompleteness-two",
       "value": "prerequisite",
@@ -5370,7 +5143,6 @@
       }
     },
     {
-      "id": "sl.syntax--sl.zf",
       "source": "sl.syntax",
       "target": "sl.zf",
       "value": "prerequisite",
@@ -5380,7 +5152,6 @@
       }
     },
     {
-      "id": "sl.ordinals--sl.zf",
       "source": "sl.ordinals",
       "target": "sl.zf",
       "value": "prerequisite",
@@ -5390,7 +5161,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.ordinals",
       "source": "sl.sets",
       "target": "sl.ordinals",
       "value": "prerequisite",
@@ -5400,7 +5170,6 @@
       }
     },
     {
-      "id": "sl.ordinals--sl.transfinite",
       "source": "sl.ordinals",
       "target": "sl.transfinite",
       "value": "prerequisite",
@@ -5410,7 +5179,6 @@
       }
     },
     {
-      "id": "sl.ordinals--sl.cardinals",
       "source": "sl.ordinals",
       "target": "sl.cardinals",
       "value": "prerequisite",
@@ -5420,7 +5188,6 @@
       }
     },
     {
-      "id": "sl.choice--sl.cardinals",
       "source": "sl.choice",
       "target": "sl.cardinals",
       "value": "prerequisite",
@@ -5430,7 +5197,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.cantor",
       "source": "sl.sets",
       "target": "sl.cantor",
       "value": "prerequisite",
@@ -5440,7 +5206,6 @@
       }
     },
     {
-      "id": "sl.sets--sl.choice",
       "source": "sl.sets",
       "target": "sl.choice",
       "value": "prerequisite",
@@ -5450,7 +5215,6 @@
       }
     },
     {
-      "id": "sl.zf--sl.ch",
       "source": "sl.zf",
       "target": "sl.ch",
       "value": "prerequisite",
@@ -5460,7 +5224,6 @@
       }
     },
     {
-      "id": "sl.cardinals--sl.ch",
       "source": "sl.cardinals",
       "target": "sl.ch",
       "value": "prerequisite",
@@ -5470,7 +5233,6 @@
       }
     },
     {
-      "id": "sl.cantor--sl.ch",
       "source": "sl.cantor",
       "target": "sl.ch",
       "value": "prerequisite",
@@ -5480,7 +5242,6 @@
       }
     },
     {
-      "id": "sl.zf--sl.forcing",
       "source": "sl.zf",
       "target": "sl.forcing",
       "value": "prerequisite",
@@ -5490,7 +5251,6 @@
       }
     },
     {
-      "id": "sl.transfinite--sl.forcing",
       "source": "sl.transfinite",
       "target": "sl.forcing",
       "value": "prerequisite",
@@ -5500,7 +5260,6 @@
       }
     },
     {
-      "id": "sl.compactness--sl.types",
       "source": "sl.compactness",
       "target": "sl.types",
       "value": "prerequisite",
@@ -5510,7 +5269,6 @@
       }
     },
     {
-      "id": "sl.lowenheim-skolem--sl.types",
       "source": "sl.lowenheim-skolem",
       "target": "sl.types",
       "value": "prerequisite",
@@ -5520,7 +5278,6 @@
       }
     },
     {
-      "id": "sl.sets--tp.spaces",
       "source": "sl.sets",
       "target": "tp.spaces",
       "value": "prerequisite",
@@ -5530,7 +5287,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.metric",
       "source": "tp.spaces",
       "target": "tp.metric",
       "value": "prerequisite",
@@ -5540,7 +5296,6 @@
       }
     },
     {
-      "id": "ra.metric--tp.metric",
       "source": "ra.metric",
       "target": "tp.metric",
       "value": "prerequisite",
@@ -5550,7 +5305,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.subspace",
       "source": "tp.spaces",
       "target": "tp.subspace",
       "value": "prerequisite",
@@ -5560,7 +5314,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.separation",
       "source": "tp.spaces",
       "target": "tp.separation",
       "value": "prerequisite",
@@ -5570,7 +5323,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.compact",
       "source": "tp.spaces",
       "target": "tp.compact",
       "value": "prerequisite",
@@ -5580,7 +5332,6 @@
       }
     },
     {
-      "id": "tp.separation--tp.compact",
       "source": "tp.separation",
       "target": "tp.compact",
       "value": "prerequisite",
@@ -5590,7 +5341,6 @@
       }
     },
     {
-      "id": "tp.compact--tp.tychonoff",
       "source": "tp.compact",
       "target": "tp.tychonoff",
       "value": "prerequisite",
@@ -5600,7 +5350,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.tychonoff",
       "source": "tp.subspace",
       "target": "tp.tychonoff",
       "value": "prerequisite",
@@ -5610,7 +5359,6 @@
       }
     },
     {
-      "id": "sl.choice--tp.tychonoff",
       "source": "sl.choice",
       "target": "tp.tychonoff",
       "value": "prerequisite",
@@ -5620,7 +5368,6 @@
       }
     },
     {
-      "id": "tp.spaces--tp.connected",
       "source": "tp.spaces",
       "target": "tp.connected",
       "value": "prerequisite",
@@ -5630,7 +5377,6 @@
       }
     },
     {
-      "id": "tp.separation--tp.metrization",
       "source": "tp.separation",
       "target": "tp.metrization",
       "value": "prerequisite",
@@ -5640,7 +5386,6 @@
       }
     },
     {
-      "id": "tp.metric--tp.metrization",
       "source": "tp.metric",
       "target": "tp.metrization",
       "value": "prerequisite",
@@ -5650,7 +5395,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.homotopy",
       "source": "tp.subspace",
       "target": "tp.homotopy",
       "value": "prerequisite",
@@ -5660,7 +5404,6 @@
       }
     },
     {
-      "id": "tp.homotopy--tp.fundamental",
       "source": "tp.homotopy",
       "target": "tp.fundamental",
       "value": "prerequisite",
@@ -5670,7 +5413,6 @@
       }
     },
     {
-      "id": "gt.groups--tp.fundamental",
       "source": "gt.groups",
       "target": "tp.fundamental",
       "value": "prerequisite",
@@ -5680,7 +5422,6 @@
       }
     },
     {
-      "id": "tp.fundamental--tp.van-kampen",
       "source": "tp.fundamental",
       "target": "tp.van-kampen",
       "value": "prerequisite",
@@ -5690,7 +5431,6 @@
       }
     },
     {
-      "id": "gt.presentations--tp.van-kampen",
       "source": "gt.presentations",
       "target": "tp.van-kampen",
       "value": "prerequisite",
@@ -5700,7 +5440,6 @@
       }
     },
     {
-      "id": "tp.fundamental--tp.coverings",
       "source": "tp.fundamental",
       "target": "tp.coverings",
       "value": "prerequisite",
@@ -5710,7 +5449,6 @@
       }
     },
     {
-      "id": "gt.subgroups--tp.coverings",
       "source": "gt.subgroups",
       "target": "tp.coverings",
       "value": "prerequisite",
@@ -5720,7 +5458,6 @@
       }
     },
     {
-      "id": "tp.separation--tp.manifolds",
       "source": "tp.separation",
       "target": "tp.manifolds",
       "value": "prerequisite",
@@ -5730,7 +5467,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.manifolds",
       "source": "tp.subspace",
       "target": "tp.manifolds",
       "value": "prerequisite",
@@ -5740,7 +5476,6 @@
       }
     },
     {
-      "id": "tp.subspace--tp.cw",
       "source": "tp.subspace",
       "target": "tp.cw",
       "value": "prerequisite",
@@ -5750,7 +5485,6 @@
       }
     },
     {
-      "id": "tp.homotopy--tp.cw",
       "source": "tp.homotopy",
       "target": "tp.cw",
       "value": "prerequisite",
@@ -5760,7 +5494,6 @@
       }
     },
     {
-      "id": "gt.quotients--tp.homology",
       "source": "gt.quotients",
       "target": "tp.homology",
       "value": "prerequisite",
@@ -5770,7 +5503,6 @@
       }
     },
     {
-      "id": "tp.homotopy--tp.homology",
       "source": "tp.homotopy",
       "target": "tp.homology",
       "value": "prerequisite",
@@ -5780,7 +5512,6 @@
       }
     },
     {
-      "id": "tp.homology--tp.exact",
       "source": "tp.homology",
       "target": "tp.exact",
       "value": "prerequisite",
@@ -5790,7 +5521,6 @@
       }
     },
     {
-      "id": "tp.exact--tp.excision",
       "source": "tp.exact",
       "target": "tp.excision",
       "value": "prerequisite",
@@ -5800,7 +5530,6 @@
       }
     },
     {
-      "id": "tp.excision--tp.mayer-vietoris",
       "source": "tp.excision",
       "target": "tp.mayer-vietoris",
       "value": "prerequisite",
@@ -5810,7 +5539,6 @@
       }
     },
     {
-      "id": "tp.homology--tp.cohomology",
       "source": "tp.homology",
       "target": "tp.cohomology",
       "value": "prerequisite",
@@ -5820,7 +5548,6 @@
       }
     },
     {
-      "id": "tp.manifolds--tp.poincare",
       "source": "tp.manifolds",
       "target": "tp.poincare",
       "value": "prerequisite",
@@ -5830,7 +5557,6 @@
       }
     },
     {
-      "id": "tp.cohomology--tp.poincare",
       "source": "tp.cohomology",
       "target": "tp.poincare",
       "value": "prerequisite",
@@ -5840,7 +5566,6 @@
       }
     },
     {
-      "id": "tp.exact--tp.poincare",
       "source": "tp.exact",
       "target": "tp.poincare",
       "value": "prerequisite",
@@ -5850,7 +5575,6 @@
       }
     },
     {
-      "id": "tp.manifolds--dg.smooth",
       "source": "tp.manifolds",
       "target": "dg.smooth",
       "value": "prerequisite",
@@ -5860,7 +5584,6 @@
       }
     },
     {
-      "id": "dg.smooth--dg.tangent",
       "source": "dg.smooth",
       "target": "dg.tangent",
       "value": "prerequisite",
@@ -5870,7 +5593,6 @@
       }
     },
     {
-      "id": "dg.tangent--dg.rank",
       "source": "dg.tangent",
       "target": "dg.rank",
       "value": "prerequisite",
@@ -5880,7 +5602,6 @@
       }
     },
     {
-      "id": "dg.tangent--dg.cotangent",
       "source": "dg.tangent",
       "target": "dg.cotangent",
       "value": "prerequisite",
@@ -5890,7 +5611,6 @@
       }
     },
     {
-      "id": "dg.tangent--dg.flows",
       "source": "dg.tangent",
       "target": "dg.flows",
       "value": "prerequisite",
@@ -5900,7 +5620,6 @@
       }
     },
     {
-      "id": "dg.cotangent--dg.forms",
       "source": "dg.cotangent",
       "target": "dg.forms",
       "value": "prerequisite",
@@ -5910,7 +5629,6 @@
       }
     },
     {
-      "id": "dg.forms--dg.orientation",
       "source": "dg.forms",
       "target": "dg.orientation",
       "value": "prerequisite",
@@ -5920,7 +5638,6 @@
       }
     },
     {
-      "id": "dg.orientation--dg.stokes",
       "source": "dg.orientation",
       "target": "dg.stokes",
       "value": "prerequisite",
@@ -5930,7 +5647,6 @@
       }
     },
     {
-      "id": "dg.stokes--dg.derham",
       "source": "dg.stokes",
       "target": "dg.derham",
       "value": "prerequisite",
@@ -5940,7 +5656,6 @@
       }
     },
     {
-      "id": "tp.cohomology--dg.derham",
       "source": "tp.cohomology",
       "target": "dg.derham",
       "value": "prerequisite",
@@ -5950,7 +5665,6 @@
       }
     },
     {
-      "id": "dg.cotangent--dg.metric",
       "source": "dg.cotangent",
       "target": "dg.metric",
       "value": "prerequisite",
@@ -5960,7 +5674,6 @@
       }
     },
     {
-      "id": "dg.metric--dg.levi-civita",
       "source": "dg.metric",
       "target": "dg.levi-civita",
       "value": "prerequisite",
@@ -5970,7 +5683,6 @@
       }
     },
     {
-      "id": "dg.flows--dg.levi-civita",
       "source": "dg.flows",
       "target": "dg.levi-civita",
       "value": "prerequisite",
@@ -5980,7 +5692,6 @@
       }
     },
     {
-      "id": "dg.levi-civita--dg.geodesics",
       "source": "dg.levi-civita",
       "target": "dg.geodesics",
       "value": "prerequisite",
@@ -5990,7 +5701,6 @@
       }
     },
     {
-      "id": "dg.levi-civita--dg.curvature",
       "source": "dg.levi-civita",
       "target": "dg.curvature",
       "value": "prerequisite",
@@ -6000,7 +5710,6 @@
       }
     },
     {
-      "id": "dg.curvature--dg.jacobi",
       "source": "dg.curvature",
       "target": "dg.jacobi",
       "value": "prerequisite",
@@ -6010,7 +5719,6 @@
       }
     },
     {
-      "id": "dg.geodesics--dg.jacobi",
       "source": "dg.geodesics",
       "target": "dg.jacobi",
       "value": "prerequisite",
@@ -6020,7 +5728,6 @@
       }
     },
     {
-      "id": "dg.geodesics--dg.hopf-rinow",
       "source": "dg.geodesics",
       "target": "dg.hopf-rinow",
       "value": "prerequisite",
@@ -6030,7 +5737,6 @@
       }
     },
     {
-      "id": "tp.compact--dg.hopf-rinow",
       "source": "tp.compact",
       "target": "dg.hopf-rinow",
       "value": "prerequisite",
@@ -6040,7 +5746,6 @@
       }
     },
     {
-      "id": "ra.metric--dg.hopf-rinow",
       "source": "ra.metric",
       "target": "dg.hopf-rinow",
       "value": "prerequisite",
@@ -6050,7 +5755,6 @@
       }
     },
     {
-      "id": "dg.curvature--dg.gauss-bonnet",
       "source": "dg.curvature",
       "target": "dg.gauss-bonnet",
       "value": "prerequisite",
@@ -6060,7 +5764,6 @@
       }
     },
     {
-      "id": "dg.stokes--dg.gauss-bonnet",
       "source": "dg.stokes",
       "target": "dg.gauss-bonnet",
       "value": "prerequisite",
@@ -6070,7 +5773,6 @@
       }
     },
     {
-      "id": "tp.homology--dg.gauss-bonnet",
       "source": "tp.homology",
       "target": "dg.gauss-bonnet",
       "value": "prerequisite",
@@ -6080,7 +5782,6 @@
       }
     },
     {
-      "id": "dg.flows--dg.lie",
       "source": "dg.flows",
       "target": "dg.lie",
       "value": "prerequisite",
@@ -6090,7 +5791,6 @@
       }
     },
     {
-      "id": "gt.groups--dg.lie",
       "source": "gt.groups",
       "target": "dg.lie",
       "value": "prerequisite",
@@ -6100,7 +5800,6 @@
       }
     },
     {
-      "id": "dg.cotangent--dg.bundles",
       "source": "dg.cotangent",
       "target": "dg.bundles",
       "value": "prerequisite",
@@ -6110,7 +5809,6 @@
       }
     },
     {
-      "id": "dg.forms--dg.bundles",
       "source": "dg.forms",
       "target": "dg.bundles",
       "value": "prerequisite",
@@ -6120,7 +5818,6 @@
       }
     },
     {
-      "id": "dg.rank--dg.sard",
       "source": "dg.rank",
       "target": "dg.sard",
       "value": "prerequisite",
@@ -6130,7 +5827,6 @@
       }
     },
     {
-      "id": "ra.measure--dg.sard",
       "source": "ra.measure",
       "target": "dg.sard",
       "value": "prerequisite",
@@ -6140,7 +5836,6 @@
       }
     },
     {
-      "id": "dg.derham--dg.hodge",
       "source": "dg.derham",
       "target": "dg.hodge",
       "value": "prerequisite",
@@ -6150,7 +5845,6 @@
       }
     },
     {
-      "id": "dg.metric--dg.hodge",
       "source": "dg.metric",
       "target": "dg.hodge",
       "value": "prerequisite",
@@ -6160,7 +5854,6 @@
       }
     },
     {
-      "id": "fa.lax-milgram--dg.hodge",
       "source": "fa.lax-milgram",
       "target": "dg.hodge",
       "value": "prerequisite",
@@ -6170,7 +5863,6 @@
       }
     },
     {
-      "id": "gt.quotients--ag.rings",
       "source": "gt.quotients",
       "target": "ag.rings",
       "value": "prerequisite",
@@ -6180,7 +5872,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.noetherian",
       "source": "ag.rings",
       "target": "ag.noetherian",
       "value": "prerequisite",
@@ -6190,7 +5881,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.localization",
       "source": "ag.rings",
       "target": "ag.localization",
       "value": "prerequisite",
@@ -6200,7 +5890,6 @@
       }
     },
     {
-      "id": "ag.noetherian--ag.nullstellensatz",
       "source": "ag.noetherian",
       "target": "ag.nullstellensatz",
       "value": "prerequisite",
@@ -6210,7 +5899,6 @@
       }
     },
     {
-      "id": "ag.nullstellensatz--ag.affine",
       "source": "ag.nullstellensatz",
       "target": "ag.affine",
       "value": "prerequisite",
@@ -6220,7 +5908,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.spec",
       "source": "ag.rings",
       "target": "ag.spec",
       "value": "prerequisite",
@@ -6230,7 +5917,6 @@
       }
     },
     {
-      "id": "tp.spaces--ag.spec",
       "source": "tp.spaces",
       "target": "ag.spec",
       "value": "prerequisite",
@@ -6240,7 +5926,6 @@
       }
     },
     {
-      "id": "tp.spaces--ag.sheaves",
       "source": "tp.spaces",
       "target": "ag.sheaves",
       "value": "prerequisite",
@@ -6250,7 +5935,6 @@
       }
     },
     {
-      "id": "ag.rings--ag.sheaves",
       "source": "ag.rings",
       "target": "ag.sheaves",
       "value": "prerequisite",
@@ -6260,7 +5944,6 @@
       }
     },
     {
-      "id": "ag.spec--ag.schemes",
       "source": "ag.spec",
       "target": "ag.schemes",
       "value": "prerequisite",
@@ -6270,7 +5953,6 @@
       }
     },
     {
-      "id": "ag.sheaves--ag.schemes",
       "source": "ag.sheaves",
       "target": "ag.schemes",
       "value": "prerequisite",
@@ -6280,7 +5962,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.schemes",
       "source": "ag.localization",
       "target": "ag.schemes",
       "value": "prerequisite",
@@ -6290,7 +5971,6 @@
       }
     },
     {
-      "id": "ag.schemes--ag.morphisms",
       "source": "ag.schemes",
       "target": "ag.morphisms",
       "value": "prerequisite",
@@ -6300,7 +5980,6 @@
       }
     },
     {
-      "id": "ag.schemes--ag.projective",
       "source": "ag.schemes",
       "target": "ag.projective",
       "value": "prerequisite",
@@ -6310,7 +5989,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.projective",
       "source": "ag.localization",
       "target": "ag.projective",
       "value": "prerequisite",
@@ -6320,7 +5998,6 @@
       }
     },
     {
-      "id": "ag.noetherian--ag.dimension",
       "source": "ag.noetherian",
       "target": "ag.dimension",
       "value": "prerequisite",
@@ -6330,7 +6007,6 @@
       }
     },
     {
-      "id": "ag.affine--ag.dimension",
       "source": "ag.affine",
       "target": "ag.dimension",
       "value": "prerequisite",
@@ -6340,7 +6016,6 @@
       }
     },
     {
-      "id": "ag.dimension--ag.regular",
       "source": "ag.dimension",
       "target": "ag.regular",
       "value": "prerequisite",
@@ -6350,7 +6025,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.regular",
       "source": "ag.localization",
       "target": "ag.regular",
       "value": "prerequisite",
@@ -6360,7 +6034,6 @@
       }
     },
     {
-      "id": "ag.morphisms--ag.regular",
       "source": "ag.morphisms",
       "target": "ag.regular",
       "value": "prerequisite",
@@ -6370,7 +6043,6 @@
       }
     },
     {
-      "id": "ag.morphisms--ag.proper",
       "source": "ag.morphisms",
       "target": "ag.proper",
       "value": "prerequisite",
@@ -6380,7 +6052,6 @@
       }
     },
     {
-      "id": "ag.projective--ag.proper",
       "source": "ag.projective",
       "target": "ag.proper",
       "value": "prerequisite",
@@ -6390,7 +6061,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.flat",
       "source": "ag.localization",
       "target": "ag.flat",
       "value": "prerequisite",
@@ -6400,7 +6070,6 @@
       }
     },
     {
-      "id": "ag.morphisms--ag.flat",
       "source": "ag.morphisms",
       "target": "ag.flat",
       "value": "prerequisite",
@@ -6410,7 +6079,6 @@
       }
     },
     {
-      "id": "ag.regular--ag.etale",
       "source": "ag.regular",
       "target": "ag.etale",
       "value": "prerequisite",
@@ -6420,7 +6088,6 @@
       }
     },
     {
-      "id": "ag.flat--ag.etale",
       "source": "ag.flat",
       "target": "ag.etale",
       "value": "prerequisite",
@@ -6430,7 +6097,6 @@
       }
     },
     {
-      "id": "ag.regular--ag.divisors",
       "source": "ag.regular",
       "target": "ag.divisors",
       "value": "prerequisite",
@@ -6440,7 +6106,6 @@
       }
     },
     {
-      "id": "ag.localization--ag.divisors",
       "source": "ag.localization",
       "target": "ag.divisors",
       "value": "prerequisite",
@@ -6450,7 +6115,6 @@
       }
     },
     {
-      "id": "ag.divisors--ag.line-bundles",
       "source": "ag.divisors",
       "target": "ag.line-bundles",
       "value": "prerequisite",
@@ -6460,7 +6124,6 @@
       }
     },
     {
-      "id": "ag.sheaves--ag.line-bundles",
       "source": "ag.sheaves",
       "target": "ag.line-bundles",
       "value": "prerequisite",
@@ -6470,7 +6133,6 @@
       }
     },
     {
-      "id": "ag.sheaves--ag.cohomology",
       "source": "ag.sheaves",
       "target": "ag.cohomology",
       "value": "prerequisite",
@@ -6480,7 +6142,6 @@
       }
     },
     {
-      "id": "ag.schemes--ag.cohomology",
       "source": "ag.schemes",
       "target": "ag.cohomology",
       "value": "prerequisite",
@@ -6490,7 +6151,6 @@
       }
     },
     {
-      "id": "ag.cohomology--ag.curves",
       "source": "ag.cohomology",
       "target": "ag.curves",
       "value": "prerequisite",
@@ -6500,7 +6160,6 @@
       }
     },
     {
-      "id": "ag.projective--ag.curves",
       "source": "ag.projective",
       "target": "ag.curves",
       "value": "prerequisite",
@@ -6510,7 +6169,6 @@
       }
     },
     {
-      "id": "ag.regular--ag.curves",
       "source": "ag.regular",
       "target": "ag.curves",
       "value": "prerequisite",
@@ -6520,7 +6178,6 @@
       }
     },
     {
-      "id": "ag.curves--ag.riemann-roch",
       "source": "ag.curves",
       "target": "ag.riemann-roch",
       "value": "prerequisite",
@@ -6530,7 +6187,6 @@
       }
     },
     {
-      "id": "ag.line-bundles--ag.riemann-roch",
       "source": "ag.line-bundles",
       "target": "ag.riemann-roch",
       "value": "prerequisite",
@@ -6540,7 +6196,6 @@
       }
     },
     {
-      "id": "ag.curves--ag.serre-duality",
       "source": "ag.curves",
       "target": "ag.serre-duality",
       "value": "prerequisite",
@@ -6550,7 +6205,6 @@
       }
     },
     {
-      "id": "ag.line-bundles--ag.serre-duality",
       "source": "ag.line-bundles",
       "target": "ag.serre-duality",
       "value": "prerequisite",

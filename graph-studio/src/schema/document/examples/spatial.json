@@ -62,7 +62,6 @@
   },
   "edges": [
     {
-      "id": "origin-sample",
       "source": "origin",
       "target": "sample",
       "value": "measures",
