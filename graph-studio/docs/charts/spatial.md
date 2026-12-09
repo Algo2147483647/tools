@@ -8,7 +8,6 @@ Select **Settings > Chart type > Spatial**, or provide `metadata.space` to open 
 
 ```json
 {
-  "format": "graph-studio",
   "metadata": {
     "style": "spatial.style.json",
     "space": {

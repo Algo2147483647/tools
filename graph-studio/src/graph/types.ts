@@ -20,8 +20,6 @@ export interface GraphEdge extends EdgeEndpoints {
 }
 
 export interface GraphDocument {
-  format: "graph-studio";
-  diagram?: "dag" | "sankey";
   id?: string;
   title?: string;
   metadata?: Record<string, unknown>;

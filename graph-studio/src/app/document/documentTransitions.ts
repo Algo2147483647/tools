@@ -12,6 +12,17 @@ export function replaceDocument(
   const loaded = action.type !== "graphClosed";
   const isNew = action.type === "canvasInitialized";
   const loadedLayout = action.type === "graphLoaded" ? action.linkedLayout : undefined;
+  const inferredChart = loaded
+    ? isSpatialDocument(action.dag)
+      ? "spatial"
+      : isTimelineDocument(action.dag)
+        ? "timeline"
+        : action.dag.hierarchy_edges?.length
+          ? "compound"
+          : "node-link"
+    : state.chartType;
+  const linkedChart = action.type === "graphLoaded" && action.linkedStyle ? action.linkedChartType : undefined;
+  const chartType = loadedLayout?.activeChart ?? linkedChart ?? inferredChart;
   return {
     ...initial,
     timelineSettings: sanitizeTimelineSettings({
@@ -38,26 +49,15 @@ export function replaceDocument(
         }
       : initial.source,
     selection: loaded
-      ? action.dag.hierarchy_edges?.length || isTimelineDocument(action.dag) || isSpatialDocument(action.dag)
+      ? chartType === "sankey" ||
+        action.dag.hierarchy_edges?.length ||
+        isTimelineDocument(action.dag) ||
+        isSpatialDocument(action.dag)
         ? { type: "full" }
         : action.selection
       : null,
     editHistory: { ...initial.editHistory, savedRevision: isNew ? -1 : 0 },
-    chartType:
-      loadedLayout?.activeChart ??
-      (action.type === "graphLoaded" && action.linkedStyle && action.linkedChartType
-        ? action.linkedChartType
-        : loaded
-          ? isSpatialDocument(action.dag)
-            ? "spatial"
-            : isTimelineDocument(action.dag)
-              ? "timeline"
-              : action.dag.hierarchy_edges?.length
-                ? "compound"
-                : action.dag.diagram === "sankey"
-                  ? "sankey"
-                  : "node-link"
-          : state.chartType),
+    chartType,
     layoutSession:
       action.type === "graphLoaded"
         ? {

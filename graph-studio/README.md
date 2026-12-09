@@ -110,7 +110,7 @@ Examples open fresh editable copies and can be reopened from Recents without fol
 
 Factorio values are calculated per-second material flows, including batch yields, built-in machine productivity, biological fuel, credited coproducts and catalyst/coolant returns. Surplus output is explicit. These aggregate material plans exclude power, heating, transport, spoilage in transit, construction and launch scheduling. See the [Factorio example guide](public/examples/factorio/README.md) for sources, assumptions and regeneration.
 
-Graph documents use the Graph Studio format with required `format`, `nodes`, and `edges` fields. Custom document and edge fields live in `metadata`; node fields retain arbitrary JSON values. Legacy formats and field aliases are rejected.
+Graph documents require a `nodes` object and an `edges` array. Node-link and Sankey read the same document structure. Custom document and edge fields live in `metadata`; node fields retain arbitrary JSON values. Legacy formats and field aliases are rejected.
 
 ## What You Can Do
 
@@ -121,7 +121,7 @@ Graph documents use the Graph Studio format with required `format`, `nodes`, and
 - switch chart type between `Node-link`, `Nested node-link`, `Sankey`, `Timeline`, and `Spatial`, each with its own saved appearance
 - arrange Node-link charts with `BFS`, `Sugiyama` or `Dagre`; Sankey uses automatic flow layout
 - configure node shadows in Appearance settings, with live preview and SVG export
-- visualize numeric flows using the optional `diagram: "sankey"` field ([example](public/sankey-example.json))
+- visualize nonnegative numeric flows in Sankey ([example](public/sankey-example.json))
 - inspect every node field in a generic node viewer
 - edit relationships, rename nodes, duplicate nodes, or delete a node or subtree
 - use the graph console for batch edits with undoable transactions
@@ -142,7 +142,6 @@ Graph documents use the Graph Studio format with required `format`, `nodes`, and
 
 ```json
 {
-  "format": "graph-studio",
   "nodes": {
     "A": { "title": "Root", "type": "Concept" },
     "B": { "title": "Child", "type": "Theorem" }

@@ -5,6 +5,7 @@ import remarkGfm from "remark-gfm";
 import { parse as parseHtml } from "parse5";
 import postcss from "postcss";
 import valueParser from "postcss-value-parser";
+import { hasGraphFields } from "../graph/normalize";
 import { linkPath, resolveWorkspacePath } from "./paths";
 import type { ReferenceLocation } from "./fileContracts";
 
@@ -197,15 +198,16 @@ export function analyzeReferences(path: string, content: string) {
     JSON.parse(content);
     const tree = parseTree(content)!;
     const value = getNodeValue(tree);
+    const graph = hasGraphFields(value);
     function visit(node: JsonNode) {
       if (node.type === "string" && !(node.parent?.type === "property" && node.parent.children?.[0] === node)) {
         const pointer = getNodePath(node),
           key = pointer.join(".");
         const direct =
-          (value.format === "graph-studio" && /^metadata\.(style|layout)$/.test(key)) ||
+          (graph && /^metadata\.(style|layout)$/.test(key)) ||
           (value.format === "graph-studio-workspace" && /^graphs\.\d+$/.test(key));
         const md =
-          value.format === "graph-studio" && pointer.length === 3 && pointer[0] === "nodes" && pointer[2] === "define";
+          graph && pointer.length === 3 && pointer[0] === "nodes" && pointer[2] === "define";
         if (direct)
           groups.push({
             pointer,

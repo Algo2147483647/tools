@@ -24,7 +24,6 @@ The following is a complete graph file:
 
 ```json
 {
-  "format": "graph-studio",
   "id": "delivery",
   "title": "Delivery process",
   "nodes": {
@@ -37,9 +36,7 @@ The following is a complete graph file:
 
 | Path                       | Type                                    | Requirement and meaning                                                                |
 | -------------------------- | --------------------------------------- | -------------------------------------------------------------------------------------- |
-| `format`                   | `"graph-studio"`                        | Required, exact string.                                                                |
 | `id`, `title`              | String                                  | Optional document identity and title.                                                  |
-| `diagram`                  | `"dag"` or `"sankey"`                   | Optional data semantics. There is no `"timeline"`, `"compound"`, or `"spatial"` value. |
 | `metadata`                 | Object                                  | Optional document extensions, including chart hints and a style reference.             |
 | `nodes`                    | Object keyed by node ID                 | Required. Empty objects are valid.                                                     |
 | `nodes[id].title`          | String                                  | Optional visible title; ID remains the stable identifier.                              |
@@ -48,7 +45,7 @@ The following is a complete graph file:
 | Other node fields          | JSON values                             | Preserved custom data, subject to reserved-field and chart-specific checks.            |
 | `edges`                    | Array                                   | Required ordinary relationships; may be empty.                                         |
 | `edges[].source`, `target` | Node IDs                                | Required, existing, distinct endpoints. Direction is significant.                      |
-| `edges[].value`            | String, finite number, boolean, or null | Optional relation value. Sankey requires a nonnegative number.                         |
+| `edges[].value`            | String, finite number, boolean, or null | Optional relation value.                                                                        |
 | `edges[].metadata`         | Object                                  | Optional edge extensions.                                                              |
 | `hierarchy_edges`          | Array of `{ source, target }`           | Optional parent-to-child membership; see [Compound](charts/compound.md).               |
 
@@ -57,26 +54,25 @@ Node IDs must be nonempty, have no surrounding whitespace, and contain no commas
 ## Structural validation
 
 - Unknown top-level and ordinary-edge fields are rejected. Put extensions in `metadata`.
-- Stored node fields `key`, `parents`, and `children` are reserved and rejected. Relationship indexes are derived from `edges`.
+- Relationship indexes are derived from `edges`. Node appearance overrides belong in the linked style file.
 - Self-loops and duplicate directed endpoint pairs are rejected. Opposite directions are distinct pairs.
 - Ordinary directed cycles are allowed. Containment cycles are not.
 - Missing relation values display as `related_to`; this fallback is not written into the source file.
 - Legacy node maps, array envelopes, field aliases, and the old `hierarchy` object are not accepted.
 - Invalid graph structure does not replace the open document. Timeline has a deliberate exception for malformed event-time evidence: it can remain inspectable as undated data.
 
-The [JSON Schema](../public/graph.schema.json) and runtime importer complement one another. Endpoint existence, unique pairs, containment consistency, finite Sankey totals, and coordinate counts require runtime checks.
+The [JSON Schema](../public/graph.schema.json) and runtime importer complement one another. Endpoint existence, unique pairs, containment consistency, and coordinate counts require runtime checks. Sankey checks numeric flow values and totals when the view is selected.
 
 ## Initial chart selection
 
-On document load, a valid linked style selects its declared chartType. Without a linked style, graph hints are evaluated in this order:
+On document load, linked layout settings take precedence over a linked style. When neither specifies the chart, Graph Studio uses these hints in order:
 
 1. A `metadata.space` object selects Spatial.
 2. A `metadata.timeline` object selects Timeline.
 3. Nonempty `hierarchy_edges` selects Nested node-link.
-4. `diagram: "sankey"` selects Sankey.
-5. Otherwise, Node-link is selected.
+4. Otherwise, Node-link is selected.
 
-Hints select a view; they do not relax data validation. For example, `diagram: "sankey"` still requires valid flow quantities even if another hint takes precedence. Prefer a clear intended view when publishing a graph and its linked style.
+Sankey uses the same graph document as Node-link. Choose Sankey in **Settings > Chart type** or use a linked Sankey style to open directly in that view. Sankey requires a finite, nonnegative number on every edge and finite totals at every node.
 
 ## Data, styles, and view state
 

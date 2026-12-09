@@ -316,7 +316,7 @@ export function mutateDomain(
     }
   } else throw new Error(`No mutation handler for ${family}_${action}.`);
   const dag = normalizeDagInput(document);
-  if (chartType === "sankey" || source.diagram === "sankey") {
+  if (chartType === "sankey") {
     const error = getSankeyError(dag.nodes, dag.edges);
     if (error) throw new Error(error);
   }

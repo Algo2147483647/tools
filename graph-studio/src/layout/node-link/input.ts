@@ -23,7 +23,7 @@ export function prepareNodeLinkInput(input: NodeLinkLayoutInput) {
   const {
     dag: sourceDag,
     selection: requestedSelection,
-    layoutMode = sourceDag.diagram === "sankey" ? "sankey" : "sugiyama",
+    layoutMode = "sugiyama",
     appearance = DEFAULT_GRAPH_APPEARANCE,
     showNodeDetail = true,
     alignNodeWidthsToMax = false,

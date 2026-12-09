@@ -21,11 +21,6 @@ export function analyzeGraphImport(
     }
   });
   const output = structuredClone(parsed[0]);
-  if (parsed.some((doc) => (doc.diagram ?? "dag") !== (output.diagram ?? "dag"))) {
-    throw new Error(
-      "DAG and Sankey documents use different edge semantics. Open them separately or explicitly convert them to the same diagram type before merging.",
-    );
-  }
   const { conflicts, unresolved, decide } = createImportDecisions(documents, resolutions);
   const mergeObject = createFieldMerger(decide);
   for (let index = 1; index < parsed.length; index++) {

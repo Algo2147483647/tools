@@ -1,6 +1,4 @@
 {
-  "format": "graph-studio",
-  "diagram": "sankey",
   "id": "sankey-example",
   "title": "Material flow with recycling",
   "metadata": {

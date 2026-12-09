@@ -33,7 +33,7 @@ function readField(value: unknown): SchemaField {
   };
 }
 const common = definition.common.map(readField);
-function chart(type: GraphChartType, example: unknown): ChartSchema {
+function chart(type: keyof typeof definition.charts, example: unknown): ChartSchema {
   const extension = definition.charts[type];
   const overrides = extension.overrides.map(readField);
   for (const field of overrides)
@@ -50,7 +50,7 @@ function chart(type: GraphChartType, example: unknown): ChartSchema {
 export const CHART_SCHEMAS: Record<GraphChartType, ChartSchema> = {
   "node-link": chart("node-link", nodeLink),
   compound: chart("compound", compound),
-  sankey: chart("sankey", sankey),
+  sankey: chart("node-link", sankey),
   timeline: chart("timeline", timeline),
   spatial: chart("spatial", spatial),
 };

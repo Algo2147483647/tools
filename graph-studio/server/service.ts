@@ -7,7 +7,7 @@ import { mkdir, readdir, realpath, stat, readFile, unlink, rmdir, open } from "n
 import { watch, type FSWatcher } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
 import { homedir } from "node:os";
-import { normalizeDagInput } from "../src/graph/normalize";
+import { hasGraphFields, normalizeDagInput } from "../src/graph/normalize";
 import { createInitialCanvasDag } from "../src/graph/initialCanvas";
 import { serializeDagToJson } from "../src/graph/serialize";
 import { discoverWorkspace } from "../src/workspace/discovery";
@@ -339,7 +339,7 @@ export class LocalService {
       throw new ServiceError("FILE_TOO_LARGE", "File exceeds 32 MB.", 413);
     if (!/\.json$/i.test(path)) return;
     const value = JSON.parse(content);
-    if (value?.format === "graph-studio") normalizeDagInput(value);
+    if (hasGraphFields(value)) normalizeDagInput(value);
     if (value?.format === "graph-studio-layout-settings") parseLayoutConfigFile(value);
     if (value?.format === "graph-studio-style") parseChartStyleFile(value, value.chartType);
   }
@@ -368,7 +368,7 @@ export class LocalService {
         } catch {
           /* A malformed JSON file can be repaired. */
         }
-        if (old?.format === "graph-studio") normalizeDagInput(JSON.parse(content));
+        if (hasGraphFields(old)) normalizeDagInput(JSON.parse(content));
       }
       await atomicWrite(target, content, expected === null);
       this.events.emit("change", { locationId: id, path });

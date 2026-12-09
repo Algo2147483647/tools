@@ -174,13 +174,14 @@ export function executeConsoleInstructions(
           const next = executeConsoleMutation(instruction, {
             workingDag,
             referenceTime,
+            chartType,
 
             results,
             uiEffects,
             outputMessages,
           });
           workingDag = next.workingDag;
-          if (chartType === "sankey" || workingDag.diagram === "sankey") {
+          if (chartType === "sankey") {
             const error = getSankeyError(workingDag.nodes, workingDag.edges);
             if (error) throw new Error(error);
           }

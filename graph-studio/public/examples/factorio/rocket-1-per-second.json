@@ -1,6 +1,4 @@
 {
-  "format": "graph-studio",
-  "diagram": "sankey",
   "title": "Rocket · 1 launch-ready vehicle / s",
   "metadata": {
     "style": "rocket-1-per-second.style.json",

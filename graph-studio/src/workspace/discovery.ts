@@ -1,4 +1,4 @@
-import { normalizeDagInput, validateJsonValue } from "../graph/normalize";
+import { hasGraphFields, normalizeDagInput, validateJsonValue } from "../graph/normalize";
 import { isRecord } from "../shared/json";
 import { readWorkspaceFile } from "./browserAccess";
 import { manifestPath } from "./paths";
@@ -76,7 +76,7 @@ export async function discoverWorkspace(folder: WorkspaceFolder, lastPath?: stri
         skipped++;
         continue;
       }
-      if (!expected && (!isRecord(payload) || payload.format !== "graph-studio")) {
+      if (!expected && !hasGraphFields(payload)) {
         skipped++;
         continue;
       }

@@ -12,17 +12,16 @@ Select the engine in **Settings > Layout**. The chart ID remains `node-link` for
 | Sugiyama layered | `sugiyama`        | Uses layered ordering to organize directed structure and reduce visual crossings.                 |
 | Dagre layered    | `dagre`           | Uses the Dagre layout engine for directed layered placement.                                      |
 
-These are layout preferences, not accepted values of the graph's `diagram` field. The engine choice is remembered separately from the portable `ChartStyle` envelope; exporting appearance does not include a `layoutMode` property.
+The engine choice is stored in layout settings. Portable appearance files contain chart styling.
 
 Multiple roots and disconnected components are supported. Directed cycles retain their original edges and are arranged on a best-effort basis. An edge's scalar value is a label, not a constraint on card size or line thickness.
 
 ## Data protocol
 
-Use the [shared graph format](../chart-types.md). No Node-link-specific metadata is required. `diagram` can be omitted or set to `"dag"`.
+Use the [shared graph format](../chart-types.md). Node-link and Sankey share the same graph fields.
 
 ```json
 {
-  "format": "graph-studio",
   "nodes": {
     "source": { "title": "Source", "type": "Input" },
     "parse": { "title": "Parse", "type": "Operation" },

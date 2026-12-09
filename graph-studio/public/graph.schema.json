@@ -1,25 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Graph Studio document",
-  "description": "Runtime validation also checks unique directed endpoint pairs, endpoint existence, and no self-loops. Sankey diagrams additionally require finite non-negative flow values, finite node totals. Cycles are supported as return flows.",
+  "description": "Runtime validation also checks unique directed endpoint pairs, endpoint existence, and no self-loops. Directed cycles are supported.",
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "format",
     "nodes",
     "edges"
   ],
   "properties": {
-    "format": {
-      "const": "graph-studio"
-    },
-    "diagram": {
-      "enum": [
-        "dag",
-        "sankey"
-      ],
-      "description": "Optional diagram semantics. Defaults to dag. Sankey opens in flow layout."
-    },
     "id": {
       "type": "string"
     },
@@ -221,42 +210,6 @@
     {
       "if": {
         "required": [
-          "diagram"
-        ],
-        "properties": {
-          "diagram": {
-            "const": "sankey"
-          }
-        }
-      },
-      "then": {
-        "properties": {
-          "nodes": {
-            "additionalProperties": {
-              "properties": {
-                "color": false
-              }
-            }
-          },
-          "edges": {
-            "items": {
-              "required": [
-                "value"
-              ],
-              "properties": {
-                "value": {
-                  "type": "number",
-                  "minimum": 0
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "if": {
-        "required": [
           "metadata"
         ],
         "properties": {
@@ -311,6 +264,7 @@
         "key": false,
         "parents": false,
         "children": false,
+        "color": false,
         "spatialStyle": false,
         "title": {
           "type": "string"

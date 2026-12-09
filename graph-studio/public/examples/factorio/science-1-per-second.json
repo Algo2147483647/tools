@@ -1,6 +1,4 @@
 {
-  "format": "graph-studio",
-  "diagram": "sankey",
   "title": "All 12 science packs · 1 of each / s",
   "metadata": {
     "style": "science-1-per-second.style.json",

@@ -1,10 +1,12 @@
 import { validateNodeFields, validateNodeKey } from "../normalize";
-import { DEFAULT_RELATION_VALUE, type NormalizedDag, type RelationValue } from "../types";
-
-import type { GraphDocument } from "../types";
+import type { GraphDocument, NormalizedDag, RelationValue } from "../types";
 import type { CommandResult } from "./types";
-export function createCommandContext(source: NormalizedDag, document: GraphDocument, timelineReferenceTime?: number) {
-  const defaultRelationValue = document.diagram === "sankey" ? 1 : DEFAULT_RELATION_VALUE;
+export function createCommandContext(
+  source: NormalizedDag,
+  document: GraphDocument,
+  defaultRelationValue: RelationValue,
+  timelineReferenceTime?: number,
+) {
   const nodes = document.nodes;
   const result: Omit<CommandResult, "dag"> = { changedKeys: [] };
   const exists = (key: string) => Object.prototype.hasOwnProperty.call(nodes, key);

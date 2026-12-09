@@ -27,7 +27,6 @@ export function buildGraphDiff(before: NormalizedDag, after: NormalizedDag): str
     ...diffValues(keyed(a.edges), keyed(b.edges), "edges"),
     ...diffValues(keyed(a.hierarchy_edges ?? []), keyed(b.hierarchy_edges ?? []), "hierarchy"),
     ...diffValues(a.metadata, b.metadata, "metadata"),
-    ...diffValues(a.diagram, b.diagram, "diagram"),
   ];
 }
 

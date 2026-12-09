@@ -1,5 +1,5 @@
 import { type CommandResult, applyGraphCommand } from "../../graph/commands";
-import type { NormalizedDag } from "../../graph/types";
+import type { GraphChartType, NormalizedDag } from "../../graph/types";
 import type { ConsoleInstruction } from "../instructions";
 
 import { resolveExistingNodeKey, syncUiEffects } from "./context";
@@ -9,6 +9,7 @@ export function executeConsoleMutation(
   instruction: ConsoleInstruction,
   context: {
     referenceTime?: number;
+    chartType: GraphChartType;
     workingDag: NormalizedDag;
     results: CommandResult[];
     uiEffects: ConsoleUiEffect[];
@@ -18,7 +19,7 @@ export function executeConsoleMutation(
   let { workingDag } = context;
   const { results, uiEffects, outputMessages } = context;
   const apply = (dag: NormalizedDag, command: Parameters<typeof applyGraphCommand>[1]) =>
-    applyGraphCommand(dag, command, context.referenceTime);
+    applyGraphCommand(dag, command, context.referenceTime, context.chartType);
   switch (instruction.type) {
     case "rename": {
       const oldKey = resolveExistingNodeKey(instruction.oldKey, workingDag);

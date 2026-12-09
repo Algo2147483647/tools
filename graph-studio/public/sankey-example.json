@@ -1,6 +1,4 @@
 {
-  "format": "graph-studio",
-  "diagram": "sankey",
   "title": "Energy flows",
   "metadata": { "style": "sankey-example.style.json", "unit": "GWh", "description": "Illustrative energy flows; all intermediate nodes conserve flow." },
   "nodes": {

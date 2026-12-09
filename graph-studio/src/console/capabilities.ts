@@ -20,7 +20,7 @@ export function hasCapability(context: CapabilityContext, capability: Capability
     case "timeline":
       return chartType === "timeline" || isTimelineDocument(dag);
     case "flow":
-      return chartType === "sankey" || dag.diagram === "sankey";
+      return chartType === "sankey";
     case "space":
       return isSpatialDocument(dag);
     case "layout":

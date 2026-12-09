@@ -4,12 +4,10 @@ Sankey displays quantities as bands between vertical bars. Band thickness uses o
 
 ## Data protocol
 
-Declare `diagram: "sankey"` to make flow semantics explicit and open the chart automatically when no higher-priority chart hint applies.
+Sankey uses the [same graph document as Node-link](../chart-types.md). Choose Sankey in **Settings > Chart type**. A linked Sankey style can select it when the graph opens.
 
 ```json
 {
-  "format": "graph-studio",
-  "diagram": "sankey",
   "metadata": { "style": "sankey.style.json" },
   "nodes": {
     "supply": { "title": "Supply" },
@@ -27,14 +25,11 @@ Declare `diagram: "sankey"` to make flow semantics explicit and open the chart a
 
 | Path                        | Type                | Meaning                                                |
 | --------------------------- | ------------------- | ------------------------------------------------------ |
-| `diagram`                   | `"sankey"`          | Enables strict flow semantics in the graph document.   |
-| `edges[].value`             | Finite number >= 0  | Required quantity. No string-to-number conversion.     |
+| `edges[].value`             | Finite number >= 0  | Quantity required by the Sankey view.                  |
 | `edges[].metadata.label`    | String              | Optional label associated with the displayed quantity. |
 | `edges[].metadata.feedback` | Boolean             | `true` explicitly requests return-flow routing.        |
 
-The [shared graph rules](../chart-types.md) still apply. Missing values, numeric strings, booleans, null, negative values, and overflowing incoming/outgoing totals are rejected. Self-loops remain invalid; multi-node cycles are supported.
-
-An ordinary graph with valid numeric values can be viewed as Sankey without changing its `diagram`. Selecting Sankey for invalid quantities is rejected with a status message; values are never invented. If an active Sankey view becomes invalid through a data change, the application can fall back to Node-link.
+Sankey is available when every edge has a finite, nonnegative numeric value and each node has finite incoming and outgoing totals. A graph with labels or missing values still opens in Node-link. If data edits make an active Sankey view unavailable, Graph Studio switches to Node-link.
 
 ## How to read quantities
 

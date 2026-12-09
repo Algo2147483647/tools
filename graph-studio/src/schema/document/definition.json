@@ -1,19 +1,6 @@
 {
   "common": [
     {
-      "path": "format",
-      "type": "\"graph-studio\"",
-      "requirement": "Required",
-      "description": "Graph document format."
-    },
-    {
-      "path": "diagram",
-      "type": "dag | sankey",
-      "requirement": "Optional",
-      "description": "Data semantics; chart selection does not rewrite this value.",
-      "defaultValue": "\"dag\""
-    },
-    {
       "path": "id",
       "type": "string",
       "requirement": "Optional",
@@ -53,7 +40,7 @@
       "path": "nodes[id]",
       "type": "object",
       "requirement": "Required",
-      "description": "Node record; custom JSON fields are allowed, except key, parents and children."
+      "description": "Node record. Relationship indexes and inline node appearance fields are reserved."
     },
     {
       "path": "nodes[id].title",
@@ -109,6 +96,19 @@
       "type": "object",
       "requirement": "Optional",
       "description": "Edge extensions; other edge fields are rejected."
+    },
+    {
+      "path": "edges[].metadata.label",
+      "type": "string",
+      "requirement": "Optional",
+      "description": "Optional display label for a numeric flow."
+    },
+    {
+      "path": "edges[].metadata.feedback",
+      "type": "boolean",
+      "requirement": "Optional",
+      "description": "Requests return-flow routing when the graph is viewed as Sankey.",
+      "defaultValue": "false"
     }
   ],
   "charts": {
@@ -144,37 +144,6 @@
         }
       ],
       "overrides": []
-    },
-    "sankey": {
-      "fields": [
-        {
-          "path": "edges[].metadata.label",
-          "type": "string",
-          "requirement": "Optional",
-          "description": "Text accompanying the displayed flow quantity."
-        },
-        {
-          "path": "edges[].metadata.feedback",
-          "type": "boolean",
-          "requirement": "Optional",
-          "description": "Explicitly routes this edge as a return flow.",
-          "defaultValue": "false"
-        }
-      ],
-      "overrides": [
-        {
-          "path": "diagram",
-          "type": "\"sankey\"",
-          "requirement": "Optional",
-          "description": "Declares flow semantics and selects Sankey on open."
-        },
-        {
-          "path": "edges[].value",
-          "type": "number ≥ 0",
-          "requirement": "Required",
-          "description": "Finite flow quantity; numeric strings and overflowing totals are invalid."
-        }
-      ]
     },
     "timeline": {
       "fields": [

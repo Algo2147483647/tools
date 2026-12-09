@@ -46,7 +46,7 @@ export function useGraphTransactions({
     (command: GraphCommand, selection = state.selection): string | undefined => {
       if (!state.dag) return "No graph loaded.";
       try {
-        const result = applyGraphCommand(state.dag, command);
+        const result = applyGraphCommand(state.dag, command, undefined, state.chartType);
         commitBatch([result], result.message || "Updated graph.", selection);
       } catch (error) {
         const message = error instanceof Error ? error.message : "The graph command failed.";
@@ -55,7 +55,7 @@ export function useGraphTransactions({
         return message;
       }
     },
-    [commitBatch, dispatch, state.dag, state.selection],
+    [commitBatch, dispatch, state.chartType, state.dag, state.selection],
   );
 
   const undo = useCallback(() => {

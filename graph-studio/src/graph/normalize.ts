@@ -52,8 +52,11 @@ export function validateJsonValue(value: unknown, path: string): void {
 
 /** Identifies candidate graph JSON before full structural validation. */
 export function hasGraphFields(value: unknown): boolean {
-  return isRecord(value) && Object.prototype.hasOwnProperty.call(value, "nodes") &&
-    Object.prototype.hasOwnProperty.call(value, "edges");
+  return (
+    isRecord(value) &&
+    Object.prototype.hasOwnProperty.call(value, "nodes") &&
+    Object.prototype.hasOwnProperty.call(value, "edges")
+  );
 }
 
 export function normalizeDagInput(input: unknown): NormalizedDag {

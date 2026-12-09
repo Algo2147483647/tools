@@ -15,7 +15,7 @@ export function prepareCommandTransaction(
   if (!state.dag) throw new Error("No graph loaded.");
   let dag = state.dag;
   const results = commands.map((command) => {
-    const result = applyGraphCommand(dag, command);
+    const result = applyGraphCommand(dag, command, undefined, state.chartType);
     dag = result.dag;
     return result;
   });

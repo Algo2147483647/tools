@@ -2,7 +2,7 @@ import { normalizeDagInput } from "./normalize";
 import { serializeDag } from "./serialize";
 import { applyHierarchyCommand } from "./compound/hierarchy";
 import { getTimelineReferenceTime } from "./timeline/editing";
-import type { NormalizedDag } from "./types";
+import { DEFAULT_RELATION_VALUE, type GraphChartType, type NormalizedDag } from "./types";
 
 import type { GraphCommand, CommandResult } from "./commands/types";
 import { createCommandContext } from "./commands/context";
@@ -14,6 +14,7 @@ export function applyGraphCommand(
   source: NormalizedDag,
   command: GraphCommand,
   referenceTime = Date.now(),
+  chartType: GraphChartType = "node-link",
 ): CommandResult {
   const document = serializeDag(source);
   const timelineReferenceTime = getTimelineReferenceTime(document) ?? referenceTime;
@@ -26,7 +27,8 @@ export function applyGraphCommand(
     applyHierarchyCommand(document, command);
     return { dag: normalizeDagInput(document), changedKeys: [], message: "Updated subgraph hierarchy." };
   }
-  const context = createCommandContext(source, document, timelineReferenceTime);
+  const defaultRelationValue = chartType === "sankey" ? 1 : DEFAULT_RELATION_VALUE;
+  const context = createCommandContext(source, document, defaultRelationValue, timelineReferenceTime);
   if (isNodeCommand(command)) applyNodeCommand(context, command);
   else applyRelationCommand(context, command);
   const { result } = context;

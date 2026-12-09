@@ -10,7 +10,6 @@ Use the [shared graph format](../chart-types.md) and add `hierarchy_edges`:
 
 ```json
 {
-  "format": "graph-studio",
   "nodes": {
     "platform": { "title": "Platform", "type": "System" },
     "api": { "title": "API", "type": "Service" },
