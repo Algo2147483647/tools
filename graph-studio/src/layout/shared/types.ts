@@ -22,6 +22,7 @@ export interface StageNode {
     depth: number;
     radius: number;
     color: string;
+    colorOverride?: string;
     opacity?: number;
     hollow?: boolean;
     labelPriority?: number;
@@ -59,7 +60,7 @@ export interface StageNode {
 }
 
 export interface StageEdge {
-  spatial?: { color: string; width: number; dashed: boolean; directed: boolean };
+  spatial?: { color?: string; width: number; dashed: boolean; directed: boolean };
   timeline?: StageTimelineEdge;
   description?: string;
   id: string;

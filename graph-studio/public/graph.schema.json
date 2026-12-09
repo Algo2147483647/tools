@@ -29,6 +29,7 @@
     "metadata": {
       "type": "object",
       "properties": {
+        "spatialLegend": false,
         "layout": {
           "type": "string",
           "minLength": 1,
@@ -230,6 +231,13 @@
       },
       "then": {
         "properties": {
+          "nodes": {
+            "additionalProperties": {
+              "properties": {
+                "color": false
+              }
+            }
+          },
           "edges": {
             "items": {
               "required": [
@@ -303,6 +311,7 @@
         "key": false,
         "parents": false,
         "children": false,
+        "spatialStyle": false,
         "title": {
           "type": "string"
         },
@@ -364,6 +373,7 @@
         "metadata": {
           "type": "object",
           "properties": {
+            "spatialStyle": false,
             "timeline": {
               "type": "object",
               "properties": {

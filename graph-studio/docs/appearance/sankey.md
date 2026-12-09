@@ -47,7 +47,7 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.cssVars[--dag-text-soft] | string | "#8792a2" | Secondary text color. |
 | style.appearance.cssVars[--dag-edge] | string | "rgba(76, 96, 132, 0.24)" | Default ordinary-edge or axis/grid color where consumed. |
 | style.appearance.cssVars[--dag-edge-active] | string | "rgba(41, 92, 207, 0.72)" | Active ordinary-edge color; explicit data strokes can take precedence. |
-| style.appearance.cssVars[--dag-node-fill] | string | "#ffffff" | Card/background fill; does not replace Sankey or Spatial data colors. |
+| style.appearance.cssVars[--dag-node-fill] | string | "#ffffff" | Card/background fill. Sankey and Spatial point colors use their chart appearance settings. |
 | style.appearance.cssVars[--dag-node-border] | string | "rgba(91, 109, 142, 0.17)" | Ordinary card outline; per-node category tokens can override it. Not used by sankey. |
 | style.appearance.cssVars[--dag-node-border-strong] | string | "rgba(50, 79, 132, 0.35)" | Emphasized/root card outline. Not used by sankey. |
 | style.appearance.cssVars[--dag-title-font-family] | string | "\"Georgia\", serif" | Title font stack; installed fonts determine rendering. |
@@ -95,6 +95,10 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.performance.denseThresholds | [number, number, number] | [220,440,20000000] | Dense-scene thresholds [nodes, edges, area]. |
 | style.appearance.performance.denseShadows | preserve \| disable | "disable" | Shadow policy in dense scenes. |
 
+## Node colors
+
+Link a Sankey style file with `metadata.style` in the graph. In the style file, `style.sankey.nodes` contains optional color overrides. Each entry uses a unique node `id` and a six-digit hex `color`. The override colors the node bar and its outgoing bands, including return flows. Other nodes use the category palette. Open the workspace folder to resolve the linked file. See the [Sankey style file example](../../src/schema/document/examples/sankey.style.json).
+
 ## Complete example
 
 ```json
@@ -106,6 +110,12 @@ Generated from the canonical field definitions. Required fields are marked with 
     "showNodeDetail": true,
     "hideNodeBorders": true,
     "alignNodeWidthsToMax": false,
+    "sankey": {
+      "nodes": [
+        { "id": "supply", "color": "#2563eb" },
+        { "id": "process", "color": "#10b981" }
+      ]
+    },
     "appearance": {
       "version": 1,
       "canvas": {

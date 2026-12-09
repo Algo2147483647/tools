@@ -10,9 +10,10 @@ Declare `diagram: "sankey"` to make flow semantics explicit and open the chart a
 {
   "format": "graph-studio",
   "diagram": "sankey",
+  "metadata": { "style": "sankey.style.json" },
   "nodes": {
-    "supply": { "title": "Supply", "color": "#2563eb" },
-    "process": { "title": "Process", "color": "#10b981" },
+    "supply": { "title": "Supply" },
+    "process": { "title": "Process" },
     "product": { "title": "Product" },
     "loss": { "title": "Loss" }
   },
@@ -28,7 +29,6 @@ Declare `diagram: "sankey"` to make flow semantics explicit and open the chart a
 | --------------------------- | ------------------- | ------------------------------------------------------ |
 | `diagram`                   | `"sankey"`          | Enables strict flow semantics in the graph document.   |
 | `edges[].value`             | Finite number >= 0  | Required quantity. No string-to-number conversion.     |
-| `nodes[id].color`           | Six-digit hex color | Optional bar and outgoing-band color.                  |
 | `edges[].metadata.label`    | String              | Optional label associated with the displayed quantity. |
 | `edges[].metadata.feedback` | Boolean             | `true` explicitly requests return-flow routing.        |
 
@@ -52,11 +52,11 @@ Return routing does not change endpoints, quantities, or edge direction. A cycle
 
 Type filtering keeps original edges between visible endpoints. It does not invent replacement flow through hidden nodes. Numeric flow editing supports ordinary graph transactions and undo/redo. New Sankey relationships default to quantity `1`; invalid edits are rejected.
 
-Node color is optional data attached to a node. Without it, the renderer assigns colors using category or identity. This differs from the general card-fill CSS token. See [Sankey appearance](../appearance/sankey.md) for precise ownership of colors, bar width, and band opacity.
+Set optional node colors in `style.sankey.nodes` in the style file linked by `metadata.style`. Each entry contains the node `id` and a six-digit hex `color` for the bar and its outgoing bands. Nodes without overrides use the category palette. See [Sankey appearance](../appearance/sankey.md).
 
 ## Persistence and limits
 
-The graph stores quantities and explicit colors. The style stores bar-width and visual preferences. SVG captures the current computed flow geometry; changing CSS stroke width in an exported SVG would break the quantitative representation.
+The graph stores quantities. The linked style stores node colors, bar width, and other appearance settings. SVG captures the current computed flow geometry; changing CSS stroke width in an exported SVG would break the quantitative representation.
 
 Flow layout is automatic; BFS, Sugiyama, and Dagre are Node-link choices. Edges are aggregated quantities, so a single chart should use compatible units. Mixing units can produce a technically valid file with a misleading visual scale.
 

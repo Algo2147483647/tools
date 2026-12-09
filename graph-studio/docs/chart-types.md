@@ -90,7 +90,7 @@ Hints select a view; they do not relax data validation. For example, `diagram: "
 | Nested expansion and focus                              | Document-specific view preferences                 |
 | Saved Arrange plans                                     | Independent JSON referenced by `metadata.layout`   |
 
-Graph documents can currently contain chart-specific visual data, such as Sankey node `color` and Spatial `spatialStyle`. These are documented exceptions to the general data/style separation.
+Sankey node colors and Spatial appearance overrides belong in the style file linked by `metadata.style`.
 
 A graph references a style through `metadata.style: "styles/delivery.style.json"`. Open the workspace folder to resolve it; opening a single file does not grant access to sibling files. See [Appearance](appearance.md) for a complete style example and failure behavior.
 

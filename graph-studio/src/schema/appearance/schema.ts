@@ -24,6 +24,7 @@ export function getAppearanceSchema(chartType: GraphChartType, currentStyle?: Ch
     keys: string[],
     parentGroup?: AppearanceFieldDefinition["group"],
     supported = true,
+    template = false,
   ) {
     const group = field.groups?.[chartType] ?? field.group ?? parentGroup;
     supported = supported && (!field.charts || field.charts.includes(chartType));
@@ -41,7 +42,7 @@ export function getAppearanceSchema(chartType: GraphChartType, currentStyle?: Ch
       definition: metadata,
       supported,
     });
-    entries.set(path, {
+    if (!template) entries.set(path, {
       value,
       keys,
       definition: metadata,
@@ -50,7 +51,9 @@ export function getAppearanceSchema(chartType: GraphChartType, currentStyle?: Ch
     });
     if (field.kind === "object")
       for (const [key, child] of Object.entries(field.properties ?? {}))
-        visit(child, (value as Record<string, unknown>)?.[key], `${path}.${key}`, [...keys, key], group, supported);
+        visit(child, (value as Record<string, unknown>)?.[key], `${path}.${key}`, [...keys, key], group, supported, template);
+    if (field.kind === "array" && field.items?.kind === "object")
+      visit(field.items, undefined, `${path}[]`, keys, group, supported, true);
     if (field.kind === "map") {
       for (const [key, entry] of Object.entries((value ?? {}) as Record<string, unknown>))
         visit(field.properties?.[key] ?? field.items!, entry, `${path}[${key}]`, [...keys, key], group, supported);

@@ -10,24 +10,6 @@
       "angleUnit": "degrees",
       "axes": ["X", "Y", "Z"],
       "unit": "m"
-    },
-    "spatialLegend": {
-      "title": "Measurements",
-      "description": "Hollow points indicate a missing reading.",
-      "items": [
-        {
-          "label": "Measured",
-          "radius": 5,
-          "opacity": 0.8,
-          "hollow": false
-        },
-        {
-          "label": "Missing",
-          "radius": 3,
-          "opacity": 1,
-          "hollow": true
-        }
-      ]
     }
   },
   "nodes": {
@@ -35,24 +17,12 @@
       "title": "Origin",
       "type": "Reference",
       "define": "Reference coordinate.",
-      "space": [0, 0, 0],
-      "spatialStyle": {
-        "color": "#2563eb",
-        "radius": 5,
-        "opacity": 0.8,
-        "hollow": false,
-        "label": true,
-        "labelPriority": 10
-      }
+      "space": [0, 0, 0]
     },
     "sample": {
       "title": "Sample",
       "type": "Measurement",
-      "space": [1, 2, 3],
-      "spatialStyle": {
-        "radius": 3,
-        "hollow": true
-      }
+      "space": [1, 2, 3]
     },
     "pending": {
       "title": "Unpositioned",
@@ -63,15 +33,7 @@
     {
       "source": "origin",
       "target": "sample",
-      "value": "measures",
-      "metadata": {
-        "spatialStyle": {
-          "color": "#64748b",
-          "width": 2,
-          "dashed": true,
-          "directed": true
-        }
-      }
+      "value": "measures"
     }
   ]
 }

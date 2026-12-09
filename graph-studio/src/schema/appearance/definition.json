@@ -308,7 +308,7 @@
           "--dag-node-fill": {
             "kind": "string",
             "group": "nodes",
-            "description": "Card/background fill; does not replace Sankey or Spatial data colors.",
+            "description": "Card/background fill. Sankey and Spatial point colors use their chart appearance settings.",
             "default": "#ffffff",
             "label": "Node fill",
             "keywords": "填充"
@@ -1179,6 +1179,185 @@
         "charts": ["node-link", "compound"],
         "label": "Equal node widths",
         "description": "Align card widths to the configured maximum."
+      }
+    }
+  },
+  "sankey": {
+    "kind": "object",
+    "description": "Sankey node color overrides.",
+    "properties": {
+      "nodes": {
+        "kind": "array",
+        "group": "nodes",
+        "default": [],
+        "description": "Colors for node bars and their outgoing bands, keyed by node ID.",
+        "items": {
+          "kind": "object",
+          "description": "One color override.",
+          "properties": {
+            "id": {
+              "kind": "string",
+              "required": true,
+              "description": "Node ID."
+            },
+            "color": {
+              "kind": "string",
+              "required": true,
+              "format": "hex-color",
+              "description": "Six-digit hex color for the bar and outgoing bands."
+            }
+          }
+        }
+      }
+    }
+  },
+  "spatial": {
+    "kind": "object",
+    "description": "Point and edge overrides and a legend for the Spatial chart.",
+    "properties": {
+      "nodes": {
+        "kind": "array",
+        "description": "Point overrides keyed by node ID.",
+        "items": {
+          "kind": "object",
+          "description": "One point override.",
+          "properties": {
+            "id": {
+              "kind": "string",
+              "description": "Node ID.",
+              "required": true
+            },
+            "color": {
+              "kind": "string",
+              "description": "Explicit color. Omit to use the chart color.",
+              "format": "color"
+            },
+            "radius": {
+              "kind": "number",
+              "description": "Point radius in canvas pixels.",
+              "clamp": true,
+              "min": 1,
+              "max": 12
+            },
+            "opacity": {
+              "kind": "number",
+              "description": "Base point opacity before depth shading.",
+              "clamp": true,
+              "min": 0.1,
+              "max": 1
+            },
+            "hollow": {
+              "kind": "boolean",
+              "description": "Draw an outline instead of a filled point."
+            },
+            "label": {
+              "kind": "boolean",
+              "description": "Request a label in dense views."
+            },
+            "labelPriority": {
+              "kind": "number",
+              "description": "Higher values receive earlier label placement."
+            }
+          }
+        },
+        "default": [],
+        "group": "nodes"
+      },
+      "edges": {
+        "kind": "array",
+        "description": "Edge overrides keyed by directed endpoints.",
+        "items": {
+          "kind": "object",
+          "description": "One edge override.",
+          "properties": {
+            "source": {
+              "kind": "string",
+              "description": "Source node ID.",
+              "required": true
+            },
+            "target": {
+              "kind": "string",
+              "description": "Target node ID.",
+              "required": true
+            },
+            "color": {
+              "kind": "string",
+              "description": "Explicit color. Omit to use the chart color.",
+              "format": "color"
+            },
+            "width": {
+              "kind": "number",
+              "description": "Stroke width in canvas pixels.",
+              "clamp": true,
+              "min": 0.5,
+              "max": 8
+            },
+            "dashed": {
+              "kind": "boolean",
+              "description": "Use a dashed stroke."
+            },
+            "directed": {
+              "kind": "boolean",
+              "description": "Show an arrowhead."
+            }
+          }
+        },
+        "default": [],
+        "group": "edges"
+      },
+      "legend": {
+        "kind": "object",
+        "description": "Optional legend explaining the point styles.",
+        "properties": {
+          "title": {
+            "kind": "string",
+            "description": "Legend heading. Leave empty to hide the legend.",
+            "default": ""
+          },
+          "description": {
+            "kind": "string",
+            "description": "Explanation shown under the heading.",
+            "default": ""
+          },
+          "items": {
+            "kind": "array",
+            "description": "Point symbols shown in the legend.",
+            "items": {
+              "kind": "object",
+              "description": "One point symbol.",
+              "properties": {
+                "label": {
+                  "kind": "string",
+                  "description": "Legend entry label.",
+                  "required": true
+                },
+                "radius": {
+                  "kind": "number",
+                  "description": "Point radius in canvas pixels.",
+                  "clamp": true,
+                  "min": 1,
+                  "max": 12,
+                  "required": true
+                },
+                "opacity": {
+                  "kind": "number",
+                  "description": "Base point opacity before depth shading.",
+                  "clamp": true,
+                  "min": 0.1,
+                  "max": 1,
+                  "default": 1
+                },
+                "hollow": {
+                  "kind": "boolean",
+                  "description": "Draw an outline instead of a filled point.",
+                  "default": false
+                }
+              }
+            },
+            "default": []
+          }
+        },
+        "group": "canvas"
       }
     }
   }

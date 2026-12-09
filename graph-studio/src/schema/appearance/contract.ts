@@ -1,4 +1,8 @@
-import { APPEARANCE_DEFINITION, TIMELINE_DEFINITION, STYLE_OPTIONS_DEFINITION } from "./definition";
+import { APPEARANCE_DEFINITION,
+  SANKEY_DEFINITION,
+  SPATIAL_DEFINITION,
+  TIMELINE_DEFINITION,
+  STYLE_OPTIONS_DEFINITION, } from "./definition";
 import { resolveDefinition, type AppearanceFieldDefinition } from "../definition";
 import CHART_DEFAULTS from "./defaults.json" with { type: "json" };
 import type { GraphChartType } from "../../graph/types";
@@ -18,6 +22,8 @@ export function styleDefinition(chart: GraphChartType): AppearanceFieldDefinitio
       ...STYLE_OPTIONS_DEFINITION.properties,
       appearance: APPEARANCE_DEFINITION,
       ...(chart === "timeline" ? { timeline: TIMELINE_DEFINITION } : {}),
+      ...(chart === "spatial" ? { spatial: SPATIAL_DEFINITION } : {}),
+      ...(chart === "sankey" ? { sankey: SANKEY_DEFINITION } : {}),
     },
   };
   const defaults = mergeDefinitionValues(resolveDefinition(root, undefined, "style", true), CHART_DEFAULTS[chart]);

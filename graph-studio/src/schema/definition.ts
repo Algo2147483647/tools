@@ -5,10 +5,11 @@ export interface AppearanceFieldDefinition {
   enum?: readonly (string | number | boolean)[];
   min?: number;
   max?: number;
+  clamp?: boolean;
   length?: number;
   items?: AppearanceFieldDefinition;
   properties?: Record<string, AppearanceFieldDefinition>;
-  format?: "color" | "pixels" | "css" | "opacity";
+  format?: "color" | "hex-color" | "pixels" | "css" | "opacity";
   description?: string;
   group?: "nodes" | "edges" | "canvas" | "layout" | "advanced";
   groups?: Record<string, "nodes" | "edges" | "canvas" | "layout" | "advanced">;
@@ -22,7 +23,7 @@ export interface AppearanceFieldDefinition {
   visibleWhen?: { path: string; equals: unknown };
 }
 
-/** The same resolver is used at every input boundary. It never clips or coerces valid values. */
+/** Shared input resolver. Numeric ranges can explicitly opt into clamping. */
 export function resolveDefinition(
   definition: AppearanceFieldDefinition,
   input: unknown,
@@ -86,8 +87,10 @@ export function resolveDefinition(
     typeof input === "number" &&
     ((definition.min !== undefined && input < definition.min) ||
       (definition.max !== undefined && input > definition.max))
-  )
+  ) {
+    if (definition.clamp) return Math.min(definition.max ?? Infinity, Math.max(definition.min ?? -Infinity, input));
     return fail(`expected a value from ${definition.min ?? "−∞"} to ${definition.max ?? "∞"}.`);
+  }
   if (typeof input === "string") {
     if (
       definition.format === "opacity" &&
@@ -104,6 +107,8 @@ export function resolveDefinition(
       !/^(#[\da-f]{3,4}|#[\da-f]{6}|#[\da-f]{8}|rgba?\([\d.,%\s+-]+\))$/i.test(input)
     )
       return fail("use a hex or numeric rgb/rgba color, or an empty automatic value.");
+    if (definition.format === "hex-color" && !/^#[\da-f]{6}$/i.test(input))
+      return fail("expected a six-digit hex color.");
     if (definition.format === "css" && /@import\b/i.test(input)) return fail("CSS cannot contain @import.");
   }
   return input;

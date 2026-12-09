@@ -85,25 +85,29 @@ export function SchemaValueEditor({
       setError(error instanceof Error ? error.message : "Invalid value.");
     }
   };
-  if (path === "style.appearance.css")
+  const multiline =
+    path === "style.appearance.css" ||
+    (Array.isArray(value) && (path.startsWith("style.spatial.") || path === "style.sankey.nodes"));
+  if (multiline) {
+    const label = path === "style.appearance.css" ? "Edit CSS" : `Edit ${path.split(".").at(-1)} JSON`;
     return (
       <>
         <button type="button" className="schema-edit-code" onClick={() => dialog.current?.showModal()}>
-          Edit CSS…
+          {label}…
         </button>
         <dialog
           ref={dialog}
           className="schema-code-dialog"
-          aria-label="Edit appearance CSS"
+          aria-label={label}
           onKeyDown={(event) => event.stopPropagation()}
           onCancel={() => {
             setDraft(source);
             setError("");
           }}
         >
-          <h3>Edit CSS</h3>
+          <h3>{label}</h3>
           <textarea
-            aria-label="Appearance schema CSS"
+            aria-label={label}
             value={draft}
             spellCheck={false}
             onChange={(event) => setDraft(event.target.value)}
@@ -133,6 +137,7 @@ export function SchemaValueEditor({
         </dialog>
       </>
     );
+  }
   if (typeof value === "boolean")
     return (
       <button

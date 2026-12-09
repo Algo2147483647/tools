@@ -2,7 +2,7 @@ import { buildCategoryColorMap, normalizeTypeLabel } from "../../graph/categoryC
 import { getNodeType } from "../../graph/accessors";
 import { timelineTypeColor } from "../../graph/timeline/colors";
 import type { NormalizedDag } from "../../graph/types";
-import type { GraphAppearance, TimelineViewSettings } from "../../schema/appearance/types";
+import type { GraphAppearance, SankeyStyle, TimelineViewSettings } from "../../schema/appearance/types";
 import type { StageData } from "../../layout/shared/types";
 
 /** Pure paint pass. Coordinates, paths and measured sizes are never changed here. */
@@ -11,6 +11,7 @@ export function paintScene(
   source: NormalizedDag,
   appearance: GraphAppearance,
   settings?: TimelineViewSettings,
+  sankeyStyle?: SankeyStyle,
 ): StageData {
   const categories = appearance.palette.categories;
   const types = buildCategoryColorMap(Object.values(source.nodes).map(getNodeType), categories);
@@ -18,19 +19,19 @@ export function paintScene(
     scene.nodes.map((n) => String(source.nodes[n.key]?.type || n.key)),
     categories,
   );
+  const flowColors = new Map(sankeyStyle?.nodes.map(({ id, color }) => [id, color]));
   const nodes = scene.nodes.map((node) => {
     const raw = source.nodes[node.key];
     if (!raw) return node;
     const type = getNodeType(raw),
       tokens = types.get(normalizeTypeLabel(type) ?? "");
     if (node.spatial) {
-      const custom = raw.spatialStyle as { color?: string } | undefined;
       return {
         ...node,
         colorTokens: tokens,
         spatial: {
           ...node.spatial,
-          color: custom?.color && /^#[0-9a-f]{6}$/i.test(custom.color) ? custom.color : (tokens?.pinCore ?? "#557fa6"),
+          color: node.spatial.colorOverride ?? tokens?.pinCore ?? "#557fa6",
         },
       };
     }
@@ -39,10 +40,7 @@ export function paintScene(
         ...node,
         flow: {
           ...node.flow,
-          color:
-            typeof raw.color === "string" && /^#[0-9a-f]{6}$/i.test(raw.color)
-              ? raw.color
-              : flows.get(String(raw.type || node.key).trim())!.pinCore,
+          color: flowColors.get(node.key) ?? flows.get(String(raw.type || node.key).trim())!.pinCore,
         },
       };
     if (node.timeline && settings) {

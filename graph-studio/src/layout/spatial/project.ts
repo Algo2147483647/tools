@@ -1,4 +1,4 @@
-import { getEdgeKey } from "../../graph/edgeKeys";
+import { edgePairKey, getEdgeKey } from "../../graph/edgeKeys";
 import type { SpatialModel } from "./model";
 import { rotatePoint } from "../../viewport/camera/quaternion";
 import { getNodeTitle, getNodeType } from "../../graph/accessors";
@@ -6,33 +6,9 @@ import { DEFAULT_GRAPH_APPEARANCE } from "../../schema/appearance/defaults";
 import { buildCategoryColorMap } from "../../graph/categoryColors";
 import { defaultSpaceView, getSpaceMetadata, spaceMapPoint, spatialUnitScale, type SpaceView } from "../../graph/space";
 import type { NormalizedDag } from "../../graph/types";
-import { isRecord } from "../../shared/json";
+import type { SpatialStyle } from "../../schema/appearance/types";
 import type { StageAppearance } from "../shared/appearance";
 import type { StageData, StageNode } from "../shared/types";
-
-// Spatial datasets can retain source line colors without changing other chart palettes.
-function spatialStyle(value: unknown) {
-  const style = isRecord(value) ? value : {};
-  return {
-    color: typeof style.color === "string" && /^#[0-9a-f]{6}$/i.test(style.color) ? style.color : undefined,
-    radius:
-      typeof style.radius === "number" && Number.isFinite(style.radius)
-        ? Math.min(12, Math.max(1, style.radius))
-        : undefined,
-    width:
-      typeof style.width === "number" && Number.isFinite(style.width) ? Math.min(8, Math.max(0.5, style.width)) : 1,
-    label: style.label === true,
-    opacity:
-      typeof style.opacity === "number" && Number.isFinite(style.opacity)
-        ? Math.min(1, Math.max(0.1, style.opacity))
-        : undefined,
-    hollow: style.hollow === true,
-    labelPriority:
-      typeof style.labelPriority === "number" && Number.isFinite(style.labelPriority) ? style.labelPriority : 0,
-    dashed: style.dashed === true,
-    directed: style.directed === true,
-  };
-}
 
 /** Orthogonal axis selection is explicit: higher coordinates are never silently summed or discarded from data. */
 export function projectSpatialModel(
@@ -41,24 +17,15 @@ export function projectSpatialModel(
     dag: NormalizedDag;
     spaceView?: SpaceView;
     appearance?: StageAppearance;
+    style?: SpatialStyle;
   },
 ): StageData {
   const { dag } = input;
   const { source } = model;
-  const rawLegend = source.metadata?.spatialLegend;
-  const legend =
-    isRecord(rawLegend) && typeof rawLegend.title === "string" && Array.isArray(rawLegend.items)
-      ? {
-          title: rawLegend.title,
-          description: typeof rawLegend.description === "string" ? rawLegend.description : "",
-          items: rawLegend.items.filter(isRecord).flatMap((item) => {
-            const style = spatialStyle(item);
-            return typeof item.label === "string" && style.radius !== undefined
-              ? [{ label: item.label, radius: style.radius, opacity: style.opacity ?? 1, hollow: style.hollow }]
-              : [];
-          }),
-        }
-      : undefined;
+  const overrides = input.style;
+  const nodeStyles = new Map(overrides?.nodes.map((style) => [style.id, style]));
+  const edgeStyles = new Map(overrides?.edges.map((style) => [edgePairKey(style), style]));
+  const legend = overrides?.legend.title ? overrides.legend : undefined;
   const metadata = getSpaceMetadata(dag);
   const view = input.spaceView ?? defaultSpaceView(metadata);
   const sphere = metadata && ["spherical", "geographic"].includes(metadata.coordinateSystem);
@@ -115,11 +82,11 @@ export function projectSpatialModel(
       if (point[2] < horizon - 1e-10) return [];
     }
     const typeLabel = getNodeType(node).trim();
-    const style = spatialStyle(node.spatialStyle);
-    const color = style.color ?? colors.get(typeLabel)?.pinCore ?? "#557fa6";
+    const style = nodeStyles.get(node.key);
+    const color = style?.color || colors.get(typeLabel)?.pinCore || "#557fa6";
     const magnitude = typeof node.magnitude === "number" ? node.magnitude : undefined;
     const radius =
-      style.radius ??
+      style?.radius ??
       (magnitude === undefined ? (valid.length > 1000 ? 2.2 : 4.5) : Math.max(1, 4.8 - magnitude * 0.65));
     return [
       {
@@ -142,11 +109,12 @@ export function projectSpatialModel(
           depth: point[2],
           radius,
           color,
-          opacity: style.opacity,
-          hollow: style.hollow,
-          labelPriority: style.labelPriority,
+          colorOverride: style?.color || undefined,
+          opacity: style?.opacity,
+          hollow: style?.hollow,
+          labelPriority: style?.labelPriority,
           labelSide: point[0] > width / 2 + 160 * unitScale ? "left" : "right",
-          showLabel: view.labels && (style.label || visibleCount < 350 || (magnitude !== undefined && magnitude < 2)),
+          showLabel: view.labels && (style?.label || visibleCount < 350 || (magnitude !== undefined && magnitude < 2)),
         },
       },
     ];
@@ -187,10 +155,10 @@ export function projectSpatialModel(
     const a = nodeMap[edge.source],
       b = nodeMap[edge.target];
     if (!a || !b) return [];
-    const style = spatialStyle(edge.metadata?.spatialStyle);
+    const style = edgeStyles.get(edgePairKey(edge));
     const pair = JSON.stringify([edge.source, edge.target].sort());
-    const overlapsColoredEdge = Boolean(style.color && coloredPairs.has(pair));
-    if (style.color) coloredPairs.add(pair);
+    const overlapsColoredEdge = Boolean(style?.color && coloredPairs.has(pair));
+    if (style?.color) coloredPairs.add(pair);
     connected.get(a.key)!.add(b.key);
     connected.get(b.key)!.add(a.key);
     let path = `M${a.x},${a.y}L${b.x},${b.y}`;
@@ -213,13 +181,13 @@ export function projectSpatialModel(
         label: edge.value === undefined ? "" : String(edge.value),
         path,
         labelPosition,
-        ...(style.color
+        ...(style
           ? {
               spatial: {
-                color: style.color,
-                width: style.width,
-                dashed: style.dashed || overlapsColoredEdge,
-                directed: style.directed,
+                color: style.color || undefined,
+                width: style.width ?? 1,
+                dashed: style.dashed === true || overlapsColoredEdge,
+                directed: style.directed === true,
               },
             }
           : {}),

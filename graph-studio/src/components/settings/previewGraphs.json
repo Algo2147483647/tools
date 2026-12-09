@@ -274,6 +274,7 @@
   "spatial": {
     "format": "graph-studio",
     "metadata": {
+      "style": "spatial-preview.style.json",
       "space": {
         "dimensions": 3,
         "coordinateSystem": "cartesian",
@@ -295,11 +296,7 @@
           0,
           0,
           0
-        ],
-        "spatialStyle": {
-          "radius": 6,
-          "label": true
-        }
+        ]
       },
       "sample": {
         "title": "Sample A",
@@ -309,11 +306,7 @@
           3,
           1,
           1
-        ],
-        "spatialStyle": {
-          "radius": 5,
-          "label": true
-        }
+        ]
       },
       "review": {
         "title": "Sample B",
@@ -323,12 +316,7 @@
           1,
           3,
           2
-        ],
-        "spatialStyle": {
-          "radius": 5,
-          "hollow": true,
-          "label": true
-        }
+        ]
       },
       "output": {
         "title": "Target",
@@ -338,12 +326,7 @@
           4,
           4,
           3
-        ],
-        "spatialStyle": {
-          "radius": 7,
-          "opacity": 0.6,
-          "label": true
-        }
+        ]
       }
     },
     "edges": [
@@ -355,14 +338,7 @@
       {
         "source": "origin",
         "target": "review",
-        "value": "estimate",
-        "metadata": {
-          "spatialStyle": {
-            "dashed": true,
-            "directed": true,
-            "color": "#64748b"
-          }
-        }
+        "value": "estimate"
       },
       {
         "source": "sample",

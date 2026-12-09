@@ -9,12 +9,15 @@ import {
   type ChartDisplayOptions,
 } from "../../schema/appearance/styles";
 
+type ChartOverrides = Pick<ChartStyle, "spatial" | "sankey">;
+
 interface AppearanceTransaction {
   label: string;
   before: GraphAppearance;
   after: GraphAppearance;
   beforeDisplay?: ChartDisplayOptions;
   afterDisplay?: ChartDisplayOptions;
+  overrides?: { before: ChartOverrides; after: ChartOverrides };
   beforeTimeline?: TimelineViewSettings;
   afterTimeline?: TimelineViewSettings;
 }
@@ -31,6 +34,7 @@ type AppearanceHistoryAction =
       appearance: GraphAppearance;
       label: string;
       display?: ChartDisplayOptions;
+      overrides?: ChartOverrides;
       timeline?: { before: TimelineViewSettings; after: TimelineViewSettings };
     }
   | { type: "undo" }
@@ -74,13 +78,21 @@ function appearanceHistoryReducer(state: AppearanceHistory, action: AppearanceHi
         hideNodeBorders: state.hideNodeBorders,
         alignNodeWidthsToMax: state.alignNodeWidthsToMax,
       };
+      const beforeOverrides: ChartOverrides = { spatial: state.spatial, sankey: state.sankey };
+      const afterOverrides = action.overrides ?? beforeOverrides;
       if (
         chartStylesEqual(
-          { appearance: state.appearance, ...beforeDisplay, timeline: action.timeline?.before ?? state.timeline },
+          {
+            appearance: state.appearance,
+            ...beforeDisplay,
+            timeline: action.timeline?.before ?? state.timeline,
+            ...beforeOverrides,
+          },
           {
             appearance: action.appearance,
             ...(action.display ?? beforeDisplay),
             timeline: action.timeline?.after ?? state.timeline,
+            ...afterOverrides,
           },
         )
       )
@@ -90,6 +102,7 @@ function appearanceHistoryReducer(state: AppearanceHistory, action: AppearanceHi
         before: state.appearance,
         after: action.appearance,
         ...(action.display ? { beforeDisplay, afterDisplay: action.display } : {}),
+        ...(action.overrides ? { overrides: { before: beforeOverrides, after: afterOverrides } } : {}),
         ...(action.timeline
           ? {
               beforeTimeline: structuredClone(action.timeline.before),
@@ -102,6 +115,7 @@ function appearanceHistoryReducer(state: AppearanceHistory, action: AppearanceHi
         ...action.display,
         appearance: action.appearance,
         ...(action.timeline ? { timeline: action.timeline.after } : {}),
+        ...action.overrides,
         undoStack: [...state.undoStack, transaction].slice(-100),
         redoStack: [],
       };
@@ -113,6 +127,7 @@ function appearanceHistoryReducer(state: AppearanceHistory, action: AppearanceHi
             ...state,
             appearance: transaction.before,
             ...transaction.beforeDisplay,
+            ...transaction.overrides?.before,
             ...(transaction.beforeTimeline ? { timeline: transaction.beforeTimeline } : {}),
             undoStack: state.undoStack.slice(0, -1),
             redoStack: [...state.redoStack, transaction],
@@ -126,6 +141,7 @@ function appearanceHistoryReducer(state: AppearanceHistory, action: AppearanceHi
             ...state,
             appearance: transaction.after,
             ...transaction.afterDisplay,
+            ...transaction.overrides?.after,
             ...(transaction.afterTimeline ? { timeline: transaction.afterTimeline } : {}),
             undoStack: [...state.undoStack, transaction].slice(-100),
             redoStack: state.redoStack.slice(0, -1),

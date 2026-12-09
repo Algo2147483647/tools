@@ -2,16 +2,16 @@
   "format": "graph-studio",
   "diagram": "sankey",
   "title": "Energy flows",
-  "metadata": { "unit": "GWh", "description": "Illustrative energy flows; all intermediate nodes conserve flow." },
+  "metadata": { "style": "sankey-example.style.json", "unit": "GWh", "description": "Illustrative energy flows; all intermediate nodes conserve flow." },
   "nodes": {
-    "solar": { "title": "Solar", "type": "Source", "color": "#d8ac5b" },
-    "wind": { "title": "Wind", "type": "Source", "color": "#63afa6" },
-    "gas": { "title": "Natural gas", "type": "Source", "color": "#9a91c5" },
-    "electricity": { "title": "Electricity", "type": "Conversion", "color": "#6396d7" },
-    "heat": { "title": "District heat", "type": "Conversion", "color": "#d4947c" },
-    "homes": { "title": "Homes", "type": "Use", "color": "#73a69a" },
-    "industry": { "title": "Industry", "type": "Use", "color": "#889bbb" },
-    "transport": { "title": "Transport", "type": "Use", "color": "#b594bd" }
+    "solar": { "title": "Solar", "type": "Source" },
+    "wind": { "title": "Wind", "type": "Source" },
+    "gas": { "title": "Natural gas", "type": "Source" },
+    "electricity": { "title": "Electricity", "type": "Conversion" },
+    "heat": { "title": "District heat", "type": "Conversion" },
+    "homes": { "title": "Homes", "type": "Use" },
+    "industry": { "title": "Industry", "type": "Use" },
+    "transport": { "title": "Transport", "type": "Use" }
   },
   "edges": [
     { "source": "solar", "target": "electricity", "value": 45 },

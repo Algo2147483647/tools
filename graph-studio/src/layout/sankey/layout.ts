@@ -95,10 +95,7 @@ export function buildSankeyStage(
     const visual = visuals.get(key)!;
     const total = totals.get(key)!;
     const raw = dag.nodes[key];
-    const color =
-      typeof raw.color === "string" && /^#[\da-f]{6}$/i.test(raw.color)
-        ? raw.color
-        : palette.get(String(raw.type || key).trim())!.pinCore;
+    const color = palette.get(String(raw.type || key).trim())!.pinCore;
     nodeMap[key] = {
       key,
       x,

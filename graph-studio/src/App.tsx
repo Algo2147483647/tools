@@ -48,6 +48,8 @@ export default function App() {
       state,
       dispatch,
       homeVisible: files.homeVisible,
+      spatialStyle: charts.chartStyles.spatial.style.spatial,
+      sankeyStyle: charts.chartStyles.sankey.style.sankey,
       showNodeDetail: charts.showNodeDetail,
       alignNodeWidthsToMax: charts.alignNodeWidthsToMax,
       openNodeDetail: ui.openNodeDetail,

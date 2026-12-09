@@ -10,6 +10,8 @@ import { prepareSpatialModel } from "../../layout/spatial/model";
 import { projectSpatialModel } from "../../layout/spatial/project";
 import { defaultSpaceView, getSpaceMetadata } from "../../graph/space";
 import { buildTimelineStage } from "../../layout/timeline/layout";
+import { parseChartStyleFile } from "../../schema/styleProtocol";
+import spatialPreviewStyle from "./spatial-preview.style.json" with { type: "json" };
 import previewGraphs from "./previewGraphs.json" with { type: "json" };
 
 /** Dedicated, deterministic coverage fixtures; never derive these from the open document. */
@@ -20,6 +22,8 @@ export const PREVIEW_GRAPHS = {
   timeline: normalizeDagInput(previewGraphs.timeline),
   spatial: normalizeDagInput(previewGraphs.spatial),
 };
+
+const SPATIAL_PREVIEW_STYLE = parseChartStyleFile(spatialPreviewStyle, "spatial").spatial;
 
 export const INITIAL_PREVIEW_VIEW: CompoundView = { collapsedGroupIds: ["storage"], focusGroupId: null };
 
@@ -64,7 +68,7 @@ export function buildFlatPreviewStage(input: PreviewGeometry) {
   if (input.chartType === "spatial")
     return projectSpatialModel(
       prepareSpatialModel(shared.dag, defaultSpaceView(getSpaceMetadata(shared.dag)).axes),
-      shared,
+      { ...shared, style: SPATIAL_PREVIEW_STYLE },
     );
   return input.chartType === "timeline"
     ? buildTimelineStage(shared)

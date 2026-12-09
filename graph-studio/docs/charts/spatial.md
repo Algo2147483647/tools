@@ -10,6 +10,7 @@ Select **Settings > Chart type > Spatial**, or provide `metadata.space` to open 
 {
   "format": "graph-studio",
   "metadata": {
+    "style": "spatial.style.json",
     "space": {
       "dimensions": 3,
       "coordinateSystem": "cartesian",
@@ -75,7 +76,7 @@ In 3D, dragging rotates; Shift-drag, right-drag, or middle-drag pans. In flat vi
 
 Ordinary `type` determines category color and filtering. Multi-membership datasets can declare `typeField: "lines"` and store node `lines: ["Blue", "Green"]`; `edgeTypeField: "line"` reads the service from `edges[].metadata.line`. This lets shared nodes participate in multiple categories while filtering edges by their own membership.
 
-The chart also accepts per-node `spatialStyle`, per-edge `metadata.spatialStyle`, and an optional `metadata.spatialLegend`. These fields live in graph data and affect only Spatial. Their full field reference and example are in [Spatial appearance](../appearance/spatial.md).
+Use `metadata.style` to link a relative Spatial style file. It holds point overrides, edge overrides, and the optional legend under `style.spatial`. Open the workspace folder to load the linked file. See [Spatial appearance](../appearance/spatial.md) for the field reference and file example.
 
 Filtering keeps original edges between visible endpoints. Color assignment and coordinate scaling use the full source document for stability. Editing coordinates validates before commit and supports graph undo/redo; new Spatial nodes start with zero coordinates.
 

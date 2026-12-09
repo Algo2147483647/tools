@@ -44,7 +44,13 @@ export function useChartPreferences(
   const { appearance } = history;
   const commitAppearance = useCallback(
     (nextAppearance: GraphAppearance, label: string, resetDisplay = false, timeline?: TimelineViewSettings) => {
-      const { appearance: _appearance, timeline: _timeline, ...display } = getDefaultChartStyle(chartType);
+      const {
+        appearance: _appearance,
+        timeline: _timeline,
+        spatial: _spatial,
+        sankey: _sankey,
+        ...display
+      } = getDefaultChartStyle(chartType);
       if (state.dag) {
         commitDocumentStyle(
           {
@@ -118,7 +124,7 @@ export function useChartPreferences(
       commitDocumentStyle(style, label);
       return;
     }
-    const { appearance, timeline, ...display } = style;
+    const { appearance, timeline, spatial, sankey, ...display } = style;
     const nextTimeline = chartType === "timeline" ? timeline : undefined;
     updateHistories({
       chartType,
@@ -128,6 +134,7 @@ export function useChartPreferences(
         display,
         label,
         ...(nextTimeline ? { timeline: { before: state.timelineSettings, after: nextTimeline } } : {}),
+        ...(spatial || sankey ? { overrides: { spatial, sankey } } : {}),
       },
     });
     if (nextTimeline) dispatch({ type: "timelineSettingsChanged", patch: nextTimeline });

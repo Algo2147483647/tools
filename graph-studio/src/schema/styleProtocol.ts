@@ -1,5 +1,7 @@
 import { documentDefinition } from "./appearance/contract";
 import { resolveDefinition } from "./definition";
+import { edgePairKey } from "../graph/edgeKeys";
+import { validateNodeKey } from "../graph/normalize";
 import type { GraphChartType } from "../graph/types";
 import type { ChartStyle, ChartStyleDocument } from "./appearance/types";
 import { getAppearanceSchema } from "./appearance/schema";
@@ -18,7 +20,28 @@ export function parseChartStyleFile(value: unknown, chartType: GraphChartType): 
 }
 
 export function parseStyleDocument(value: unknown, chartType: GraphChartType): ChartStyleDocument {
-  return resolveDefinition(documentDefinition(chartType), value) as ChartStyleDocument;
+  const document = resolveDefinition(documentDefinition(chartType), value) as ChartStyleDocument;
+  const nodeOverrides = document.style.sankey?.nodes ?? document.style.spatial?.nodes ?? [];
+  const nodes = new Set<string>();
+  for (const [i, { id }] of nodeOverrides.entries()) {
+    const path = `style.${chartType}.nodes[${i}]`;
+    validateNodeKey(id, `${path}.id`);
+    if (nodes.has(id)) throw new Error(`${path}: duplicate override for node "${id}".`);
+    nodes.add(id);
+  }
+  const spatial = document.style.spatial;
+  if (spatial) {
+    const edges = new Set<string>();
+    for (const [i, edge] of spatial.edges.entries()) {
+      const path = `style.spatial.edges[${i}]`;
+      validateNodeKey(edge.source, `${path}.source`);
+      validateNodeKey(edge.target, `${path}.target`);
+      const key = edgePairKey(edge);
+      if (edges.has(key)) throw new Error(`${path}: duplicate edge override for ${key}.`);
+      edges.add(key);
+    }
+  }
+  return document;
 }
 
 export function updateAppearanceSchemaValue(

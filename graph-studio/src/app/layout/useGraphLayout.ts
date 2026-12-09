@@ -10,6 +10,7 @@ import { useFontMetricsKey } from "./useFontMetricsKey";
 import { useMemo } from "react";
 import { useDebouncedValue } from "../../shared/hooks/useDebouncedValue";
 import { getNodeTitle } from "../../graph/accessors";
+import type { SankeyStyle, SpatialStyle } from "../../schema/appearance/types";
 import type { GraphAppearance } from "../../schema/appearance/defaults";
 import { getParentLevelSelection, sanitizeNodeLabel } from "../../graph/selectors";
 import { projectGraphByType } from "../../graph/typeFilter";
@@ -23,6 +24,8 @@ import type { GraphAppState } from "../document/initialState";
 interface LayoutInput {
   state: GraphAppState;
   appearance: GraphAppearance;
+  spatialStyle?: SpatialStyle;
+  sankeyStyle?: SankeyStyle;
   compound: { view: CompoundView };
   activeType: string;
   typeFilter: TypeFilter;
@@ -33,6 +36,8 @@ interface LayoutInput {
 export function useGraphLayout({
   state,
   appearance,
+  spatialStyle,
+  sankeyStyle,
   compound,
   activeType,
   typeFilter,
@@ -105,10 +110,11 @@ export function useGraphLayout({
         ? projectSpatialModel(spatialModel, {
             dag: displayDag,
             spaceView: spatialView.view,
+            style: spatialStyle,
             appearance: geometryAppearance,
           })
         : null,
-    [spatialModel, displayDag, spatialView.view, geometryAppearance],
+    [spatialModel, displayDag, spatialView.view, geometryAppearance, spatialStyle],
   );
   const flatStage =
     state.chartType === "timeline"
@@ -148,8 +154,8 @@ export function useGraphLayout({
   const geometryStage = computedStage;
   const stage = useMemo(
     () =>
-      geometryStage && state.dag ? paintScene(geometryStage, state.dag, appearance, state.timelineSettings) : null,
-    [geometryStage, state.dag, appearance.palette, state.timelineSettings],
+      geometryStage && state.dag ? paintScene(geometryStage, state.dag, appearance, state.timelineSettings, sankeyStyle) : null,
+    [geometryStage, state.dag, appearance.palette, state.timelineSettings, sankeyStyle],
   );
   const currentLayoutConfig = useMemo(
     () =>

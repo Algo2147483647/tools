@@ -1,7 +1,6 @@
 import { getSpaceMetadata, validateSpaceMetadata, validateSpaceCoordinates } from "./space";
 import { indexGraphDocument } from "./graphIndex";
 import { validateHierarchyEdges } from "./compound/hierarchy";
-import { getSankeyError } from "./sankey";
 import type { GraphDocument, NormalizedDag, RawGraphNode } from "./types";
 import { isRecord } from "../shared/json";
 
@@ -16,6 +15,10 @@ export function validateNodeFields(value: unknown, path: string): asserts value 
   for (const name of ["key", "parents", "children"]) {
     if (Object.prototype.hasOwnProperty.call(value, name))
       throw new Error(`${path}/${name} is not allowed. Store node IDs in nodes keys and relationships in edges.`);
+  }
+  for (const field of ["color", "spatialStyle"]) {
+    if (Object.prototype.hasOwnProperty.call(value, field))
+      throw new Error(`${path}/${field} is not allowed. Use the style file linked by metadata.style.`);
   }
   for (const name of ["title", "define", "type"]) {
     if (value[name] !== undefined && typeof value[name] !== "string")
@@ -47,22 +50,15 @@ export function validateJsonValue(value: unknown, path: string): void {
   throw new Error(`${path} must contain JSON values only.`);
 }
 
+/** Identifies candidate graph JSON before full structural validation. */
+export function hasGraphFields(value: unknown): boolean {
+  return isRecord(value) && Object.prototype.hasOwnProperty.call(value, "nodes") &&
+    Object.prototype.hasOwnProperty.call(value, "edges");
+}
+
 export function normalizeDagInput(input: unknown): NormalizedDag {
-  if (!isRecord(input) || input.format !== "graph-studio") {
-    throw new Error('Unsupported graph format. Expected format "graph-studio" with nodes and edges.');
-  }
-  const allowed = new Set([
-    "format",
-    "diagram",
-    "id",
-    "title",
-    "metadata",
-    "nodes",
-    "edges",
-    "hierarchy_edges",
-  ]);
-  if (input.diagram !== undefined && input.diagram !== "dag" && input.diagram !== "sankey")
-    throw new Error('/diagram must be "dag" or "sankey".');
+  if (!isRecord(input)) throw new Error("A graph document must be an object with nodes and edges.");
+  const allowed = new Set(["id", "title", "metadata", "nodes", "edges", "hierarchy_edges"]);
   for (const name of Object.keys(input))
     if (!allowed.has(name)) throw new Error(`Unknown document field /${name}. Put custom document fields in metadata.`);
   for (const name of ["id", "title"])
@@ -74,6 +70,8 @@ export function normalizeDagInput(input: unknown): NormalizedDag {
     (typeof input.metadata.layout !== "string" || !input.metadata.layout.trim())
   )
     throw new Error("/metadata/layout must be a relative Layout JSON path. Embedded layout data is not supported.");
+  if (isRecord(input.metadata) && Object.prototype.hasOwnProperty.call(input.metadata, "spatialLegend"))
+    throw new Error("/metadata/spatialLegend is not allowed. Use the style file linked by metadata.style.");
   const timeline = isRecord(input.metadata) ? input.metadata.timeline : undefined;
   if (timeline !== undefined) {
     if (!isRecord(timeline)) throw new Error("/metadata/timeline must be an object.");
@@ -118,14 +116,12 @@ export function normalizeDagInput(input: unknown): NormalizedDag {
     if (edge.value !== undefined && edge.value !== null && !["string", "number", "boolean"].includes(typeof edge.value))
       throw new Error(`${path}/value must be a JSON scalar.`);
     if (edge.metadata !== undefined && !isRecord(edge.metadata)) throw new Error(`${path}/metadata must be an object.`);
+    if (isRecord(edge.metadata) && Object.prototype.hasOwnProperty.call(edge.metadata, "spatialStyle"))
+      throw new Error(`${path}/metadata/spatialStyle is not allowed. Use the style file linked by metadata.style.`);
   });
   validateJsonValue(input, "");
   if (input.hierarchy_edges !== undefined)
     validateHierarchyEdges(input.hierarchy_edges, nodes as GraphDocument["nodes"]);
-  if (input.diagram === "sankey") {
-    const error = getSankeyError(nodes as GraphDocument["nodes"], input.edges as unknown as GraphDocument["edges"]);
-    if (error) throw new Error(error);
-  }
   const document = structuredClone(input) as unknown as NormalizedDag;
   return indexGraphDocument(document);
 }
@@ -134,5 +130,5 @@ export function createGraphDocument(
   nodes: Record<string, RawGraphNode> = {},
   edges: GraphDocument["edges"] = [],
 ): NormalizedDag {
-  return normalizeDagInput({ format: "graph-studio", nodes, edges });
+  return normalizeDagInput({ nodes, edges });
 }

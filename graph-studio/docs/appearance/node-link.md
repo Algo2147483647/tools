@@ -47,7 +47,7 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.cssVars[--dag-text-soft] | string | "#8792a2" | Secondary text color. |
 | style.appearance.cssVars[--dag-edge] | string | "#e1e3e6" | Default ordinary-edge or axis/grid color where consumed. |
 | style.appearance.cssVars[--dag-edge-active] | string | "#8b1e2d" | Active ordinary-edge color; explicit data strokes can take precedence. |
-| style.appearance.cssVars[--dag-node-fill] | string | "#ffffff" | Card/background fill; does not replace Sankey or Spatial data colors. |
+| style.appearance.cssVars[--dag-node-fill] | string | "#ffffff" | Card/background fill. Sankey and Spatial point colors use their chart appearance settings. |
 | style.appearance.cssVars[--dag-node-border] | string | "rgba(91, 109, 142, 0.17)" | Ordinary card outline; per-node category tokens can override it. |
 | style.appearance.cssVars[--dag-node-border-strong] | string | "rgba(50, 79, 132, 0.35)" | Emphasized/root card outline. |
 | style.appearance.cssVars[--dag-title-font-family] | string | "\"Times New Roman\", serif" | Title font stack; installed fonts determine rendering. |

@@ -47,7 +47,7 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.cssVars[--dag-text-soft] | string | "#8792a2" | Secondary text color. |
 | style.appearance.cssVars[--dag-edge] | string | "rgba(76, 96, 132, 0.24)" | Default ordinary-edge or axis/grid color where consumed. |
 | style.appearance.cssVars[--dag-edge-active] | string | "rgba(41, 92, 207, 0.72)" | Active ordinary-edge color; explicit data strokes can take precedence. |
-| style.appearance.cssVars[--dag-node-fill] | string | "#ffffff" | Card/background fill; does not replace Sankey or Spatial data colors. |
+| style.appearance.cssVars[--dag-node-fill] | string | "#ffffff" | Card/background fill. Sankey and Spatial point colors use their chart appearance settings. |
 | style.appearance.cssVars[--dag-node-border] | string | "rgba(91, 109, 142, 0.17)" | Ordinary card outline; per-node category tokens can override it. Not used by spatial. |
 | style.appearance.cssVars[--dag-node-border-strong] | string | "rgba(50, 79, 132, 0.35)" | Emphasized/root card outline. Not used by spatial. |
 | style.appearance.cssVars[--dag-title-font-family] | string | "\"Georgia\", serif" | Title font stack; installed fonts determine rendering. |
@@ -95,6 +95,18 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.performance.denseThresholds | [number, number, number] | [220,440,20000000] | Dense-scene thresholds [nodes, edges, area]. |
 | style.appearance.performance.denseShadows | preserve \| disable | "disable" | Shadow policy in dense scenes. |
 
+## Point and edge overrides
+
+Set the graph's `metadata.style` to the relative path of a `graph-studio-style` JSON file with `chartType: "spatial"`.
+
+| Field | Effect |
+| --- | --- |
+| `style.spatial.nodes[]` | Match a point by its node `id`. Set `color`, `radius` (1–12), `opacity` (0.1–1), `hollow`, `label`, or `labelPriority`. |
+| `style.spatial.edges[]` | Match an edge by its directed `source` and `target`. Set `color`, `width` (0.5–8, default 1), `dashed`, or `directed` to show an arrowhead. |
+| `style.spatial.legend` | Set a `title`, optional `description`, and `items`. Each item has a `label` and `radius`, with optional `opacity` and `hollow`. An empty title hides the legend. |
+
+Use each node ID and directed endpoint pair at most once in the corresponding list. Coordinates and category membership are stored in the graph. Omitted point styles use the chart's automatic styling. Finite radius, opacity, and width values are clamped to the listed ranges. Open the workspace folder to resolve the linked file. See the [Spatial style file example](../../src/schema/document/examples/spatial.style.json).
+
 ## Complete example
 
 ```json
@@ -106,6 +118,15 @@ Generated from the canonical field definitions. Required fields are marked with 
     "showNodeDetail": false,
     "hideNodeBorders": true,
     "alignNodeWidthsToMax": false,
+    "spatial": {
+      "nodes": [{ "id": "sample", "radius": 5, "hollow": true }],
+      "edges": [{ "source": "origin", "target": "sample", "width": 2, "dashed": true }],
+      "legend": {
+        "title": "Measurements",
+        "description": "Hollow points indicate a missing reading.",
+        "items": [{ "label": "Missing", "radius": 5, "hollow": true }]
+      }
+    },
     "appearance": {
       "version": 1,
       "canvas": {

@@ -1,7 +1,7 @@
 import { documentViewIdentity } from "../document/viewIdentity";
 import { type Dispatch, useCallback, useRef, useMemo } from "react";
 import type { GraphAppearance } from "../../schema/appearance/defaults";
-import type { TimelineViewSettings } from "../../schema/appearance/types";
+import type { SankeyStyle, SpatialStyle, TimelineViewSettings } from "../../schema/appearance/types";
 import type { GraphAppState } from "../document/initialState";
 import type { GraphAction } from "../document/graphActions";
 import { useGraphPan } from "../../viewport/useGraphPan";
@@ -12,6 +12,8 @@ import { useGraphNavigation } from "./useGraphNavigation";
 import { useGraphInteractions } from "./useGraphInteractions";
 interface ViewportInput {
   homeVisible: boolean;
+  spatialStyle?: SpatialStyle;
+  sankeyStyle?: SankeyStyle;
   state: GraphAppState;
   dispatch: Dispatch<GraphAction>;
   showNodeDetail: boolean;
@@ -19,7 +21,16 @@ interface ViewportInput {
   openNodeDetail(key: string): void;
 }
 export function useGraphViewport(
-  { state, dispatch, homeVisible, showNodeDetail, alignNodeWidthsToMax, openNodeDetail }: ViewportInput,
+  {
+    state,
+    dispatch,
+    homeVisible,
+    spatialStyle,
+    sankeyStyle,
+    showNodeDetail,
+    alignNodeWidthsToMax,
+    openNodeDetail,
+  }: ViewportInput,
   appearance: GraphAppearance,
 ) {
   const navigation = useGraphNavigation(state, dispatch, (key) => zoom.captureLayoutAnchor(key));
@@ -35,6 +46,8 @@ export function useGraphViewport(
   } = useGraphLayout({
     state,
     appearance,
+    spatialStyle,
+    sankeyStyle,
     compound,
     typeFilter,
     activeType,

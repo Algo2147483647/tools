@@ -10,23 +10,19 @@
   "nodes": {
     "supply": {
       "title": "Supply",
-      "type": "Input",
-      "color": "#2563eb"
+      "type": "Input"
     },
     "process": {
       "title": "Process",
-      "type": "Process",
-      "color": "#10b981"
+      "type": "Process"
     },
     "product": {
       "title": "Product",
-      "type": "Output",
-      "color": "#f59e0b"
+      "type": "Output"
     },
     "recycle": {
       "title": "Recycle",
-      "type": "Return",
-      "color": "#8b5cf6"
+      "type": "Return"
     },
     "loss": {
       "title": "Loss",

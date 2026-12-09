@@ -22,7 +22,7 @@ Title, detail, date, and axis font roles use registered `--dag-<role>-font-*` to
 
 ## Visual configuration and precedence
 
-`appearance.palette.categories` contains HSL triples. Node-link, Timeline, Sankey, and Spatial use this shared palette. Explicit per-node colors override category colors. `appearance.palette.groups` contains nested color ramps for Compound groups. Type-color overrides remain available in Timeline.
+`appearance.palette.categories` contains HSL triples. Node-link, Timeline, Sankey, and Spatial use this shared palette. Sankey and Spatial style files can override category colors for individual nodes. `appearance.palette.groups` contains nested color ramps for Compound groups. Type-color overrides remain available in Timeline.
 
 Registered CSS tokens configure flow and Timeline normal, active, and muted opacity, edge widths, interval selection width, dash patterns, and active shadow multipliers. `appearance.performance.denseThresholds` specifies node, edge, and area thresholds. `denseShadows` selects `disable` or `preserve`.
 

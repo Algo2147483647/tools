@@ -100,9 +100,40 @@ export type ChartDisplayOptions = {
   alignNodeWidthsToMax: boolean;
 };
 
+export interface SankeyStyle {
+  nodes: { id: string; color: string }[];
+}
+
+export interface SpatialStyle {
+  nodes: {
+    id: string;
+    color?: string;
+    radius?: number;
+    opacity?: number;
+    hollow?: boolean;
+    label?: boolean;
+    labelPriority?: number;
+  }[];
+  edges: {
+    source: string;
+    target: string;
+    color?: string;
+    width?: number;
+    dashed?: boolean;
+    directed?: boolean;
+  }[];
+  legend: {
+    title: string;
+    description: string;
+    items: { label: string; radius: number; opacity: number; hollow: boolean }[];
+  };
+}
+
 export interface ChartStyle extends ChartDisplayOptions {
   appearance: GraphAppearance;
   timeline?: TimelineViewSettings;
+  spatial?: SpatialStyle;
+  sankey?: SankeyStyle;
 }
 
 export type ChartStyles = Record<GraphChartType, ChartStyle>;
