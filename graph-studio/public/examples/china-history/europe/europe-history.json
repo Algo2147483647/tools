@@ -57,7 +57,6 @@
     "knossos-palace": {
       "title": "Κνωσός：早期宫殿体系形成",
       "type": "Αἰγαῖον（考古区域）",
-      "track": "Αἰγαῖον（考古区域）",
       "polity": "Αἰγαῖον（考古区域）",
       "polityChinese": "爱琴海青铜时代",
       "nameConvention": "古希腊语地理名；非未释读的青铜时代自称",
@@ -82,7 +81,6 @@
     "mycenae-graves": {
       "title": "Μυκῆναι：竖穴墓与精英财富",
       "type": "Αἰγαῖον（考古区域）",
-      "track": "Αἰγαῖον（考古区域）",
       "polity": "Αἰγαῖον（考古区域）",
       "polityChinese": "爱琴海青铜时代",
       "nameConvention": "古希腊语地理名；非未释读的青铜时代自称",
@@ -106,7 +104,6 @@
     "thera": {
       "title": "Θήρα 火山喷发",
       "type": "Αἰγαῖον（考古区域）",
-      "track": "Αἰγαῖον（考古区域）",
       "polity": "Αἰγαῖον（考古区域）",
       "polityChinese": "爱琴海青铜时代",
       "nameConvention": "古希腊语地理名；非未释读的青铜时代自称",
@@ -130,7 +127,6 @@
     "linear-b": {
       "title": "Κνωσός 的 Linear B 行政记录阶段",
       "type": "Αἰγαῖον（考古区域）",
-      "track": "Αἰγαῖον（考古区域）",
       "polity": "Αἰγαῖον（考古区域）",
       "polityChinese": "爱琴海青铜时代",
       "nameConvention": "古希腊语地理名；非未释读的青铜时代自称",
@@ -155,7 +151,6 @@
     "palace-collapse": {
       "title": "爱琴海宫殿体系遭连续破坏",
       "type": "Αἰγαῖον（考古区域）",
-      "track": "Αἰγαῖον（考古区域）",
       "polity": "Αἰγαῖον（考古区域）",
       "polityChinese": "爱琴海青铜时代",
       "nameConvention": "古希腊语地理名；非未释读的青铜时代自称",
@@ -180,7 +175,6 @@
     "alphabet": {
       "title": "希腊字母书写逐渐采用",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -204,7 +198,6 @@
     "olympia": {
       "title": "Ὀλυμπία 竞技会的传统纪年起点",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -228,7 +221,6 @@
     "rome-tradition": {
       "title": "Roma 建城传统的纪年",
       "type": "Roma",
-      "track": "Roma",
       "polity": "Roma",
       "polityChinese": "罗马王政传统与早期城市",
       "nameConvention": "拉丁语",
@@ -252,7 +244,6 @@
     "colonies": {
       "title": "Ἑλλάς 诸邦海外移民与殖民扩展",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -276,7 +267,6 @@
     "draco": {
       "title": "Δράκων 的成文法律传统",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -300,7 +290,6 @@
     "solon": {
       "title": "Σόλων 改革债务与政治资格",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -324,7 +313,6 @@
     "peisistratos": {
       "title": "Πεισίστρατος 再度控制 Ἀθῆναι",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -348,7 +336,6 @@
     "republic-tradition": {
       "title": "Roma 驱逐王政的传统纪年",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -373,7 +360,6 @@
     "kleisthenes": {
       "title": "Κλεισθένης 重组公民政治",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -397,7 +383,6 @@
     "ionian": {
       "title": "Ἰωνία 诸城反抗波斯统治",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -421,7 +406,6 @@
     "plebs": {
       "title": "Plebs 首次撤离与保民官传统",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -445,7 +429,6 @@
     "marathon": {
       "title": "Μαραθών：Ἀθῆναι 等击退波斯军",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -469,7 +452,6 @@
     "salamis": {
       "title": "Θερμοπύλαι 与 Σαλαμίς 战役",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -494,7 +476,6 @@
     "plataea": {
       "title": "Πλάταιαι 与 Μυκάλη 作战",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -519,7 +500,6 @@
     "delian": {
       "title": "以 Δῆλος 为中心的海上同盟形成",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -543,7 +523,6 @@
     "twelve-tables": {
       "title": "Duodecim Tabulae 编订阶段",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -567,7 +546,6 @@
     "parthenon": {
       "title": "Παρθενών 开始营建",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -591,7 +569,6 @@
     "peloponnesian": {
       "title": "Πελοποννησιακὸς πόλεμος 爆发",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -615,7 +592,6 @@
     "athens-plague": {
       "title": "Ἀθῆναι 疫病暴发",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -639,7 +615,6 @@
     "sicily": {
       "title": "Ἀθῆναι 远征 Σικελία",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -663,7 +638,6 @@
     "athens-surrender": {
       "title": "Ἀθῆναι 投降，三十人统治建立",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -687,7 +661,6 @@
     "socrates": {
       "title": "Σωκράτης 受审并被处死",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -711,7 +684,6 @@
     "academy": {
       "title": "Πλάτων 创立 Ἀκαδημία 的传统年代",
       "type": "Ἀθῆναι",
-      "track": "Ἀθῆναι",
       "polity": "Ἀθῆναι",
       "polityChinese": "雅典",
       "nameConvention": "古希腊语",
@@ -735,7 +707,6 @@
     "gauls-rome": {
       "title": "高卢军攻入 Roma 的传统纪年",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -759,7 +730,6 @@
     "leuctra": {
       "title": "Λεῦκτρα：Θῆβαι 击败 Σπάρτη",
       "type": "Ἑλλάς",
-      "track": "Ἑλλάς",
       "polity": "Ἑλλάς",
       "polityChinese": "希腊诸邦",
       "nameConvention": "古希腊语；文化地域，不是统一政权",
@@ -783,7 +753,6 @@
     "philip": {
       "title": "Φίλιππος Βʹ 掌权并重整军政",
       "type": "Μακεδονία",
-      "track": "Μακεδονία",
       "polity": "Μακεδονία",
       "polityChinese": "马其顿",
       "nameConvention": "古希腊语",
@@ -807,7 +776,6 @@
     "chaeronea": {
       "title": "Χαιρώνεια 战役",
       "type": "Μακεδονία",
-      "track": "Μακεδονία",
       "polity": "Μακεδονία",
       "polityChinese": "马其顿",
       "nameConvention": "古希腊语",
@@ -831,7 +799,6 @@
     "alexander": {
       "title": "Ἀλέξανδρος Γʹ 渡海进攻波斯",
       "type": "Μακεδονία",
-      "track": "Μακεδονία",
       "polity": "Μακεδονία",
       "polityChinese": "马其顿",
       "nameConvention": "古希腊语",
@@ -855,7 +822,6 @@
     "gaugamela": {
       "title": "Γαυγάμηλα 战役",
       "type": "Μακεδονία",
-      "track": "Μακεδονία",
       "polity": "Μακεδονία",
       "polityChinese": "马其顿",
       "nameConvention": "古希腊语",
@@ -879,7 +845,6 @@
     "alexander-death": {
       "title": "Ἀλέξανδρος Γʹ 死后继承战争展开",
       "type": "希腊化诸王国（分类）",
-      "track": "希腊化诸王国（分类）",
       "polity": "希腊化诸王国（分类）",
       "polityChinese": "希腊化诸王国",
       "nameConvention": "中文阅读分类，具体王国和人物采用原语言名称；非共同国号",
@@ -903,7 +868,6 @@
     "euclid": {
       "title": "Εὐκλείδης《Στοιχεῖα》传统成书时期",
       "type": "希腊化诸王国（分类）",
-      "track": "希腊化诸王国（分类）",
       "polity": "希腊化诸王国（分类）",
       "polityChinese": "希腊化诸王国",
       "nameConvention": "中文阅读分类，具体王国和人物采用原语言名称；非共同国号",
@@ -927,7 +891,6 @@
     "ipsus": {
       "title": "Ἰψός 战役后继业者格局重组",
       "type": "希腊化诸王国（分类）",
-      "track": "希腊化诸王国（分类）",
       "polity": "希腊化诸王国（分类）",
       "polityChinese": "希腊化诸王国",
       "nameConvention": "中文阅读分类，具体王国和人物采用原语言名称；非共同国号",
@@ -951,7 +914,6 @@
     "hortensia": {
       "title": "Lex Hortensia 确立平民决议效力",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -975,7 +937,6 @@
     "pyrrhus": {
       "title": "Πύρρος 介入南意大利战争",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -999,7 +960,6 @@
     "punic1": {
       "title": "Roma 与 Qart-ḥadašt 的第一次战争爆发",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1023,7 +983,6 @@
     "sicily-province": {
       "title": "Roma 取得 Σικελία 主要控制权",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1048,7 +1007,6 @@
     "hannibal": {
       "title": "Ḥannibaʿl 进入意大利",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1072,7 +1030,6 @@
     "cannae": {
       "title": "Cannae 战役",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1096,7 +1053,6 @@
     "zama": {
       "title": "Zama 战役与第二次战争结局",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1120,7 +1076,6 @@
     "pydna": {
       "title": "Πύδνα：Roma 击败 Μακεδονία",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1144,7 +1099,6 @@
     "carthage-corinth": {
       "title": "Qart-ḥadašt 与 Κόρινθος 遭毁灭性征服",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1169,7 +1123,6 @@
     "tiberius": {
       "title": "Tiberius Sempronius Gracchus 推动土地改革",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1193,7 +1146,6 @@
     "gaius": {
       "title": "Gaius Sempronius Gracchus 的改革阶段",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1217,7 +1169,6 @@
     "social-war": {
       "title": "Bellum Sociale：意大利盟邦战争",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1241,7 +1192,6 @@
     "sulla": {
       "title": "Lucius Cornelius Sulla 独裁与公敌宣告",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1265,7 +1215,6 @@
     "spartacus": {
       "title": "Spartacus 等领导奴隶起事",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1289,7 +1238,6 @@
     "caesar-gaul": {
       "title": "Gaius Iulius Caesar 开始征服 Gallia",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1313,7 +1261,6 @@
     "rubicon": {
       "title": "Gaius Iulius Caesar 越过 Rubico",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1337,7 +1284,6 @@
     "caesar-killed": {
       "title": "Gaius Iulius Caesar 遇刺",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1361,7 +1307,6 @@
     "actium": {
       "title": "Actium 海战",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -1385,7 +1330,6 @@
     "augustus": {
       "title": "Octavianus 获 Augustus 尊号",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1410,7 +1354,6 @@
     "teutoburg": {
       "title": "Teutoburgiensis 战败",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1434,7 +1377,6 @@
     "tiberius-emperor": {
       "title": "Tiberius 继承最高权力",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1458,7 +1400,6 @@
     "jesus": {
       "title": "Ἰησοῦς 遭处刑的通常年代范围",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1482,7 +1423,6 @@
     "claudius-britain": {
       "title": "Claudius 发动 Britannia 征服",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1506,7 +1446,6 @@
     "boudica": {
       "title": "Boudica 领导反罗马起事",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1530,7 +1469,6 @@
     "jerusalem70": {
       "title": "罗马军攻陷 Ἱεροσόλυμα",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1554,7 +1492,6 @@
     "vesuvius": {
       "title": "Vesuvius 喷发掩埋 Pompeii 等地",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1578,7 +1515,6 @@
     "dacia": {
       "title": "Traianus 征服 Dacia 王国核心地区",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1602,7 +1538,6 @@
     "hadrian-wall": {
       "title": "Hadrianus 长城开始建设",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1626,7 +1561,6 @@
     "antonine-plague": {
       "title": "Antoninus 时期疫病扩散",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1650,7 +1584,6 @@
     "constitutio": {
       "title": "Constitutio Antoniniana 扩大公民权",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1674,7 +1607,6 @@
     "third-century": {
       "title": "Severus Alexander 被杀，军人政治危机加深",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1698,7 +1630,6 @@
     "diocletian": {
       "title": "Diocletianus 即位并逐步重组帝国",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1722,7 +1653,6 @@
     "tetrarchy": {
       "title": "Tetrarchia 四帝共治安排",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1746,7 +1676,6 @@
     "persecution": {
       "title": "Diocletianus 时期大迫害开始",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1770,7 +1699,6 @@
     "milvian": {
       "title": "Pons Milvius 战役",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1794,7 +1722,6 @@
     "milan": {
       "title": "Mediolanum 协议与宗教宽容措施",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1818,7 +1745,6 @@
     "nicaea": {
       "title": "Νίκαια 宗教会议",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1842,7 +1768,6 @@
     "constantinople330": {
       "title": "Κωνσταντινούπολις 正式奉献",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1867,7 +1792,6 @@
     "adrianople": {
       "title": "Ἁδριανούπολις 战役",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1891,7 +1815,6 @@
     "thessalonica": {
       "title": "Thessalonica 诏令支持尼西亚信仰",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1915,7 +1838,6 @@
     "division395": {
       "title": "Theodosius 死后两子分掌东西朝廷",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -1939,7 +1861,6 @@
     "rome410": {
       "title": "Alaricus 军进入 Roma",
       "type": "Imperium Romanum（西部朝廷）",
-      "track": "Imperium Romanum（西部朝廷）",
       "polity": "Imperium Romanum（西部朝廷）",
       "polityChinese": "西罗马朝廷",
       "nameConvention": "拉丁语；并非另立民族国家",
@@ -1963,7 +1884,6 @@
     "vandal-africa": {
       "title": "Geisericus 取得 Carthago",
       "type": "Regnum Vandalorum et Alanorum",
-      "track": "Regnum Vandalorum et Alanorum",
       "polity": "Regnum Vandalorum et Alanorum",
       "polityChinese": "汪达尔与阿兰王国",
       "nameConvention": "拉丁语史料称谓",
@@ -1987,7 +1907,6 @@
     "chalcedon": {
       "title": "Χαλκηδών 宗教会议",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2011,7 +1930,6 @@
     "catalaunian": {
       "title": "Catalauni 地区会战",
       "type": "Imperium Romanum（西部朝廷）",
-      "track": "Imperium Romanum（西部朝廷）",
       "polity": "Imperium Romanum（西部朝廷）",
       "polityChinese": "西罗马朝廷",
       "nameConvention": "拉丁语；并非另立民族国家",
@@ -2035,7 +1953,6 @@
     "rome455": {
       "title": "Geisericus 军劫掠 Roma",
       "type": "Imperium Romanum（西部朝廷）",
-      "track": "Imperium Romanum（西部朝廷）",
       "polity": "Imperium Romanum（西部朝廷）",
       "polityChinese": "西罗马朝廷",
       "nameConvention": "拉丁语；并非另立民族国家",
@@ -2059,7 +1976,6 @@
     "west476": {
       "title": "Odoacer 废黜 Romulus Augustulus",
       "type": "Imperium Romanum（西部朝廷）",
-      "track": "Imperium Romanum（西部朝廷）",
       "polity": "Imperium Romanum（西部朝廷）",
       "polityChinese": "西罗马朝廷",
       "nameConvention": "拉丁语；并非另立民族国家",
@@ -2083,7 +1999,6 @@
     "clovis": {
       "title": "Chlodovechus 成为 Franki 的国王",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2107,7 +2022,6 @@
     "theodoric": {
       "title": "Theodericus 取得 Italia 统治权",
       "type": "Regnum Gothorum",
-      "track": "Regnum Gothorum",
       "polity": "Regnum Gothorum",
       "polityChinese": "哥特诸王权",
       "nameConvention": "拉丁语史料用语；不同支系并非一国",
@@ -2131,7 +2045,6 @@
     "clovis-baptism": {
       "title": "Chlodovechus 受洗的年代问题",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2155,7 +2068,6 @@
     "vouille": {
       "title": "Vouillé 战役",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2179,7 +2091,6 @@
     "benedict": {
       "title": "Benedictus 与 Monte Cassino 的传统创立年",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -2204,7 +2115,6 @@
     "justinian-code": {
       "title": "Ἰουστινιανός Αʹ 颁布首部 Codex",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2228,7 +2138,6 @@
     "nika": {
       "title": "Κωνσταντινούπολις 的 Νίκα 暴动遭镇压",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2252,7 +2161,6 @@
     "vandal-conquest": {
       "title": "Βελισάριος 结束北非汪达尔王权",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2276,7 +2184,6 @@
     "hagia-sophia": {
       "title": "Ἁγία Σοφία 重建后奉献",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2300,7 +2207,6 @@
     "justinian-plague": {
       "title": "Ἰουστινιανός 时期鼠疫扩散",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2324,7 +2230,6 @@
     "gothic-war-end": {
       "title": "Italia 战后行政重整",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2348,7 +2253,6 @@
     "lombards": {
       "title": "Langobardi 进入 Italia",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -2372,7 +2276,6 @@
     "gregory": {
       "title": "Gregorius I 就任主教",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -2396,7 +2299,6 @@
     "augustine-mission": {
       "title": "Augustinus 赴 Cantium 传教",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -2420,7 +2322,6 @@
     "heraclius": {
       "title": "Ἡράκλειος 即位",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2444,7 +2345,6 @@
     "nineveh": {
       "title": "Ἡράκλειος 的反攻与 Νινευή 战役",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2468,7 +2368,6 @@
     "yarmuk": {
       "title": "اليرموك 战役",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2492,7 +2391,6 @@
     "whitby": {
       "title": "Streoneshalh 会议处理复活节计算争议",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -2516,7 +2414,6 @@
     "bulgaria681": {
       "title": "Аспарух 与东部帝国议和",
       "type": "България",
-      "track": "България",
       "polity": "България",
       "polityChinese": "保加利亚",
       "nameConvention": "保加利亚语规范形式；中古语言与政制变化另述",
@@ -2540,7 +2437,6 @@
     "iberia711": {
       "title": "طارق بن زياد 等军队进入 Iberia",
       "type": "الأندلس",
-      "track": "الأندلس",
       "polity": "الأندلس",
       "polityChinese": "安达卢斯",
       "nameConvention": "阿拉伯语地区名；内部各政权另述",
@@ -2564,7 +2460,6 @@
     "constantinople717": {
       "title": "Κωνσταντινούπολις 遭围攻",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2588,7 +2483,6 @@
     "tours": {
       "title": "Carolus Martellus 在 Tours–Poitiers 一带获胜",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2612,7 +2506,6 @@
     "pepin": {
       "title": "Pippinus 取得 Regnum Francorum 王位",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2636,7 +2529,6 @@
     "cordoba-emirate": {
       "title": "عبد الرحمن الداخل 在 قرطبة 建立独立王权",
       "type": "الأندلس",
-      "track": "الأندلس",
       "polity": "الأندلس",
       "polityChinese": "安达卢斯",
       "nameConvention": "阿拉伯语地区名；内部各政权另述",
@@ -2660,7 +2552,6 @@
     "saxon-war": {
       "title": "Carolus 开始对 Saxones 的长期战争",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2684,7 +2575,6 @@
     "lombard774": {
       "title": "Carolus 取得 Langobardi 王位",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2708,7 +2598,6 @@
     "lindisfarne": {
       "title": "Lindisfarne 修院遭海上袭击",
       "type": "Norden（跨地区）",
-      "track": "Norden（跨地区）",
       "polity": "Norden（跨地区）",
       "polityChinese": "北欧地区",
       "nameConvention": "北欧语言共有的区域称呼；非国家",
@@ -2732,7 +2621,6 @@
     "charlemagne800": {
       "title": "Carolus Magnus 在 Roma 加冕为皇帝",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2757,7 +2645,6 @@
     "strasbourg842": {
       "title": "Sacramenta Argentariae 盟誓",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2781,7 +2668,6 @@
     "verdun843": {
       "title": "Verdun 分割 Carolingii 的领地",
       "type": "Regnum Francorum",
-      "track": "Regnum Francorum",
       "polity": "Regnum Francorum",
       "polityChinese": "法兰克王国",
       "nameConvention": "拉丁语",
@@ -2805,7 +2691,6 @@
     "icons843": {
       "title": "圣像敬礼在 Κωνσταντινούπολις 恢复",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -2829,7 +2714,6 @@
     "cyril-methodius": {
       "title": "Κύριλλος 与 Μεθόδιος 赴斯拉夫地区传教",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -2853,7 +2737,6 @@
     "boris-baptism": {
       "title": "Борис I 接受基督教",
       "type": "България",
-      "track": "България",
       "polity": "България",
       "polityChinese": "保加利亚",
       "nameConvention": "保加利亚语规范形式；中古语言与政制变化另述",
@@ -2877,7 +2760,6 @@
     "alfred": {
       "title": "Ælfrēd 在 Eðandun 作战后议和",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -2901,7 +2783,6 @@
     "kyiv882": {
       "title": "Олег 控制 Київ 的编年史传统",
       "type": "Русь",
-      "track": "Русь",
       "polity": "Русь",
       "polityChinese": "罗斯诸公国",
       "nameConvention": "东斯拉夫语名称的规范字形；非现代某一国家的排他前身",
@@ -2925,7 +2806,6 @@
     "cluny910": {
       "title": "Cluniacum 修院建立",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -2949,7 +2829,6 @@
     "normandy911": {
       "title": "Rollo 与王廷达成领地安排",
       "type": "Francia occidentalis",
-      "track": "Francia occidentalis",
       "polity": "Francia occidentalis",
       "polityChinese": "西法兰克",
       "nameConvention": "拉丁语分区称呼",
@@ -2973,7 +2852,6 @@
     "cordoba929": {
       "title": "عبد الرحمن الثالث 在 قرطبة 称哈里发",
       "type": "الأندلس",
-      "track": "الأندلس",
       "polity": "الأندلس",
       "polityChinese": "安达卢斯",
       "nameConvention": "阿拉伯语地区名；内部各政权另述",
@@ -2997,7 +2875,6 @@
     "althing930": {
       "title": "Alþingi 在 Þingvellir 形成",
       "type": "Ísland",
-      "track": "Ísland",
       "polity": "Ísland",
       "polityChinese": "冰岛",
       "nameConvention": "冰岛语",
@@ -3022,7 +2899,6 @@
     "athelstan": {
       "title": "Æþelstān 取得 Eoforwic",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -3046,7 +2922,6 @@
     "lechfeld955": {
       "title": "Otto 在 Lechfeld 击败 Magyar 军",
       "type": "Francia orientalis",
-      "track": "Francia orientalis",
       "polity": "Francia orientalis",
       "polityChinese": "东法兰克",
       "nameConvention": "拉丁语分区称呼",
@@ -3071,7 +2946,6 @@
     "otto962": {
       "title": "Otto I 在 Roma 加冕",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -3096,7 +2970,6 @@
     "jelling": {
       "title": "Harald Blåtand 的 Jelling 铭石与改宗宣示",
       "type": "Danmark",
-      "track": "Danmark",
       "polity": "Danmark",
       "polityChinese": "丹麦",
       "nameConvention": "丹麦语规范形式",
@@ -3120,7 +2993,6 @@
     "mieszko966": {
       "title": "Mieszko I 受洗",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -3144,7 +3016,6 @@
     "hugh987": {
       "title": "Hugues Capet 被选为国王",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -3168,7 +3039,6 @@
     "volodymyr988": {
       "title": "Володимир 接受基督教的传统纪年",
       "type": "Русь",
-      "track": "Русь",
       "polity": "Русь",
       "polityChinese": "罗斯诸公国",
       "nameConvention": "东斯拉夫语名称的规范字形；非现代某一国家的排他前身",
@@ -3192,7 +3062,6 @@
     "istvan1000": {
       "title": "István I 加冕并组织基督教王国",
       "type": "Regnum Hungariae / Magyar Királyság",
-      "track": "Regnum Hungariae / Magyar Királyság",
       "polity": "Regnum Hungariae / Magyar Királyság",
       "polityChinese": "匈牙利王国",
       "nameConvention": "拉丁语／匈牙利语",
@@ -3216,7 +3085,6 @@
     "vinland": {
       "title": "Norse 航海者抵达北美的阶段",
       "type": "Norden（跨地区）",
-      "track": "Norden（跨地区）",
       "polity": "Norden（跨地区）",
       "polityChinese": "北欧地区",
       "nameConvention": "北欧语言共有的区域称呼；非国家",
@@ -3240,7 +3108,6 @@
     "canute1016": {
       "title": "Knútr 取得英格兰王位",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -3264,7 +3131,6 @@
     "bulgaria1018": {
       "title": "Βασίλειος Βʹ 完成对 България 的征服",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -3288,7 +3154,6 @@
     "taifas1031": {
       "title": "قرطبة 哈里发国终结，多个 طوائف 政权并立",
       "type": "الأندلس",
-      "track": "الأندلس",
       "polity": "الأندلس",
       "polityChinese": "安达卢斯",
       "nameConvention": "阿拉伯语地区名；内部各政权另述",
@@ -3312,7 +3177,6 @@
     "schism1054": {
       "title": "Roma 与 Κωνσταντινούπολις 的相互绝罚",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -3336,7 +3200,6 @@
     "hastings1066": {
       "title": "Willelmus 在 Hastings 获胜并取得王位",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -3360,7 +3223,6 @@
     "manzikert1071": {
       "title": "Μαντζικέρτ 战役，皇帝被俘",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -3384,7 +3246,6 @@
     "canossa1077": {
       "title": "Heinrich IV 在 Canossa 求解绝罚",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -3408,7 +3269,6 @@
     "toledo1085": {
       "title": "Alfonso VI 取得 Ṭulayṭula / Toledo",
       "type": "Castilla（王国与王冠）",
-      "track": "Castilla（王国与王冠）",
       "polity": "Castilla（王国与王冠）",
       "polityChinese": "卡斯蒂利亚王国及王冠",
       "nameConvention": "西班牙语；1230年前为 Reino de Castilla 阶段，合并 León 后的 Corona de Castilla 另述",
@@ -3432,7 +3292,6 @@
     "domesday1086": {
       "title": "Domesday 调查完成主要记录",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -3456,7 +3315,6 @@
     "bologna1088": {
       "title": "Bologna 法学共同体的传统起点",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -3480,7 +3338,6 @@
     "clermont1095": {
       "title": "Urbanus II 在 Clermont 号召远征",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -3505,7 +3362,6 @@
     "rhineland1096": {
       "title": "远征动员期间 Rhein 地区犹太社群遭屠杀",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -3529,7 +3385,6 @@
     "jerusalem1099": {
       "title": "远征军攻陷 القدس / Hierosolyma",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -3554,7 +3409,6 @@
     "worms1122": {
       "title": "Concordatum Wormatiense 达成",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -3578,7 +3432,6 @@
     "sicily1130": {
       "title": "Rogerius II 建立 Regnum Siciliae",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -3602,7 +3455,6 @@
     "portugal1143": {
       "title": "Afonso Henriques 与 Zamora 协议",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -3626,7 +3478,6 @@
     "lisbon1147": {
       "title": "Lisboa 被 Afonso Henriques 及远征军攻取",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -3650,7 +3501,6 @@
     "lubeck1159": {
       "title": "Lübeck 重建与北方商贸网络扩展",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -3675,7 +3525,6 @@
     "beckett1170": {
       "title": "Thomas Becket 在 Canterbury 遇害",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -3699,7 +3548,6 @@
     "legnano1176": {
       "title": "Lega Lombarda 在 Legnano 阻击皇帝军",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -3723,7 +3571,6 @@
     "portugal1179": {
       "title": "Manifestis Probatum 承认 Afonso 王号",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -3747,7 +3594,6 @@
     "bulgaria1185": {
       "title": "Асен 与 Петър 起事，保加利亚王权重建",
       "type": "България",
-      "track": "България",
       "polity": "България",
       "polityChinese": "保加利亚",
       "nameConvention": "保加利亚语规范形式；中古语言与政制变化另述",
@@ -3771,7 +3617,6 @@
     "hattin1187": {
       "title": "صلاح الدين 在 حطين 获胜",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -3796,7 +3641,6 @@
     "constantinople1204": {
       "title": "拉丁远征军攻陷 Κωνσταντινούπολις",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -3821,7 +3665,6 @@
     "albigensian1209": {
       "title": "针对 Cathari 的远征开始",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -3845,7 +3688,6 @@
     "las-navas1212": {
       "title": "Las Navas de Tolosa 战役",
       "type": "Castilla（王国与王冠）",
-      "track": "Castilla（王国与王冠）",
       "polity": "Castilla（王国与王冠）",
       "polityChinese": "卡斯蒂利亚王国及王冠",
       "nameConvention": "西班牙语；1230年前为 Reino de Castilla 阶段，合并 León 后的 Corona de Castilla 另述",
@@ -3869,7 +3711,6 @@
     "bouvines1214": {
       "title": "Philippe II 在 Bouvines 获胜",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -3893,7 +3734,6 @@
     "magna1215": {
       "title": "Magna Carta 封缄颁行",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -3918,7 +3758,6 @@
     "lateran1215": {
       "title": "Concilium Lateranense IV",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -3942,7 +3781,6 @@
     "serbia1217": {
       "title": "Стефан 加冕为王",
       "type": "Србија",
-      "track": "Србија",
       "polity": "Србија",
       "polityChinese": "塞尔维亚",
       "nameConvention": "塞尔维亚语",
@@ -3966,7 +3804,6 @@
     "goldenbull1222": {
       "title": "Aranybulla 约束王权与贵族权利",
       "type": "Regnum Hungariae / Magyar Királyság",
-      "track": "Regnum Hungariae / Magyar Királyság",
       "polity": "Regnum Hungariae / Magyar Királyság",
       "polityChinese": "匈牙利王国",
       "nameConvention": "拉丁语／匈牙利语",
@@ -3990,7 +3827,6 @@
     "teutonic1230": {
       "title": "Ordo Teutonicus 扩展至波罗的海地区",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -4014,7 +3850,6 @@
     "kyiv1240": {
       "title": "蒙古军攻陷 Київ",
       "type": "Русь",
-      "track": "Русь",
       "polity": "Русь",
       "polityChinese": "罗斯诸公国",
       "nameConvention": "东斯拉夫语名称的规范字形；非现代某一国家的排他前身",
@@ -4038,7 +3873,6 @@
     "mohi1241": {
       "title": "Mohi 与 Legnica 的蒙古西征战事",
       "type": "Regnum Hungariae / Magyar Királyság",
-      "track": "Regnum Hungariae / Magyar Királyság",
       "polity": "Regnum Hungariae / Magyar Királyság",
       "polityChinese": "匈牙利王国",
       "nameConvention": "拉丁语／匈牙利语",
@@ -4063,7 +3897,6 @@
     "seville1248": {
       "title": "Fernando III 取得 Sevilla",
       "type": "Castilla（王国与王冠）",
-      "track": "Castilla（王国与王冠）",
       "polity": "Castilla（王国与王冠）",
       "polityChinese": "卡斯蒂利亚王国及王冠",
       "nameConvention": "西班牙语；1230年前为 Reino de Castilla 阶段，合并 León 后的 Corona de Castilla 另述",
@@ -4087,7 +3920,6 @@
     "mindaugas1253": {
       "title": "Mindaugas 加冕",
       "type": "Lietuvos Didžioji Kunigaikštystė",
-      "track": "Lietuvos Didžioji Kunigaikštystė",
       "polity": "Lietuvos Didžioji Kunigaikštystė",
       "polityChinese": "立陶宛大公国",
       "nameConvention": "立陶宛语规范形式；历史行政还使用鲁塞尼亚语及拉丁语等",
@@ -4111,7 +3943,6 @@
     "constantinople1261": {
       "title": "Μιχαὴλ Ηʹ 重返 Κωνσταντινούπολις",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -4135,7 +3966,6 @@
     "montfort1265": {
       "title": "Simon de Montfort 召集代表会议",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -4159,7 +3989,6 @@
     "marchfeld1278": {
       "title": "Rudolf I 在 Marchfeld 击败 Přemysl Otakar II",
       "type": "Österreich（Habsburg 领地）",
-      "track": "Österreich（Habsburg 领地）",
       "polity": "Österreich（Habsburg 领地）",
       "polityChinese": "哈布斯堡诸领地",
       "nameConvention": "德语；诸地法权不统一，1804年前非奥地利帝国",
@@ -4184,7 +4013,6 @@
     "vespers1282": {
       "title": "Vespri siciliani 与王权更替",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -4208,7 +4036,6 @@
     "acre1291": {
       "title": "عكا 的拉丁据点陷落",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -4233,7 +4060,6 @@
     "swiss1291": {
       "title": "三地盟约文书的纪年",
       "type": "Eidgenossenschaft / Confédération suisse",
-      "track": "Eidgenossenschaft / Confédération suisse",
       "polity": "Eidgenossenschaft / Confédération suisse",
       "polityChinese": "瑞士邦联",
       "nameConvention": "德语／法语；宪制随时代变化",
@@ -4257,7 +4083,6 @@
     "osman1302": {
       "title": "Osman 在 Bapheus 一带获胜",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -4281,7 +4106,6 @@
     "avignon1309": {
       "title": "教宗常驻 Avignon 的阶段开始",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -4305,7 +4129,6 @@
     "bannockburn1314": {
       "title": "Raibeart I / Robert I 在 Bannockburn 获胜",
       "type": "Kingdom of Scotland / Rìoghachd na h-Alba",
-      "track": "Kingdom of Scotland / Rìoghachd na h-Alba",
       "polity": "Kingdom of Scotland / Rìoghachd na h-Alba",
       "polityChinese": "苏格兰王国",
       "nameConvention": "英语／苏格兰盖尔语",
@@ -4329,7 +4152,6 @@
     "famine1315": {
       "title": "欧洲北部大饥荒开始",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -4353,7 +4175,6 @@
     "hundred1337": {
       "title": "France 与 England 王权战争扩大",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -4377,7 +4198,6 @@
     "dusan1346": {
       "title": "Стефан Душан 称皇帝",
       "type": "Србија",
-      "track": "Србија",
       "polity": "Србија",
       "polityChinese": "塞尔维亚",
       "nameConvention": "塞尔维亚语",
@@ -4401,7 +4221,6 @@
     "blackdeath1347": {
       "title": "黑死病在地中海港口扩散",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -4425,7 +4244,6 @@
     "prague1348": {
       "title": "Karel IV 在 Praha 建立大学",
       "type": "Regnum Bohemiae / České království",
-      "track": "Regnum Bohemiae / České království",
       "polity": "Regnum Bohemiae / České království",
       "polityChinese": "波希米亚王国",
       "nameConvention": "拉丁语／捷克语",
@@ -4449,7 +4267,6 @@
     "golden1356": {
       "title": "Bulla Aurea 规定皇帝选举程序",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -4473,7 +4290,6 @@
     "jacquerie1358": {
       "title": "Jacquerie 农民起事与镇压",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -4497,7 +4313,6 @@
     "kulikovo1380": {
       "title": "Дмитрий 在 Куликово 作战获胜",
       "type": "Великое княжество Московское",
-      "track": "Великое княжество Московское",
       "polity": "Великое княжество Московское",
       "polityChinese": "莫斯科大公国",
       "nameConvention": "俄语规范形式",
@@ -4521,7 +4336,6 @@
     "peasants1381": {
       "title": "England 农民起事",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -4545,7 +4359,6 @@
     "krewo1385": {
       "title": "Krėva 协议推动王朝结合",
       "type": "Lietuvos Didžioji Kunigaikštystė",
-      "track": "Lietuvos Didžioji Kunigaikštystė",
       "polity": "Lietuvos Didžioji Kunigaikštystė",
       "polityChinese": "立陶宛大公国",
       "nameConvention": "立陶宛语规范形式；历史行政还使用鲁塞尼亚语及拉丁语等",
@@ -4569,7 +4382,6 @@
     "kosovo1389": {
       "title": "Косово 战役",
       "type": "Србија",
-      "track": "Србија",
       "polity": "Србија",
       "polityChinese": "塞尔维亚",
       "nameConvention": "塞尔维亚语",
@@ -4593,7 +4405,6 @@
     "kalmar1397": {
       "title": "Kalmarunionen 形成",
       "type": "Norden（跨地区）",
-      "track": "Norden（跨地区）",
       "polity": "Norden（跨地区）",
       "polityChinese": "北欧地区",
       "nameConvention": "北欧语言共有的区域称呼；非国家",
@@ -4618,7 +4429,6 @@
     "grunwald1410": {
       "title": "Grunwald / Žalgiris 战役",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -4642,7 +4452,6 @@
     "constance1414": {
       "title": "Concilium Constantiense 开始",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -4666,7 +4475,6 @@
     "hus1415": {
       "title": "Jan Hus 被处死",
       "type": "Regnum Bohemiae / České království",
-      "track": "Regnum Bohemiae / České království",
       "polity": "Regnum Bohemiae / České království",
       "polityChinese": "波希米亚王国",
       "nameConvention": "拉丁语／捷克语",
@@ -4690,7 +4498,6 @@
     "hussite1419": {
       "title": "Praha 冲突引发 Hussite 战争",
       "type": "Regnum Bohemiae / České království",
-      "track": "Regnum Bohemiae / České království",
       "polity": "Regnum Bohemiae / České království",
       "polityChinese": "波希米亚王国",
       "nameConvention": "拉丁语／捷克语",
@@ -4714,7 +4521,6 @@
     "jeanne1429": {
       "title": "Jeanne d’Arc 参与 Orléans 解围",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -4738,7 +4544,6 @@
     "cosimo1434": {
       "title": "Cosimo de’ Medici 返回 Firenze 掌握影响力",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -4762,7 +4567,6 @@
     "var1439": {
       "title": "Firenze 会议达成教会联合文本",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -4786,7 +4590,6 @@
     "var1444": {
       "title": "Varna 战役",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -4810,7 +4613,6 @@
     "constantinople1453": {
       "title": "Mehmed II 攻陷 Κωνσταντινούπολις",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -4835,7 +4637,6 @@
     "castillon1453": {
       "title": "Castillon 战役与百年战争主要战事收束",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -4859,7 +4660,6 @@
     "gutenberg1455": {
       "title": "Johannes Gutenberg 的拉丁文 Biblia 印本",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -4883,7 +4683,6 @@
     "lagos1444": {
       "title": "Lagos 出现有记录的大规模贩卖非洲俘虏",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -4907,7 +4706,6 @@
     "inquisition1478": {
       "title": "Inquisición 在王权支持下获准建立",
       "type": "Monarquía Hispánica",
-      "track": "Monarquía Hispánica",
       "polity": "Monarquía Hispánica",
       "polityChinese": "西班牙复合君主国",
       "nameConvention": "西班牙语史学惯用称呼；多个王国并存",
@@ -4931,7 +4729,6 @@
     "ugra1480": {
       "title": "Угра 对峙",
       "type": "Великое княжество Московское",
-      "track": "Великое княжество Московское",
       "polity": "Великое княжество Московское",
       "polityChinese": "莫斯科大公国",
       "nameConvention": "俄语规范形式",
@@ -4955,7 +4752,6 @@
     "bosworth1485": {
       "title": "Henry Tudor 在 Bosworth 取胜",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -4979,7 +4775,6 @@
     "dias1488": {
       "title": "Bartolomeu Dias 绕过非洲南端",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -5003,7 +4798,6 @@
     "granada1492": {
       "title": "غرناطة / Granada 投降",
       "type": "Monarquía Hispánica",
-      "track": "Monarquía Hispánica",
       "polity": "Monarquía Hispánica",
       "polityChinese": "西班牙复合君主国",
       "nameConvention": "西班牙语史学惯用称呼；多个王国并存",
@@ -5027,7 +4821,6 @@
     "expulsion1492": {
       "title": "Alhambra 诏令驱逐未改宗的犹太人",
       "type": "Monarquía Hispánica",
-      "track": "Monarquía Hispánica",
       "polity": "Monarquía Hispánica",
       "polityChinese": "西班牙复合君主国",
       "nameConvention": "西班牙语史学惯用称呼；多个王国并存",
@@ -5051,7 +4844,6 @@
     "columbus1492": {
       "title": "Cristóbal Colón 横渡大西洋抵达加勒比",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -5075,7 +4867,6 @@
     "tordesillas1494": {
       "title": "Tratado de Tordesillas 划分扩张主张",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -5099,7 +4890,6 @@
     "italian1494": {
       "title": "Charles VIII 率军进入 Italia",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -5123,7 +4913,6 @@
     "gama1498": {
       "title": "Vasco da Gama 抵达 Kozhikode",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -5147,7 +4936,6 @@
     "more1516": {
       "title": "Thomas More《Utopia》刊行",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -5171,7 +4959,6 @@
     "erasmus1516": {
       "title": "Desiderius Erasmus 刊行希腊文新约版本",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -5195,7 +4982,6 @@
     "luther1517": {
       "title": "Martin Luther 的九十五条论题传播",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -5219,7 +5005,6 @@
     "charles1519": {
       "title": "Karl V / Carlos I 当选皇帝",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -5243,7 +5028,6 @@
     "magellan1519": {
       "title": "Fernão de Magalhães 船队出航",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -5267,7 +5051,6 @@
     "worms1521": {
       "title": "Martin Luther 在 Worms 受询并遭禁令",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -5291,7 +5074,6 @@
     "gustav1523": {
       "title": "Gustav Eriksson 当选国王",
       "type": "Sverige",
-      "track": "Sverige",
       "polity": "Sverige",
       "polityChinese": "瑞典",
       "nameConvention": "瑞典语",
@@ -5315,7 +5097,6 @@
     "peasants1525": {
       "title": "Deutscher Bauernkrieg 达到高潮并遭镇压",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -5339,7 +5120,6 @@
     "pavia1525": {
       "title": "Pavia 战役，François Ier 被俘",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -5363,7 +5143,6 @@
     "prussia1525": {
       "title": "Albrecht 将修会领地改为世俗公国",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -5387,7 +5166,6 @@
     "mohacs1526": {
       "title": "Mohács 战役，II. Lajos 战死",
       "type": "Regnum Hungariae / Magyar Királyság",
-      "track": "Regnum Hungariae / Magyar Királyság",
       "polity": "Regnum Hungariae / Magyar Királyság",
       "polityChinese": "匈牙利王国",
       "nameConvention": "拉丁语／匈牙利语",
@@ -5411,7 +5189,6 @@
     "rome1527": {
       "title": "Roma 遭皇帝军队劫掠",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -5435,7 +5212,6 @@
     "vienna1529": {
       "title": "Süleyman I 围攻 Wien 失败",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -5459,7 +5235,6 @@
     "augsburg1530": {
       "title": "Confessio Augustana 提交帝国会议",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -5484,7 +5259,6 @@
     "supremacy1534": {
       "title": "Act of Supremacy 确立王室教会权威",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -5508,7 +5282,6 @@
     "calvin1536": {
       "title": "Jean Calvin《Institutio Christianae Religionis》初版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -5532,7 +5305,6 @@
     "jesuits1540": {
       "title": "Societas Iesu 获教宗认可",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -5556,7 +5328,6 @@
     "buda1541": {
       "title": "Buda 纳入奥斯曼直接统治",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -5580,7 +5351,6 @@
     "copernicus1543": {
       "title": "Nicolaus Copernicus《De revolutionibus》出版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -5604,7 +5374,6 @@
     "vesalius1543": {
       "title": "Andreas Vesalius《De humani corporis fabrica》出版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -5628,7 +5397,6 @@
     "trent1545": {
       "title": "Concilium Tridentinum 开幕",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -5652,7 +5420,6 @@
     "ivan1547": {
       "title": "Иван IV 加冕为沙皇",
       "type": "Русское царство",
-      "track": "Русское царство",
       "polity": "Русское царство",
       "polityChinese": "俄罗斯沙皇国",
       "nameConvention": "俄语规范形式，1547年起",
@@ -5676,7 +5443,6 @@
     "augsburg1555": {
       "title": "Augsburger Religionsfrieden 达成",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -5700,7 +5466,6 @@
     "elizabeth1558": {
       "title": "Elizabeth I 即位",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -5725,7 +5490,6 @@
     "religionwars1562": {
       "title": "France 宗教战争扩大",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -5749,7 +5513,6 @@
     "oprichnina1565": {
       "title": "Опричнина 特殊统治安排开始",
       "type": "Русское царство",
-      "track": "Русское царство",
       "polity": "Русское царство",
       "polityChinese": "俄罗斯沙皇国",
       "nameConvention": "俄语规范形式，1547年起",
@@ -5773,7 +5536,6 @@
     "dutch1568": {
       "title": "Nederlanden 起事进入持续战争阶段",
       "type": "Nederlanden（诸省与共和国）",
-      "track": "Nederlanden（诸省与共和国）",
       "polity": "Nederlanden（诸省与共和国）",
       "polityChinese": "尼德兰诸省及联省共和国",
       "nameConvention": "荷兰语地区名；共和国前的反抗与结盟也纳入，Republiek der Verenigde Nederlanden 不是1568年已完整成立的国号",
@@ -5797,7 +5559,6 @@
     "lublin1569": {
       "title": "Unia Lubelska 建立 Rzeczpospolita",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -5822,7 +5583,6 @@
     "lepanto1571": {
       "title": "Lepanto 海战",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -5846,7 +5606,6 @@
     "bartholomew1572": {
       "title": "Saint-Barthélemy 屠杀",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -5870,7 +5629,6 @@
     "warsaw1573": {
       "title": "Konfederacja warszawska 宗教和平承诺",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -5894,7 +5652,6 @@
     "utrecht1579": {
       "title": "Unie van Utrecht 建立北方联合",
       "type": "Nederlanden（诸省与共和国）",
-      "track": "Nederlanden（诸省与共和国）",
       "polity": "Nederlanden（诸省与共和国）",
       "polityChinese": "尼德兰诸省及联省共和国",
       "nameConvention": "荷兰语地区名；共和国前的反抗与结盟也纳入，Republiek der Verenigde Nederlanden 不是1568年已完整成立的国号",
@@ -5918,7 +5675,6 @@
     "abjuration1581": {
       "title": "Plakkaat van Verlatinghe 废弃对 Felipe II 的效忠",
       "type": "Nederlanden（诸省与共和国）",
-      "track": "Nederlanden（诸省与共和国）",
       "polity": "Nederlanden（诸省与共和国）",
       "polityChinese": "尼德兰诸省及联省共和国",
       "nameConvention": "荷兰语地区名；共和国前的反抗与结盟也纳入，Republiek der Verenigde Nederlanden 不是1568年已完整成立的国号",
@@ -5942,7 +5698,6 @@
     "calendar1582": {
       "title": "Gregorius XIII 推行历法改革",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -5966,7 +5721,6 @@
     "armada1588": {
       "title": "Armada 对 England 的作战失败",
       "type": "Monarquía Hispánica",
-      "track": "Monarquía Hispánica",
       "polity": "Monarquía Hispánica",
       "polityChinese": "西班牙复合君主国",
       "nameConvention": "西班牙语史学惯用称呼；多个王国并存",
@@ -5990,7 +5744,6 @@
     "nantes1598": {
       "title": "Henri IV 颁布 Édit de Nantes",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -6014,7 +5767,6 @@
     "eic1600": {
       "title": "East India Company 获王室特许",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6038,7 +5790,6 @@
     "voc1602": {
       "title": "Vereenigde Oostindische Compagnie 成立",
       "type": "Nederlanden（诸省与共和国）",
-      "track": "Nederlanden（诸省与共和国）",
       "polity": "Nederlanden（诸省与共和国）",
       "polityChinese": "尼德兰诸省及联省共和国",
       "nameConvention": "荷兰语地区名；共和国前的反抗与结盟也纳入，Republiek der Verenigde Nederlanden 不是1568年已完整成立的国号",
@@ -6062,7 +5813,6 @@
     "crowns1603": {
       "title": "James VI / I 继承两国王冠",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6086,7 +5836,6 @@
     "quijote1605": {
       "title": "Miguel de Cervantes《Don Quijote》第一部出版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -6110,7 +5859,6 @@
     "galileo1610": {
       "title": "Galileo Galilei 发表《Sidereus Nuncius》",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -6135,7 +5883,6 @@
     "romanov1613": {
       "title": "Михаил Фёдорович 当选沙皇",
       "type": "Русское царство",
-      "track": "Русское царство",
       "polity": "Русское царство",
       "polityChinese": "俄罗斯沙皇国",
       "nameConvention": "俄语规范形式，1547年起",
@@ -6159,7 +5906,6 @@
     "prague1618": {
       "title": "Praha 掷窗事件引出王权战争",
       "type": "Regnum Bohemiae / České království",
-      "track": "Regnum Bohemiae / České království",
       "polity": "Regnum Bohemiae / České království",
       "polityChinese": "波希米亚王国",
       "nameConvention": "拉丁语／捷克语",
@@ -6184,7 +5930,6 @@
     "white1620": {
       "title": "Bílá hora 战役",
       "type": "Regnum Bohemiae / České království",
-      "track": "Regnum Bohemiae / České království",
       "polity": "Regnum Bohemiae / České království",
       "polityChinese": "波希米亚王国",
       "nameConvention": "拉丁语／捷克语",
@@ -6208,7 +5953,6 @@
     "petition1628": {
       "title": "Petition of Right 限制征税与拘禁",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6232,7 +5976,6 @@
     "swedish1630": {
       "title": "Gustav II Adolf 率军介入帝国战争",
       "type": "Sverige",
-      "track": "Sverige",
       "polity": "Sverige",
       "polityChinese": "瑞典",
       "nameConvention": "瑞典语",
@@ -6256,7 +5999,6 @@
     "galileo1633": {
       "title": "Galileo Galilei 受宗教法庭审判",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -6281,7 +6023,6 @@
     "france1635": {
       "title": "France 直接对 Habsburg 阵营开战",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -6305,7 +6046,6 @@
     "portugal1640": {
       "title": "João IV 即位，Portugal 恢复独立王权",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -6329,7 +6069,6 @@
     "catalonia1640": {
       "title": "Guerra dels Segadors 爆发",
       "type": "Corona d’Aragó",
-      "track": "Corona d’Aragó",
       "polity": "Corona d’Aragó",
       "polityChinese": "阿拉贡王冠",
       "nameConvention": "加泰罗尼亚语",
@@ -6353,7 +6092,6 @@
     "civil1642": {
       "title": "Charles I 与 Parliament 开战",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6378,7 +6116,6 @@
     "westphalia1648": {
       "title": "Instrumenta Pacis 在 Münster 与 Osnabrück 签订",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -6402,7 +6139,6 @@
     "fronde1648": {
       "title": "Fronde 反抗王室财政与权力",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -6426,7 +6162,6 @@
     "khmelnytsky1648": {
       "title": "Богдан Хмельницький 领导哥萨克起事",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -6450,7 +6185,6 @@
     "charles1649": {
       "title": "Charles I 被处死，Commonwealth 宣告成立",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6475,7 +6209,6 @@
     "ulozhenie1649": {
       "title": "Соборное уложение 法典颁行",
       "type": "Русское царство",
-      "track": "Русское царство",
       "polity": "Русское царство",
       "polityChinese": "俄罗斯沙皇国",
       "nameConvention": "俄语规范形式，1547年起",
@@ -6499,7 +6232,6 @@
     "protector1653": {
       "title": "Oliver Cromwell 出任 Lord Protector",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6523,7 +6255,6 @@
     "pereiaslav1654": {
       "title": "Переяслав 协议联结哥萨克与沙皇权力",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -6547,7 +6278,6 @@
     "deluge1655": {
       "title": "Sverige 入侵 Rzeczpospolita",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -6571,7 +6301,6 @@
     "pyrenees1659": {
       "title": "Traité des Pyrénées 调整两国关系",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -6595,7 +6324,6 @@
     "restoration1660": {
       "title": "Charles II 复辟",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6619,7 +6347,6 @@
     "danish1660": {
       "title": "Danmark 转向世袭绝对王权",
       "type": "Danmark",
-      "track": "Danmark",
       "polity": "Danmark",
       "polityChinese": "丹麦",
       "nameConvention": "丹麦语规范形式",
@@ -6643,7 +6370,6 @@
     "louis1661": {
       "title": "Louis XIV 开始亲自主持政务",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -6667,7 +6393,6 @@
     "royalsociety1662": {
       "title": "Royal Society 获王室特许",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -6691,7 +6416,6 @@
     "andrusovo1667": {
       "title": "Андрусово 停战分割控制区",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -6715,7 +6439,6 @@
     "rampjaar1672": {
       "title": "Rampjaar：Republiek 遭多方进攻",
       "type": "Nederlanden（诸省与共和国）",
-      "track": "Nederlanden（诸省与共和国）",
       "polity": "Nederlanden（诸省与共和国）",
       "polityChinese": "尼德兰诸省及联省共和国",
       "nameConvention": "荷兰语地区名；共和国前的反抗与结盟也纳入，Republiek der Verenigde Nederlanden 不是1568年已完整成立的国号",
@@ -6739,7 +6462,6 @@
     "habeas1679": {
       "title": "Habeas Corpus Act 强化拘禁审查",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6763,7 +6485,6 @@
     "vienna1683": {
       "title": "Wien 围城被联军解除",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -6787,7 +6508,6 @@
     "fontainebleau1685": {
       "title": "Édit de Fontainebleau 撤销原宗教保障",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -6812,7 +6532,6 @@
     "newton1687": {
       "title": "Isaac Newton《Principia》出版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -6836,7 +6555,6 @@
     "revolution1688": {
       "title": "Willem III 登陆，James II 失去王位",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6860,7 +6578,6 @@
     "rights1689": {
       "title": "Bill of Rights 确立王位与议会条件",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6884,7 +6601,6 @@
     "bank1694": {
       "title": "Bank of England 成立",
       "type": "England（诸王国、王国与共和国）",
-      "track": "England（诸王国、王国与共和国）",
       "polity": "England（诸王国、王国与共和国）",
       "polityChinese": "英格兰历代政权",
       "nameConvention": "英语地区名；927年前为诸王国，统一后为 Kingdom of England，1649—1660年共和政体另述",
@@ -6908,7 +6624,6 @@
     "karlowitz1699": {
       "title": "Karlowitz 和约调整巴尔干领土",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -6932,7 +6647,6 @@
     "northern1700": {
       "title": "Stora nordiska kriget 爆发",
       "type": "Sverige",
-      "track": "Sverige",
       "polity": "Sverige",
       "polityChinese": "瑞典",
       "nameConvention": "瑞典语",
@@ -6956,7 +6670,6 @@
     "prussia1701": {
       "title": "Friedrich I 在 Königsberg 加冕",
       "type": "Königreich Preußen",
-      "track": "Königreich Preußen",
       "polity": "Königreich Preußen",
       "polityChinese": "普鲁士王国",
       "nameConvention": "德语，1701年起；早期前身另述",
@@ -6980,7 +6693,6 @@
     "succession1701": {
       "title": "Guerra de Sucesión Española 扩大",
       "type": "Monarquía Hispánica",
-      "track": "Monarquía Hispánica",
       "polity": "Monarquía Hispánica",
       "polityChinese": "西班牙复合君主国",
       "nameConvention": "西班牙语史学惯用称呼；多个王国并存",
@@ -7004,7 +6716,6 @@
     "petersburg1703": {
       "title": "Пётр I 开始建设 Санкт-Петербург",
       "type": "Русское царство",
-      "track": "Русское царство",
       "polity": "Русское царство",
       "polityChinese": "俄罗斯沙皇国",
       "nameConvention": "俄语规范形式，1547年起",
@@ -7028,7 +6739,6 @@
     "union1707": {
       "title": "Acts of Union 建立 Kingdom of Great Britain",
       "type": "Kingdom of Great Britain",
-      "track": "Kingdom of Great Britain",
       "polity": "Kingdom of Great Britain",
       "polityChinese": "大不列颠王国",
       "nameConvention": "英语，1707—1800",
@@ -7052,7 +6762,6 @@
     "poltava1709": {
       "title": "Полтава 战役",
       "type": "Русское царство",
-      "track": "Русское царство",
       "polity": "Русское царство",
       "polityChinese": "俄罗斯沙皇国",
       "nameConvention": "俄语规范形式，1547年起",
@@ -7076,7 +6785,6 @@
     "utrecht1713": {
       "title": "Utrecht 和约群重组欧洲与殖民利益",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -7100,7 +6808,6 @@
     "nystad1721": {
       "title": "Nystad 和约后 Пётр I 采用皇帝称号",
       "type": "Российская империя",
-      "track": "Российская империя",
       "polity": "Российская империя",
       "polityChinese": "俄罗斯帝国",
       "nameConvention": "俄语，1721—1917",
@@ -7125,7 +6832,6 @@
     "austrian1740": {
       "title": "Maria Theresia 继承，Schlesien 遭入侵",
       "type": "Österreich（Habsburg 领地）",
-      "track": "Österreich（Habsburg 领地）",
       "polity": "Österreich（Habsburg 领地）",
       "polityChinese": "哈布斯堡诸领地",
       "nameConvention": "德语；诸地法权不统一，1804年前非奥地利帝国",
@@ -7149,7 +6855,6 @@
     "encyclopedie1751": {
       "title": "Diderot 与 d’Alembert 的《Encyclopédie》开始出版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -7173,7 +6878,6 @@
     "lisbon1755": {
       "title": "Lisboa 地震、海啸与火灾",
       "type": "Reino de Portugal",
-      "track": "Reino de Portugal",
       "polity": "Reino de Portugal",
       "polityChinese": "葡萄牙王国",
       "nameConvention": "葡萄牙语",
@@ -7197,7 +6901,6 @@
     "seven1756": {
       "title": "Siebenjähriger Krieg 在欧洲全面展开",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -7221,7 +6924,6 @@
     "catherine1762": {
       "title": "Екатерина II 经政变取得皇位",
       "type": "Российская империя",
-      "track": "Российская империя",
       "polity": "Российская империя",
       "polityChinese": "俄罗斯帝国",
       "nameConvention": "俄语，1721—1917",
@@ -7245,7 +6947,6 @@
     "paris1763": {
       "title": "Paris 与 Hubertusburg 和约收束战争",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -7270,7 +6971,6 @@
     "watt1769": {
       "title": "James Watt 的分离冷凝器专利",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -7294,7 +6994,6 @@
     "partition1772": {
       "title": "Rzeczpospolita 第一次遭瓜分",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -7318,7 +7017,6 @@
     "pugachev1773": {
       "title": "Емельян Пугачёв 起事",
       "type": "Российская империя",
-      "track": "Российская империя",
       "polity": "Российская империя",
       "polityChinese": "俄罗斯帝国",
       "nameConvention": "俄语，1721—1917",
@@ -7342,7 +7040,6 @@
     "smith1776": {
       "title": "Adam Smith《The Wealth of Nations》出版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -7366,7 +7063,6 @@
     "america1776": {
       "title": "United States of America 宣告独立",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -7390,7 +7086,6 @@
     "joseph1781": {
       "title": "Joseph II 颁布宽容及农民身份改革法令",
       "type": "Österreich（Habsburg 领地）",
-      "track": "Österreich（Habsburg 领地）",
       "polity": "Österreich（Habsburg 领地）",
       "polityChinese": "哈布斯堡诸领地",
       "nameConvention": "德语；诸地法权不统一，1804年前非奥地利帝国",
@@ -7415,7 +7110,6 @@
     "crimea1783": {
       "title": "Екатерина II 吞并 Крым ханлыгы",
       "type": "Российская империя",
-      "track": "Российская империя",
       "polity": "Российская империя",
       "polityChinese": "俄罗斯帝国",
       "nameConvention": "俄语，1721—1917",
@@ -7439,7 +7133,6 @@
     "estates1789": {
       "title": "États généraux 转为 Assemblée nationale",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -7463,7 +7156,6 @@
     "bastille1789": {
       "title": "Bastille 被攻占",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -7487,7 +7179,6 @@
     "rights1789": {
       "title": "Déclaration des droits de l’homme et du citoyen",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -7512,7 +7203,6 @@
     "women1789": {
       "title": "妇女等民众从 Paris 走向 Versailles",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -7536,7 +7226,6 @@
     "constitution1791": {
       "title": "France 颁行君主立宪宪法",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -7560,7 +7249,6 @@
     "poland1791": {
       "title": "Konstytucja 3 maja 获通过",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -7584,7 +7272,6 @@
     "haiti1791": {
       "title": "Saint-Domingue 的奴隶起事扩大",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -7608,7 +7295,6 @@
     "olympe1791": {
       "title": "Olympe de Gouges 发表妇女权利宣言",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -7632,7 +7318,6 @@
     "republic1792": {
       "title": "王政被废，République française 宣告成立",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -7656,7 +7341,6 @@
     "wollstonecraft1792": {
       "title": "Mary Wollstonecraft 发表妇女权利论著",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -7680,7 +7364,6 @@
     "louis1793": {
       "title": "Louis XVI 被处死",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -7704,7 +7387,6 @@
     "terror1793": {
       "title": "Terreur 时期的紧急动员与政治暴力",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -7728,7 +7410,6 @@
     "kosciuszko1794": {
       "title": "Tadeusz Kościuszko 领导起事",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -7752,7 +7433,6 @@
     "thermidor1794": {
       "title": "9 Thermidor 政变",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -7776,7 +7456,6 @@
     "partition1795": {
       "title": "Rzeczpospolita 第三次被瓜分",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -7800,7 +7479,6 @@
     "directory1795": {
       "title": "Directoire 建立",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -7824,7 +7502,6 @@
     "jenner1796": {
       "title": "Edward Jenner 进行牛痘接种试验",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -7848,7 +7525,6 @@
     "ireland1798": {
       "title": "Éire / Ireland 大起事",
       "type": "Éire / Ireland",
-      "track": "Éire / Ireland",
       "polity": "Éire / Ireland",
       "polityChinese": "爱尔兰",
       "nameConvention": "爱尔兰语／英语；地区与各阶段政体分别说明",
@@ -7872,7 +7548,6 @@
     "brumaire1799": {
       "title": "18 Brumaire 政变，Napoléon Bonaparte 掌权",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -7896,7 +7571,6 @@
     "union1801": {
       "title": "United Kingdom of Great Britain and Ireland 成立",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -7920,7 +7594,6 @@
     "haiti1804": {
       "title": "Haïti 宣告独立",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -7944,7 +7617,6 @@
     "code1804": {
       "title": "Code civil des Français 颁布",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -7968,7 +7640,6 @@
     "empire1804": {
       "title": "Napoléon Ier 建立 Empire français",
       "type": "Empire français",
-      "track": "Empire français",
       "polity": "Empire français",
       "polityChinese": "法兰西帝国",
       "nameConvention": "法语",
@@ -7992,7 +7663,6 @@
     "austria1804": {
       "title": "Franz II / I 建立 Kaisertum Österreich",
       "type": "Kaisertum Österreich",
-      "track": "Kaisertum Österreich",
       "polity": "Kaisertum Österreich",
       "polityChinese": "奥地利帝国",
       "nameConvention": "德语，1804—1867",
@@ -8017,7 +7687,6 @@
     "austerlitz1805": {
       "title": "Austerlitz 与 Trafalgar 改变陆海战局",
       "type": "Empire français",
-      "track": "Empire français",
       "polity": "Empire français",
       "polityChinese": "法兰西帝国",
       "nameConvention": "法语",
@@ -8042,7 +7711,6 @@
     "hre1806": {
       "title": "Franz II 放弃帝号，旧帝国解体",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -8066,7 +7734,6 @@
     "blockade1806": {
       "title": "Blocus continental 经济封锁推进",
       "type": "Empire français",
-      "track": "Empire français",
       "polity": "Empire français",
       "polityChinese": "法兰西帝国",
       "nameConvention": "法语",
@@ -8090,7 +7757,6 @@
     "abolition1807": {
       "title": "Slave Trade Act 禁止英国奴隶贸易",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -8115,7 +7781,6 @@
     "peninsula1808": {
       "title": "Iberia 反对 Napoléon 的战争扩大",
       "type": "Monarquía Hispánica",
-      "track": "Monarquía Hispánica",
       "polity": "Monarquía Hispánica",
       "polityChinese": "西班牙复合君主国",
       "nameConvention": "西班牙语史学惯用称呼；多个王国并存",
@@ -8139,7 +7804,6 @@
     "cadiz1812": {
       "title": "Constitución de Cádiz 颁行",
       "type": "Monarquía Hispánica",
-      "track": "Monarquía Hispánica",
       "polity": "Monarquía Hispánica",
       "polityChinese": "西班牙复合君主国",
       "nameConvention": "西班牙语史学惯用称呼；多个王国并存",
@@ -8163,7 +7827,6 @@
     "russia1812": {
       "title": "Napoléon 入侵 Российская империя 后惨败",
       "type": "Empire français",
-      "track": "Empire français",
       "polity": "Empire français",
       "polityChinese": "法兰西帝国",
       "nameConvention": "法语",
@@ -8187,7 +7850,6 @@
     "leipzig1813": {
       "title": "Leipzig 会战",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -8211,7 +7873,6 @@
     "eidsvoll1814": {
       "title": "Eidsvoll 宪法与 Norge 的联合安排",
       "type": "Norge / Noreg",
-      "track": "Norge / Noreg",
       "polity": "Norge / Noreg",
       "polityChinese": "挪威",
       "nameConvention": "挪威语两种书面形式",
@@ -8235,7 +7896,6 @@
     "vienna1815": {
       "title": "Wien 会议重建欧洲秩序",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -8259,7 +7919,6 @@
     "waterloo1815": {
       "title": "Waterloo 战役与 Napoléon 再次退位",
       "type": "Empire français",
-      "track": "Empire français",
       "polity": "Empire français",
       "polityChinese": "法兰西帝国",
       "nameConvention": "法语",
@@ -8283,7 +7942,6 @@
     "peterloo1819": {
       "title": "Peterloo 集会遭骑兵镇压",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -8307,7 +7965,6 @@
     "greek1821": {
       "title": "Ελληνική Επανάσταση 爆发",
       "type": "Ελλάδα",
-      "track": "Ελλάδα",
       "polity": "Ελλάδα",
       "polityChinese": "近现代希腊",
       "nameConvention": "现代希腊语",
@@ -8331,7 +7988,6 @@
     "decembrists1825": {
       "title": "Декабристы 起事失败",
       "type": "Российская империя",
-      "track": "Российская империя",
       "polity": "Российская империя",
       "polityChinese": "俄罗斯帝国",
       "nameConvention": "俄语，1721—1917",
@@ -8355,7 +8011,6 @@
     "railway1825": {
       "title": "Stockton and Darlington Railway 开通",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -8379,7 +8034,6 @@
     "navarino1827": {
       "title": "Ναυαρίνο 海战",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -8403,7 +8057,6 @@
     "july1830": {
       "title": "Trois Glorieuses 推翻 Charles X",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -8427,7 +8080,6 @@
     "belgium1830": {
       "title": "Belgique / België 独立革命",
       "type": "Belgique / België",
-      "track": "Belgique / België",
       "polity": "Belgique / België",
       "polityChinese": "比利时",
       "nameConvention": "法语／荷兰语",
@@ -8451,7 +8103,6 @@
     "poland1830": {
       "title": "Powstanie listopadowe 挑战俄国统治",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -8475,7 +8126,6 @@
     "algeria1830": {
       "title": "France 入侵 الجزائر",
       "type": "Royaume de France",
-      "track": "Royaume de France",
       "polity": "Royaume de France",
       "polityChinese": "法兰西王国",
       "nameConvention": "法语规范形式；早期亦用拉丁语",
@@ -8499,7 +8149,6 @@
     "reform1832": {
       "title": "Reform Act 调整议席与选举资格",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -8523,7 +8172,6 @@
     "slavery1833": {
       "title": "Slavery Abolition Act 通过",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -8548,7 +8196,6 @@
     "factory1833": {
       "title": "Factory Act 加强童工工时与监察规定",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -8572,7 +8219,6 @@
     "zollverein1834": {
       "title": "Deutscher Zollverein 正式运行",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -8596,7 +8242,6 @@
     "chartism1838": {
       "title": "People’s Charter 推动 Chartism",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -8620,7 +8265,6 @@
     "tanzimat1839": {
       "title": "Gülhane Hatt-ı Şerif 开启改革阶段",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -8644,7 +8288,6 @@
     "famine1845": {
       "title": "An Gorta Mór 饥荒开始",
       "type": "Éire / Ireland",
-      "track": "Éire / Ireland",
       "polity": "Éire / Ireland",
       "polityChinese": "爱尔兰",
       "nameConvention": "爱尔兰语／英语；地区与各阶段政体分别说明",
@@ -8668,7 +8311,6 @@
     "1848-france": {
       "title": "France 二月革命建立第二共和国",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -8692,7 +8334,6 @@
     "1848-vienna": {
       "title": "Wien 革命与 Metternich 下台",
       "type": "Kaisertum Österreich",
-      "track": "Kaisertum Österreich",
       "polity": "Kaisertum Österreich",
       "polityChinese": "奥地利帝国",
       "nameConvention": "德语，1804—1867",
@@ -8716,7 +8357,6 @@
     "1848-frankfurt": {
       "title": "Frankfurter Nationalversammlung 召开",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -8740,7 +8380,6 @@
     "1848-hungary": {
       "title": "Magyar 革命与自治政府形成",
       "type": "Regnum Hungariae / Magyar Királyság",
-      "track": "Regnum Hungariae / Magyar Királyság",
       "polity": "Regnum Hungariae / Magyar Királyság",
       "polityChinese": "匈牙利王国",
       "nameConvention": "拉丁语／匈牙利语",
@@ -8764,7 +8403,6 @@
     "manifesto1848": {
       "title": "Karl Marx 与 Friedrich Engels 发表《Manifest der Kommunistischen Partei》",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -8788,7 +8426,6 @@
     "swiss1848": {
       "title": "Schweizerische Bundesverfassung 建立联邦国家",
       "type": "Eidgenossenschaft / Confédération suisse",
-      "track": "Eidgenossenschaft / Confédération suisse",
       "polity": "Eidgenossenschaft / Confédération suisse",
       "polityChinese": "瑞士邦联",
       "nameConvention": "德语／法语；宪制随时代变化",
@@ -8812,7 +8449,6 @@
     "coup1851": {
       "title": "Louis-Napoléon Bonaparte 发动政变",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -8836,7 +8472,6 @@
     "crimean1853": {
       "title": "Крым 战争爆发",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -8860,7 +8495,6 @@
     "paris1856": {
       "title": "Paris 和约结束主要 Крым 战事",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -8884,7 +8518,6 @@
     "darwin1859": {
       "title": "Charles Darwin《On the Origin of Species》出版",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -8908,7 +8541,6 @@
     "romania1859": {
       "title": "Alexandru Ioan Cuza 同时当选两公国统治者",
       "type": "România",
-      "track": "România",
       "polity": "România",
       "polityChinese": "罗马尼亚",
       "nameConvention": "罗马尼亚语",
@@ -8932,7 +8564,6 @@
     "garibaldi1860": {
       "title": "Giuseppe Garibaldi 的 Spedizione dei Mille",
       "type": "Italia（诸邦）",
-      "track": "Italia（诸邦）",
       "polity": "Italia（诸邦）",
       "polityChinese": "意大利诸邦",
       "nameConvention": "意大利语地域名；非提前统一",
@@ -8956,7 +8587,6 @@
     "italy1861": {
       "title": "Regno d’Italia 宣告成立",
       "type": "Regno d’Italia",
-      "track": "Regno d’Italia",
       "polity": "Regno d’Italia",
       "polityChinese": "意大利王国",
       "nameConvention": "意大利语，1861年起的王国",
@@ -8980,7 +8610,6 @@
     "emancipation1861": {
       "title": "Александр II 颁布农奴解放改革",
       "type": "Российская империя",
-      "track": "Российская империя",
       "polity": "Российская империя",
       "polityChinese": "俄罗斯帝国",
       "nameConvention": "俄语，1721—1917",
@@ -9004,7 +8633,6 @@
     "january1863": {
       "title": "Powstanie styczniowe 起事",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -9028,7 +8656,6 @@
     "geneva1864": {
       "title": "第一部 Convention de Genève 签订",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9052,7 +8679,6 @@
     "austroprussia1866": {
       "title": "Preußen 击败 Österreich，Deutscher Bund 解散",
       "type": "Königreich Preußen",
-      "track": "Königreich Preußen",
       "polity": "Königreich Preußen",
       "polityChinese": "普鲁士王国",
       "nameConvention": "德语，1701年起；早期前身另述",
@@ -9076,7 +8702,6 @@
     "ausgleich1867": {
       "title": "Ausgleich / Kiegyezés 建立双重君主制",
       "type": "Österreich-Ungarn / Ausztria–Magyarország",
-      "track": "Österreich-Ungarn / Ausztria–Magyarország",
       "polity": "Österreich-Ungarn / Ausztria–Magyarország",
       "polityChinese": "奥匈帝国",
       "nameConvention": "德语／匈牙利语，1867—1918",
@@ -9100,7 +8725,6 @@
     "suez1869": {
       "title": "قناة السويس 开通",
       "type": "大西洋与殖民联系（主题）",
-      "track": "大西洋与殖民联系（主题）",
       "polity": "大西洋与殖民联系（主题）",
       "polityChinese": "大西洋及殖民联系",
       "nameConvention": "中文阅读分类；具体人物和政权使用原名",
@@ -9124,7 +8748,6 @@
     "rome1870": {
       "title": "意大利军进入 Roma",
       "type": "Regno d’Italia",
-      "track": "Regno d’Italia",
       "polity": "Regno d’Italia",
       "polityChinese": "意大利王国",
       "nameConvention": "意大利语，1861年起的王国",
@@ -9148,7 +8771,6 @@
     "sedan1870": {
       "title": "Sedan 战败，Napoléon III 被俘",
       "type": "Empire français",
-      "track": "Empire français",
       "polity": "Empire français",
       "polityChinese": "法兰西帝国",
       "nameConvention": "法语",
@@ -9172,7 +8794,6 @@
     "germany1871": {
       "title": "Deutsches Reich 在 Versailles 宣告成立",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -9196,7 +8817,6 @@
     "commune1871": {
       "title": "Commune de Paris 成立并遭镇压",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -9220,7 +8840,6 @@
     "kulturkampf1871": {
       "title": "Kulturkampf 宗教政治斗争展开",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -9244,7 +8863,6 @@
     "threeemperors1873": {
       "title": "Dreikaiserabkommen 协调保守强权",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9268,7 +8886,6 @@
     "berlin1878": {
       "title": "Berliner Kongress 重划巴尔干安排",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9292,7 +8909,6 @@
     "social1883": {
       "title": "Krankenversicherung 法律建立疾病保险",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -9316,7 +8932,6 @@
     "berlin1884": {
       "title": "Berlin 非洲会议开幕",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9340,7 +8955,6 @@
     "congo1885": {
       "title": "Léopold II 控制 État indépendant du Congo",
       "type": "Belgique / België",
-      "track": "Belgique / België",
       "polity": "Belgique / België",
       "polityChinese": "比利时",
       "nameConvention": "法语／荷兰语",
@@ -9364,7 +8978,6 @@
     "pasteur1885": {
       "title": "Louis Pasteur 团队实施狂犬病接种",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -9388,7 +9001,6 @@
     "dreyfus1894": {
       "title": "Alfred Dreyfus 被错误定罪",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -9412,7 +9024,6 @@
     "armenian1894": {
       "title": "Abdülhamid II 时期针对 Armenians 的屠杀扩大",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -9436,7 +9047,6 @@
     "radioactivity1898": {
       "title": "Marie Skłodowska Curie 与 Pierre Curie 报告新元素",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -9460,7 +9070,6 @@
     "southafrica1899": {
       "title": "South African War 爆发",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -9484,7 +9093,6 @@
     "suffragettes1903": {
       "title": "Emmeline Pankhurst 等组织 WSPU",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -9508,7 +9116,6 @@
     "entente1904": {
       "title": "Entente cordiale 调整英法殖民争端",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9532,7 +9139,6 @@
     "herero1904": {
       "title": "Deutsches Reich 对 Herero 与 Nama 实施种族灭绝",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -9556,7 +9162,6 @@
     "russia1905": {
       "title": "Кровавое воскресенье 与革命浪潮",
       "type": "Российская империя",
-      "track": "Российская империя",
       "polity": "Российская империя",
       "polityChinese": "俄罗斯帝国",
       "nameConvention": "俄语，1721—1917",
@@ -9581,7 +9186,6 @@
     "norway1905": {
       "title": "Norge 结束与 Sverige 的联合",
       "type": "Norge / Noreg",
-      "track": "Norge / Noreg",
       "polity": "Norge / Noreg",
       "polityChinese": "挪威",
       "nameConvention": "挪威语两种书面形式",
@@ -9605,7 +9209,6 @@
     "einstein1905": {
       "title": "Albert Einstein 的多篇关键论文发表",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -9629,7 +9232,6 @@
     "finland1906": {
       "title": "Suomi 的议会改革赋予妇女选举及被选举权",
       "type": "Suomi / Finland",
-      "track": "Suomi / Finland",
       "polity": "Suomi / Finland",
       "polityChinese": "芬兰",
       "nameConvention": "芬兰语／瑞典语",
@@ -9653,7 +9255,6 @@
     "entente1907": {
       "title": "Anglo-Russian Convention 调整亚洲争端",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9677,7 +9278,6 @@
     "youngturk1908": {
       "title": "Jön Türk 革命恢复宪政",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -9701,7 +9301,6 @@
     "bosnia1908": {
       "title": "Österreich-Ungarn 吞并 Bosna i Hercegovina",
       "type": "Österreich-Ungarn / Ausztria–Magyarország",
-      "track": "Österreich-Ungarn / Ausztria–Magyarország",
       "polity": "Österreich-Ungarn / Ausztria–Magyarország",
       "polityChinese": "奥匈帝国",
       "nameConvention": "德语／匈牙利语，1867—1918",
@@ -9725,7 +9324,6 @@
     "portugal1910": {
       "title": "República Portuguesa 建立",
       "type": "República Portuguesa",
-      "track": "República Portuguesa",
       "polity": "República Portuguesa",
       "polityChinese": "葡萄牙共和国",
       "nameConvention": "葡萄牙语",
@@ -9749,7 +9347,6 @@
     "balkan1912": {
       "title": "第一次巴尔干战争",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9773,7 +9370,6 @@
     "balkan1913": {
       "title": "第二次巴尔干战争与 București 和约",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9798,7 +9394,6 @@
     "sarajevo1914": {
       "title": "Franz Ferdinand 在 Sarajevo 遇刺",
       "type": "Österreich-Ungarn / Ausztria–Magyarország",
-      "track": "Österreich-Ungarn / Ausztria–Magyarország",
       "polity": "Österreich-Ungarn / Ausztria–Magyarország",
       "polityChinese": "奥匈帝国",
       "nameConvention": "德语／匈牙利语，1867—1918",
@@ -9823,7 +9418,6 @@
     "war1914": {
       "title": "七月危机升级为欧洲大战",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9848,7 +9442,6 @@
     "marne1914": {
       "title": "Marne 战役与西线堑壕化",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9872,7 +9465,6 @@
     "tannenberg1914": {
       "title": "Tannenberg 战役",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9896,7 +9488,6 @@
     "armenian1915": {
       "title": "针对 հայեր 的种族灭绝展开",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -9921,7 +9512,6 @@
     "gallipoli1915": {
       "title": "Çanakkale 战役",
       "type": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
-      "track": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polity": "دولت علیه عثمانیه / Devlet-i ʿAliyye-i ʿOsmâniyye",
       "polityChinese": "奥斯曼帝国",
       "nameConvention": "奥斯曼土耳其语及转写；国家称谓随时代变化",
@@ -9945,7 +9535,6 @@
     "verdun1916": {
       "title": "Verdun 与 Somme 消耗战",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -9970,7 +9559,6 @@
     "easter1916": {
       "title": "Éirí Amach na Cásca 起义",
       "type": "Éire / Ireland",
-      "track": "Éire / Ireland",
       "polity": "Éire / Ireland",
       "polityChinese": "爱尔兰",
       "nameConvention": "爱尔兰语／英语；地区与各阶段政体分别说明",
@@ -9994,7 +9582,6 @@
     "february1917": {
       "title": "Февральская революция 推翻沙皇统治",
       "type": "Временное правительство России",
-      "track": "Временное правительство России",
       "polity": "Временное правительство России",
       "polityChinese": "俄国临时政府",
       "nameConvention": "俄语；1917年政府称谓",
@@ -10019,7 +9606,6 @@
     "october1917": {
       "title": "Октябрьская революция，布尔什维克夺权",
       "type": "Российская Советская Республика",
-      "track": "Российская Советская Республика",
       "polity": "Российская Советская Республика",
       "polityChinese": "俄国苏维埃共和国",
       "nameConvention": "俄语早期简称；1918年宪制全称及后续改名另述，不倒推苏联已成立",
@@ -10044,7 +9630,6 @@
     "finland1917": {
       "title": "Suomi 宣告独立",
       "type": "Suomi / Finland",
-      "track": "Suomi / Finland",
       "polity": "Suomi / Finland",
       "polityChinese": "芬兰",
       "nameConvention": "芬兰语／瑞典语",
@@ -10068,7 +9653,6 @@
     "brest1918": {
       "title": "Брест-Литовск 和约签订",
       "type": "Российская Советская Республика",
-      "track": "Российская Советская Республика",
       "polity": "Российская Советская Республика",
       "polityChinese": "俄国苏维埃共和国",
       "nameConvention": "俄语早期简称；1918年宪制全称及后续改名另述，不倒推苏联已成立",
@@ -10093,7 +9677,6 @@
     "finnish1918": {
       "title": "Suomi 内战与战后拘禁暴力",
       "type": "Suomi / Finland",
-      "track": "Suomi / Finland",
       "polity": "Suomi / Finland",
       "polityChinese": "芬兰",
       "nameConvention": "芬兰语／瑞典语",
@@ -10117,7 +9700,6 @@
     "influenza1918": {
       "title": "流感大流行冲击战争中的社会",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10142,7 +9724,6 @@
     "germany1918": {
       "title": "Novemberrevolution 与 Wilhelm II 退位",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -10167,7 +9748,6 @@
     "armistice1918": {
       "title": "Compiègne 停战结束主要西线战斗",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10191,7 +9771,6 @@
     "states1918": {
       "title": "Československo、Polska 等国家重建或成立",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10216,7 +9795,6 @@
     "southslav1918": {
       "title": "Краљевина Срба, Хрвата и Словенаца 成立",
       "type": "Jugoslavija / Југославија",
-      "track": "Jugoslavija / Југославија",
       "polity": "Jugoslavija / Југославија",
       "polityChinese": "南斯拉夫",
       "nameConvention": "拉丁／西里尔字母形式；王国与社会主义联邦分别说明",
@@ -10240,7 +9818,6 @@
     "women1918": {
       "title": "多国扩大妇女选举权",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10265,7 +9842,6 @@
     "versailles1919": {
       "title": "Traité de Versailles 签订",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10290,7 +9866,6 @@
     "weimar1919": {
       "title": "Weimarer Reichsverfassung 建立共和宪制",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -10315,7 +9890,6 @@
     "ireland1919": {
       "title": "Dáil 宣告独立，独立战争扩大",
       "type": "Éire / Ireland",
-      "track": "Éire / Ireland",
       "polity": "Éire / Ireland",
       "polityChinese": "爱尔兰",
       "nameConvention": "爱尔兰语／英语；地区与各阶段政体分别说明",
@@ -10339,7 +9913,6 @@
     "league1920": {
       "title": "Société des Nations 开始运作",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10363,7 +9936,6 @@
     "trianon1920": {
       "title": "Trianon 和约确认 Magyarország 新边界",
       "type": "Regnum Hungariae / Magyar Királyság",
-      "track": "Regnum Hungariae / Magyar Királyság",
       "polity": "Regnum Hungariae / Magyar Királyság",
       "polityChinese": "匈牙利王国",
       "nameConvention": "拉丁语／匈牙利语",
@@ -10387,7 +9959,6 @@
     "warsaw1920": {
       "title": "Warszawa 战役阻止苏维埃军进攻",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -10411,7 +9982,6 @@
     "nep1921": {
       "title": "Новая экономическая политика 推行",
       "type": "Российская Советская Республика",
-      "track": "Российская Советская Республика",
       "polity": "Российская Советская Республика",
       "polityChinese": "俄国苏维埃共和国",
       "nameConvention": "俄语早期简称；1918年宪制全称及后续改名另述，不倒推苏联已成立",
@@ -10436,7 +10006,6 @@
     "ireland1921": {
       "title": "Anglo-Irish Treaty 签订",
       "type": "Éire / Ireland",
-      "track": "Éire / Ireland",
       "polity": "Éire / Ireland",
       "polityChinese": "爱尔兰",
       "nameConvention": "爱尔兰语／英语；地区与各阶段政体分别说明",
@@ -10460,7 +10029,6 @@
     "mussolini1922": {
       "title": "Benito Mussolini 在 Marcia su Roma 后获任首相",
       "type": "Regno d’Italia",
-      "track": "Regno d’Italia",
       "polity": "Regno d’Italia",
       "polityChinese": "意大利王国",
       "nameConvention": "意大利语，1861年起的王国",
@@ -10484,7 +10052,6 @@
     "ussr1922": {
       "title": "Союз Советских Социалистических Республик 成立",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -10508,7 +10075,6 @@
     "irishcivil1922": {
       "title": "Irish Civil War 爆发",
       "type": "Éire / Ireland",
-      "track": "Éire / Ireland",
       "polity": "Éire / Ireland",
       "polityChinese": "爱尔兰",
       "nameConvention": "爱尔兰语／英语；地区与各阶段政体分别说明",
@@ -10532,7 +10098,6 @@
     "lausanne1923": {
       "title": "Lausanne 和约与强制人口交换",
       "type": "Türkiye Cumhuriyeti",
-      "track": "Türkiye Cumhuriyeti",
       "polity": "Türkiye Cumhuriyeti",
       "polityChinese": "土耳其共和国",
       "nameConvention": "土耳其语",
@@ -10557,7 +10122,6 @@
     "turkey1923": {
       "title": "Türkiye Cumhuriyeti 宣告成立",
       "type": "Türkiye Cumhuriyeti",
-      "track": "Türkiye Cumhuriyeti",
       "polity": "Türkiye Cumhuriyeti",
       "polityChinese": "土耳其共和国",
       "nameConvention": "土耳其语",
@@ -10581,7 +10145,6 @@
     "ruhr1923": {
       "title": "Ruhr 占领与恶性通货膨胀",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -10606,7 +10169,6 @@
     "locarno1925": {
       "title": "Locarno 条约群达成",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10630,7 +10192,6 @@
     "portugal1926": {
       "title": "Portugal 军事政变终结第一共和国",
       "type": "República Portuguesa",
-      "track": "República Portuguesa",
       "polity": "República Portuguesa",
       "polityChinese": "葡萄牙共和国",
       "nameConvention": "葡萄牙语",
@@ -10654,7 +10215,6 @@
     "plan1928": {
       "title": "Первый пятилетний план 与强制工业化推进",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -10678,7 +10238,6 @@
     "crash1929": {
       "title": "金融危机传导为欧洲经济大萧条",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10703,7 +10262,6 @@
     "spain1931": {
       "title": "Segunda República Española 建立",
       "type": "España",
-      "track": "España",
       "polity": "España",
       "polityChinese": "西班牙",
       "nameConvention": "西班牙语；政体变化另列",
@@ -10727,7 +10285,6 @@
     "famine1932": {
       "title": "Голодомор 与苏联多地区大饥荒",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -10752,7 +10309,6 @@
     "hitler1933": {
       "title": "Adolf Hitler 获任 Reichskanzler",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -10777,7 +10333,6 @@
     "nuremberg1935": {
       "title": "Nürnberger Gesetze 将种族排斥制度化",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -10802,7 +10357,6 @@
     "ethiopia1935": {
       "title": "Italia 入侵 ኢትዮጵያ",
       "type": "Regno d’Italia",
-      "track": "Regno d’Italia",
       "polity": "Regno d’Italia",
       "polityChinese": "意大利王国",
       "nameConvention": "意大利语，1861年起的王国",
@@ -10826,7 +10380,6 @@
     "spain1936": {
       "title": "军事起事引发 Guerra Civil Española",
       "type": "España",
-      "track": "España",
       "polity": "España",
       "polityChinese": "西班牙",
       "nameConvention": "西班牙语；政体变化另列",
@@ -10850,7 +10403,6 @@
     "popular1936": {
       "title": "Front populaire 执政并推动劳动改革",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -10874,7 +10426,6 @@
     "purge1937": {
       "title": "Большой террор 大规模镇压达到高峰",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -10898,7 +10449,6 @@
     "anschluss1938": {
       "title": "Deutsches Reich 吞并 Österreich",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -10923,7 +10473,6 @@
     "munich1938": {
       "title": "Münchner Abkommen 迫使 Československo 割地",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10948,7 +10497,6 @@
     "pogrom1938": {
       "title": "Novemberpogrome：犹太社群遭全国性暴力",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -10973,7 +10521,6 @@
     "pact1939": {
       "title": "德苏互不侵犯条约与秘密议定书",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -10998,7 +10545,6 @@
     "poland1939": {
       "title": "Deutsches Reich 与 СССР 先后入侵 Polska",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -11023,7 +10569,6 @@
     "winter1939": {
       "title": "Talvisota：СССР 入侵 Suomi",
       "type": "Suomi / Finland",
-      "track": "Suomi / Finland",
       "polity": "Suomi / Finland",
       "polityChinese": "芬兰",
       "nameConvention": "芬兰语／瑞典语",
@@ -11047,7 +10592,6 @@
     "katyn1940": {
       "title": "Катынь 等地发生波兰战俘及囚犯屠杀",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -11071,7 +10615,6 @@
     "france1940": {
       "title": "France 战败与停战",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -11095,7 +10638,6 @@
     "vichy1940": {
       "title": "Philippe Pétain 建立 État français",
       "type": "État français",
-      "track": "État français",
       "polity": "État français",
       "polityChinese": "维希政权",
       "nameConvention": "法语；不代表1940年后所有法国抵抗力量",
@@ -11119,7 +10661,6 @@
     "baltic1940": {
       "title": "СССР 占领并吞并波罗的海三国",
       "type": "Eesti / Latvija / Lietuva",
-      "track": "Eesti / Latvija / Lietuva",
       "polity": "Eesti / Latvija / Lietuva",
       "polityChinese": "爱沙尼亚／拉脱维亚／立陶宛",
       "nameConvention": "各国语言；合列比较不表示一国",
@@ -11143,7 +10684,6 @@
     "britain1940": {
       "title": "Battle of Britain 与 Blitz",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -11168,7 +10708,6 @@
     "barbarossa1941": {
       "title": "Unternehmen Barbarossa：德军入侵 СССР",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -11193,7 +10732,6 @@
     "babi1941": {
       "title": "Бабин Яр 枪杀与占领区屠杀",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -11218,7 +10756,6 @@
     "wannsee1942": {
       "title": "Wannsee 会议协调种族灭绝的行政实施",
       "type": "Deutsches Reich",
-      "track": "Deutsches Reich",
       "polity": "Deutsches Reich",
       "polityChinese": "德意志帝国／德意志国",
       "nameConvention": "德语；1871、1919、1933政制变化不等同全部更换国名",
@@ -11243,7 +10780,6 @@
     "stalingrad1943": {
       "title": "Сталинград 战役以德军集团投降告终",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -11267,7 +10803,6 @@
     "warsawghetto1943": {
       "title": "Warszawa 犹太隔都起义",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -11292,7 +10827,6 @@
     "italy1943": {
       "title": "Mussolini 失势，停战后 Italia 分裂",
       "type": "Regno d’Italia",
-      "track": "Regno d’Italia",
       "polity": "Regno d’Italia",
       "polityChinese": "意大利王国",
       "nameConvention": "意大利语，1861年起的王国",
@@ -11317,7 +10851,6 @@
     "normandy1944": {
       "title": "盟军在 Normandie 登陆",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11341,7 +10874,6 @@
     "warsaw1944": {
       "title": "Powstanie warszawskie 遭镇压",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -11365,7 +10897,6 @@
     "yalta1945": {
       "title": "Ялта 会议讨论战后安排",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11389,7 +10920,6 @@
     "auschwitz1945": {
       "title": "苏军解放 Auschwitz 集中营及灭绝营体系",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -11414,7 +10944,6 @@
     "victory1945": {
       "title": "Deutsches Reich 无条件投降",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11438,7 +10967,6 @@
     "potsdam1945": {
       "title": "Potsdam 会议与战后占领安排",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11462,7 +10990,6 @@
     "nuremberg1945": {
       "title": "Nürnberg 国际军事法庭开庭",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11486,7 +11013,6 @@
     "womenfrance1945": {
       "title": "France 妇女首次参加全国性选举",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -11510,7 +11036,6 @@
     "italy1946": {
       "title": "Italia 公投选择共和国",
       "type": "Repubblica Italiana",
-      "track": "Repubblica Italiana",
       "polity": "Repubblica Italiana",
       "polityChinese": "意大利共和国",
       "nameConvention": "意大利语",
@@ -11534,7 +11059,6 @@
     "greece1946": {
       "title": "Ελληνικός Εμφύλιος Πόλεμος 全面展开",
       "type": "Ελλάδα",
-      "track": "Ελλάδα",
       "polity": "Ελλάδα",
       "polityChinese": "近现代希腊",
       "nameConvention": "现代希腊语",
@@ -11558,7 +11082,6 @@
     "marshall1947": {
       "title": "Marshall 提出欧洲复兴计划",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11582,7 +11105,6 @@
     "india1947": {
       "title": "British India 分治并结束英国直接统治",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -11606,7 +11128,6 @@
     "prague1948": {
       "title": "Československo 共产党巩固一党统治",
       "type": "Československo",
-      "track": "Československo",
       "polity": "Československo",
       "polityChinese": "捷克斯洛伐克",
       "nameConvention": "捷克语／斯洛伐克语",
@@ -11630,7 +11151,6 @@
     "berlin1948": {
       "title": "Berlin 封锁与空运",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11654,7 +11174,6 @@
     "tito1948": {
       "title": "Josip Broz Tito 与 Сталин 决裂",
       "type": "Jugoslavija / Југославија",
-      "track": "Jugoslavija / Југославија",
       "polity": "Jugoslavija / Југославија",
       "polityChinese": "南斯拉夫",
       "nameConvention": "拉丁／西里尔字母形式；王国与社会主义联邦分别说明",
@@ -11678,7 +11197,6 @@
     "nhs1948": {
       "title": "National Health Service 建立",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -11702,7 +11220,6 @@
     "nato1949": {
       "title": "Organisation du traité de l’Atlantique nord 成立",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11727,7 +11244,6 @@
     "frg1949": {
       "title": "Grundgesetz 生效，Bundesrepublik Deutschland 建立",
       "type": "Bundesrepublik Deutschland",
-      "track": "Bundesrepublik Deutschland",
       "polity": "Bundesrepublik Deutschland",
       "polityChinese": "德意志联邦共和国",
       "nameConvention": "德语",
@@ -11752,7 +11268,6 @@
     "gdr1949": {
       "title": "Deutsche Demokratische Republik 建立",
       "type": "Deutsche Demokratische Republik",
-      "track": "Deutsche Demokratische Republik",
       "polity": "Deutsche Demokratische Republik",
       "polityChinese": "德意志民主共和国",
       "nameConvention": "德语",
@@ -11777,7 +11292,6 @@
     "coe1949": {
       "title": "Conseil de l’Europe 成立",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11802,7 +11316,6 @@
     "schuman1950": {
       "title": "Déclaration Schuman 提出煤钢共同管理",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11827,7 +11340,6 @@
     "ecsc1951": {
       "title": "六国签署 Communauté européenne du charbon et de l’acier 条约",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11852,7 +11364,6 @@
     "stalin1953": {
       "title": "Иосиф Сталин 去世",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -11876,7 +11387,6 @@
     "gdr1953": {
       "title": "17. Juni 起事遭苏军镇压",
       "type": "Deutsche Demokratische Republik",
-      "track": "Deutsche Demokratische Republik",
       "polity": "Deutsche Demokratische Republik",
       "polityChinese": "德意志民主共和国",
       "nameConvention": "德语",
@@ -11901,7 +11411,6 @@
     "dna1953": {
       "title": "DNA 双螺旋结构模型发表",
       "type": "知识与文化（跨地区）",
-      "track": "知识与文化（跨地区）",
       "polity": "知识与文化（跨地区）",
       "polityChinese": "跨地区知识与文化交流",
       "nameConvention": "中文阅读分类，而非实际国家",
@@ -11925,7 +11434,6 @@
     "algeria1954": {
       "title": "Guerre d’Algérie 开始",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -11949,7 +11457,6 @@
     "warsaw1955": {
       "title": "Варшавский договор 建立军事集团",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -11974,7 +11481,6 @@
     "austria1955": {
       "title": "Staatsvertrag 恢复主权，Österreich 宣布永久中立",
       "type": "Republik Österreich",
-      "track": "Republik Österreich",
       "polity": "Republik Österreich",
       "polityChinese": "奥地利共和国",
       "nameConvention": "德语；1918年初期曾使用 Deutschösterreich",
@@ -11999,7 +11505,6 @@
     "secret1956": {
       "title": "Никита Хрущёв 批评 Сталин 个人崇拜",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -12023,7 +11528,6 @@
     "hungary1956": {
       "title": "Magyar forradalom 遭苏军镇压",
       "type": "Magyarország",
-      "track": "Magyarország",
       "polity": "Magyarország",
       "polityChinese": "匈牙利",
       "nameConvention": "匈牙利语；具体共和国国号随时期变化",
@@ -12047,7 +11551,6 @@
     "suez1956": {
       "title": "Suez 危机暴露英法帝国力量限制",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12071,7 +11574,6 @@
     "rome1957": {
       "title": "Traités de Rome 建立共同市场框架",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12096,7 +11598,6 @@
     "sputnik1957": {
       "title": "Спутник-1 发射入轨",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -12120,7 +11621,6 @@
     "fifth1958": {
       "title": "Cinquième République 宪法建立",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -12144,7 +11644,6 @@
     "wall1961": {
       "title": "Berliner Mauer 建立",
       "type": "Deutsche Demokratische Republik",
-      "track": "Deutsche Demokratische Republik",
       "polity": "Deutsche Demokratische Republik",
       "polityChinese": "德意志民主共和国",
       "nameConvention": "德语",
@@ -12169,7 +11668,6 @@
     "gagarin1961": {
       "title": "Юрий Гагарин 完成人类首次载人轨道飞行",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -12193,7 +11691,6 @@
     "algeria1962": {
       "title": "Accords d’Évian 与 الجزائر 独立",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -12217,7 +11714,6 @@
     "vatican1962": {
       "title": "Concilium Vaticanum II 开幕",
       "type": "Ecclesia Romana",
-      "track": "Ecclesia Romana",
       "polity": "Ecclesia Romana",
       "polityChinese": "罗马教会与教廷",
       "nameConvention": "拉丁语；教会机构不等于固定领土国家",
@@ -12241,7 +11737,6 @@
     "cuba1962": {
       "title": "核危机把美苏及欧洲安全推向危险边缘",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12265,7 +11760,6 @@
     "elysee1963": {
       "title": "Traité de l’Élysée 推动法德合作",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12289,7 +11783,6 @@
     "greek1967": {
       "title": "Ελλάδα 军事政变与独裁",
       "type": "Ελλάδα",
-      "track": "Ελλάδα",
       "polity": "Ελλάδα",
       "polityChinese": "近现代希腊",
       "nameConvention": "现代希腊语",
@@ -12313,7 +11806,6 @@
     "prague1968": {
       "title": "Pražské jaro 改革与华约入侵",
       "type": "Československo",
-      "track": "Československo",
       "polity": "Československo",
       "polityChinese": "捷克斯洛伐克",
       "nameConvention": "捷克语／斯洛伐克语",
@@ -12337,7 +11829,6 @@
     "may1968": {
       "title": "Mai 68 学生运动与大罢工",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -12361,7 +11852,6 @@
     "ostpolitik1970": {
       "title": "Willy Brandt 政府签署东方条约",
       "type": "Bundesrepublik Deutschland",
-      "track": "Bundesrepublik Deutschland",
       "polity": "Bundesrepublik Deutschland",
       "polityChinese": "德意志联邦共和国",
       "nameConvention": "德语",
@@ -12386,7 +11876,6 @@
     "swisswomen1971": {
       "title": "Schweiz 联邦层面给予妇女选举权",
       "type": "Eidgenossenschaft / Confédération suisse",
-      "track": "Eidgenossenschaft / Confédération suisse",
       "polity": "Eidgenossenschaft / Confédération suisse",
       "polityChinese": "瑞士邦联",
       "nameConvention": "德语／法语；宪制随时代变化",
@@ -12410,7 +11899,6 @@
     "bloody1972": {
       "title": "Bloody Sunday：Derry 示威者遭英军射杀",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -12434,7 +11922,6 @@
     "enlargement1973": {
       "title": "Danmark、Ireland 与 UK 加入欧洲共同体",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12459,7 +11946,6 @@
     "oil1973": {
       "title": "石油危机与滞胀冲击欧洲",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12483,7 +11969,6 @@
     "portugal1974": {
       "title": "Revolução dos Cravos 推翻独裁",
       "type": "República Portuguesa",
-      "track": "República Portuguesa",
       "polity": "República Portuguesa",
       "polityChinese": "葡萄牙共和国",
       "nameConvention": "葡萄牙语",
@@ -12507,7 +11992,6 @@
     "cyprus1974": {
       "title": "Κύπρος / Kıbrıs 政变与 Türkiye 军事行动",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12531,7 +12015,6 @@
     "greece1974": {
       "title": "Μεταπολίτευση 开启民主转型",
       "type": "Ελλάδα",
-      "track": "Ελλάδα",
       "polity": "Ελλάδα",
       "polityChinese": "近现代希腊",
       "nameConvention": "现代希腊语",
@@ -12555,7 +12038,6 @@
     "helsinki1975": {
       "title": "Helsinki Final Act 签署",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12580,7 +12062,6 @@
     "franco1975": {
       "title": "Francisco Franco 去世，转型开始",
       "type": "España",
-      "track": "España",
       "polity": "España",
       "polityChinese": "西班牙",
       "nameConvention": "西班牙语；政体变化另列",
@@ -12604,7 +12085,6 @@
     "charter1977": {
       "title": "Charta 77 倡议要求履行人权承诺",
       "type": "Československo",
-      "track": "Československo",
       "polity": "Československo",
       "polityChinese": "捷克斯洛伐克",
       "nameConvention": "捷克语／斯洛伐克语",
@@ -12628,7 +12108,6 @@
     "spain1978": {
       "title": "Constitución española 经公投通过",
       "type": "España",
-      "track": "España",
       "polity": "España",
       "polityChinese": "西班牙",
       "nameConvention": "西班牙语；政体变化另列",
@@ -12652,7 +12131,6 @@
     "ep1979": {
       "title": "Parlement européen 首次直接选举",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12677,7 +12155,6 @@
     "thatcher1979": {
       "title": "Margaret Thatcher 政府上台",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -12701,7 +12178,6 @@
     "solidarity1980": {
       "title": "Solidarność 在罢工和 Gdańsk 协议后形成",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -12725,7 +12201,6 @@
     "martial1981": {
       "title": "Wojciech Jaruzelski 实施戒严",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -12749,7 +12224,6 @@
     "schengen1985": {
       "title": "Schengener Übereinkommen 签署",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12774,7 +12248,6 @@
     "gorbachev1985": {
       "title": "Михаил Горбачёв 掌权并逐步推进改革",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -12798,7 +12271,6 @@
     "chernobyl1986": {
       "title": "Чорнобиль 核事故",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -12823,7 +12295,6 @@
     "iberia1986": {
       "title": "España 与 Portugal 加入欧洲共同体",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12848,7 +12319,6 @@
     "inf1987": {
       "title": "美苏签署 Intermediate-Range Nuclear Forces Treaty",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -12872,7 +12342,6 @@
     "roundtable1989": {
       "title": "Okrągły Stół 与部分自由选举",
       "type": "Polska / Regnum Poloniae",
-      "track": "Polska / Regnum Poloniae",
       "polity": "Polska / Regnum Poloniae",
       "polityChinese": "波兰",
       "nameConvention": "波兰语／拉丁语；王国和后来的共和国另述",
@@ -12897,7 +12366,6 @@
     "balticway1989": {
       "title": "Balti kett / Baltijas ceļš / Baltijos kelias",
       "type": "Eesti / Latvija / Lietuva",
-      "track": "Eesti / Latvija / Lietuva",
       "polity": "Eesti / Latvija / Lietuva",
       "polityChinese": "爱沙尼亚／拉脱维亚／立陶宛",
       "nameConvention": "各国语言；合列比较不表示一国",
@@ -12921,7 +12389,6 @@
     "hungary1989": {
       "title": "Magyarország 开放边界并宣布共和国",
       "type": "Magyarország",
-      "track": "Magyarország",
       "polity": "Magyarország",
       "polityChinese": "匈牙利",
       "nameConvention": "匈牙利语；具体共和国国号随时期变化",
@@ -12945,7 +12412,6 @@
     "wall1989": {
       "title": "Berliner Mauer 边境通道开放",
       "type": "Deutsche Demokratische Republik",
-      "track": "Deutsche Demokratische Republik",
       "polity": "Deutsche Demokratische Republik",
       "polityChinese": "德意志民主共和国",
       "nameConvention": "德语",
@@ -12970,7 +12436,6 @@
     "velvet1989": {
       "title": "Sametová revoluce / Nežná revolúcia",
       "type": "Československo",
-      "track": "Československo",
       "polity": "Československo",
       "polityChinese": "捷克斯洛伐克",
       "nameConvention": "捷克语／斯洛伐克语",
@@ -12994,7 +12459,6 @@
     "romania1989": {
       "title": "Revoluția Română 与 Nicolae Ceaușescu 政权终结",
       "type": "România",
-      "track": "România",
       "polity": "România",
       "polityChinese": "罗马尼亚",
       "nameConvention": "罗马尼亚语",
@@ -13018,7 +12482,6 @@
     "lithuania1990": {
       "title": "Lietuva 宣布恢复独立",
       "type": "Eesti / Latvija / Lietuva",
-      "track": "Eesti / Latvija / Lietuva",
       "polity": "Eesti / Latvija / Lietuva",
       "polityChinese": "爱沙尼亚／拉脱维亚／立陶宛",
       "nameConvention": "各国语言；合列比较不表示一国",
@@ -13042,7 +12505,6 @@
     "germanunity1990": {
       "title": "Deutsche Wiedervereinigung",
       "type": "Bundesrepublik Deutschland",
-      "track": "Bundesrepublik Deutschland",
       "polity": "Bundesrepublik Deutschland",
       "polityChinese": "德意志联邦共和国",
       "nameConvention": "德语",
@@ -13067,7 +12529,6 @@
     "paris1990": {
       "title": "Charter of Paris for a New Europe",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -13092,7 +12553,6 @@
     "yugoslavia1991": {
       "title": "Slovenija 与 Hrvatska 宣布独立，联邦解体战争展开",
       "type": "Jugoslavija / Југославија",
-      "track": "Jugoslavija / Југославија",
       "polity": "Jugoslavija / Југославија",
       "polityChinese": "南斯拉夫",
       "nameConvention": "拉丁／西里尔字母形式；王国与社会主义联邦分别说明",
@@ -13117,7 +12577,6 @@
     "baltic1991": {
       "title": "Eesti、Latvija、Lietuva 恢复独立获广泛承认",
       "type": "Eesti / Latvija / Lietuva",
-      "track": "Eesti / Latvija / Lietuva",
       "polity": "Eesti / Latvija / Lietuva",
       "polityChinese": "爱沙尼亚／拉脱维亚／立陶宛",
       "nameConvention": "各国语言；合列比较不表示一国",
@@ -13142,7 +12601,6 @@
     "ukraine1991": {
       "title": "Україна 宣布独立并经公投确认",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -13167,7 +12625,6 @@
     "ussrend1991": {
       "title": "Союз Советских Социалистических Республик 解体",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -13191,7 +12648,6 @@
     "maastricht1992": {
       "title": "Traité de Maastricht 签署",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13216,7 +12672,6 @@
     "bosnia1992": {
       "title": "Bosna i Hercegovina 战争与 Sarajevo 围城",
       "type": "Jugoslavija / Југославија",
-      "track": "Jugoslavija / Југославија",
       "polity": "Jugoslavija / Југославија",
       "polityChinese": "南斯拉夫",
       "nameConvention": "拉丁／西里尔字母形式；王国与社会主义联邦分别说明",
@@ -13241,7 +12696,6 @@
     "czechslovak1993": {
       "title": "Česká republika 与 Slovenská republika 分立",
       "type": "Československo",
-      "track": "Československo",
       "polity": "Československo",
       "polityChinese": "捷克斯洛伐克",
       "nameConvention": "捷克语／斯洛伐克语",
@@ -13265,7 +12719,6 @@
     "eu1993": {
       "title": "Union européenne 正式成立",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13290,7 +12743,6 @@
     "russia1993": {
       "title": "Российская Федерация 宪政危机",
       "type": "Российская Федерация",
-      "track": "Российская Федерация",
       "polity": "Российская Федерация",
       "polityChinese": "俄罗斯联邦",
       "nameConvention": "俄语",
@@ -13314,7 +12766,6 @@
     "chechnya1994": {
       "title": "Первая чеченская война 爆发",
       "type": "Российская Федерация",
-      "track": "Российская Федерация",
       "polity": "Российская Федерация",
       "polityChinese": "俄罗斯联邦",
       "nameConvention": "俄语",
@@ -13338,7 +12789,6 @@
     "eu1995": {
       "title": "Österreich、Suomi / Finland、Sverige 加入联盟",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13363,7 +12813,6 @@
     "schengen1995": {
       "title": "Schengen 实际取消首批成员内部边检",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -13388,7 +12837,6 @@
     "srebrenica1995": {
       "title": "Srebrenica 种族灭绝",
       "type": "Jugoslavija / Југославија",
-      "track": "Jugoslavija / Југославија",
       "polity": "Jugoslavija / Југославија",
       "polityChinese": "南斯拉夫",
       "nameConvention": "拉丁／西里尔字母形式；王国与社会主义联邦分别说明",
@@ -13413,7 +12861,6 @@
     "dayton1995": {
       "title": "Dayton 协议结束 Bosna i Hercegovina 战争",
       "type": "Jugoslavija / Југославија",
-      "track": "Jugoslavija / Југославија",
       "polity": "Jugoslavija / Југославија",
       "polityChinese": "南斯拉夫",
       "nameConvention": "拉丁／西里尔字母形式；王国与社会主义联邦分别说明",
@@ -13437,7 +12884,6 @@
     "belfast1998": {
       "title": "Belfast / Good Friday Agreement",
       "type": "Éire / Ireland",
-      "track": "Éire / Ireland",
       "polity": "Éire / Ireland",
       "polityChinese": "爱尔兰",
       "nameConvention": "爱尔兰语／英语；地区与各阶段政体分别说明",
@@ -13462,7 +12908,6 @@
     "euro1999": {
       "title": "Euro 成为记账货币",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13487,7 +12932,6 @@
     "nato1999": {
       "title": "Polska、Česko、Magyarország 加入 NATO",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -13511,7 +12955,6 @@
     "kosovo1999": {
       "title": "Kosovë / Kosovo 战争、NATO 空袭与国际接管",
       "type": "Jugoslavija / Југославија",
-      "track": "Jugoslavija / Југославија",
       "polity": "Jugoslavija / Југославија",
       "polityChinese": "南斯拉夫",
       "nameConvention": "拉丁／西里尔字母形式；王国与社会主义联邦分别说明",
@@ -13536,7 +12979,6 @@
     "chechnya1999": {
       "title": "Вторая чеченская война 展开",
       "type": "Российская Федерация",
-      "track": "Российская Федерация",
       "polity": "Российская Федерация",
       "polityChinese": "俄罗斯联邦",
       "nameConvention": "俄语",
@@ -13560,7 +13002,6 @@
     "euro2002": {
       "title": "Euro 纸币与硬币投入流通",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13585,7 +13026,6 @@
     "enlarge2004": {
       "title": "欧洲联盟十国扩员",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13610,7 +13050,6 @@
     "orange2004": {
       "title": "Помаранчева революція",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -13634,7 +13073,6 @@
     "balkan-eu2007": {
       "title": "България 与 România 加入欧洲联盟",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13659,7 +13097,6 @@
     "lisbon2007": {
       "title": "Tratado de Lisboa 签署",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13684,7 +13121,6 @@
     "kosovo2008": {
       "title": "Kosovë / Kosovo 宣布独立",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -13708,7 +13144,6 @@
     "georgia2008": {
       "title": "საქართველო 与 Российская Федерация 发生战争",
       "type": "Российская Федерация",
-      "track": "Российская Федерация",
       "polity": "Российская Федерация",
       "polityChinese": "俄罗斯联邦",
       "nameConvention": "俄语",
@@ -13732,7 +13167,6 @@
     "crisis2008": {
       "title": "全球金融危机冲击欧洲银行与就业",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -13757,7 +13191,6 @@
     "lisbon2009": {
       "title": "Tratado de Lisboa 生效",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13782,7 +13215,6 @@
     "eurocrisis2010": {
       "title": "Ελλάδα 救助与欧元区主权债务危机",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13807,7 +13239,6 @@
     "croatia2013": {
       "title": "Hrvatska 加入欧洲联盟",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -13832,7 +13263,6 @@
     "maidan2014": {
       "title": "Революція гідності 与政权更替",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -13856,7 +13286,6 @@
     "crimea2014": {
       "title": "Российская Федерация 占领并吞并 Крим",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -13881,7 +13310,6 @@
     "donbas2014": {
       "title": "Донбас 战争爆发",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -13905,7 +13333,6 @@
     "refugees2015": {
       "title": "难民与移民抵达增加引发欧洲政策危机",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -13929,7 +13356,6 @@
     "paris2015": {
       "title": "Paris 与 Saint-Denis 遭受恐怖袭击",
       "type": "République française",
-      "track": "République française",
       "polity": "République française",
       "polityChinese": "法兰西共和国",
       "nameConvention": "法语；各共和国制度分别说明",
@@ -13953,7 +13379,6 @@
     "brexit2016": {
       "title": "United Kingdom 公投支持退出欧洲联盟",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -13978,7 +13403,6 @@
     "inf2019": {
       "title": "Intermediate-Range Nuclear Forces Treaty 终止",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -14002,7 +13426,6 @@
     "brexit2020": {
       "title": "United Kingdom 正式退出欧洲联盟",
       "type": "United Kingdom",
-      "track": "United Kingdom",
       "polity": "United Kingdom",
       "polityChinese": "联合王国",
       "nameConvention": "英语简称；1801年以来完整国名与领土有变化",
@@ -14026,7 +13449,6 @@
     "covid2020": {
       "title": "COVID-19 大流行改变欧洲公共生活",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -14050,7 +13472,6 @@
     "recovery2020": {
       "title": "NextGenerationEU 复苏安排达成",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -14075,7 +13496,6 @@
     "invasion2022": {
       "title": "Российская Федерация 全面侵入 Україна",
       "type": "Україна",
-      "track": "Україна",
       "polity": "Україна",
       "polityChinese": "乌克兰",
       "nameConvention": "乌克兰语；具体时期地位另述",
@@ -14100,7 +13520,6 @@
     "candidate2022": {
       "title": "Україна 与 Republica Moldova 获欧盟候选国地位",
       "type": "Union européenne / Europäische Union",
-      "track": "Union européenne / Europäische Union",
       "polity": "Union européenne / Europäische Union",
       "polityChinese": "欧洲联盟",
       "nameConvention": "法语／德语示例；各官方语言名称同等有效",
@@ -14125,7 +13544,6 @@
     "finland2023": {
       "title": "Suomi / Finland 加入 NATO",
       "type": "Suomi / Finland",
-      "track": "Suomi / Finland",
       "polity": "Suomi / Finland",
       "polityChinese": "芬兰",
       "nameConvention": "芬兰语／瑞典语",
@@ -14149,7 +13567,6 @@
     "sweden2024": {
       "title": "Sverige 加入 NATO",
       "type": "Sverige",
-      "track": "Sverige",
       "polity": "Sverige",
       "polityChinese": "瑞典",
       "nameConvention": "瑞典语",
@@ -14173,7 +13590,6 @@
     "schengen2025": {
       "title": "България 与 România 内部陆路边检取消",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -14197,7 +13613,6 @@
     "bulgaria2026": {
       "title": "България 采用 euro",
       "type": "България",
-      "track": "България",
       "polity": "България",
       "polityChinese": "保加利亚",
       "nameConvention": "保加利亚语规范形式；中古语言与政制变化另述",
@@ -14221,7 +13636,6 @@
     "period-republic": {
       "title": "Res publica Romana：共和政制时期",
       "type": "Res publica Romana",
-      "track": "Res publica Romana",
       "polity": "Res publica Romana",
       "polityChinese": "罗马共和国",
       "nameConvention": "拉丁语惯用形式",
@@ -14245,7 +13659,6 @@
     "period-empire": {
       "title": "Imperium Romanum：元首制至东西朝廷分治",
       "type": "Imperium Romanum",
-      "track": "Imperium Romanum",
       "polity": "Imperium Romanum",
       "polityChinese": "罗马帝国",
       "nameConvention": "拉丁语",
@@ -14269,7 +13682,6 @@
     "period-west": {
       "title": "Imperium Romanum：西部朝廷阶段",
       "type": "Imperium Romanum（西部朝廷）",
-      "track": "Imperium Romanum（西部朝廷）",
       "polity": "Imperium Romanum（西部朝廷）",
       "polityChinese": "西罗马朝廷",
       "nameConvention": "拉丁语；并非另立民族国家",
@@ -14293,7 +13705,6 @@
     "period-byz1": {
       "title": "Ῥωμανία：分治后至1204年的东部帝国",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -14318,7 +13729,6 @@
     "period-byz2": {
       "title": "Ῥωμανία：Κωνσταντινούπολις 恢复后的帝国",
       "type": "Ῥωμανία",
-      "track": "Ῥωμανία",
       "polity": "Ῥωμανία",
       "polityChinese": "东罗马／拜占庭",
       "nameConvention": "中世纪希腊语；延续罗马认同，拜占庭为后世史学称呼",
@@ -14343,7 +13753,6 @@
     "period-hre": {
       "title": "Sacrum Romanum Imperium：帝国框架",
       "type": "Sacrum Romanum Imperium",
-      "track": "Sacrum Romanum Imperium",
       "polity": "Sacrum Romanum Imperium",
       "polityChinese": "神圣罗马帝国",
       "nameConvention": "拉丁语；名称逐步形成，不倒推962年已采用完整国号",
@@ -14367,7 +13776,6 @@
     "period-commonwealth": {
       "title": "Rzeczpospolita Obojga Narodów",
       "type": "Rzeczpospolita",
-      "track": "Rzeczpospolita",
       "polity": "Rzeczpospolita",
       "polityChinese": "波兰立陶宛联邦",
       "nameConvention": "波兰语；自1569年联合后的复合政体",
@@ -14392,7 +13800,6 @@
     "period-thirty": {
       "title": "Dreißigjähriger Krieg",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -14416,7 +13823,6 @@
     "period-ah": {
       "title": "Österreich-Ungarn / Osztrák–Magyar Monarchia",
       "type": "Österreich-Ungarn / Ausztria–Magyarország",
-      "track": "Österreich-Ungarn / Ausztria–Magyarország",
       "polity": "Österreich-Ungarn / Ausztria–Magyarország",
       "polityChinese": "奥匈帝国",
       "nameConvention": "德语／匈牙利语，1867—1918",
@@ -14441,7 +13847,6 @@
     "period-ww1": {
       "title": "第一次世界大战：主要交战时期",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -14465,7 +13870,6 @@
     "period-ussr": {
       "title": "Союз Советских Социалистических Республик",
       "type": "Союз Советских Социалистических Республик",
-      "track": "Союз Советских Социалистических Республик",
       "polity": "Союз Советских Социалистических Республик",
       "polityChinese": "苏维埃社会主义共和国联盟",
       "nameConvention": "俄语全称；联盟有多种官方及共和国民族语言",
@@ -14489,7 +13893,6 @@
     "period-ww2": {
       "title": "第二次世界大战：欧洲战争时期",
       "type": "Europa（跨地区）",
-      "track": "Europa（跨地区）",
       "polity": "Europa（跨地区）",
       "polityChinese": "欧洲跨地区事件",
       "nameConvention": "拉丁语区域名；不表示统一政权",
@@ -14514,7 +13917,6 @@
     "period-gdr": {
       "title": "Deutsche Demokratische Republik",
       "type": "Deutsche Demokratische Republik",
-      "track": "Deutsche Demokratische Republik",
       "polity": "Deutsche Demokratische Republik",
       "polityChinese": "德意志民主共和国",
       "nameConvention": "德语",

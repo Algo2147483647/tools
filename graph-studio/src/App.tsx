@@ -1,10 +1,9 @@
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import StudioView from "./components/studio/StudioView";
 import { useConsoleRuntime } from "./app/console/useConsoleRuntime";
 import type { ConsoleEnvironment } from "./console/runtime";
 import type { DomainInstruction } from "./console/domainRegistry";
 import { useAiController } from "./app/ai/useAiController";
-import { useCompoundLayoutPlan } from "./app/layout/useCompoundLayoutPlan";
 import { useConsoleController } from "./app/console/useConsoleController";
 import { useDocumentSession } from "./app/document/useDocumentSession";
 import { useGraphTransactions } from "./app/document/useGraphTransactions";
@@ -12,9 +11,9 @@ import { useGraphViewport } from "./app/viewport/useGraphViewport";
 import { usePreferencesController } from "./app/preferences/usePreferencesController";
 import { useStudioShortcuts } from "./app/ui/useStudioShortcuts";
 import { useStudioUi } from "./app/ui/useStudioUi";
-import { useTimelineLayout } from "./app/layout/useTimelineLayout";
 import { useWorkspaceController } from "./app/workspace/useWorkspaceController";
 import { loadGraphPagePreferences } from "./app/preferences/preferences";
+import { takeProjectLaunch } from "./app/workspace/projectLaunch";
 
 export default function App() {
   const [initialPreferences] = useState(loadGraphPagePreferences);
@@ -55,17 +54,7 @@ export default function App() {
     },
     appearance,
   );
-  const compoundLayoutPlan = useCompoundLayoutPlan(state, dispatch, viewport, preferences.aiSettings);
-  const timelineLayoutPlan = useTimelineLayout(state, dispatch, preferences.aiSettings, viewport);
-  const consoleRuntime = useConsoleRuntime(
-    state,
-    dispatch,
-    charts.chartStyles[state.chartType].style,
-    viewport,
-    compoundLayoutPlan,
-    timelineLayoutPlan,
-    consoleController.appendMessage,
-  );
+  const consoleRuntime = useConsoleRuntime(state, dispatch, charts.chartStyles[state.chartType].style, viewport);
   runtimeRef.current = consoleRuntime;
   const ai = useAiController({
     state,
@@ -83,6 +72,39 @@ export default function App() {
   function initializeCanvas() {
     if (files.prepareNewDocument()) session.initializeCanvas();
   }
+  const startProject = useRef(() => {});
+  startProject.current = () => {
+    if (files.homeVisible) return;
+    const launch = takeProjectLaunch();
+    if (!launch) {
+      files.restoreProjectSession();
+      return;
+    }
+    switch (launch.type) {
+      case "new-graph":
+        initializeCanvas();
+        break;
+      case "open-graph":
+        files.openFile();
+        break;
+      case "open-workspace":
+        files.openWorkspace();
+        break;
+      case "new-workspace":
+        void files.createWorkspace(launch.name);
+        break;
+      case "example":
+        files.openExample(launch.id);
+        break;
+      case "recent":
+        files.openRecent(launch.item);
+        break;
+    }
+  };
+  useEffect(() => {
+    const timer = window.setTimeout(() => startProject.current(), 0);
+    return () => window.clearTimeout(timer);
+  }, []);
   return (
     <StudioView
       session={session}
@@ -93,8 +115,6 @@ export default function App() {
       transactions={transactions}
       consoleController={consoleController}
       ai={ai}
-      compoundLayoutPlan={compoundLayoutPlan}
-      timelineLayoutPlan={timelineLayoutPlan}
       viewport={viewport}
     />
   );

@@ -1,10 +1,9 @@
 import type { GraphChartType } from "../graph/types";
 import type { StageData } from "../layout/shared/types";
 import type { LayoutPoint } from "./layoutGeometry";
-import { LayoutRequestError, layoutObject } from "../layout/shared/ai/request";
 import { schemaField, type SchemaField } from "./fields";
 
-/** AI result in physical canvas coordinates. Configuration is a separate file protocol. */
+/** Current layout in physical canvas coordinates. Configuration is a separate file protocol. */
 export interface LayoutResultDocument {
   format: "graph-studio-layout";
   version: 4;
@@ -34,7 +33,7 @@ const list = (items: Schema, description: string): Schema => ({ type: "array", i
 export function layoutResultSchema(chart: GraphChartType): Schema {
   const polyline = chart === "compound" || chart === "timeline" || chart === "node-link";
   return object({
-    format: { const: "graph-studio-layout", description: "AI layout result; not the metadata.layout settings file." },
+    format: { const: "graph-studio-layout", description: "Current layout coordinates." },
     version: { const: 4, description: "Layout result protocol version." },
     chartType: { const: chart, description: "Chart type of the supplied view." },
     geometry: object({
@@ -44,7 +43,7 @@ export function layoutResultSchema(chart: GraphChartType): Schema {
           id: { type: "string", description: "Visible node ID from the input; all visible nodes are required." },
           position: point(
             chart === "timeline"
-              ? "Event marker [x, y] in canvas pixels. Preserve its time-axis coordinate."
+              ? "Event marker [x, y] in canvas pixels. "
               : "Node center [x, y] in canvas pixels. Measured size comes from Appearance.",
           ),
           ...(chart === "timeline" ? { label: point("Event label anchor [x, y] in canvas pixels.") } : {}),
@@ -55,7 +54,7 @@ export function layoutResultSchema(chart: GraphChartType): Schema {
         object({
           id: {
             type: "string",
-            description: "Visible connection ID from currentLayout (including aggregated connections).",
+            description: "Visible connection ID in the current view (including aggregated connections).",
           },
           ...(polyline
             ? {
@@ -87,7 +86,7 @@ export function layoutResultSchema(chart: GraphChartType): Schema {
     }),
   });
 }
-/** Fields, provider JSON Schema and runtime parsing all use this same definition. */
+/** Fields for inspecting the current layout. */
 export function layoutResultFields(chart: GraphChartType): SchemaField[] {
   const fields: SchemaField[] = [];
   const walk = (s: Schema, path: string, required: boolean) => {
@@ -117,59 +116,6 @@ export function layoutResultFields(chart: GraphChartType): SchemaField[] {
   };
   walk(layoutResultSchema(chart), "", true);
   return fields;
-}
-export function validateLayoutSchema(value: unknown, schema: Schema, path: string): void {
-  const fail = (message: string): never => {
-    throw new LayoutRequestError("schema", message, path);
-  };
-  if (schema.oneOf || schema.anyOf) {
-    const branches: Schema[] = schema.oneOf ?? schema.anyOf;
-    const matches = branches.filter((branch) => {
-      try {
-        validateLayoutSchema(value, branch, path);
-        return true;
-      } catch (error) {
-        if (!(error instanceof LayoutRequestError)) throw error;
-        return false;
-      }
-    });
-    if (schema.oneOf ? matches.length !== 1 : !matches.length) fail("Value does not match a supported schema variant.");
-    return;
-  }
-  if (schema.enum && !schema.enum.includes(value)) fail(`Expected one of: ${schema.enum.join(", ")}.`);
-  if (schema.const !== undefined) {
-    if (value !== schema.const) fail(`Expected ${JSON.stringify(schema.const)}.`);
-    return;
-  }
-  if (schema.type === "object") {
-    const record = layoutObject(value, Object.keys(schema.properties), path);
-    for (const key of schema.required) if (record[key] === undefined) fail(`Missing ${key}.`);
-    for (const [key, v] of Object.entries(record)) validateLayoutSchema(v, schema.properties[key], `${path}/${key}`);
-  } else if (schema.type === "array") {
-    if (!Array.isArray(value)) return fail("Expected an array.");
-    if (value.length < (schema.minItems ?? 0) || value.length > (schema.maxItems ?? Infinity))
-      fail("Invalid array length.");
-    if (schema.uniqueItems && new Set(value.map((v) => JSON.stringify(v))).size !== value.length)
-      fail("Duplicate array members.");
-    value.forEach((v, i) => validateLayoutSchema(v, schema.items, `${path}/${i}`));
-  } else if (schema.type === "number" || schema.type === "integer") {
-    if (
-      typeof value !== "number" ||
-      !Number.isFinite(value) ||
-      (schema.type === "integer" && !Number.isSafeInteger(value)) ||
-      (schema.minimum !== undefined && value < schema.minimum) ||
-      (schema.exclusiveMinimum !== undefined && value <= schema.exclusiveMinimum)
-    )
-      fail("Expected a finite number in the allowed range.");
-  } else if (schema.type === "boolean") {
-    if (typeof value !== "boolean") fail("Expected a boolean.");
-  } else if (schema.type === "null") {
-    if (value !== null) fail("Expected null.");
-  } else if (typeof value !== "string" || !value.trim()) fail("Expected a nonempty string.");
-}
-export function parseLayoutResult(value: unknown, chart: GraphChartType): LayoutResultDocument {
-  validateLayoutSchema(value, layoutResultSchema(chart), "/layout");
-  return structuredClone(value) as LayoutResultDocument;
 }
 export function createLayoutResult(stage: StageData | null, chart: GraphChartType): LayoutResultDocument {
   const polyline = chart === "compound" || chart === "timeline" || chart === "node-link";

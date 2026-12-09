@@ -38,6 +38,16 @@ import { createWorkspaceOperations, openPreparedDocument, type OperationContext 
 import type { WorkspaceFile, WorkspaceFolder, WorkspaceSession } from "../../workspace/types";
 import { useRecentLocations } from "./useRecentLocations";
 import type { WorkspaceControls } from "./workspaceControls";
+import { useStudioPage } from "./useStudioPage";
+import { readProjectSession, saveProjectSession } from "./projectSession";
+
+function clearProjectSession() {
+  try {
+    saveProjectSession(null);
+  } catch {
+    // The project remains usable if browser storage is disabled.
+  }
+}
 
 export function useWorkspaceController({
   dispatch,
@@ -48,7 +58,7 @@ export function useWorkspaceController({
 }): WorkspaceControls {
   const [workspace, setWorkspace] = useState<WorkspaceSession | null>(null);
   const { recents, remember, remove, identify } = useRecentLocations();
-  const [homeVisible, setHomeVisible] = useState(true);
+  const { homeVisible, setHomeVisible } = useStudioPage();
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
   const [explorerOpen, setExplorerOpen] = useState(true);
@@ -67,6 +77,18 @@ export function useWorkspaceController({
   }>();
   const stateRef = useRef(state);
   stateRef.current = state;
+  const workspaceId = workspace?.localId;
+  const workspaceGraph = workspace?.activePath ?? null;
+  const fileId = state.source.localFile?.locationId;
+  const filePath = state.source.localFile?.path;
+  useEffect(() => {
+    try {
+      if (workspaceId) saveProjectSession({ kind: "workspace", id: workspaceId, graph: workspaceGraph });
+      else if (fileId && filePath) saveProjectSession({ kind: "file", id: fileId, graph: filePath });
+    } catch {
+      // The project remains usable if browser storage is disabled.
+    }
+  }, [workspaceId, workspaceGraph, fileId, filePath]);
 
   function mayReplace() {
     return (
@@ -116,6 +138,7 @@ export function useWorkspaceController({
       () => prepareFileLocation(entry, recentId, identify),
       mayReplace,
       ({ dag, input, ...style }) => {
+        if (!entry.local) clearProjectSession();
         setWorkspace(null);
         commit(dag, entry, input.id, style);
       },
@@ -133,6 +156,7 @@ export function useWorkspaceController({
       () => prepareWorkspaceLocation(folder, recent, identify),
       canReplace,
       ({ workspace: found, entry, dag, input, ...style }) => {
+        if (!found.localId) clearProjectSession();
         setWorkspace({ ...found, locationId: input.id });
         setExplorerOpen(true);
         setHomeVisible(false);
@@ -233,6 +257,19 @@ export function useWorkspaceController({
     void run(async (context) => {
       if (item.kind === "workspace") await loadFolder(await fetchWorkspace(item.id), item, context);
       else await loadFile(localEntry(item.id, item.name), item.id, context);
+    });
+  }
+  function restoreProjectSession() {
+    const saved = readProjectSession();
+    if (!saved) return;
+    void run(async (context) => {
+      if (saved.kind === "file") {
+        await loadFile(localEntry(saved.id, saved.graph), saved.id, context);
+      } else {
+        const folder = await fetchWorkspace(saved.id);
+        folder.activePath = saved.graph;
+        await loadFolder(folder, undefined, context);
+      }
     });
   }
   function openWorkspaceGraph(path: string) {
@@ -422,12 +459,14 @@ export function useWorkspaceController({
   }, [workspace?.localId]);
   function closeWorkspace() {
     if (operations.isBusy() || !mayReplace()) return;
+    clearProjectSession();
     setWorkspace(null);
     setHomeVisible(true);
     dispatch({ type: "graphClosed", status: "" });
   }
   function prepareNewDocument() {
     if (operations.isBusy() || !mayReplace()) return false;
+    clearProjectSession();
     setWorkspace(null);
     setHomeVisible(false);
     setNotice("");
@@ -517,6 +556,7 @@ export function useWorkspaceController({
     openWorkspace,
     createWorkspace,
     openRecent,
+    restoreProjectSession,
     removeRecent,
     openWorkspaceGraph,
     createGraph,

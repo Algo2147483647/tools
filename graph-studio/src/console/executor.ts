@@ -76,7 +76,10 @@ export function executeConsoleInstructions(
                     ? environment.view
                     : {
                         ...environment.layout,
-                        detail: environment.inspectLayout?.(instruction.args.scope as string | undefined),
+                        detail: environment.inspectLayout?.(
+                          instruction.args.scope as string | undefined,
+                          instruction.action === "diagnose",
+                        ),
                       },
               };
             } else result = inspectDomain(workingDag, instruction, referenceTime);
@@ -104,8 +107,7 @@ export function executeConsoleInstructions(
               diff: [],
             });
           } else {
-            if (instructions.length !== 1)
-              throw new Error("View and layout tasks must run separately from edit batches.");
+            if (instructions.length !== 1) throw new Error("View actions must run separately from edit batches.");
             validateRuntimeInstruction(instruction, chartType, environment);
             if (
               instruction.family === "view" &&
@@ -131,13 +133,6 @@ export function executeConsoleInstructions(
               if (patch.projection === "map" && !["geographic", "spherical"].includes(metadata.coordinateSystem))
                 throw new Error("Map projection requires geographic or spherical coordinates.");
             }
-            if (
-              instruction.family === "view" &&
-              instruction.action === "timeline" &&
-              instruction.args.track &&
-              !Object.values(workingDag.nodes).some((node) => node.track === instruction.args.track)
-            )
-              throw new Error("Unknown track. Assign an event to this track first.");
             runtimeEffects.push(instruction);
           }
           break;

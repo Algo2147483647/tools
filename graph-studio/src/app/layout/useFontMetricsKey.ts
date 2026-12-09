@@ -10,7 +10,7 @@ export function useFontMetricsKey(appearance: GraphAppearance, chart: GraphChart
     chart === "spatial"
       ? []
       : chart === "timeline"
-        ? (["title", "detail", "date", "axis", "track"] as const)
+        ? (["title", "detail", "date", "axis"] as const)
         : (["title", "detail"] as const);
   const fonts: TextFont[] = [...roles, "edge-label" as const].map((role) => getRoleFont(appearance, role));
   if (chart === "compound") fonts.push({ family: '"Segoe UI", sans-serif', weight: "600", size: 14, style: "normal" });

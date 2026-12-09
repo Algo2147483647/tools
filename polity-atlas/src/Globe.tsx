@@ -64,8 +64,8 @@ function Controls({ focus }: { focus: [number, number] | null }) {
   return null;
 }
 
-export function Globe({ regions, selected, focusRegion, onPick, events, selectedEvent, onEvent }: {
-  regions: Region[]; selected: string; focusRegion: Region | undefined;
+export function Globe({ regions, selected, highlightedTerritory, focusRegion, onPick, events, selectedEvent, onEvent }: {
+  regions: Region[]; selected: string; highlightedTerritory?: string; focusRegion: Region | undefined;
   onPick: (point: [number, number]) => void;
   events: PointEvent[]; selectedEvent?: PointEvent; onEvent: (event: PointEvent) => void;
 }) {
@@ -109,7 +109,7 @@ export function Globe({ regions, selected, focusRegion, onPick, events, selected
     <canvas className="vector-map" ref={setMapCanvas} aria-hidden="true"/>
     <Canvas style={{ position: 'absolute', inset: 0 }} frameloop="demand" camera={{ position: [3.15, 0, 0], fov: 42, near: 0.01, far: 30 }} dpr={[1, 2]} gl={{ antialias: true, alpha: true }} fallback={<p className="map-status error">WebGL is unavailable in this browser.</p>}>
       <Controls focus={focus}/>
-      <VectorMap canvas={mapCanvas} timingOutput={timingOutput} maps={maps} onDetailNeeded={ensureDetail} onPreparationError={setPreparationError} regions={regions} selected={selected}/>
+      <VectorMap canvas={mapCanvas} timingOutput={timingOutput} maps={maps} onDetailNeeded={ensureDetail} onPreparationError={setPreparationError} regions={regions} selected={selected} highlightedTerritory={highlightedTerritory}/>
       <mesh onClick={e => { if (e.delta < 4 && !busy) onPick(vectorToLonLat(e.point)); }}>
         <sphereGeometry args={[1, 192, 128]} />
         <meshBasicMaterial colorWrite={false}/>

@@ -3,7 +3,6 @@ import { parseCompoundLayout } from "../graph/compound/layoutData";
 import { isRecord } from "../shared/json";
 
 export const LAYOUT_VIEW_CONFIG_KEYS = [
-  "layout",
   "orientation",
   "edgeRouting",
   "axis",
@@ -37,7 +36,7 @@ export function parseLayoutConfigFile(value: unknown): LayoutConfigFile {
     chart === "compound"
       ? ["method", "direction", "portMode"]
       : chart === "timeline"
-        ? ["mode", "view"]
+        ? ["view"]
         : chart === "node-link"
           ? ["method"]
           : [],
@@ -46,11 +45,9 @@ export function parseLayoutConfigFile(value: unknown): LayoutConfigFile {
   if (chart === "node-link" && !["level", "sugiyama", "dagre"].includes(String(settings.method)))
     throw new Error("Invalid node-link method.");
   if (chart === "timeline") {
-    if (!["ai", "algorithm"].includes(String(settings.mode))) throw new Error("Invalid timeline mode.");
     if (settings.view !== undefined) {
       const view = object(settings.view, LAYOUT_VIEW_CONFIG_KEYS);
       const enums: Record<string, string[]> = {
-        layout: ["tracks", "flow"],
         orientation: ["vertical", "horizontal"],
         edgeRouting: ["avoid", "direct"],
         axis: ["linear", "adaptive"],
@@ -85,7 +82,6 @@ export function createLayoutConfigFile(
   if (chart === "node-link") settings = { method: data.charts["node-link"].method };
   if (chart === "timeline")
     settings = {
-      mode: data.charts.timeline.mode,
       ...(view
         ? {
             view: Object.fromEntries(

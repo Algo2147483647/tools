@@ -17,25 +17,22 @@ const document = () => ({
   format: "graph-studio",
   version: 3,
   nodes: {
-    launch: { title: "Launch", time: { at: "1969-07-16T13:32:00Z" }, track: "Apollo" },
+    launch: { title: "Launch", time: { at: "1969-07-16T13:32:00Z" } },
     cruise: {
       title: "Outbound cruise",
       time: { start: "1969-07-16T13:32:00Z", end: "1969-07-19T17:21:00Z" },
-      track: "Apollo",
     },
-    split: { title: "Separation", time: { at: "1969-07-20T17:44:00Z" }, track: "Apollo" },
+    split: { title: "Separation", time: { at: "1969-07-20T17:44:00Z" } },
     moon: {
       title: "Moon surface stay",
       time: { start: "1969-07-20T20:17:00Z", end: "1969-07-21T17:54:00Z" },
-      track: "Eagle",
     },
     orbit: {
       title: "Lunar orbit",
       time: { start: "1969-07-20T17:44:00Z", end: "1969-07-21T21:35:00Z" },
-      track: "Columbia",
     },
-    dock: { title: "Docking", time: { at: "1969-07-21T21:35:00Z" }, track: "Apollo" },
-    future: { title: "Undated plan", track: "Apollo" },
+    dock: { title: "Docking", time: { at: "1969-07-21T21:35:00Z" } },
+    future: { title: "Undated plan" },
   },
   edges: [
     { id: "launch-cruise", source: "launch", target: "cruise" },
@@ -61,61 +58,58 @@ const stageFor = (doc: unknown, selection: GraphSelection = { type: "full" }) =>
   buildTimelineStage({ dag: normalizeDagInput(doc), selection, now })!;
 
 export const timelineSuite = defineSuite("Timeline time semantics and layout", [
-  defineTest("horizontal spread changes both arrangements without moving any time coordinate", () => {
+  defineTest("horizontal spread changes placement without moving any time coordinate", () => {
     const dag = normalizeDagInput({
       format: "graph-studio",
       version: 3,
       nodes: {
-        a: { title: "First simultaneous event", track: "A", time: { at: "2000" } },
-        b: { title: "Second simultaneous event", track: "A", time: { at: "2000" } },
-        c: { title: "Third simultaneous event", track: "B", time: { at: "2000" } },
-        d: { title: "Later event", track: "A", time: { at: "2001" } },
+        a: { title: "First simultaneous event", time: { at: "2000" } },
+        b: { title: "Second simultaneous event", time: { at: "2000" } },
+        c: { title: "Third simultaneous event", time: { at: "2000" } },
+        d: { title: "Later event", time: { at: "2001" } },
       },
       edges: [{ id: "ad", source: "a", target: "d" }],
     });
-    for (const layout of ["tracks", "flow"] as const)
-      for (const axis of ["linear", "adaptive"] as const) {
-        const build = (horizontalSpread: number) =>
-          buildTimelineStage({
-            dag,
-            selection: { type: "full" },
-            timelineSettings: { layout, axis },
-            appearance: {
-              ...DEFAULT_GRAPH_APPEARANCE,
-              nodes: { ...DEFAULT_GRAPH_APPEARANCE.nodes, spread: horizontalSpread },
-            },
-          })!;
-        const narrow = build(0.5),
-          wide = build(3);
-        const span = (stage: typeof narrow) =>
-          Math.max(...stage.nodes.map((n) => n.x)) - Math.min(...stage.nodes.map((n) => n.x));
-        assert.ok(span(wide) > span(narrow));
-        assert.deepEqual(
-          narrow.nodes.map((n) => [n.key, n.y]),
-          wide.nodes.map((n) => [n.key, n.y]),
-        );
-        assert.deepEqual(
-          narrow.nodes.map((n) => [n.key, n.width, n.height]),
-          wide.nodes.map((n) => [n.key, n.width, n.height]),
-        );
-        for (const stage of [narrow, wide]) {
-          assert.equal(stage.nodeMap.a.y, stage.nodeMap.b.y);
-          assert.equal(stage.nodeMap.a.y, stage.nodeMap.c.y);
-          const boxes = stage.nodes.map((n) => ({ x: n.timeline!.labelX, y: n.timeline!.labelY, w: n.width }));
-          for (const [i, a] of boxes.entries())
-            for (const b of boxes.slice(i + 1))
-              assert.ok(Math.abs(a.y - b.y) >= 40 || a.x + a.w + 12 <= b.x || b.x + b.w + 12 <= a.x);
-        }
+    for (const axis of ["linear", "adaptive"] as const) {
+      const build = (horizontalSpread: number) =>
+        buildTimelineStage({
+          dag,
+          selection: { type: "full" },
+          timelineSettings: { axis },
+          appearance: {
+            ...DEFAULT_GRAPH_APPEARANCE,
+            nodes: { ...DEFAULT_GRAPH_APPEARANCE.nodes, spread: horizontalSpread },
+          },
+        })!;
+      const narrow = build(0.5),
+        wide = build(3);
+      const span = (stage: typeof narrow) =>
+        Math.max(...stage.nodes.map((n) => n.x)) - Math.min(...stage.nodes.map((n) => n.x));
+      assert.ok(span(wide) > span(narrow));
+      assert.deepEqual(
+        narrow.nodes.map((n) => [n.key, n.y]),
+        wide.nodes.map((n) => [n.key, n.y]),
+      );
+      assert.deepEqual(
+        narrow.nodes.map((n) => [n.key, n.width, n.height]),
+        wide.nodes.map((n) => [n.key, n.width, n.height]),
+      );
+      for (const stage of [narrow, wide]) {
+        assert.equal(stage.nodeMap.a.y, stage.nodeMap.b.y);
+        assert.equal(stage.nodeMap.a.y, stage.nodeMap.c.y);
+        const boxes = stage.nodes.map((n) => ({ x: n.timeline!.labelX, y: n.timeline!.labelY, w: n.width }));
+        for (const [i, a] of boxes.entries())
+          for (const b of boxes.slice(i + 1))
+            assert.ok(Math.abs(a.y - b.y) >= 40 || a.x + a.w + 12 <= b.x || b.x + b.w + 12 <= a.x);
       }
+    }
   }),
   defineTest("routing ignores label geometry and uses orthogonal segments", () => {
     const dag = normalizeDagInput(document());
-    for (const layout of ["flow", "tracks"] as const) {
-      const stage = buildTimelineStage({ dag, selection: { type: "full" }, timelineSettings: { layout }, now })!;
+    {
+      const stage = buildTimelineStage({ dag, selection: { type: "full" }, now })!;
       const route = () =>
-        dag.edges.map((edge, index) =>
-          routeTimelineEdge(edge, index, stage.nodeMap, stage.timeline!.tracks, stage.timeline!.axisMap),
-        );
+        dag.edges.map((edge, index) => routeTimelineEdge(edge, index, stage.nodeMap, stage.timeline!.axisMap));
       const before = route();
       for (const node of stage.nodes) {
         node.timeline!.labelX -= 500;
@@ -337,39 +331,18 @@ export const timelineSuite = defineSuite("Timeline time semantics and layout", [
     assert.deepEqual(first.nodes, second.nodes);
     assert.deepEqual(first.edges, second.edges);
     assert.deepEqual(first.timeline, second.timeline);
-    for (const track of first.timeline!.tracks) {
-      const labels = first.nodes
-        .filter((node) => node.timeline!.track === track.id)
-        .map((node) => ({ x: node.timeline!.labelX, y: node.timeline!.labelY, width: node.width, timeY: node.y }));
+    {
+      const labels = first.nodes.map((node) => ({
+        x: node.timeline!.labelX,
+        y: node.timeline!.labelY,
+        width: node.width,
+        timeY: node.y,
+      }));
       for (const [index, a] of labels.entries()) {
         for (const b of labels.slice(index + 1))
           assert.ok(Math.abs(a.y - b.y) >= 40 || a.x + a.width + 12 <= b.x || b.x + b.width + 12 <= a.x);
       }
     }
-  }),
-  defineTest("track order starts with earliest dated history, with stable ties and undated tracks last", () => {
-    const input = {
-      format: "graph-studio",
-      version: 3,
-      nodes: {
-        moon: { track: "Apollo", time: { at: "1969-07-16" } },
-        early: { track: "Early space", time: { at: "1957-10-04" } },
-        unknown: { track: "A plans" },
-        station: { track: "Z stations", time: { at: "1971-04-19" } },
-        tie: { track: "B stations", time: { at: "1971-04-19" } },
-        invalid: { track: "B invalid", time: { at: "broken" } },
-      },
-      edges: [],
-    };
-    const stage = stageFor(input);
-    assert.deepEqual(
-      stage.timeline!.tracks.map((track) => track.id),
-      ["Early space", "Apollo", "B stations", "Z stations", "A plans", "B invalid"],
-    );
-    const reversed = stageFor({ ...input, nodes: Object.fromEntries(Object.entries(input.nodes).reverse()) });
-    assert.deepEqual(stage.timeline!.tracks, reversed.timeline!.tracks);
-    const apolloOnly = stageFor(input, { type: "node", key: "moon" });
-    assert.equal(stage.nodeMap.moon.timeline!.color, apolloOnly.nodeMap.moon.timeline!.color);
   }),
   defineTest("full, forest and focused selections include disconnected cycles correctly", () => {
     const input = document();
@@ -420,7 +393,7 @@ export const timelineSuite = defineSuite("Timeline time semantics and layout", [
     const nodes = Object.fromEntries(
       Array.from({ length: 100 }, (_, index) => [
         `program-${index}`,
-        { title: `Program ${index}`, time: { start: "1960-01-01", end: "2020-01-01" }, track: "Programs" },
+        { title: `Program ${index}`, time: { start: "1960-01-01", end: "2020-01-01" } },
       ]),
     );
     const stage = stageFor({ format: "graph-studio", version: 3, nodes, edges: [] });

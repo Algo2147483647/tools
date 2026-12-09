@@ -302,7 +302,7 @@ export const settingsSuite = defineSuite("Settings controls", [
     assert(CHART_SCHEMAS.timeline.fields.some((field) => field.path === "metadata.style"));
     const timeline = sanitizeTimelineSettings({
       edgeRouting: "direct",
-      colorBy: "type",
+
       intervalStyle: "outline",
       intervalTextColor: "#123456",
       intervalTextColorMode: "event",
@@ -319,7 +319,7 @@ export const settingsSuite = defineSuite("Settings controls", [
     );
   }),
   defineTest("Type color controls stay generic and document palettes do not leak to another graph", () => {
-    const view = { colorBy: "type", typeColors: { ExampleCategory: "#123456" } };
+    const view = { typeColors: { ExampleCategory: "#123456" } };
     const controls = renderToStaticMarkup(
       createElement(TimelineColorSettings, {
         settings: sanitizeTimelineSettings(view),

@@ -5,10 +5,9 @@ import type { SpaceView } from "../graph/space";
 import type { DomainInstruction } from "./domainRegistry";
 import { numberArg, textArg } from "./domains";
 import { isRecord } from "../shared/json";
-import { parseLayoutIntent } from "../graph/compound/layoutData";
 
 export interface ConsoleEnvironment {
-  inspectLayout?: (scope?: string) => unknown;
+  inspectLayout?: (scope?: string, diagnose?: boolean) => unknown;
   style?: ChartStyle;
   referenceTime?: number;
   view?: {
@@ -22,7 +21,6 @@ export interface ConsoleEnvironment {
     canUp?: boolean;
     canUndo?: boolean;
     canRedo?: boolean;
-    activeTrack?: string;
     timelineRange?: unknown;
     compound?: CompoundView;
     spatial?: SpaceView;
@@ -30,7 +28,6 @@ export interface ConsoleEnvironment {
   layout?: {
     ready: boolean;
     busy: boolean;
-    canResume?: boolean;
     metrics?: unknown;
     diagnostics?: unknown;
     scope?: string;
@@ -41,45 +38,11 @@ export interface ConsoleEnvironment {
 /** Validate runtime effects during preparation; invocation occurs only after the full batch passes. */
 export function validateRuntimeInstruction(
   instruction: DomainInstruction,
-  chart: GraphChartType,
+  _chart: GraphChartType,
   env: ConsoleEnvironment,
 ) {
   const { family, action, args } = instruction;
-  if (family === "layout") {
-    if (!env.layout) throw new Error("Layout service is unavailable.");
-    if (action === "inspect" || action === "diagnose") {
-      if (args.scope !== undefined) textArg(args.scope, "scope");
-      return;
-    }
-    if (action === "cancel") return;
-    if (!env.layout.ready) throw new Error("Layout is not ready. Wait for the current view to finish loading.");
-    if (env.layout.busy) throw new Error("A layout task is already running. Cancel it first.");
-    if (action === "resume") {
-      if (!env.layout.canResume) throw new Error("No current layout checkpoint is available.");
-      return;
-    }
-    if (chart === "node-link") {
-      if (
-        !["level", "sugiyama", "dagre"].includes(String(args.method)) ||
-        args.prompt !== undefined ||
-        args.intent !== undefined
-      )
-        throw new Error('Node-link layout expects {"method":"level|sugiyama|dagre"}.');
-    } else if (chart === "timeline") {
-      if (
-        args.intent !== undefined ||
-        (args.method === "algorithm" ? args.prompt !== undefined : args.method !== undefined || !args.prompt)
-      )
-        throw new Error('Timeline layout expects {"method":"algorithm"} or {"prompt":"..."}.');
-      if (args.prompt !== undefined) textArg(args.prompt, "prompt");
-    } else if (chart === "compound") {
-      if (args.method !== undefined || (args.intent === undefined) === (args.prompt === undefined))
-        throw new Error("Compound layout expects exactly one of prompt or intent.");
-      if (args.intent !== undefined) parseLayoutIntent(args.intent);
-      if (args.prompt !== undefined) textArg(args.prompt, "prompt");
-    } else throw new Error(`No layout runner for ${chart}.`);
-    return;
-  }
+  if (family === "layout") return;
   if (!env.view) throw new Error("View service is unavailable.");
   if (family === "history") {
     if (action === "undo" ? !env.view.canUndo : !env.view.canRedo) throw new Error(`Nothing to ${action}.`);
@@ -131,9 +94,7 @@ export function validateRuntimeInstruction(
     if (args.id === null && (args.focus !== true || args.collapsed !== undefined))
       throw new Error("Root only supports focus:true.");
   } else if (action === "timeline") {
-    if (!("track" in args) && !("range" in args)) throw new Error("Provide track or range.");
-    if (args.track !== undefined && args.track !== null && typeof args.track !== "string")
-      throw new Error("track must be a string or null.");
+    if (!("range" in args)) throw new Error("Provide a range or null.");
     if (args.range !== undefined && args.range !== null) {
       if (!isRecord(args.range) || Object.keys(args.range).some((k) => !["start", "end"].includes(k)))
         throw new Error("range must contain start and end.");

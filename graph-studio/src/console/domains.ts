@@ -75,19 +75,16 @@ export function inspectDomain(dag: NormalizedDag, instruction: DomainInstruction
     const end = args.end === undefined ? Infinity : bound(args.end);
     if (start === undefined || end === undefined || end < start)
       throw new Error("Invalid time range for the document clock.");
-    if (args.track !== undefined && typeof args.track !== "string") throw new Error("track must be a string.");
     const rows = keys
       .map((id) => ({
         id,
         time: dag.nodes[id].time,
-        track: dag.nodes[id].track,
         parsed: parseNodeTimeline(dag.nodes[id], getTimelineReferenceTime(dag) ?? referenceTime, clock),
       }))
       .filter(
         (row) =>
-          (args.track === undefined || row.track === args.track) &&
-          ((args.start === undefined && args.end === undefined) ||
-            (row.parsed.status === "dated" && row.parsed.end >= start && row.parsed.start <= end)),
+          (args.start === undefined && args.end === undefined) ||
+          (row.parsed.status === "dated" && row.parsed.end >= start && row.parsed.start <= end),
       );
     const page = queryPage(command, rows, args);
     const visible = page.data as typeof rows;
@@ -211,9 +208,6 @@ export function mutateDomain(
         if (action === "set") {
           if (!isRecord(args.time)) throw new Error("time must be an object.");
           fields.time = args.time;
-        } else if (action === "track") {
-          if (typeof args.track !== "string") throw new Error("track must be a string.");
-          fields.track = args.track;
         } else {
           const clock = getTimelineClock(source.metadata);
           const parsed = parseNodeTimeline(fields, getTimelineReferenceTime(source) ?? referenceTime, clock);

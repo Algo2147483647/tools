@@ -341,10 +341,6 @@
             }
           ]
         },
-        "track": {
-          "type": "string",
-          "description": "Optional timeline track. Overlapping events may use adjacent subtracks."
-        },
         "status": {
           "type": "string",
           "description": "Optional event status stored as node data."

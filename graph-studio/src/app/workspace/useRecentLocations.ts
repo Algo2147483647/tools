@@ -5,7 +5,10 @@ export function useRecentLocations() {
   const [recents, setRecents] = useState<RecentLocation[]>([]);
   const refresh = useCallback(() => getLocalRecents().then(setRecents), []);
   useEffect(() => {
-    void refresh().catch(() => {});
+    const reload = () => void refresh().catch(() => {});
+    reload();
+    window.addEventListener("focus", reload);
+    return () => window.removeEventListener("focus", reload);
   }, [refresh]);
   return {
     recents,

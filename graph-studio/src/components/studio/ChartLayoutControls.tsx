@@ -1,16 +1,13 @@
 import { useState } from "react";
 import LayoutSchema from "../settings/LayoutSchema";
 import { getTimelineClock } from "../../graph/timeline/clock";
+import TimelineControls from "../timeline/TimelineControls";
 import CompoundLayoutPanel from "../compound/LayoutPanel";
 import LayoutRules from "../ui/LayoutRules";
-import TimelineArrangePanel from "../timeline/TimelineArrangePanel";
 import MethodTabs from "../ui/MethodTabs";
 import type { StudioViewProps } from "./types";
 
-type ChartLayoutControlsProps = Pick<
-  StudioViewProps,
-  "session" | "preferences" | "ui" | "viewport" | "compoundLayoutPlan" | "timelineLayoutPlan"
->;
+type ChartLayoutControlsProps = Pick<StudioViewProps, "session" | "ui" | "viewport">;
 export default function ChartLayoutControls(props: ChartLayoutControlsProps) {
   const [tab, setTab] = useState<"arrangement" | "schema">("arrangement");
   return (
@@ -37,27 +34,17 @@ export default function ChartLayoutControls(props: ChartLayoutControlsProps) {
     </>
   );
 }
-function ChartSpecificLayoutControls({
-  session,
-  preferences,
-  ui,
-  viewport,
-  compoundLayoutPlan,
-  timelineLayoutPlan,
-}: ChartLayoutControlsProps) {
+function ChartSpecificLayoutControls({ session, ui, viewport }: ChartLayoutControlsProps) {
   const { state } = session;
   if (state.chartType === "compound")
-    return <CompoundLayoutPanel controller={compoundLayoutPlan} model={preferences.aiSettings.model} />;
+    return <CompoundLayoutPanel session={session} scope={viewport.compound.view.focusGroupId} />;
   if (state.chartType === "timeline")
     return (
-      <TimelineArrangePanel
-        controller={timelineLayoutPlan}
+      <TimelineControls
         settings={viewport.timelineSettings}
         onChange={viewport.changeTimelineSettings}
         onReadapt={viewport.readaptTimeline}
         clock={getTimelineClock(state.dag?.metadata)}
-        model={preferences.aiSettings.model}
-        appearance={preferences.charts.appearance}
       />
     );
   if (state.chartType === "spatial")

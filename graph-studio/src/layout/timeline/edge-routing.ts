@@ -1,26 +1,24 @@
 import { getTimelineRelation } from "../../graph/timeline/time";
 import type { TimelineViewSettings } from "../../schema/appearance/types";
 import type { GraphEdge } from "../../graph/types";
-import type { StageEdge, StageNode, StageRoutePoint, StageTimelineData } from "../shared/types";
+import type { StageEdge, StageNode, StageRoutePoint } from "../shared/types";
 import { timelineTimeToY, type TimelineAxisMap } from "./axis";
 import { roundedTimelinePath, routeAroundTimelineObstacles } from "./routing";
 export function routeTimelineEdge(
   edge: GraphEdge,
   index: number,
   nodes: Record<string, StageNode>,
-  tracks: StageTimelineData["tracks"],
   axis?: TimelineAxisMap,
   warnings: string[] = [],
   routing: TimelineViewSettings["edgeRouting"] = "avoid",
 ): StageEdge {
-  return routeEdge(edge, index, nodes, tracks, axis, warnings, routing);
+  return routeEdge(edge, index, nodes, axis, warnings, routing);
 }
 
 function routeEdge(
   edge: GraphEdge,
   index: number,
   nodes: Record<string, StageNode>,
-  tracks: StageTimelineData["tracks"],
   axis?: TimelineAxisMap,
   warnings: string[] = [],
   routing: TimelineViewSettings["edgeRouting"] = "avoid",
@@ -49,7 +47,6 @@ function routeEdge(
   const { time: targetTime, y: targetY } = anchor(target, relation.targetAnchor, relation.targetTime);
   const backward = sourceTime !== null && targetTime !== null && targetTime < sourceTime;
   const channel = 14 + (index % 5) * 4;
-  const leftTrack = tracks.find((track) => track.id === (source.x < target.x ? source : target).timeline!.track);
   const points =
     routing === "direct"
       ? [
@@ -92,7 +89,7 @@ function routeEdge(
             }
             return boxes;
           }),
-          Math.max(180, (leftTrack?.x ?? Math.min(source.x, target.x)) - channel),
+          Math.max(180, Math.min(source.x, target.x) - channel),
         );
   const path = roundedTimelinePath(points);
   const middle =

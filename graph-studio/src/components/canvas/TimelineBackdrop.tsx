@@ -17,16 +17,6 @@ export default function TimelineBackdrop({ stage }: { stage: StageData }) {
           y2={tick.y}
         />
       ))}
-      {timeline.tracks.map((track) => (
-        <line
-          key={track.id}
-          className="timeline-track-guide"
-          x1={track.x}
-          x2={track.x}
-          y1={70}
-          y2={stage.stageHeight - 28}
-        />
-      ))}
       {timeline.undatedY !== null && (
         <g>
           <line
@@ -51,11 +41,6 @@ export default function TimelineBackdrop({ stage }: { stage: StageData }) {
             {tick.label}
           </text>
         ))}
-        {timeline.tracks.map((track) => (
-          <text key={track.id} className="timeline-track-label" x={track.x + 12} y={32}>
-            {track.label}
-          </text>
-        ))}
       </g>
     </g>
   );
@@ -74,16 +59,6 @@ function HorizontalBackdrop({ stage }: { stage: StageData }) {
           x2={tick.y}
           y1={t.axisX}
           y2={stage.stageHeight - 20}
-        />
-      ))}
-      {t.tracks.map((track) => (
-        <line
-          key={track.id}
-          className="timeline-track-guide"
-          x1={70}
-          x2={stage.stageWidth - 28}
-          y1={track.x}
-          y2={track.x}
         />
       ))}
       {t.undatedY !== null && (
@@ -108,11 +83,6 @@ function HorizontalBackdrop({ stage }: { stage: StageData }) {
         {t.ticks.map((tick) => (
           <text key={tick.time} className="timeline-axis-label" x={tick.y} y={t.axisX - 8} textAnchor="middle">
             {tick.label}
-          </text>
-        ))}
-        {t.tracks.map((track) => (
-          <text key={track.id} className="timeline-track-label" x={32} y={track.x - 12}>
-            {track.label}
           </text>
         ))}
       </g>

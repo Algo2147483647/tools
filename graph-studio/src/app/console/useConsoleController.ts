@@ -139,7 +139,6 @@ export function useConsoleController({
     getExecutionKey,
     getEnvironment: () => getEnvironment?.() ?? {},
     capabilityContext: { dag: state.dag, chartType: state.chartType },
-    cancelLayout: () => runRuntime?.({ type: "domain", family: "layout", action: "cancel", args: {}, line: 1 }),
   };
 }
 export type ConsoleController = ReturnType<typeof useConsoleController>;

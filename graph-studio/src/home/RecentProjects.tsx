@@ -1,6 +1,7 @@
-import Icon from "../ui/Icon";
-import type { WorkspaceControls } from "../../app/workspace/workspaceControls";
-import { recentProjects, type RecentProject } from "../../workspace/recentProjects";
+import Icon from "../components/ui/Icon";
+import type { WorkspaceControls } from "../app/workspace/workspaceControls";
+import type { RecentLocation } from "../workspace/locations";
+import { recentProjects, type RecentProject } from "../workspace/recentProjects";
 
 const PROJECT_COLORS = [
   { backgroundColor: "#e0ebff", color: "#4269b0" },
@@ -50,7 +51,13 @@ function groupRecentProjects(recents: RecentProject[]) {
   return [...groups.entries()];
 }
 
-export default function RecentProjects({ files }: { files: WorkspaceControls }) {
+export default function RecentProjects({
+  files,
+  onOpen,
+}: {
+  files: WorkspaceControls;
+  onOpen: (item: RecentLocation) => void;
+}) {
   const groups = groupRecentProjects(recentProjects(files.recents));
   return (
     <section className="welcome-recents" aria-label="Recent projects">
@@ -64,7 +71,7 @@ export default function RecentProjects({ files }: { files: WorkspaceControls }) 
                   const location = item.location !== item.name ? item.location : "";
                   return (
                     <li key={item.id}>
-                      <button className="recent-open" disabled={files.busy} onClick={() => files.openRecent(item)}>
+                      <button className="recent-open" disabled={files.busy} onClick={() => onOpen(item)}>
                         <span className="recent-icon" style={projectColor(item.id)} aria-hidden="true">
                           {Array.from(item.name.trim())[0]?.toLocaleUpperCase("en") || "?"}
                         </span>

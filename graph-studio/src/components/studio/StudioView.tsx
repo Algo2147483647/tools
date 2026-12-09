@@ -1,7 +1,6 @@
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import { useWorkspacePreview } from "../../app/workspace/useWorkspacePreview";
 import ConsoleWindow, { type ConsoleTab } from "../console/ConsoleWindow";
-import WelcomeScreen from "../workspace/WelcomeScreen";
 import WorkspaceExplorer from "../workspace/WorkspaceExplorer";
 import { StudioDialogs } from "./StudioDialogs";
 import Workbench from "../workbench/Workbench";
@@ -12,6 +11,8 @@ import Workspace from "./Workspace";
 
 import type { StudioViewProps } from "./types";
 
+const WelcomeScreen = lazy(() => import("../../home/WelcomeScreen"));
+
 export default function StudioView({
   session,
   preferences,
@@ -21,8 +22,6 @@ export default function StudioView({
   transactions,
   consoleController,
   ai,
-  compoundLayoutPlan,
-  timelineLayoutPlan,
   viewport,
 }: StudioViewProps) {
   const { state, dispatch } = session;
@@ -40,7 +39,7 @@ export default function StudioView({
 
   return (
     <div
-      className="app-shell"
+      className={files.homeVisible ? "app-shell" : "app-shell project-page"}
       {...(state.ui.workspaceMutationPending ? { inert: "" } : {})}
       onDragOver={preview.handleAppDragOver}
       onDrop={preview.handleAppDrop}
@@ -80,7 +79,9 @@ export default function StudioView({
       />
 
       {files.homeVisible ? (
-        <WelcomeScreen files={files} onNew={onInitializeCanvas} hasDocument={Boolean(state.dag)} />
+        <Suspense fallback={null}>
+          <WelcomeScreen files={files} hasDocument={Boolean(state.dag)} />
+        </Suspense>
       ) : (
         <Workspace
           onGroupToggle={viewport.toggleGroup}
@@ -99,7 +100,7 @@ export default function StudioView({
             state.chartType !== "compound" &&
             state.dag &&
             !viewport.stage &&
-            (viewport.activeType || viewport.activeTrack || viewport.activeTimelineRange) ? (
+            (viewport.activeType || viewport.activeTimelineRange) ? (
               <div className="compound-loading" role="status">
                 <p>{viewport.status}</p>
                 <button className="studio-button" onClick={viewport.showAll}>
@@ -165,8 +166,6 @@ export default function StudioView({
         files={files}
         ai={ai}
         viewport={viewport}
-        compoundLayoutPlan={compoundLayoutPlan}
-        timelineLayoutPlan={timelineLayoutPlan}
       />
       <StudioDialogs session={session} ui={ui} transactions={transactions} preview={preview} />
     </div>

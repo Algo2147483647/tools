@@ -55,7 +55,7 @@ const stageFor = (orientation: "vertical" | "horizontal" = "horizontal") =>
     selection: { type: "full" },
     timelineSettings: {
       orientation,
-      layout: "flow",
+
       intervalTitle: "inside",
       relativeTickStep: 0.5,
     },
@@ -206,151 +206,143 @@ export const timelineRelativeSuite = defineSuite("Relative and horizontal timeli
     const roundtrip = normalizeDagInput(JSON.parse(JSON.stringify(serializeDag(changed))));
     assert.deepEqual(getTimelineClock(roundtrip.metadata), clock);
   }),
-  defineTest("horizontal calendar and relative modes work in tracks and flow with either axis", () => {
-    for (const layout of ["tracks", "flow"] as const)
-      for (const axis of ["linear", "adaptive"] as const) {
-        const relativeStage = buildTimelineStage({
-          dag: graph(),
-          selection: { type: "full" },
-          timelineSettings: { orientation: "horizontal", layout, axis },
-        })!;
-        assert.ok(
-          relativeStage.nodeMap.pre.x < relativeStage.nodeMap.a.x &&
-            relativeStage.nodeMap.a.x < relativeStage.nodeMap.b.x,
-        );
-        assert.ok(relativeStage.nodes.every((n) => Number.isFinite(n.x) && Number.isFinite(n.y)));
-        const projected = projectTimelineStage(relativeStage, new Set(["a", "b"]))!;
-        assert.equal(projected.nodeMap.a.timeline!.labelX, relativeStage.nodeMap.a.timeline!.labelX);
-        assert.equal(projected.nodeMap.a.timeline!.labelY, relativeStage.nodeMap.a.timeline!.labelY);
-        const calendar = normalizeDagInput({
-          format: "graph-studio",
-          version: 3,
-          nodes: {
-            a: { title: "Launch", time: { at: "2026-01-01" } },
-            b: { title: "Build", time: { start: "2026-01-02", end: "2026-01-03" } },
-          },
-          edges: [{ id: "ab", source: "a", target: "b" }],
-        });
-        const stage = buildTimelineStage({
-          dag: calendar,
-          selection: { type: "full" },
-          timelineSettings: { orientation: "horizontal", layout, axis },
-        })!;
-        assert.equal(stage.timeline!.timeZone, "UTC");
-        assert.ok(stage.nodeMap.a.x < stage.nodeMap.b.x);
-        assert.ok(stage.timeline!.ticks.length);
-      }
+  defineTest("horizontal calendar and relative modes work with either axis", () => {
+    for (const axis of ["linear", "adaptive"] as const) {
+      const relativeStage = buildTimelineStage({
+        dag: graph(),
+        selection: { type: "full" },
+        timelineSettings: { orientation: "horizontal", axis },
+      })!;
+      assert.ok(
+        relativeStage.nodeMap.pre.x < relativeStage.nodeMap.a.x &&
+          relativeStage.nodeMap.a.x < relativeStage.nodeMap.b.x,
+      );
+      assert.ok(relativeStage.nodes.every((n) => Number.isFinite(n.x) && Number.isFinite(n.y)));
+      const projected = projectTimelineStage(relativeStage, new Set(["a", "b"]))!;
+      assert.equal(projected.nodeMap.a.timeline!.labelX, relativeStage.nodeMap.a.timeline!.labelX);
+      assert.equal(projected.nodeMap.a.timeline!.labelY, relativeStage.nodeMap.a.timeline!.labelY);
+      const calendar = normalizeDagInput({
+        format: "graph-studio",
+        version: 3,
+        nodes: {
+          a: { title: "Launch", time: { at: "2026-01-01" } },
+          b: { title: "Build", time: { start: "2026-01-02", end: "2026-01-03" } },
+        },
+        edges: [{ id: "ab", source: "a", target: "b" }],
+      });
+      const stage = buildTimelineStage({
+        dag: calendar,
+        selection: { type: "full" },
+        timelineSettings: { orientation: "horizontal", axis },
+      })!;
+      assert.equal(stage.timeline!.timeZone, "UTC");
+      assert.ok(stage.nodeMap.a.x < stage.nodeMap.b.x);
+      assert.ok(stage.timeline!.ticks.length);
+    }
   }),
   defineTest("horizontal pins move only across time while retaining numeric timestamps", () => {
     const original = stageFor();
     const pinned = buildTimelineStage({
       dag: graph(),
       selection: { type: "full" },
-      timelineSettings: { orientation: "horizontal", layout: "flow", intervalTitle: "inside", pins: { a: 700 } },
+      timelineSettings: { orientation: "horizontal", intervalTitle: "inside", pins: { a: 700 } },
     })!;
     assert.equal(pinned.nodeMap.a.y, 700);
     assert.equal(pinned.nodeMap.a.x, original.nodeMap.a.x);
     assert.equal(pinned.nodeMap.a.timeline!.start, 0);
   }),
   defineTest("bar width changes only the short dimension, including zero and values beyond the slider", () => {
-    for (const orientation of ["horizontal", "vertical"] as const)
-      for (const layout of ["tracks", "flow"] as const) {
-        const build = (intervalWidth: number) =>
-          buildTimelineStage({
-            dag: graph(),
-            selection: { type: "full" },
-            timelineSettings: { orientation, layout, intervalTitle: "inside", intervalWidth },
-          })!;
-        const original = build(36);
-        for (const width of [0, 64, 400.5]) {
-          const stage = build(width),
-            box = timelineBarBox(stage.nodeMap.a);
-          assert.equal(orientation === "horizontal" ? box.height : box.width, width);
-          assert.equal(stage.nodeMap.a.timeline!.startY, original.nodeMap.a.timeline!.startY);
-          assert.equal(stage.nodeMap.a.timeline!.endY, original.nodeMap.a.timeline!.endY);
-          assert.ok(orientation === "horizontal" ? box.y > stage.timeline!.axisX : box.x > stage.timeline!.axisX);
-          assert.equal(sanitizeTimelineSettings({ intervalWidth: width }).intervalWidth, width);
-        }
+    for (const orientation of ["horizontal", "vertical"] as const) {
+      const build = (intervalWidth: number) =>
+        buildTimelineStage({
+          dag: graph(),
+          selection: { type: "full" },
+          timelineSettings: { orientation, intervalTitle: "inside", intervalWidth },
+        })!;
+      const original = build(36);
+      for (const width of [0, 64, 400.5]) {
+        const stage = build(width),
+          box = timelineBarBox(stage.nodeMap.a);
+        assert.equal(orientation === "horizontal" ? box.height : box.width, width);
+        assert.equal(stage.nodeMap.a.timeline!.startY, original.nodeMap.a.timeline!.startY);
+        assert.equal(stage.nodeMap.a.timeline!.endY, original.nodeMap.a.timeline!.endY);
+        assert.ok(orientation === "horizontal" ? box.y > stage.timeline!.axisX : box.x > stage.timeline!.axisX);
+        assert.equal(sanitizeTimelineSettings({ intervalWidth: width }).intervalWidth, width);
       }
+    }
   }),
   defineTest("protocol space fixes row indices across directions, layouts, clocks and spacing changes", () => {
     for (const relative of [true, false])
       for (const orientation of ["horizontal", "vertical"] as const)
-        for (const layout of ["tracks", "flow"] as const)
-          for (const axis of ["linear", "adaptive"] as const) {
-            const time = relative ? { start: 0, end: 10 } : { start: "2026-01-01", end: "2026-01-11" };
-            const dag = normalizeDagInput({
-              format: "graph-studio",
-              version: 3,
-              metadata: { timeline: { clock: relative ? clock : { mode: "calendar" } } },
-              nodes: {
-                a: { title: "A", time, space: 3, track: "One" },
-                overlap: { title: "Overlap", time, space: 3, track: "Two" },
-                first: { title: "First", time, space: 1 },
-                far: { title: "Far", time, space: 14 },
-                undated: { title: "Undated", space: 7 },
-                automatic: { title: "Automatic", time, track: "One" },
+        for (const axis of ["linear", "adaptive"] as const) {
+          const time = relative ? { start: 0, end: 10 } : { start: "2026-01-01", end: "2026-01-11" };
+          const dag = normalizeDagInput({
+            format: "graph-studio",
+            version: 3,
+            metadata: { timeline: { clock: relative ? clock : { mode: "calendar" } } },
+            nodes: {
+              a: { title: "A", time, space: 3 },
+              overlap: { title: "Overlap", time, space: 3 },
+              first: { title: "First", time, space: 1 },
+              far: { title: "Far", time, space: 14 },
+              undated: { title: "Undated", space: 7 },
+              automatic: { title: "Automatic", time },
+            },
+            edges: [{ id: "edge", source: "a", target: "far" }],
+          });
+          const expected = { a: 3, overlap: 3, first: 1, far: 14, undated: 7 };
+          const build = (spread: number) =>
+            buildTimelineStage({
+              dag,
+              selection: { type: "full" },
+              appearance: {
+                ...DEFAULT_GRAPH_APPEARANCE,
+                nodes: {
+                  ...DEFAULT_GRAPH_APPEARANCE.nodes,
+                  spread,
+                  spacing: { ...DEFAULT_GRAPH_APPEARANCE.nodes.spacing, channel: 90 },
+                },
               },
-              edges: [{ id: "edge", source: "a", target: "far" }],
-            });
-            const expected = { a: 3, overlap: 3, first: 1, far: 14, undated: 7 };
-            const build = (spread: number) =>
-              buildTimelineStage({
-                dag,
-                selection: { type: "full" },
-                appearance: {
-                  ...DEFAULT_GRAPH_APPEARANCE,
-                  nodes: {
-                    ...DEFAULT_GRAPH_APPEARANCE.nodes,
-                    spread,
-                    spacing: { ...DEFAULT_GRAPH_APPEARANCE.nodes.spacing, channel: 90 },
-                  },
-                },
-                timelineSettings: {
-                  orientation,
-                  layout,
-                  axis,
-                  intervalTitle: "inside",
-                  pins: { a: 999, first: 999, far: 999, undated: 999 },
-                },
-              })!;
-            const original = build(1);
-            for (const spread of [0, 1, 3]) {
-              const stage = build(spread);
-              const step = Math.max(12, (55.2 + 90) * spread);
-              const rowCoordinate = (row: number) => 214 + (row - 1) * step;
-              const cross = (key: string) =>
-                orientation === "horizontal" ? stage.nodeMap[key].y : stage.nodeMap[key].x;
-              for (const [key, row] of Object.entries(expected)) {
-                assert.equal(cross(key), rowCoordinate(row));
-                assert.equal(stage.nodeMap[key].timeline!.space, row);
-              }
-              assert.notEqual(cross("automatic"), rowCoordinate(3));
-              assert.equal(stage.nodeMap.a.timeline!.startY, original.nodeMap.a.timeline!.startY);
-              assert.equal(stage.nodeMap.a.timeline!.endY, original.nodeMap.a.timeline!.endY);
-              assert.ok((orientation === "horizontal" ? stage.stageHeight : stage.stageWidth) > rowCoordinate(14));
-              const edge = stage.edges[0];
-              assert.equal(orientation === "horizontal" ? edge.points![0].y : edge.points![0].x, rowCoordinate(3));
-              assert.equal(
-                orientation === "horizontal" ? edge.points!.at(-1)!.y : edge.points!.at(-1)!.x,
-                rowCoordinate(14),
-              );
-              const range = {
-                start: relative ? 2 : Date.parse("2026-01-03"),
-                end: relative ? 8 : Date.parse("2026-01-09"),
-              };
-              const filtered = projectTimelineStage(stage, new Set(["a", "far", "first"]), range)!;
-              assert.equal(
-                orientation === "horizontal" ? filtered.nodeMap.a.y : filtered.nodeMap.a.x,
-                rowCoordinate(3),
-              );
-              assert.equal(
-                orientation === "horizontal" ? filtered.nodeMap.first.y : filtered.nodeMap.first.x,
-                rowCoordinate(1),
-              );
+              timelineSettings: {
+                orientation,
+                axis,
+                intervalTitle: "inside",
+                pins: { a: 999, first: 999, far: 999, undated: 999 },
+              },
+            })!;
+          const original = build(1);
+          for (const spread of [0, 1, 3]) {
+            const stage = build(spread);
+            const step = Math.max(12, (55.2 + 90) * spread);
+            const rowCoordinate = (row: number) => 214 + (row - 1) * step;
+            const cross = (key: string) => (orientation === "horizontal" ? stage.nodeMap[key].y : stage.nodeMap[key].x);
+            for (const [key, row] of Object.entries(expected)) {
+              assert.equal(cross(key), rowCoordinate(row));
+              assert.equal(stage.nodeMap[key].timeline!.space, row);
             }
-            assert.equal(normalizeDagInput(JSON.parse(JSON.stringify(serializeDag(dag)))).nodes.a.space, 3);
+            assert.notEqual(cross("automatic"), rowCoordinate(3));
+            assert.equal(stage.nodeMap.a.timeline!.startY, original.nodeMap.a.timeline!.startY);
+            assert.equal(stage.nodeMap.a.timeline!.endY, original.nodeMap.a.timeline!.endY);
+            assert.ok((orientation === "horizontal" ? stage.stageHeight : stage.stageWidth) > rowCoordinate(14));
+            const edge = stage.edges[0];
+            assert.equal(orientation === "horizontal" ? edge.points![0].y : edge.points![0].x, rowCoordinate(3));
+            assert.equal(
+              orientation === "horizontal" ? edge.points!.at(-1)!.y : edge.points!.at(-1)!.x,
+              rowCoordinate(14),
+            );
+            const range = {
+              start: relative ? 2 : Date.parse("2026-01-03"),
+              end: relative ? 8 : Date.parse("2026-01-09"),
+            };
+            const filtered = projectTimelineStage(stage, new Set(["a", "far", "first"]), range)!;
+            assert.equal(orientation === "horizontal" ? filtered.nodeMap.a.y : filtered.nodeMap.a.x, rowCoordinate(3));
+            assert.equal(
+              orientation === "horizontal" ? filtered.nodeMap.first.y : filtered.nodeMap.first.x,
+              rowCoordinate(1),
+            );
           }
+          assert.equal(normalizeDagInput(JSON.parse(JSON.stringify(serializeDag(dag)))).nodes.a.space, 3);
+        }
   }),
   defineTest("space validates positive integer rows and persists edits without changing time", () => {
     for (const space of ["3", null, NaN, Infinity, {}, 0, -1, 2.5, Number.MAX_SAFE_INTEGER + 1]) {
@@ -405,7 +397,7 @@ export const timelineRelativeSuite = defineSuite("Relative and horizontal timeli
       createElement(NodeTimeEditor, {
         clock,
         time: { start: -0.5, end: 2 },
-        track: "",
+
         readOnly: false,
         onChange() {},
       }),

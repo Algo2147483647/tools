@@ -16,3 +16,8 @@
 .step-buttons .playback-speed:hover{background:#eeece8;border-radius:2px}
 
 .inspector-toggle .event-page-link{position:absolute;right:76px;top:0;color:#77776d;display:flex;align-items:center;justify-content:center;text-decoration:none}
+
+.record-list .territory-record:disabled{opacity:1;background:transparent;cursor:default}
+.record-list .active-record:hover{background:#eae2d8}
+.record-list .selected-record,.record-list .selected-record:hover{background:#e2d4c5;color:#28251f;box-shadow:inset 3px 0 #8b5d50}
+.record-list .selected-record .record-dot{width:6px;height:6px}

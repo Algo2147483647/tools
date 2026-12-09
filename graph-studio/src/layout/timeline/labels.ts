@@ -75,31 +75,3 @@ export function findFreeTimelineLabelPosition(
 }
 
 /** A label column shares width across time. Pool adjacent collisions to minimize vertical displacement. */
-export function packTimelineTrackLabels(nodes: StageNode[], minimumY: number): void {
-  const sorted = nodes
-    .filter(
-      (node) =>
-        node.timeline!.kind !== "range" || !node.timeline!.intervalTitle || node.timeline!.intervalTitle === "outside",
-    )
-    .sort((a, b) => a.y - b.y || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
-  const offsets: number[] = [];
-  const blocks: { start: number; end: number; total: number; count: number }[] = [];
-  for (const [index, node] of sorted.entries()) {
-    offsets[index] = index ? offsets[index - 1] + (sorted[index - 1].detailLines.length ? 63 : 48) : 0;
-    blocks.push({ start: index, end: index, total: node.y + 3 - offsets[index], count: 1 });
-    while (blocks.length > 1) {
-      const right = blocks[blocks.length - 1],
-        left = blocks[blocks.length - 2];
-      if (left.total / left.count <= right.total / right.count) break;
-      left.end = right.end;
-      left.total += right.total;
-      left.count += right.count;
-      blocks.pop();
-    }
-  }
-  for (const block of blocks) {
-    const position = Math.max(minimumY, block.total / block.count);
-    for (let index = block.start; index <= block.end; index++)
-      sorted[index].timeline!.labelY = position + offsets[index];
-  }
-}

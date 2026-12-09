@@ -3,7 +3,6 @@ import { requestProviderReply, requestProviderText } from "../ai/transport/provi
 import { readProviderStream, type AiProgressEvent } from "../ai/transport/streaming";
 import { listProviderModels } from "../ai/transport/models";
 import { providerOutputLimit } from "../ai/transport/models";
-import { parseLayoutJson } from "../layout/shared/ai/request";
 import type { AiProvider, AiSettings } from "../ai/types";
 import { defineSuite, defineTest } from "./harness";
 import { emptyAiActivity, updateAiActivity } from "../ai/transport/activity";
@@ -107,7 +106,7 @@ export const aiTransportSuite = defineSuite("AI transport streaming and model di
     });
     const result = await readProviderStream(response, "chat", () => {});
     assert.equal(result!.content, content);
-    assert.equal(parseLayoutJson(result!).text, "x".repeat(8_100_000));
+    assert.equal(JSON.parse(result!.content).text, "x".repeat(8_100_000));
   }),
   defineTest("run transcripts retain earlier requests and final chunks after completion", () => {
     let activity = updateAiActivity(emptyAiActivity(), { type: "start" });
@@ -156,7 +155,7 @@ export const aiTransportSuite = defineSuite("AI transport streaming and model di
     assert.equal(reply!.reasoningCharacters, "比较布局🧭".length);
     assert.equal(reply!.requestId, "request-1");
     assert.equal(reply!.usage!.completion_tokens, 55);
-    assert.deepEqual(parseLayoutJson(reply!), { answer: "好" });
+    assert.deepEqual(JSON.parse(reply!.content), { answer: "好" });
   }),
   defineTest("a valid-looking partial response cannot bypass missing completion", async () => {
     await assert.rejects(
@@ -173,7 +172,7 @@ export const aiTransportSuite = defineSuite("AI transport streaming and model di
       "chat",
       () => {},
     );
-    assert.throws(() => parseLayoutJson(limited!), /provider stopped/);
+    assert.equal(limited!.finishReason, "length");
   }),
   defineTest("abort stops live delivery and cancels the reader", async () => {
     const abort = new AbortController();

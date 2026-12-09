@@ -288,13 +288,6 @@
           "description": "Required for an interval; no earlier than start; null is calendar-only ongoing time."
         },
         {
-          "path": "nodes[id].track",
-          "type": "string",
-          "requirement": "Optional",
-          "description": "Track membership, independent of Type coloring.",
-          "defaultValue": "\"Events\""
-        },
-        {
           "path": "nodes[id].space",
           "type": "integer ≥ 1",
           "requirement": "Optional",

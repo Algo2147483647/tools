@@ -20,15 +20,9 @@ export function prepareTimeline(input: TimelineLayoutInput) {
   const clock = getTimelineClock(dag.metadata);
   const colorSource = Object.values((input.axisSource ?? dag).nodes);
   const typePalette = buildCategoryColorMap(colorSource.map(getNodeType));
-  const trackPalette = buildCategoryColorMap(
-    colorSource.map((node) =>
-      settings.layout === "flow" ? getNodeType(node) || "Events" : String(node.track || "Events"),
-    ),
-  );
   const relative = clock.mode === "relative";
   const baseSpan = relative ? Math.max(1, settings.relativeTickStep) : DAY;
   const intervalWidth = Math.max(0, settings.intervalWidth);
-  const flow = settings.layout === "flow";
   if (!Object.keys(dag.nodes).length) return null;
   if (
     input.timeRange !== undefined &&
@@ -84,12 +78,6 @@ export function prepareTimeline(input: TimelineLayoutInput) {
   const selectedEntries: TimelineEntry[] = selectedKeys.map((key) => ({
     key,
     time: parseNodeTimeline(dag.nodes[key], now, clock),
-    track: flow
-      ? getNodeType(dag.nodes[key]) || "Events"
-      : typeof dag.nodes[key].track === "string" && String(dag.nodes[key].track).trim()
-        ? String(dag.nodes[key].track).trim()
-        : "Events",
-    lane: 0,
     startY: 0,
     endY: 0,
   }));
@@ -115,14 +103,6 @@ export function prepareTimeline(input: TimelineLayoutInput) {
     warnings.push(
       `${missingCount} event${missingCount === 1 ? " has" : "s have"} no time; shown in the Undated region.`,
     );
-  const trackStartTimes = new Map<string, number>();
-  entries.forEach((entry) => {
-    const firstTime = entry.time.status === "dated" ? entry.time.start : Infinity;
-    trackStartTimes.set(entry.track, Math.min(trackStartTimes.get(entry.track) ?? Infinity, firstTime));
-  });
-  const tracks = [...trackStartTimes.keys()].sort(
-    (a, b) => trackStartTimes.get(a)! - trackStartTimes.get(b)! || compareKeys(a, b),
-  );
   const dated = entries.filter((entry) => entry.time.status === "dated");
   const undated = entries.filter((entry) => entry.time.status !== "dated");
   const axisEntries = input.axisSource
@@ -154,16 +134,8 @@ export function prepareTimeline(input: TimelineLayoutInput) {
     labelMetrics.top + labelMetrics.bottom + 4,
     theme.nodes.height * 0.58 + theme.canvas.spacing.rowGap * 0.2,
   );
-  const trackCounts = new Map<string, number>();
-  for (const node of Object.values(input.axisSource?.nodes ?? dag.nodes)) {
-    if (parseNodeTimeline(node, now, clock).status !== "dated") continue;
-    const track = typeof node.track === "string" && node.track.trim() ? node.track.trim() : "Events";
-    trackCounts.set(track, (trackCounts.get(track) ?? 0) + 1);
-  }
-  const demand = !flow && settings.axis === "linear" ? Math.max(1, ...trackCounts.values()) : new Set(timestamps).size;
-  const timelineHeight = timestamps.length
-    ? Math.max(900, Math.min(!flow && settings.axis === "linear" ? 10_000 : 24_000, demand * labelStep * 1.45))
-    : 0;
+  const demand = new Set(timestamps).size;
+  const timelineHeight = timestamps.length ? Math.max(900, Math.min(24_000, demand * labelStep * 1.45)) : 0;
   const top = Math.max(112, theme.canvas.padding[1] + 32);
   const axisMap =
     start !== null && end !== null
@@ -204,10 +176,8 @@ export function prepareTimeline(input: TimelineLayoutInput) {
     settings,
     clock,
     typePalette,
-    trackPalette,
     relative,
     intervalWidth,
-    flow,
     rangeStart,
     rangeEnd,
     filtered,
@@ -221,7 +191,6 @@ export function prepareTimeline(input: TimelineLayoutInput) {
     keys,
     sourceEdges,
     warnings,
-    tracks,
     dated,
     undated,
     start,

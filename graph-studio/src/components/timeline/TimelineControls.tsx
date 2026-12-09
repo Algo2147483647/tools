@@ -11,7 +11,6 @@ export interface TimelineControlsProps {
   onChange: (patch: Partial<TimelineViewSettings>) => void;
   onReadapt: () => void;
   showArrangement?: boolean;
-  showLayoutChoice?: boolean;
   showAxis?: boolean;
   showRouting?: boolean;
 }
@@ -21,7 +20,6 @@ export default function TimelineControls({
   onChange,
   onReadapt,
   showArrangement = true,
-  showLayoutChoice = true,
   showAxis = true,
   showRouting = true,
 }: TimelineControlsProps) {
@@ -41,21 +39,6 @@ export default function TimelineControls({
         </select>
       ),
     });
-    if (showLayoutChoice)
-      rows.push({
-        label: "Arrangement",
-        value: (
-          <select
-            className="studio-field"
-            aria-label="Timeline arrangement"
-            value={settings.layout}
-            onChange={(e) => onChange({ layout: e.target.value as TimelineViewSettings["layout"] })}
-          >
-            <option value="tracks">Tracks</option>
-            <option value="flow">Relation flow</option>
-          </select>
-        ),
-      });
   }
   if (showRouting)
     rows.push({
@@ -143,7 +126,7 @@ export default function TimelineControls({
             Fit visible events
           </button>
         )}
-        {showArrangement && settings.layout === "flow" && Object.keys(settings.pins).length > 0 && (
+        {showArrangement && Object.keys(settings.pins).length > 0 && (
           <button className="studio-button" type="button" onClick={() => onChange({ pins: {} })}>
             Clear pins ({Object.keys(settings.pins).length})
           </button>

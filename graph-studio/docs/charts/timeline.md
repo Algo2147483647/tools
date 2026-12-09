@@ -1,8 +1,8 @@
 # Timeline
 
-Timeline positions instants and durations along a shared time axis. The chart ID is `timeline`. Calendar and numeric relative time are supported, independently of vertical/horizontal orientation and Tracks/Relation flow arrangement.
+Timeline positions instants and durations along a shared time axis. The chart ID is `timeline`. Calendar and numeric relative time are supported, independently of vertical/horizontal orientation.
 
-Use Timeline when the time of an event carries meaning. Relationships remain explicit graph edges; chronological order or a shared track never creates an edge automatically.
+Use Timeline when the time of an event carries meaning. Relationships remain explicit graph edges; chronological order never creates an edge automatically.
 
 ## Calendar document example
 
@@ -14,11 +14,10 @@ Use Timeline when the time of an event carries meaning. Relationships remain exp
     "timeline": { "timeZone": "UTC", "asOf": "2026-10-24" }
   },
   "nodes": {
-    "kickoff": { "title": "Kickoff", "time": { "at": "2026-05-01" }, "track": "Delivery" },
+    "kickoff": { "title": "Kickoff", "time": { "at": "2026-05-01" } },
     "build": {
       "title": "Build",
       "time": { "start": "2026-05-02", "end": "2026-05-10" },
-      "track": "Delivery",
       "type": "Phase"
     },
     "support": { "title": "Support", "time": { "start": "2026-05-11", "end": null } }
@@ -56,7 +55,6 @@ The document uses the [shared v3 protocol](../chart-types.md). Omit `diagram` or
 | `nodes[id].time`               | `{ at }` or `{ start, end }`                               | Use exactly one form.                                                                                               |
 | `time.at`                      | Calendar string or relative finite number                  | Instant. Must not coexist with interval fields.                                                                     |
 | `time.start`, `time.end`       | Calendar strings or relative finite numbers                | End must not precede start. Calendar `end: null` means ongoing.                                                     |
-| `nodes[id].track`              | String                                                     | Track name; blank/missing falls back to `Events`.                                                                   |
 | `nodes[id].space`              | Positive integer                                           | Fixed one-based row in horizontal orientation or column in vertical orientation.                                    |
 
 Paths beginning with `clock` above are relative to `metadata.timeline.clock`. Timeline metadata accepts `timeZone`, `asOf`, and `clock`; inline `view` and nested `version` fields are rejected. Put portable appearance in a separate style file.
@@ -110,8 +108,6 @@ A valid explicit time overrides the corresponding boundary anchor. Out-of-range 
 
 | Setting     | Mode                    | Meaning                                                                                                                              |
 | ----------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Arrangement | Tracks                  | Groups by track and allocates channels for overlapping events.                                                                       |
-| Arrangement | Relation flow           | Aligns connected chains and branches; categories do not own fixed columns.                                                           |
 | Orientation | Vertical                | Time increases downward.                                                                                                             |
 | Orientation | Horizontal              | Time increases rightward; text remains upright.                                                                                      |
 | Axis        | Linear / Fixed interval | Equal elapsed time has equal distance. Calendar months/years follow calendar boundaries.                                             |
@@ -119,20 +115,14 @@ A valid explicit time overrides the corresponding boundary anchor. Out-of-range 
 | Routing     | Avoid obstacles         | Routes relationships around event geometry.                                                                                          |
 | Routing     | Direct                  | Connects time anchors with a straight segment.                                                                                       |
 
-Labels can move independently to avoid overlap; leaders connect them back to exact times. Interval thickness changes room across the time axis, never the stored duration. Manual flow pins also move events across the time axis without editing their times.
+Labels can move independently to avoid overlap; leaders connect them back to exact times. Interval thickness changes room across the time axis, never the stored duration. Manual pins also move events across the time axis without editing their times.
 
-Time range filters preserve events inside or intersecting the range, clip displayed durations, and keep original dates. Calendar upper bounds include the supplied period; relative bounds are inclusive numbers. Undated events are hidden by an active time range. Track/Type filters retain original edges between visible endpoints without bridging hidden events.
-
-## AI Layout result
-
-AI receives graph meaning, dates, measured event and label dimensions, current geometry and quality. It returns the same chart-specific **Schema Layout** shown in the Layout tab: complete event positions, label anchors and connection routes using `[x,y]` tuples in physical canvas pixels. Dates, durations, axis mapping and pins remain fixed. The harness renders supplied coordinates directly, without invoking the local placement or routing solver.
-
-The model evaluates results, receives measured quality and validation feedback, then selects a successful candidate with an explanation. The live layout changes only after selection. Cancellation or invalid output preserves the current arrangement. There is no fixed iteration limit. The completed response transcript and before/after metrics remain visible.
+Time range filters preserve events inside or intersecting the range, clip displayed durations, and keep original dates. Calendar upper bounds include the supplied period; relative bounds are inclusive numbers. Undated events are hidden by an active time range. Type filters retain original edges between visible endpoints without bridging hidden events.
 
 ## Style and persistence
 
-See [Timeline appearance](../appearance/timeline.md) for visual settings. Graph JSON preserves dates, tracks and business data. `metadata.style` associates an independent Appearance JSON, updated by **Update current appearance** beside the title.
+See [Timeline appearance](../appearance/timeline.md) for visual settings. Graph JSON preserves dates and business data. `metadata.style` associates an independent Appearance JSON, updated by **Update current appearance** beside the title.
 
-`metadata.layout` associates a `graph-studio-layout-settings` version 1 file. **Update current layout** saves only mode and view configuration: layout, orientation, edge routing, axis mode, tick settings and compactness. It never saves exact positions, labels, routes, plans, ordering, pins or viewport scope. Existing associations are overwritten; first use creates a sibling JSON file. Save the graph to retain a new association.
+`metadata.layout` associates a `graph-studio-layout-settings` version 1 file. **Update current layout** saves orientation, edge routing, axis mode, tick settings and compactness. It never saves exact positions, labels, routes, plans, ordering, pins or viewport scope. Existing associations are overwritten; first use creates a sibling JSON file. Save the graph to retain a new association.
 
-On reopen, the graph is arranged using these settings. AI geometry is transient and is not restored or regenerated by a network request. The Schema tab describes AI rendering results, independently of this settings file; see [Layout protocols](../layout-schema.md).
+On reopen, the graph is arranged using these settings. The Schema tab shows current arrangement coordinates; see [Layout protocols](../layout-schema.md).

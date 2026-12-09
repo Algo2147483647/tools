@@ -8,10 +8,10 @@ import { vectorToLonLat } from './geo';
 import { mapLevels, pixelsPerMeter, selectMapLod, toleranceMeters, type MapLod } from './mapLod';
 import { drawMap, prepareBasemap, type Basemap, type MapFrame, type PreparedBasemap } from './mapRenderer';
 
-export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions, selected, onPreparationError }: {
+export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions, selected, highlightedTerritory, onPreparationError }: {
   canvas: HTMLCanvasElement | null; maps: Partial<Record<MapLod, Basemap>>;
   timingOutput: HTMLOutputElement | null; onPreparationError: (error: string) => void;
-  onDetailNeeded: (level: MapLod) => void; regions: Region[]; selected: string;
+  onDetailNeeded: (level: MapLod) => void; regions: Region[]; selected: string; highlightedTerritory?: string;
 }) {
   const { camera, size, invalidate } = useThree();
   const [coastLevel, setCoastLevel] = useState<MapLod>('10km');
@@ -22,6 +22,8 @@ export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions,
   const { layers, profile, level: readyLevel, pending, error: preparationError } = useTerritoryLayers(regions, selected, coastLevel, invalidate);
 
   useEffect(() => onPreparationError(preparationError), [preparationError, onPreparationError]);
+
+  useEffect(() => { invalidate(); }, [selected, highlightedTerritory, invalidate]);
 
   useFrame(() => {
     if (!canvas) return;
@@ -42,14 +44,14 @@ export function VectorMap({ canvas, timingOutput, maps, onDetailNeeded, regions,
     canvas.dataset.territoryError = preparationError;
     const dpr = Math.min(3, Math.max(2, window.devicePixelRatio || 1));
     const width = Math.round(size.width * dpr), height = Math.round(size.height * dpr);
-    const key = `${width},${height},${camera.position.x},${camera.position.y},${camera.position.z},${(camera as PerspectiveCamera).fov}`;
+    const key = `${width},${height},${camera.position.x},${camera.position.y},${camera.position.z},${(camera as PerspectiveCamera).fov},${selected},${highlightedTerritory}`;
     if (lastDraw.current?.key === key && lastDraw.current.map === map && lastDraw.current.layers === layers) return;
     lastDraw.current = { key, map, layers: layers };
     const start = performance.now();
     if (map && !cache.current.has(map)) cache.current.set(map, prepareBasemap(map));
     if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
     const [lon, lat] = vectorToLonLat(camera.position);
-    const frame: MapFrame = { width, height, dpr, distance, fov: (camera as PerspectiveCamera).fov, lon, lat, selected };
+    const frame: MapFrame = { width, height, dpr, distance, fov: (camera as PerspectiveCamera).fov, lon, lat, selected, highlightedTerritory };
     const ctx = canvas.getContext('2d');
     const preparationMs = performance.now() - start;
     const phases = ctx ? drawMap(ctx, map ? cache.current.get(map)! : null, layers, frame) : null;

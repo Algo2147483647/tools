@@ -142,28 +142,6 @@ export const previewSuite = defineSuite("Shared live preview", [
     );
     assert.match(render(wide), /class="dag-edge__flow"/);
   }),
-  defineTest("timeline preview retains dates without descriptions and responds to track/flow settings", () => {
-    const initial = input("timeline");
-    const stage = buildFlatPreviewStage({ ...initial, showNodeDetail: false })!;
-    assert.ok(stage.timeline);
-    assert.ok(stage.timeline.tracks.length >= 2);
-    const html = render(stage);
-    assert.match(html, /class="timeline-node__duration"/);
-    assert.match(html, /class="timeline-node__date"/);
-    assert.doesNotMatch(html, /class="timeline-node__detail"/);
-    assert.match(html, /class="dag-edge__label-bg"/);
-    const detailed = buildFlatPreviewStage(initial)!;
-    assert.match(render(detailed), /class="timeline-node__detail"/);
-    const flow = buildFlatPreviewStage({
-      ...initial,
-      timelineSettings: { ...initial.timelineSettings, layout: "flow" },
-      appearance: { ...initial.appearance, nodes: { ...initial.appearance.nodes, spread: 2 } },
-    })!;
-    assert.notDeepEqual(
-      stage.nodes.map((node) => node.x),
-      flow.nodes.map((node) => node.x),
-    );
-  }),
   defineTest("settings omit controls unused by the selected layout", () => {
     const has = (chart: GraphChartType, key: string) =>
       getSettingsCatalog(chart).some((item) => item.id === `style.appearance.${key}`);

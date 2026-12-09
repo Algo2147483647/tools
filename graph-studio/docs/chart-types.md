@@ -9,7 +9,7 @@ Graph Studio provides five chart types over one versioned graph document. Choose
 | Node-link        | `node-link` | Directed relationships arranged into layers                    | Dependencies, concepts, processes              | [Reference](charts/node-link.md) |
 | Nested node-link | `compound`  | Relationships inside nested containment scopes                 | Systems, services, organizational structure    | [Reference](charts/compound.md)  |
 | Sankey           | `sankey`    | Bars and bands scaled by numeric flow                          | Material, energy, traffic, allocation          | [Reference](charts/sankey.md)    |
-| Timeline         | `timeline`  | Calendar or relative time plus tracks or relationship channels | Events, intervals, histories, schedules        | [Reference](charts/timeline.md)  |
+| Timeline         | `timeline`  | Calendar or relative time with automatic event placement | Events, intervals, histories, schedules        | [Reference](charts/timeline.md)  |
 | Spatial          | `spatial`   | Explicit coordinates projected onto the screen                 | Maps, point sets, multidimensional coordinates | [Reference](charts/spatial.md)   |
 
 Switching chart type does not convert or rewrite the graph. Each type retains its own style profile. Selecting Sankey requires valid numeric flow values; labels are not converted into quantities. Node-link remembers its engine when switching away and back.

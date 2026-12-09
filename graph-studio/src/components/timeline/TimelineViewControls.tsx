@@ -5,22 +5,6 @@ export default function TimelineViewControls({ session, viewport }: Pick<StudioV
   const canLocate = Boolean(viewport.focusedKey && viewport.stage?.nodeMap[viewport.focusedKey]);
   return (
     <section className="timeline-view-controls" aria-label="Timeline view">
-      <label className="workbench-field">
-        <span>Track</span>
-        <select
-          className="studio-field"
-          aria-label="Filter timeline by track"
-          value={viewport.activeTrack}
-          onChange={(event) => viewport.changeTrack(event.target.value)}
-        >
-          <option value="">All tracks</option>
-          {viewport.trackOptions.map((track) => (
-            <option key={track} value={track}>
-              {track}
-            </option>
-          ))}
-        </select>
-      </label>
       <TimelineRangeFilter
         clock={getTimelineClock(session.state.dag?.metadata)}
         range={viewport.activeTimelineRange}

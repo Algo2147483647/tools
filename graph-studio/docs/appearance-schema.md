@@ -18,7 +18,7 @@
 
 Appearance pairs use `canvas.padding: [x, y]`, `canvas.minSize: [width, height]`, and `nodes.widths: [min, max]`. Timeline and Spatial consume the shared padding and minimum size. Timeline applies the minimum size after orientation so width and height retain their viewport meaning.
 
-Title, detail, date, axis, and track font roles use registered `--dag-<role>-font-*` tokens. Sizes must be non-negative pixel strings such as `18px`. Relative units are rejected because geometry and SVG must measure the same font. Timeline title and detail measurements, label rectangles, and collision bounds use the resolved sizes.
+Title, detail, date, and axis font roles use registered `--dag-<role>-font-*` tokens. Sizes must be non-negative pixel strings such as `18px`. Relative units are rejected because geometry and SVG must measure the same font. Timeline title and detail measurements, label rectangles, and collision bounds use the resolved sizes.
 
 ## Visual configuration and precedence
 
@@ -48,4 +48,4 @@ The Settings pipeline is `Schema -> resolved values -> UI tree -> registered ren
 
 To add a field, declare its contract and rendering behavior first. To expose it in Settings, add a binding under the appropriate UI parent; existing renderer types require no new event handler or persistence code. Add a renderer only for a new interaction or composite layout. Keep option labels and icons in the UI layer; derive allowed option values and reset defaults from Schema. The Schema tab continues to expose every supported protocol field, including fields without a dedicated visual control.
 
-Settings separates layout rules from visual properties by object ownership. `appearance.nodes` contains node sizes, spacing and Timeline cross-axis spread; `appearance.edges` contains lane spacing; `appearance.canvas` contains padding and minimum size. There is no catch-all geometry settings group. Layout controls retain algorithm, direction, routing and time-axis behavior. Resetting an Appearance object leaves layout rules and time-axis state intact. Timeline AI arrangement plans can select order and routing; they cannot override Appearance sizes or spacing.
+Settings separates layout rules from visual properties by object ownership. `appearance.nodes` contains node sizes, spacing and Timeline cross-axis spread; `appearance.edges` contains lane spacing; `appearance.canvas` contains padding and minimum size. There is no catch-all geometry settings group. Layout controls retain algorithm, direction, routing and time-axis behavior. Resetting an Appearance object leaves layout rules and time-axis state intact.

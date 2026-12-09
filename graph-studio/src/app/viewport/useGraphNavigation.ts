@@ -3,7 +3,6 @@ import { documentViewIdentity } from "../document/viewIdentity";
 import { getGroupNodes } from "../../graph/compound/hierarchy";
 import { type Dispatch, useEffect, useMemo, useState } from "react";
 import { getGraphTypeOptions, emptyTypeFilter, type TypeFilter } from "../../graph/typeFilter";
-import { getTimelineTrackOptions } from "../../graph/timeline/view";
 import type { TimelineTimeRange } from "../../graph/timeline/range";
 import type { CompoundView, GraphSelection } from "../../graph/types";
 import { useCompoundView } from "./useCompoundView";
@@ -15,42 +14,25 @@ export function useGraphNavigation(
   captureLayoutAnchor: (key: string) => void,
 ) {
   const groupIds = useMemo(() => Object.keys(getGroupNodes(state.dag)), [state.dag]);
-  const savedScope = state.layoutSession.data.renderings?.[state.chartType]?.scope;
   // File-input imports have no durable filesystem identity. Match their original
   // name and content; different files with the same name must not share a view.
   const cacheIdentity = useMemo(() => documentViewIdentity(state), [state.document.id, state.document.generation]);
-  const compound = useCompoundView(
-    state.document.id,
-    groupIds,
-    savedScope?.compound,
-    state.document.generation,
-    cacheIdentity,
-  );
+  const compound = useCompoundView(state.document.id, groupIds, undefined, state.document.generation, cacheIdentity);
   const [focusedKey, setFocusedKey] = useState<string | null>(null);
   const [typeFilter, setTypeFilter] = useState<TypeFilter>(emptyTypeFilter);
-  const [selectedTrack, setSelectedTrack] = useState("");
   const [timelineRange, setTimelineRange] = useState<TimelineTimeRange | null>(null);
   const activeTimelineRange = state.chartType === "timeline" ? timelineRange : null;
   const typeOptions = useMemo(() => (state.dag ? getGraphTypeOptions(state.dag) : []), [state.dag]);
   const activeType = typeFilter.enabled
     ? `${typeFilter.operation === "exclude" ? "Except " : ""}${typeFilter.values.join(", ") || "No types"}`
     : "";
-  const trackOptions = useMemo(() => (state.dag ? getTimelineTrackOptions(state.dag) : []), [state.dag]);
-  const activeTrack = state.chartType === "timeline" && trackOptions.includes(selectedTrack) ? selectedTrack : "";
   useEffect(() => {
-    setSelectedTrack(savedScope?.activeTrack ?? "");
-    setTimelineRange(savedScope?.timelineRange ?? null);
-    setTypeFilter(
-      savedScope?.typeFilter ?? {
-        ...emptyTypeFilter(),
-        enabled: !!savedScope?.activeType,
-        values: savedScope?.activeType ? [savedScope.activeType] : [],
-      },
-    );
+    setTimelineRange(null);
+    setTypeFilter(emptyTypeFilter());
     setFocusedKey(null);
   }, [state.document.generation]);
   const timeBasis = getTimelineClock(state.dag?.metadata).mode;
-  useEffect(() => setTimelineRange(savedScope?.timelineRange ?? null), [timeBasis]);
+  useEffect(() => setTimelineRange(null), [timeBasis]);
   useEffect(() => {
     setTypeFilter((previous) => {
       const values = previous.values.filter((type) => typeOptions.includes(type));
@@ -72,7 +54,6 @@ export function useGraphNavigation(
   function back() {
     if (state.chartType === "compound") compound.back();
     else if (activeTimelineRange) setTimelineRange(null);
-    else if (activeTrack) setSelectedTrack("");
     else if (activeType) changeType("");
     else dispatch({ type: "navigateBack" });
   }
@@ -86,7 +67,6 @@ export function useGraphNavigation(
   }
   function showAll() {
     changeType("");
-    setSelectedTrack("");
     setTimelineRange(null);
 
     if (state.chartType === "compound") {
@@ -124,9 +104,7 @@ export function useGraphNavigation(
     typeOptions,
     typeFilter,
     changeTypeFilter,
-    trackOptions,
     activeType,
-    activeTrack,
     activeTimelineRange,
     compound: { ...compound, setView: changeCompoundView },
     enterGroup,
@@ -138,10 +116,6 @@ export function useGraphNavigation(
     changeTimelineRange: (range: TimelineTimeRange | null) => {
       setFocusedKey(null);
       setTimelineRange(range);
-    },
-    changeTrack: (track: string) => {
-      setFocusedKey(null);
-      setSelectedTrack(track);
     },
   };
 }

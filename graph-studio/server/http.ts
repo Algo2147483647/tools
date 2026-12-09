@@ -74,6 +74,7 @@ export function createApplication(
         const root = await realpath(options.staticDirectory);
         let path = within(root, resolve(root, "." + decodeURIComponent(url.pathname)));
         if (url.pathname === "/") path = join(root, "index.html");
+        else if (/^\/(home|project)\/?$/.test(url.pathname)) path = join(path, "index.html");
         path = within(root, await realpath(path));
         response.setHeader("Content-Type", mime(path));
         response.end(await readFile(path));

@@ -4,16 +4,14 @@ import { parseNodeTimeline } from "../../graph/timeline/time";
 interface NodeTimeEditorProps {
   time: unknown;
   clock?: TimelineClock;
-  track: unknown;
   readOnly: boolean;
   referenceTime?: number;
-  onChange: (time: unknown, track: string) => void;
+  onChange: (time: unknown) => void;
 }
 
 /** Keep incomplete text in the draft; only Save commits and validates it. */
 export default function NodeTimeEditor({
   time,
-  track,
   readOnly,
   referenceTime,
   clock = sanitizeTimelineClock(null),
@@ -36,16 +34,14 @@ export default function NodeTimeEditor({
             ? { at: numeric(from) }
             : { start: numeric(from), end: next === "ongoing" ? null : numeric(to) }),
         };
-  const trackName = typeof track === "string" ? track : "";
   const parsed = parseNodeTimeline({ time }, referenceTime, clock);
 
   return (
     <section className="node-detail-section">
-      <h2 className="node-detail-section-title">Event time & track</h2>
+      <h2 className="node-detail-section-title">Event time</h2>
       {readOnly ? (
         <>
           <p className="node-detail-text">{parsed.label}</p>
-          <p className="node-detail-editor-hint">Track: {trackName || "Automatic"}</p>
           {parsed.status === "invalid" && <p className="node-detail-error">{parsed.message}</p>}
         </>
       ) : (
@@ -59,7 +55,7 @@ export default function NodeTimeEditor({
                 value={mode}
                 onChange={(event) => {
                   const next = event.currentTarget.value;
-                  onChange(makeTime(next, start, end), trackName);
+                  onChange(makeTime(next, start, end));
                 }}
               >
                 <option value="none">Undated</option>
@@ -67,16 +63,6 @@ export default function NodeTimeEditor({
                 <option value="range">Time interval</option>
                 {!relative && <option value="ongoing">Ongoing event</option>}
               </select>
-            </label>
-            <label>
-              Track (optional)
-              <input
-                className="node-detail-editor"
-                aria-label="Event track"
-                value={trackName}
-                placeholder="Automatic"
-                onChange={(event) => onChange(time, event.currentTarget.value)}
-              />
             </label>
             {mode !== "none" && (
               <label>
@@ -88,7 +74,7 @@ export default function NodeTimeEditor({
                   spellCheck={false}
                   placeholder={relative ? "0 / -2 / 0.5" : "1969-07-16 or 1969-07-16T13:32:00Z"}
                   value={inputValue(start)}
-                  onChange={(event) => onChange(makeTime(mode, event.currentTarget.value, end), trackName)}
+                  onChange={(event) => onChange(makeTime(mode, event.currentTarget.value, end))}
                 />
               </label>
             )}
@@ -102,7 +88,7 @@ export default function NodeTimeEditor({
                   spellCheck={false}
                   placeholder={relative ? "6" : "1969-07-24T16:50:35Z"}
                   value={inputValue(end)}
-                  onChange={(event) => onChange(makeTime("range", start, event.currentTarget.value), trackName)}
+                  onChange={(event) => onChange(makeTime("range", start, event.currentTarget.value))}
                 />
               </label>
             )}

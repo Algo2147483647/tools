@@ -97,37 +97,6 @@ function reduceGraphState(state: GraphAppState, action: GraphAction): GraphAppSt
       return bindPersistedDocument(state, "layout", action);
     }
 
-    case "timelineLayoutCommitted": {
-      if (
-        state.chartType !== "timeline" ||
-        !state.dag ||
-        action.generation !== state.document.generation ||
-        action.revision !== state.editHistory.revision ||
-        action.beforeDag !== state.dag ||
-        action.historyBase !== state.editHistory
-      )
-        return { ...state, ui: { ...state.ui, status: "Timeline changed. Arrange again." } };
-      try {
-        if (action.data.version !== 1 || !["ai", "algorithm"].includes(action.data.mode))
-          throw new Error("Invalid layout mode.");
-        return commitLayout(state, {
-          ...state.layoutSession.data,
-          renderings: { ...state.layoutSession.data.renderings, timeline: action.rendering },
-          charts: {
-            ...state.layoutSession.data.charts,
-            timeline: {
-              version: 1,
-              mode: action.data.mode,
-            },
-          },
-        });
-      } catch (error) {
-        return {
-          ...state,
-          ui: { ...state.ui, status: error instanceof Error ? error.message : "Invalid timeline layout." },
-        };
-      }
-    }
     case "layoutSessionChanged": {
       if (action.generation !== state.document.generation || !state.dag) return state;
       try {

@@ -7,7 +7,7 @@ export type Basemap = { coast: FeatureCollection };
 export type DrawLayer = Region & { geometry: Geometry; lines: MultiLineString };
 export type MapFrame = {
   width: number; height: number; dpr: number; distance: number; fov: number;
-  lon: number; lat: number; selected: string;
+  lon: number; lat: number; selected: string; highlightedTerritory?: string;
 };
 export type CappedFeature = { feature: Feature; center: [number, number, number]; radius: number };
 export type PreparedBasemap = { land: CappedFeature[]; coast: CappedFeature[] };
@@ -84,15 +84,17 @@ export function drawMap(ctx: Context, map: PreparedBasemap | null, layers: DrawL
   trace(visibleFeatures(map.coast, frame)); ctx.stroke();
   timings.coastMs = performance.now() - phaseStart;
   phaseStart = performance.now();
-  for (const r of layers) {
+  const orderedLayers = frame.highlightedTerritory ? [...layers].sort((a, b) => Number(a.key === frame.highlightedTerritory) - Number(b.key === frame.highlightedTerritory)) : layers;
+  for (const r of orderedLayers) {
+    const highlighted = r.key === frame.highlightedTerritory;
     let mark = performance.now();
-    ctx.fillStyle = r.color; ctx.globalAlpha = r.polityId === frame.selected ? 0.74 : 0.45;
+    ctx.fillStyle = r.color; ctx.globalAlpha = highlighted ? 0.92 : r.polityId === frame.selected ? (frame.highlightedTerritory ? 0.35 : 0.74) : 0.45;
     trace(r.geometry);
     let pathMs = performance.now() - mark;
     mark = performance.now();
     ctx.fill(); ctx.globalAlpha = 1;
     let paintMs = performance.now() - mark;
-    ctx.strokeStyle = r.color; ctx.lineWidth = (r.polityId === frame.selected ? 1 : 0.7) * dpr;
+    ctx.strokeStyle = highlighted ? '#28251f' : r.color; ctx.lineWidth = (highlighted ? 2.5 : r.polityId === frame.selected ? 1 : 0.7) * dpr;
     ctx.setLineDash(r.territory.controlType === 'claimed' ? [5 * dpr, 3 * dpr] : r.territory.controlType === 'contested' ? [2 * dpr, 3 * dpr] : []);
     mark = performance.now();
     trace(r.lines);

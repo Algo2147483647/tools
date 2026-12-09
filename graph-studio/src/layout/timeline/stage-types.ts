@@ -40,7 +40,6 @@ export interface StageTimelineNode {
   clippedEnd?: boolean;
   ongoing: boolean;
   precision: TimelinePrecision | null;
-  track: string;
   lane: number;
   startY: number;
   endY: number;
@@ -69,7 +68,6 @@ export interface StageTimelineData {
   orientation?: "vertical" | "horizontal";
   clock?: TimelineClock;
   relativeTickStep?: number;
-  layout?: TimelineViewSettings["layout"];
   edgeRouting?: TimelineViewSettings["edgeRouting"];
   axisMap?: TimelineAxisMap;
   tickInterval?: TimelineTickInterval;
@@ -83,7 +81,5 @@ export interface StageTimelineData {
   /** Pixels per millisecond for calendar time; pixels per declared unit for relative time. */
   pixelsPerUnit: number;
   ticks: { time: number; y: number; label: string }[];
-  /** Track x/width describe the complete header and content extent, not marker centers. */
-  tracks: { id: string; label: string; x: number; width: number; color: string }[];
   undatedY: number | null;
 }

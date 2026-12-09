@@ -17,7 +17,6 @@ import { compoundLayoutSuite } from "./compoundLayout.test";
 import { compoundLayoutPlanSuite } from "./compoundLayoutPlan.test";
 import { compoundRoutingSuite } from "./compoundRouting.test";
 import { compoundRoutingIntentSuite } from "./compoundRoutingIntent.test";
-import { compoundAiHarnessSuite } from "./compoundAiHarness.test";
 import { consoleSuite } from "./console.test";
 import { documentSessionSuite } from "./documentSession.test";
 import { europeHistorySuite } from "./europeHistory.test";
@@ -42,8 +41,7 @@ import { stateSuite } from "./state.test";
 import { stylePipelineSuite } from "./stylePipeline.test";
 import { timelineSuite } from "./timeline.test";
 import { timelineAxisSuite } from "./timelineAxis.test";
-import { timelineFlowSuite } from "./timelineFlow.test";
-import { timelineLayoutSuite } from "./timelineLayout.test";
+import { timelinePlacementSuite } from "./timelinePlacement.test";
 import { timelinePresetsSuite } from "./timelinePresets.test";
 import { timelineRelativeSuite } from "./timelineRelative.test";
 import { timelineRenderingSuite } from "./timelineRendering.test";
@@ -62,12 +60,10 @@ async function main() {
     styleFilesSuite,
     layoutPersistenceSuite,
     appearanceContractSuite,
-    timelineLayoutSuite,
     layoutWorkflowSuite,
     compoundLayoutPlanSuite,
     compoundRoutingSuite,
     compoundRoutingIntentSuite,
-    compoundAiHarnessSuite,
     spatialSuite,
     stylePipelineSuite,
     compoundSuite,
@@ -96,7 +92,7 @@ async function main() {
     mathematicsSuite,
     timelineRelativeSuite,
     timelineAxisSuite,
-    timelineFlowSuite,
+    timelinePlacementSuite,
     timelineViewSuite,
     chinaHistorySuite,
     europeHistorySuite,

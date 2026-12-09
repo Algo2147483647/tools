@@ -231,8 +231,7 @@
         "define": "Agree on scope",
         "time": {
           "at": "2026-05-01"
-        },
-        "track": "Delivery"
+        }
       },
       "build": {
         "title": "Build",
@@ -241,8 +240,7 @@
         "time": {
           "start": "2026-05-02",
           "end": "2026-05-04"
-        },
-        "track": "Delivery"
+        }
       },
       "review": {
         "title": "Review and approval",
@@ -250,8 +248,7 @@
         "define": "Check acceptance criteria",
         "time": {
           "at": "2026-05-03"
-        },
-        "track": "Quality"
+        }
       },
       "ship": {
         "title": "Release",
@@ -259,8 +256,7 @@
         "define": "Ship the approved result",
         "time": {
           "at": "2026-05-05"
-        },
-        "track": "Delivery"
+        }
       },
       "verify": {
         "title": "Verification",
@@ -269,8 +265,7 @@
         "time": {
           "start": "2026-05-02T12:00:00Z",
           "end": "2026-05-03T12:00:00Z"
-        },
-        "track": "Quality"
+        }
       }
     },
     "edges": [
@@ -314,7 +309,11 @@
         "dimensions": 3,
         "coordinateSystem": "cartesian",
         "angleUnit": "degrees",
-        "axes": ["X", "Y", "Z"],
+        "axes": [
+          "X",
+          "Y",
+          "Z"
+        ],
         "unit": "m"
       }
     },
@@ -323,7 +322,11 @@
         "title": "Origin",
         "type": "Reference",
         "define": "Reference coordinate",
-        "space": [0, 0, 0],
+        "space": [
+          0,
+          0,
+          0
+        ],
         "spatialStyle": {
           "radius": 6,
           "label": true
@@ -333,7 +336,11 @@
         "title": "Sample A",
         "type": "Measurement",
         "define": "Measured position",
-        "space": [3, 1, 1],
+        "space": [
+          3,
+          1,
+          1
+        ],
         "spatialStyle": {
           "radius": 5,
           "label": true
@@ -343,7 +350,11 @@
         "title": "Sample B",
         "type": "Measurement",
         "define": "Missing reading",
-        "space": [1, 3, 2],
+        "space": [
+          1,
+          3,
+          2
+        ],
         "spatialStyle": {
           "radius": 5,
           "hollow": true,
@@ -354,7 +365,11 @@
         "title": "Target",
         "type": "Target",
         "define": "Projected destination",
-        "space": [4, 4, 3],
+        "space": [
+          4,
+          4,
+          3
+        ],
         "spatialStyle": {
           "radius": 7,
           "opacity": 0.6,

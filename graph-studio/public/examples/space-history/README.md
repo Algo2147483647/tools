@@ -12,19 +12,18 @@ Select a canvas from the workspace graph list. Each opens in Timeline mode. Math
 
 Follow logic and computation, symbolic reasoning, cognitive architectures, neural networks, probability and causality, reinforcement learning, embodiment and world models, foundation models, reasoning and agents, open-ended learning, research infrastructure, evaluation, and alignment. Each event includes its historical account, significance, limitations, contributors, date precision and source links. Thirteen strand guides explain the interacting research programs; the overview connects them across eight historical periods.
 
-The AGI canvas uses an adaptive vertical axis to keep dense periods readable. Spacing is not proportional to elapsed time; choose a linear axis to compare durations. Filter with **Track**, **Type**, and **Time range**, and double-click events for details. Reading-order links, concrete dependencies and conceptual references have distinct meanings. This is a systematic selection of principal research lineages, with a snapshot compiled on October 21, 2026; the latest included event is October 9, 2026.
+The AGI canvas uses an adaptive vertical axis to keep dense periods readable. Spacing is not proportional to elapsed time; choose a linear axis to compare durations. Filter with **Type** and **Time range**, and double-click events for details. Reading-order links, concrete dependencies and conceptual references have distinct meanings. This is a systematic selection of principal research lineages, with a snapshot compiled on October 21, 2026; the latest included event is October 9, 2026.
 
 ## World space history
 
 Explore **298 nodes** and **408 relationships** in the space-history timeline, spanning eight themes. Its historical snapshot ends on **2025-12-31**.
 
-**space-history.json** opens with the entire corpus. Use **Type**, **Track** and **Time range** to focus within this one graph, then **Show all events** to restore the full history. To inspect Apollo 11, select the crewed lunar theme and July 16–24, 1969; Eagle and Columbia retain their parallel activity and later docking.
+**space-history.json** opens with the entire corpus. Use **Type** and **Time range** to focus within this one graph, then **Show all events** to restore the full history. To inspect Apollo 11, select the crewed lunar theme and July 16–24, 1969; Eagle and Columbia retain their parallel activity and later docking.
 
 ## Read the spaceflight timeline
 
 - A dot is a dated milestone; a thick bar is one named continuous interval. Each remains a graph node.
 - Time spacing is proportional. Zoom into dense periods to read individual events, or filter by theme and date.
-- Thematic tracks are editorial lanes, not spacecraft or national ownership. Agency and country context appears in the node details. Apollo 11 has explicit vehicle tracks.
 - Thin lines carry their own relationship labels. Chronology is not causality; two adjacent dates need not represent a technical dependency.
 - Date-only values have day precision. Apollo 11 carries finer UTC timestamps.
 - No open-ended bar claims a historical mission is still operating; active spacecraft are represented by completed phases and past milestones.

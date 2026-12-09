@@ -1,6 +1,7 @@
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { readFile } from "node:fs/promises";
+import { fileURLToPath } from "node:url";
 
 const jsonImportModule =
   /[\\/](?:schema[\\/](?:appearance|document)[\\/][^\\/]+|components[\\/]settings[\\/]previewModel)\.ts$/;
@@ -20,6 +21,13 @@ function jsonImportPlugin(): Plugin {
 }
 
 export default defineConfig({
+  build: {
+    rollupOptions: {
+      input: ["index.html", "home/index.html", "project/index.html"].map((path) =>
+        fileURLToPath(new URL(path, import.meta.url)),
+      ),
+    },
+  },
   worker: { plugins: [jsonImportPlugin()] },
   plugins: [jsonImportPlugin(), react()],
   optimizeDeps: {

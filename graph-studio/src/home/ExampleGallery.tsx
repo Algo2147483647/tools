@@ -1,4 +1,4 @@
-import { EXAMPLE_WORKSPACES } from "../../workspace/examples";
+import { EXAMPLE_WORKSPACES } from "../workspace/examples";
 
 export default function ExampleGallery({ onOpen, busy }: { onOpen: (id: string) => void; busy: boolean }) {
   return (

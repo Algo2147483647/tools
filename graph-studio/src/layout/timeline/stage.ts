@@ -1,6 +1,6 @@
 import type { NodeKey } from "../../graph/types";
 import type { StageData } from "../shared/types";
-import { TRACK_GAP, type TimelineArrangement } from "./arrange";
+import { type TimelineArrangement } from "./arrange";
 import { routeTimelineEdge } from "./edge-routing";
 import { timelineLabelBox } from "./labels";
 import { compareEntries } from "./ordering";
@@ -10,11 +10,9 @@ import { getTimelineAxisTicks } from "./ticks";
 export function assembleTimelineStage(context: PreparedTimeline, arrangement: TimelineArrangement): StageData {
   const {
     dag,
-    appearance,
     settings,
     clock,
     relative,
-    flow,
     filtered,
     theme,
     selection,
@@ -29,8 +27,8 @@ export function assembleTimelineStage(context: PreparedTimeline, arrangement: Ti
     scale,
     tickInterval,
   } = context;
-  const { nodeMap, stageTracks, axisX, trackX, lastLabelBottom, flowWidth, undatedY } = arrangement;
-  let stageWidth = Math.max(600, flow ? flowWidth : trackX - TRACK_GAP * appearance.nodes.spread + 64);
+  const { nodeMap, axisX, lastLabelBottom, width, undatedY } = arrangement;
+  let stageWidth = Math.max(600, width);
   let stageHeight = Math.max(360, lastLabelBottom + 80);
   const nodes = entries
     .slice()
@@ -44,7 +42,7 @@ export function assembleTimelineStage(context: PreparedTimeline, arrangement: Ti
     );
   }
   const edges = sourceEdges.map((edge, index) =>
-    routeTimelineEdge(edge, index, nodeMap, stageTracks, axisMap, warnings, settings.edgeRouting),
+    routeTimelineEdge(edge, index, nodeMap, axisMap, warnings, settings.edgeRouting),
   );
   for (const edge of edges)
     for (const point of edge.points ?? []) {
@@ -68,19 +66,13 @@ export function assembleTimelineStage(context: PreparedTimeline, arrangement: Ti
       nodes,
       edges,
       connectedKeysByNode,
-      lanes: stageTracks.map((track, layer) => ({
-        layer,
-        label: track.label,
-        x: track.x + track.width / 2,
-        width: track.width,
-      })),
+      lanes: [],
       stageWidth,
       stageHeight,
       warnings,
       timeline: {
         clock,
         relativeTickStep: settings.relativeTickStep,
-        layout: settings.layout,
         edgeRouting: settings.edgeRouting,
         axisMap,
         tickInterval,
@@ -101,7 +93,6 @@ export function assembleTimelineStage(context: PreparedTimeline, arrangement: Ti
               settings.relativeTickStep,
             )
           : [],
-        tracks: stageTracks,
         undatedY,
         timeZone: relative ? null : "UTC",
       },

@@ -157,7 +157,7 @@ export const appearanceContractSuite = defineSuite("Appearance contract", [
           assert.equal(catalog.find((item) => item.id === `style.appearance.${path}`)?.group, "Nodes");
         Object.assign(style.timeline!, {
           orientation: "horizontal",
-          layout: "flow",
+
           edgeRouting: "direct",
           axis: "linear",
           tickStep: 7,

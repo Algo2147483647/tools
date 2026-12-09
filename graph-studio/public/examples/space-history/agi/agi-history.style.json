@@ -75,10 +75,7 @@
         "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
         "--dag-axis-font-weight": "400",
         "--dag-axis-font-style": "normal",
-        "--dag-track-font-size": "12px",
         "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-        "--dag-track-font-weight": "600",
-        "--dag-track-font-style": "normal",
         "--dag-flow-active-opacity": "0.8",
         "--dag-flow-muted-opacity": "0.12",
         "--dag-timeline-muted-opacity": "0.28",
@@ -181,10 +178,8 @@
       }
     },
     "timeline": {
-      "layout": "flow",
       "orientation": "vertical",
       "edgeRouting": "avoid",
-      "colorBy": "track",
       "typeColors": {},
       "intervalWidth": 36,
       "intervalTitle": "outside",

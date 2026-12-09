@@ -33,7 +33,6 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
         edges: [{ id: "link", source: "bar", target: "point", metadata: { timeline: { sourceTime: 5 } } }],
       });
       const settings = sanitizeTimelineSettings({
-        colorBy: "type",
         intervalTitle: "inside",
         intervalTextColorMode: "event",
         pointMarker: { shape: "square", size: 22, fill: "#112233", borderColor: "#abcdef", borderWidth: 3 },
@@ -116,9 +115,9 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
       assert.doesNotMatch(intervalText, /Interval fill style/);
     },
   ),
-  defineTest("zero cross-axis spread makes adjacent bars touch in tracks, flow, and explicit rows", () => {
+  defineTest("zero cross-axis spread makes adjacent bars touch with automatic and explicit rows", () => {
     for (const orientation of ["horizontal", "vertical"] as const) {
-      for (const layout of ["tracks", "flow"] as const) {
+      {
         for (const rows of [false, true]) {
           for (const width of [8, 36, 80]) {
             const dag = normalizeDagInput({
@@ -139,7 +138,6 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
               appearance: { ...DEFAULT_GRAPH_APPEARANCE, nodes: { ...DEFAULT_GRAPH_APPEARANCE.nodes, spread: 0 } },
               timelineSettings: {
                 orientation,
-                layout,
                 intervalWidth: width,
                 intervalTitle: "inside",
               },
@@ -211,7 +209,7 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
       edges: [],
     });
     const nodes = buildStageData({ dag, selection: { type: "full" } })!;
-    const timeline = buildTimelineStage({ dag, selection: { type: "full" }, timelineSettings: { colorBy: "type" } })!;
+    const timeline = buildTimelineStage({ dag, selection: { type: "full" }, timelineSettings: {} })!;
     for (const node of timeline.nodes) {
       assert.deepEqual(node.colorTokens, nodes.nodeMap[node.key].colorTokens);
       assert.equal(node.timeline!.color, node.colorTokens!.pinCore);
@@ -220,14 +218,14 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
     assert.deepEqual(filtered.nodeMap.b.colorTokens, nodes.nodeMap.b.colorTokens);
     assert.notEqual(timeline.nodeMap.a.timeline!.color, timeline.nodeMap.b.timeline!.color);
   }),
-  defineTest("Type colors cross tracks, survive filtering and exports without changing geometry", () => {
+  defineTest("Type colors survive filtering and exports without changing geometry", () => {
     const dag = normalizeDagInput({
       format: "graph-studio",
       version: 3,
       nodes: {
-        a: { type: "Period", track: "First", time: { start: "2000", end: "2004" } },
-        b: { type: "Period", track: "Second", time: { at: "2001" } },
-        c: { type: "Other", track: "First", time: { at: "2002" } },
+        a: { type: "Period", time: { start: "2000", end: "2004" } },
+        b: { type: "Period", time: { at: "2001" } },
+        c: { type: "Other", time: { at: "2002" } },
         d: { time: { at: "2003" } },
       },
       edges: [{ id: "ab", source: "a", target: "b" }],
@@ -235,23 +233,22 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
     const settings = sanitizeTimelineSettings(
       JSON.parse(
         JSON.stringify({
-          colorBy: "type",
           typeColors: { Period: "#6c8ebf", Other: "rgba(10, 20, 30, 0.5)" },
         }),
       ),
     );
     assert.throws(() => sanitizeTimelineSettings({ typeColors: { invalid: "url(evil)" } }), /color/);
     for (const orientation of ["horizontal", "vertical"] as const) {
-      for (const layout of ["tracks", "flow"] as const) {
+      {
         const stage = buildTimelineStage({
           dag,
           selection: { type: "full" },
-          timelineSettings: { ...settings, orientation, layout },
+          timelineSettings: { ...settings, orientation },
         })!;
         const trackStage = buildTimelineStage({
           dag,
           selection: { type: "full" },
-          timelineSettings: { ...settings, orientation, layout, colorBy: "track" },
+          timelineSettings: { ...settings, orientation },
         })!;
         assert.equal(stage.nodeMap.a.timeline!.color, "#6c8ebf");
         assert.equal(stage.nodeMap.b.timeline!.color, "#6c8ebf");
@@ -274,7 +271,7 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
     }
     assert.equal(timelineTypeColor("Period", {}), timelineTypeColor("Period", { Other: "#000000" }));
     assert.match(timelineTypeColor("__proto__", {}), /^hsla\(/);
-    assert.throws(() => sanitizeTimelineSettings({ colorBy: "invalid", typeColors: [] }), /expected/);
+    assert.throws(() => sanitizeTimelineSettings({ typeColors: [] }), /expected/);
   }),
   defineTest("interval appearance survives sanitizing and stays separate from instant text", () => {
     const settings = sanitizeTimelineSettings(
@@ -319,24 +316,6 @@ export const timelineRenderingSuite = defineSuite("Timeline rendering", [
     }
     for (const invalid of [{ intervalRadius: -1 }, { intervalBorderWidth: NaN }, { intervalTextColor: "url(evil)" }])
       assert.throws(() => sanitizeTimelineSettings(invalid));
-  }),
-  defineTest("track headings follow explicit rows instead of allocated track positions", () => {
-    const dag = normalizeDagInput({
-      format: "graph-studio",
-      version: 3,
-      nodes: {
-        a: { track: "First", space: 4, time: { at: "2000" } },
-        b: { track: "Second", space: 1, time: { at: "2001" } },
-      },
-      edges: [],
-    });
-    for (const orientation of ["horizontal", "vertical"] as const) {
-      const stage = buildTimelineStage({ dag, selection: { type: "full" }, timelineSettings: { orientation } })!;
-      for (const track of stage.timeline!.tracks) {
-        const node = stage.nodes.find((node) => node.timeline!.track === track.id)!;
-        assert.equal(track.x + 10, orientation === "horizontal" ? node.y : node.x);
-      }
-    }
   }),
   defineTest("labels render above markers and edges with translucent backgrounds and one accessible control", () => {
     const dag = normalizeDagInput({

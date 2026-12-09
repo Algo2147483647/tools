@@ -89,33 +89,6 @@
   opacity: 0.45;
   cursor: default;
 }
-.layout-ai-form {
-  display: grid;
-  gap: 10px;
-  margin-top: 18px;
-}
-.layout-ai-form > label {
-  font-weight: 600;
-}
-.layout-ai-form textarea {
-  min-height: 100px;
-  max-height: 260px;
-  resize: vertical;
-  line-height: 1.6;
-}
-.layout-ai-form textarea::placeholder {
-  color: var(--text-soft);
-}
-.layout-ai-form .layout-actions {
-  margin-top: 0;
-}
-.layout-model {
-  flex: 1;
-  min-width: 100px;
-  color: var(--studio-muted);
-  font-size: 11px;
-  overflow-wrap: anywhere;
-}
 .layout-status,
 .layout-warning {
   margin: 14px 0 0;

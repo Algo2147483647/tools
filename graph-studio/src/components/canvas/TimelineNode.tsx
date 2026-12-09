@@ -95,7 +95,6 @@ export default function TimelineNode({
       data-interval-text-color={time.intervalTextColorMode ?? "theme"}
       data-interval-border={time.intervalBorder ?? "auto"}
       data-time-status={time.status}
-      data-track={time.track}
       data-clipped-start={time.clippedStart || undefined}
       data-clipped-end={time.clippedEnd || undefined}
       style={
@@ -133,7 +132,6 @@ export default function TimelineNode({
         {[
           node.title,
           time.label,
-          time.track,
           time.clippedStart ? "Starts before the displayed range" : "",
           time.clippedEnd ? "Continues after the displayed range" : "",
           node.detail,

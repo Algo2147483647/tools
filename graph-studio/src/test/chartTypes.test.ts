@@ -1,10 +1,10 @@
+import { isTimelineDocument } from "../graph/timeline/view";
 import assert from "node:assert/strict";
 import { sanitizeGraphAppearance } from "../schema/appearance/defaults";
 import { applyGraphCommand } from "../graph/commands";
 import { normalizeDagInput } from "../graph/normalize";
 import { serializeDag } from "../graph/serialize";
 import { getInitialSelection } from "../graph/selectors";
-import { getTimelineTrackOptions, isTimelineDocument, projectGraphByTimelineTrack } from "../graph/timeline/view";
 import { getTimelineEditError, getTimelineReferenceTime } from "../graph/timeline/editing";
 import { parseTimelineRangeInput, timelineRangeDates } from "../graph/timeline/range";
 import { projectGraphByType } from "../graph/typeFilter";
@@ -106,7 +106,6 @@ export const chartTypesSuite = defineSuite("chart types and independent styles",
     };
     const timeline = graphReducer(original, { type: "chartTypeChanged", chartType: "timeline" });
     assert.equal(timeline.chartType, "timeline");
-    assert.equal(getGraphRenderMode(timeline.chartType, timeline.layout.mode), "timeline");
     assert.equal(timeline.dag, original.dag);
     assert.equal(timeline.selection, original.selection);
     assert.equal(timeline.editHistory, original.editHistory);
@@ -114,15 +113,15 @@ export const chartTypesSuite = defineSuite("chart types and independent styles",
     assert.equal(returned.layout.mode, "dagre");
     assert.equal(returned.dag, original.dag);
   }),
-  defineTest("timeline type and track filters never bridge hidden historical events", () => {
+  defineTest("timeline type filters never bridge hidden historical events", () => {
     const source = normalizeDagInput({
       format: "graph-studio",
       version: 3,
       nodes: {
-        A: { track: " Mission ", type: "show" },
-        B: { track: "Other", type: "hide" },
-        C: { track: "Mission", type: "show" },
-        constructor: { track: "Other", type: "hide" },
+        A: { type: "show" },
+        B: { type: "hide" },
+        C: { type: "show" },
+        constructor: { type: "hide" },
       },
       edges: [
         { id: "ab", source: "A", target: "B" },
@@ -131,17 +130,15 @@ export const chartTypesSuite = defineSuite("chart types and independent styles",
       ],
     });
     const snapshot = serializeDag(source);
-    assert.deepEqual(getTimelineTrackOptions(source), ["Mission", "Other"]);
     const byType = projectGraphByType(source, "show", "timeline");
-    const byTrack = projectGraphByTimelineTrack(source, "Mission");
-    for (const view of [byType, byTrack]) {
+    {
+      const view = byType;
       assert.deepEqual(Object.keys(view.nodes), ["A", "C"]);
       assert.equal(view.edges.length, 0);
     }
     assert.deepEqual(serializeDag(source), snapshot);
-    assert.equal(projectGraphByTimelineTrack(source, ""), source);
   }),
-  defineTest("timeline time edits validate before committing and undo with their track", () => {
+  defineTest("timeline time edits validate before committing and support undo", () => {
     const source = graph();
     const before = { ...initialGraphAppState, dag: source, selection: { type: "full" as const } };
     for (const time of [
@@ -157,7 +154,7 @@ export const chartTypesSuite = defineSuite("chart types and independent styles",
     const result = applyGraphCommand(source, {
       type: "updateNodeFields",
       key: "A",
-      fields: { time, track: "Mission" },
+      fields: { time },
     });
     const changed = graphReducer(before, prepareGraphTransaction(before, [result], "Set event time")!);
     assert.deepEqual(changed.dag!.nodes.A.time, time);
@@ -166,7 +163,6 @@ export const chartTypesSuite = defineSuite("chart types and independent styles",
     assert.equal(undone.dag, source);
     const redone = graphReducer(undone, { type: "redoRequested" });
     assert.deepEqual(redone.dag!.nodes.A.time, time);
-    assert.equal(redone.dag!.nodes.A.track, "Mission");
     assert.deepEqual(normalizeDagInput(serializeDag(redone.dag!)).nodes.A.time, time);
   }),
   defineTest("timeline preferences survive reload and appearance undo stays isolated", () => {
@@ -213,7 +209,7 @@ export const chartTypesSuite = defineSuite("chart types and independent styles",
     const updated = applyGraphCommand(source, {
       type: "updateNodeFields",
       key: "A",
-      fields: { title: "New", time, track: "Imported" },
+      fields: { title: "New", time },
     }).dag;
     assert.deepEqual(updated.nodes.A.time, time);
     assert.equal(updated.nodes.A.title, "New");

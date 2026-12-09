@@ -3,7 +3,6 @@ import { readFile } from "node:fs/promises";
 import { normalizeDagInput } from "../graph/normalize";
 import { serializeDag } from "../graph/serialize";
 import { parseNodeTimeline, parseTimelineDate } from "../graph/timeline/time";
-import { projectGraphByTimelineTrack } from "../graph/timeline/view";
 import { buildTimelineStage } from "../layout/timeline/layout";
 import { discoverWorkspace } from "../workspace/discovery";
 import { loadExampleWorkspace } from "../workspace/examples";
@@ -20,7 +19,6 @@ export const agiHistorySuite = defineSuite("AGI research history", [
       const graph = await read();
       assert.equal(graph.title, "History of AGI Research");
       assert.equal(Object.keys(graph.nodes).length, 256);
-      assert.equal(new Set(Object.values(graph.nodes).map((node: any) => node.track)).size, 13);
       assert.equal(graph.metadata.latestIncludedDate, "2026-10-09");
       assert.doesNotMatch(JSON.stringify(graph), /[\u3400-\u9fff]/);
       for (const [id, node] of Object.entries(graph.nodes) as [string, any][]) {
@@ -101,7 +99,6 @@ export const agiHistorySuite = defineSuite("AGI research history", [
       assert.equal(Object.values(graph.nodes).filter((node: any) => node.time.at).length, 231);
       assert.equal(intervals.filter(([, node]: [string, any]) => node.type === "Research program").length, 5);
       assert.equal(intervals.filter(([, node]: [string, any]) => node.type === "Research phase").length, 20);
-      assert.equal(new Set(intervals.map(([, node]: [string, any]) => node.track)).size, 13);
       for (const [id, raw] of intervals) {
         const node = raw as any;
         const time = parseNodeTimeline(node);
@@ -131,13 +128,13 @@ export const agiHistorySuite = defineSuite("AGI research history", [
       assert.match(graph.nodes["phase-reasoning-agents"].precision, /evidence cutoff/);
     },
   ),
-  defineTest("the complete timeline and every individual strand have finite layouts", async () => {
+  defineTest("the complete timeline have finite layouts", async () => {
     const graph = await read();
     const dag = normalizeDagInput(graph);
     const style = await read("agi/agi-history.style.json");
     assert.equal(style.chartType, "timeline");
-    const tracks = [...new Set(Object.values(graph.nodes).map((node: any) => node.track as string))];
-    for (const view of [dag, ...tracks.map((track) => projectGraphByTimelineTrack(dag, track))]) {
+    {
+      const view = dag;
       const stage = buildTimelineStage({
         dag: view,
         selection: { type: "full" },

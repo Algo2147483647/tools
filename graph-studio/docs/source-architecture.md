@@ -32,7 +32,7 @@ src/
     fields.ts       Shared schema-table field contracts and ordering
     styleProtocol.ts  Style document envelope and validation
   graph/            Graph contracts, normalization, serialization and edits
-  layout/           Chart-family algorithms, AI layout rules and workers
+  layout/           Chart-family algorithms and workers
   viewport/         Zoom, pan, camera geometry and DOM measurement
   ai/               Provider transport, editing protocol, context and sessions
   console/          Validated operations and isolated execution
@@ -51,7 +51,7 @@ src/
 
 `StudioView` composes the page. `StudioDialogs` and `StudioSettings` wire their respective surfaces. `StudioView` owns the active console tab and passes the workbench as content to `console/ConsoleWindow`. `ChartLayoutControls` is used only by Settings → Layout; the Workbench has no layout controls. `MethodTabs` supplies accessible switching; `LayoutRules` renders three-line rule tables. `components/workbench/Workbench.tsx` composes the current-view summary, chart-specific controls and shared `TypeFilterControls`; `styles/workbench.css` owns their responsive cards. Domain controls stay under `compound`, `timeline` and `spatial`. The console owns floating-window geometry, tab navigation and focus, with Console / Workbench / Protocols pages. There is no separate workbench floating window or open state.
 
-General contains current-view exports and current-session details. File opening, creation and recent locations belong to the home screen. Appearance text controls belong to Nodes or Edges; timeline axis and track typography belong to Canvas. Schema groups also determine search and section resets.
+General contains current-view exports and current-session details. File opening, creation and recent locations belong to the home screen. Appearance text controls belong to Nodes or Edges; timeline axis typography belong to Canvas. Schema groups also determine search and section resets.
 
 `nodes/useNodeDraft.ts` owns field/JSON draft synchronization and save validation. `nodeDraft.ts` contains draft conversion; the reusable node JSON codec lives in `graph/nodeJson.ts`. Settings navigation and chapter rendering stay separate from modal lifecycle. A single canvas-level right-click handler in `StudioView` opens the console; renderers carry no menu callbacks. Node-detail saves go directly through graph transactions.
 
@@ -73,7 +73,7 @@ The `schema-json-import` Vite compatibility plugin handles JSON import attribute
 
 Durable layout data belongs to `graph/compound/layoutData.ts` and `graph/timeline/layoutData.ts`. Serializable compound geometry belongs to `graph/compound/geometry.ts`. Layout algorithms consume those contracts; graph mutations do not import layout engines. `graph/serialize.ts` owns both document serialization and formatted JSON output.
 
-`app/layout/workerJob.ts` owns request IDs, timeout, cancellation and worker cleanup. Compound and timeline hooks retain document/view freshness checks and application rules. The compound and timeline AI workflows let the model evaluate and select arrangements; the selected result applies directly. `schema/layoutGeometry.ts` owns independent rendering serialization/restoration. Text measurement and its browser Canvas fallback are colocated under `layout/shared/` because layout owns the font contract.
+`app/layout/workerJob.ts` owns request IDs, timeout, cancellation and worker cleanup. Chart layout hooks retain document and view freshness checks and reuse calculated geometry. Text measurement and its browser Canvas fallback are colocated under `layout/shared/` because layout owns the font contract.
 
 ## Browser access and viewport
 
@@ -87,7 +87,6 @@ Durable layout data belongs to `graph/compound/layoutData.ts` and `graph/timelin
 
 `ai/transport/` owns provider-native tool conversations, streaming and configuration. `ai/tools/catalog.ts` is the shared tool/schema/capability catalog used by provider declarations, runtime validation and the Protocols tab. `tools/loop.ts` owns sequential call/result pairing, budgets, cancellation and stale-snapshot checks. `context/packet.ts` supplies bounded structured context; `protocol/editingPrompt.ts` supplies the editing policy. There are no text-command parsers or legacy response adapters.
 
-AI layout rules belong to their chart family under `layout/compound/ai/` and `layout/timeline/ai/`. Each chart family supplies a compact schema, bounded context and semantic validation. Both use `layout/shared/ai/request.ts` for completion checks and a single correction budget, and shared provider transport; algorithm and worker modules do not import network request entry points.
 
 Session persistence handles storage and serialization, while recovery interprets stored state. Recovery sanitizers and model-response parsers have different contracts.
 

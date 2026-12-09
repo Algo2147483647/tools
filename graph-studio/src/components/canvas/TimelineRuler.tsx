@@ -69,14 +69,6 @@ export function TimelineRuler({
         >
           {caption} →
         </text>
-        {timeline.tracks.map((track) => (
-          <g
-            key={track.id}
-            transform={`translate(${viewport.left + 8 / scale},${track.x - 12 / scale}) scale(${1 / scale})`}
-          >
-            <text className="timeline-track-label">{track.label}</text>
-          </g>
-        ))}
       </g>
     );
   }
@@ -122,16 +114,6 @@ export function TimelineRuler({
       >
         {caption} ↓
       </text>
-      {timeline.tracks.map((track) => (
-        <g key={track.id} transform={`translate(${track.x + 10 / scale},${top + 21 / scale}) scale(${1 / scale})`}>
-          <circle cx={3} cy={-4} r={3} fill={track.color} />
-          <text className="timeline-track-label" x={12}>
-            {track.label.length > Math.max(3, Math.floor((track.width * scale - 25) / 7))
-              ? `${track.label.slice(0, Math.max(2, Math.floor((track.width * scale - 25) / 7) - 1))}…`
-              : track.label}
-          </text>
-        </g>
-      ))}
     </g>
   );
 }

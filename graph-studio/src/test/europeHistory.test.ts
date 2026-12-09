@@ -107,7 +107,6 @@ export const europeHistorySuite = defineSuite("欧洲历史独立时间画布", 
     assert.equal(stage.nodes.length, 598);
     assert.equal(stage.edges.length, 673);
     assert.equal(stage.warnings.length, 0);
-    assert.equal(stage.timeline!.layout, "flow");
     assert.equal(stage.timeline!.axisMap!.mode, "adaptive");
     assert.ok(stage.nodes.every((node) => Number.isFinite(node.x) && Number.isFinite(node.y)));
     assert.ok(stage.edges.every((edge) => !/NaN|Infinity/.test(edge.path)));

@@ -23,7 +23,6 @@ export function useAiController({
 }) {
   const [busy, setBusy] = useState(false);
   const abort = useRef<AbortController | null>(null);
-  const runningLayout = useRef(false);
   const { activity, onProgress, clear } = useAiActivity();
   const live = useRef({ state, settings, consoleController });
   live.current = { state, settings, consoleController };
@@ -66,14 +65,7 @@ export function useAiController({
         signal: controller.signal,
         request: (messages, tools) =>
           requestToolTurn(settings, SYSTEM_PROMPT, messages, tools, controller.signal, onProgress),
-        execute: async (name, args) => {
-          runningLayout.current = name === "layout_run" || name === "layout_resume";
-          try {
-            return await live.current.consoleController.runTool(name, args, readOnly, controller.signal);
-          } finally {
-            runningLayout.current = false;
-          }
-        },
+        execute: (name, args) => live.current.consoleController.runTool(name, args, readOnly, controller.signal),
         onText: (text) => live.current.consoleController.appendMessage("ai", text),
         onCall: (call) => live.current.consoleController.appendMessage("info", `AI tool: ${call.name}`),
       });
@@ -142,7 +134,6 @@ export function useAiController({
     testConnection,
     cancel: () => {
       abort.current?.abort();
-      if (runningLayout.current) void live.current.consoleController.cancelLayout();
     },
   };
 }

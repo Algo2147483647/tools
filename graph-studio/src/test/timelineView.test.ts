@@ -44,7 +44,7 @@ export const timelineViewSuite = defineSuite("Timeline view integration", [
     const base = buildTimelineStage({
       dag,
       selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
+      timelineSettings: { axis: "adaptive" },
     })!;
     const before = JSON.stringify(base);
     const range = { start: parseTimelineDate("1900")!.timestamp, end: parseTimelineDate("1920")!.timestamp };
@@ -89,7 +89,7 @@ export const timelineViewSuite = defineSuite("Timeline view integration", [
       const stage = buildTimelineStage({
         dag,
         selection: { type: "full" },
-        timelineSettings: { layout: "flow", axis },
+        timelineSettings: { axis },
       })!;
       const y = timelineTimeToY(stage.timeline!.axisMap!, parseTimelineDate("1905")!.timestamp);
       assert.equal(stage.edges[0].points![0].y, y);
@@ -116,7 +116,7 @@ export const timelineViewSuite = defineSuite("Timeline view integration", [
     const base = buildTimelineStage({
       dag,
       selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
+      timelineSettings: { axis: "adaptive" },
     })!;
     const before = JSON.stringify(base);
     const range = { start: parseTimelineDate("1900")!.timestamp, end: parseTimelineDate("1910")!.timestamp };
@@ -135,7 +135,7 @@ export const timelineViewSuite = defineSuite("Timeline view integration", [
     const base = buildTimelineStage({
       dag: document(),
       selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
+      timelineSettings: { axis: "adaptive" },
     })!;
     const filtered = projectTimelineStage(base, new Set(["a", "c"]))!;
     assert.strictEqual(filtered.timeline!.axisMap, base.timeline!.axisMap);
@@ -146,17 +146,16 @@ export const timelineViewSuite = defineSuite("Timeline view integration", [
     assert.equal(filtered.stageHeight, base.stageHeight);
     assert.equal(projectTimelineStage(base, new Set()), null);
   }),
-  defineTest("exports keep a minimal English ruler without category tracks or explanations", () => {
+  defineTest("exports keep a minimal English ruler without explanations", () => {
     const stage = buildTimelineStage({
       dag: document(),
       selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
+      timelineSettings: { axis: "adaptive" },
     })!;
     const html = renderToStaticMarkup(createElement(TimelineBackdrop, { stage }));
     assert.match(html, /TIME · UTC/);
     assert.doesNotMatch(html, /非线性|长度不代表|关系流/);
     assert.doesNotMatch(html, /timeline-cluster/);
-    assert.doesNotMatch(html, /class="timeline-track-guide"/);
     assert.deepEqual(
       stage.timeline!.ticks,
       getTimelineAxisTicks(
@@ -182,7 +181,6 @@ export const timelineViewSuite = defineSuite("Timeline view integration", [
   defineTest("timeline preferences round trip and reject invalid option values", () => {
     const prefs = getInitialGraphPagePreferences();
     prefs.chartStyles.timeline.style.timeline = sanitizeTimelineSettings({
-      layout: "flow",
       axis: "adaptive",
       tickStep: 17,
       tickUnit: "year",

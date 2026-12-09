@@ -457,39 +457,6 @@
             "label": "Axis font style",
             "charts": ["timeline"]
           },
-          "--dag-track-font-size": {
-            "kind": "string",
-            "default": "12px",
-            "group": "canvas",
-            "description": "Track font size.",
-            "format": "pixels",
-            "label": "Track font size",
-            "charts": ["timeline"]
-          },
-          "--dag-track-font-family": {
-            "kind": "string",
-            "default": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-            "group": "canvas",
-            "description": "Track font family.",
-            "label": "Track font family",
-            "charts": ["timeline"]
-          },
-          "--dag-track-font-weight": {
-            "kind": "string",
-            "default": "600",
-            "group": "canvas",
-            "description": "Track font weight.",
-            "label": "Track font weight",
-            "charts": ["timeline"]
-          },
-          "--dag-track-font-style": {
-            "kind": "string",
-            "default": "normal",
-            "group": "canvas",
-            "description": "Track font style.",
-            "label": "Track font style",
-            "charts": ["timeline"]
-          },
           "--dag-flow-active-opacity": {
             "kind": "string",
             "default": "0.8",
@@ -798,14 +765,6 @@
     "kind": "object",
     "description": "Timeline-specific geometry, event colors, markers and text settings.",
     "properties": {
-      "layout": {
-        "kind": "string",
-        "group": "layout",
-        "description": "Tracks groups by track; Flow arranges connected event chains.",
-        "enum": ["tracks", "flow"],
-        "default": "tracks",
-        "label": "Layout"
-      },
       "orientation": {
         "kind": "string",
         "group": "layout",
@@ -824,19 +783,10 @@
         "label": "Timeline edge routing",
         "keywords": "连线 路由"
       },
-      "colorBy": {
-        "kind": "string",
-        "group": "nodes",
-        "description": "Uses Track or Type categories for event color.",
-        "enum": ["track", "type"],
-        "default": "track",
-        "label": "Color by",
-        "keywords": "按 类型 着色"
-      },
       "typeColors": {
         "kind": "map",
         "group": "nodes",
-        "description": "Type-name color overrides, used only when colorBy is type.",
+        "description": "Type-name color overrides.",
         "default": {},
         "items": {
           "kind": "string",

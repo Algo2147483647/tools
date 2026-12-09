@@ -45,7 +45,7 @@ export default function Workbench(props: Pick<StudioViewProps, "session" | "view
           )}
           {state.chartType === "timeline" && (
             <section className="workbench-card">
-              <h3>Time & tracks</h3>
+              <h3>Time</h3>
               <TimelineViewControls session={props.session} viewport={viewport} />
             </section>
           )}

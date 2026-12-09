@@ -15,7 +15,6 @@ import {
   sanitizeNodeLabel,
 } from "../graph/selectors";
 import { cloneGraphDocument, projectGraphDocument, serializeDag } from "../graph/serialize";
-import { projectGraphByTimelineTrack } from "../graph/timeline/view";
 import { collectDescendantKeys } from "../graph/traversal";
 import { getGraphTypeOptions, projectGraphByType } from "../graph/typeFilter";
 import { buildLevelLayout } from "../layout/node-link/algorithms/level";
@@ -274,16 +273,6 @@ export const graphSuite = defineSuite("v3 document and graph", [
     for (const type of ["timeline", "sankey"] as const)
       assert.deepEqual(projectGraphByType(source, "show", type).edges, [source.edges[0]]);
     assert.deepEqual(projectGraphDocument(source, new Set()).nodes, Object.create(null));
-  }),
-  defineTest("track projections normalize track names and preserve the default Events track", () => {
-    const source = createGraphDocument(
-      { A: { track: " Science " }, B: { track: "Science" }, C: { track: "" }, D: {} },
-      [{ id: "ab", source: "A", target: "B" }],
-    );
-    assert.equal(projectGraphByTimelineTrack(source, ""), source);
-    assert.deepEqual(Object.keys(projectGraphByTimelineTrack(source, "Science").nodes), ["A", "B"]);
-    assert.deepEqual(Object.keys(projectGraphByTimelineTrack(source, "Events").nodes), ["C", "D"]);
-    assert.equal(projectGraphByTimelineTrack(source, "missing").edges.length, 0);
   }),
   defineTest("wide cyclic graphs retain breadth-first ordering and level coordinates", () => {
     const keys = Array.from({ length: 2000 }, (_, i) => `child-${i}`);

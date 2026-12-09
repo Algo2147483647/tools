@@ -204,7 +204,6 @@ export default function NodeDetailModal({
               <NodeTimeEditor
                 clock={getTimelineClock(graph?.metadata)}
                 time={getDraftValue("time")}
-                track={getDraftValue("track")}
                 readOnly={!isEditing}
                 referenceTime={timelineReferenceTime}
                 onChange={handleTimelineChange}
@@ -213,7 +212,7 @@ export default function NodeDetailModal({
             <div id="node-detail-fields" className="node-detail-fields">
               {fields.length ? (
                 fields
-                  .filter((field) => !showTimeEditor || !["time", "track"].includes(field.name))
+                  .filter((field) => !showTimeEditor || field.name !== "time")
                   .map((field) => (
                     <article key={field.name} className="node-detail-field">
                       <div className="node-detail-field__header">

@@ -6,8 +6,6 @@ import { type TimelineAxisMap } from "./axis";
 export interface TimelineEntry {
   key: NodeKey;
   time: ParsedTimelineTime;
-  track: string;
-  lane: number;
   startY: number;
   endY: number;
 }

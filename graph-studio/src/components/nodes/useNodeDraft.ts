@@ -68,16 +68,14 @@ export function useNodeDraft({
     return parsed.ok ? parsed.value : values[name];
   }
 
-  function handleTimelineChange(time: unknown, track: string) {
-    const nextFields = fields.filter((field) => !["time", "track"].includes(field.name));
+  function handleTimelineChange(time: unknown) {
+    const nextFields = fields.filter((field) => field.name !== "time");
     const added = buildEditableFields(currentNodeKey, {
       ...(time === undefined ? {} : { time }),
-      ...(track ? { track } : {}),
     }).filter((field) => field.name !== "key");
     nextFields.push(...added);
     const nextValues = { ...values };
     delete nextValues.time;
-    delete nextValues.track;
     for (const field of added) nextValues[field.name] = formatEditorValue(field);
     setFields(nextFields);
     setValues(nextValues);

@@ -48,10 +48,10 @@ export const nodeLinkDefaultsSuite = defineSuite("Node-link default preset", [
         /not available/,
       );
     }
-    assert.equal(
+    assert.deepEqual(
       applyAppearanceCommand(style.appearance, { type: "applyPreset", presetId: "preset-2" }, "compound").appearance
-        .nodes.widths[1],
-      240,
+        .nodes,
+      getDefaultChartStyle("compound").appearance.nodes,
     );
     assert.throws(
       () => applyAppearanceCommand(style.appearance, { type: "applyPreset", presetId: "preset-2" }, "node-link"),

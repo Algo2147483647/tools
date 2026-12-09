@@ -47,7 +47,6 @@
       "time": {
         "at": "1666"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Gottfried Wilhelm Leibniz",
       "define": "The 1666 Dissertation on Combinatorial Art explores representing concepts through elements and combinations, within a much earlier intellectual setting than computer science.",
@@ -66,7 +65,6 @@
       "time": {
         "at": "1763"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Theory",
       "contributors": "Thomas Bayes; Richard Price",
       "define": "A posthumous paper studies how observations inform an unknown probability, edited and communicated by Price.",
@@ -85,7 +83,6 @@
       "time": {
         "at": "1854"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "George Boole",
       "define": "An Investigation of the Laws of Thought develops algebraic treatment of logical relationships.",
@@ -104,7 +101,6 @@
       "time": {
         "at": "1879"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Gottlob Frege",
       "define": "The concept-script develops quantification and function-based logical notation beyond propositional operations.",
@@ -123,7 +119,6 @@
       "time": {
         "at": "1931"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Kurt Godel",
       "define": "The incompleteness results identify limitations of consistent, effectively axiomatized formal systems sufficiently expressive for arithmetic.",
@@ -143,7 +138,6 @@
         "start": "1931",
         "end": "1950"
       },
-      "track": "01 Logic computation and information",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Logic, computability, information theory and feedback provide distinct formal tools for thinking about mechanical reasoning and adaptive behavior. Turing connects these developments to an explicit question about machine intelligence.",
@@ -176,7 +170,6 @@
       "time": {
         "at": "1936"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Alonzo Church",
       "define": "Church uses formal accounts of effective calculability and establishes an unsolvability result for a decision problem of elementary number theory.",
@@ -195,7 +188,6 @@
       "time": {
         "at": "1936"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Alan M. Turing",
       "define": "On Computable Numbers models computation with abstract machines, introduces universal-machine reasoning and establishes undecidability results.",
@@ -214,7 +206,6 @@
       "time": {
         "at": "1943"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Theory",
       "contributors": "Warren McCulloch; Walter Pitts",
       "define": "Threshold-like idealized neurons and their connections are used to analyze logical properties of nervous activity.",
@@ -234,7 +225,6 @@
         "start": "1943",
         "end": "1969"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Formal networks, changing connections and trainable classifiers establish several approaches to adaptive computation. The later perceptron debate exposes limitations of particular model classes.",
@@ -267,7 +257,6 @@
       "time": {
         "at": "1948"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Theory",
       "contributors": "Claude E. Shannon",
       "define": "The communication paper uses successive approximations to English to illustrate how conditional structure changes generated sequences.",
@@ -286,7 +275,6 @@
       "time": {
         "at": "1948"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Claude E. Shannon",
       "define": "A Mathematical Theory of Communication formalizes entropy, coding and channel capacity while setting semantic interpretation aside.",
@@ -305,7 +293,6 @@
       "time": {
         "at": "1948"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Theory",
       "contributors": "Alan M. Turing",
       "define": "An unpublished-at-the-time report explores learning machines and networks of simple elements.",
@@ -324,7 +311,6 @@
       "time": {
         "at": "1948"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Norbert Wiener",
       "define": "Cybernetics studies communication, feedback and control in animals and machines within a shared mathematical perspective.",
@@ -343,7 +329,6 @@
       "time": {
         "at": "1949"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Theory",
       "contributors": "Donald O. Hebb",
       "define": "The Organization of Behavior proposes activity-dependent strengthening and cell assemblies as ingredients of learning and cognition.",
@@ -362,7 +347,6 @@
       "time": {
         "at": "1950"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Claude E. Shannon",
       "define": "Programming a Computer for Playing Chess describes evaluation functions and alternative ways to organize game-tree search.",
@@ -381,7 +365,6 @@
       "time": {
         "at": "1950"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Theory",
       "contributors": "Alan M. Turing",
       "define": "Computing Machinery and Intelligence reframes machine intelligence through an imitation game and discusses learning, education and child machines.",
@@ -400,7 +383,6 @@
       "time": {
         "at": "1951"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Method",
       "contributors": "Herbert Robbins; Sutton Monro",
       "define": "Iterative updates estimate a solution when only noisy observations are available.",
@@ -419,7 +401,6 @@
       "time": {
         "at": "1955-08-31"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Institution",
       "contributors": "John McCarthy; Marvin Minsky; Nathaniel Rochester; Claude Shannon",
       "define": "The proposal names artificial intelligence and sets out language, abstraction, neural networks, computational complexity and self-improvement as research topics.",
@@ -438,7 +419,6 @@
       "time": {
         "at": "1956"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Allen Newell; Herbert A. Simon; J. Clifford Shaw",
       "define": "The Logic Theory Machine uses symbolic expressions and heuristic search to find proofs in a formal logical domain.",
@@ -458,7 +438,6 @@
         "start": "1956",
         "end": "1973"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Theorem proving, goal-directed search, knowledge representation, language understanding and planning develop through deliberately constrained worlds and explicit representations.",
@@ -492,7 +471,6 @@
         "start": "1956-06",
         "end": "1956-08"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Research program",
       "contributors": "John McCarthy; Marvin Minsky; Nathaniel Rochester; Claude Shannon; participating researchers",
       "define": "An extended summer study brings changing groups of researchers together to explore machine intelligence. The 1955 proposal and the 1956 working period are separate historical objects.",
@@ -513,7 +491,6 @@
       "time": {
         "at": "1957"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Theory",
       "contributors": "Richard Bellman",
       "define": "Dynamic Programming systematizes decomposition of multistage decisions using state descriptions and recursive optimality relations.",
@@ -532,7 +509,6 @@
       "time": {
         "at": "1957"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Theory",
       "contributors": "Noam Chomsky",
       "define": "The book develops a formal grammatical approach to language and challenges purely local statistical accounts of syntax.",
@@ -551,7 +527,6 @@
       "time": {
         "at": "1958"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Frank Rosenblatt",
       "define": "The perceptron combines adjustable weights with a learning procedure for pattern discrimination.",
@@ -570,7 +545,6 @@
       "time": {
         "at": "1959"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Theory",
       "contributors": "John McCarthy",
       "define": "Programs with Common Sense describes a program that could accept statements, represent knowledge and reason about actions.",
@@ -589,7 +563,6 @@
       "time": {
         "at": "1959"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Allen Newell; J. Clifford Shaw; Herbert A. Simon",
       "define": "GPS uses means-ends analysis to select operations that reduce differences between a current state and a goal.",
@@ -608,7 +581,6 @@
       "time": {
         "at": "1959"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "Arthur L. Samuel",
       "define": "A checkers program improves through experience, evaluation-function adjustment and self-play.",
@@ -627,7 +599,6 @@
       "time": {
         "at": "1960"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Bernard Widrow; Marcian Hoff",
       "define": "Adaptive switching circuits use adjustable linear units and error-driven weight updates.",
@@ -646,7 +617,6 @@
       "time": {
         "at": "1960"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Method",
       "contributors": "John McCarthy",
       "define": "Recursive Functions of Symbolic Expressions formalizes core Lisp ideas through recursive functions and list-structured expressions.",
@@ -666,7 +636,6 @@
         "start": "1964",
         "end": "2007"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Algorithmic probability and description complexity inform formal models of general prediction, sequential decision-making, self-rewriting and intelligence measurement.",
@@ -697,7 +666,6 @@
       "time": {
         "at": "1964"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Ray J. Solomonoff",
       "define": "A formal theory of inductive inference weights candidate explanations using program descriptions and their lengths.",
@@ -716,7 +684,6 @@
       "time": {
         "at": "1965"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Edward Feigenbaum; Joshua Lederberg; Bruce Buchanan and collaborators",
       "define": "The project combines chemical constraints and search to infer molecular structures.",
@@ -735,7 +702,6 @@
       "time": {
         "at": "1965"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Theory",
       "contributors": "Irving John Good",
       "define": "Good discusses a conditional scenario in which a sufficiently capable machine improves machine design, potentially enabling further improvement.",
@@ -755,7 +721,6 @@
       "time": {
         "at": "1965"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Andrey Kolmogorov",
       "define": "Information content is related to the length of an effective description rather than only a probability distribution.",
@@ -775,7 +740,6 @@
         "start": "1965",
         "end": "1993"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Knowledge-intensive scientific inference develops into rule-based consultation and configuration. Common-sense projects expand the intended scope while operational experience reveals acquisition and maintenance costs.",
@@ -806,7 +770,6 @@
       "time": {
         "at": "1965"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Method",
       "contributors": "J. Alan Robinson",
       "define": "Resolution and unification organize first-order logical inference into mechanically executable proof search.",
@@ -825,7 +788,6 @@
       "time": {
         "at": "1966"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Automatic Language Processing Advisory Committee",
       "define": "Language and Machines assesses translation quality, cost and research progress, favoring further basic work and supporting tools.",
@@ -844,7 +806,6 @@
       "time": {
         "at": "1966"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "Joseph Weizenbaum",
       "define": "ELIZA generates responses through pattern matching and transformation rules; the DOCTOR script supports a therapy-like dialogue.",
@@ -864,7 +825,6 @@
         "start": "1966",
         "end": "1973"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Reports and critiques question translation progress, model limitations, formal accounts of expertise and generalization beyond restricted tasks.",
@@ -894,7 +854,6 @@
         "start": "1966",
         "end": "1972"
       },
-      "track": "07 Embodiment and world models",
       "type": "Research program",
       "contributors": "Charles Rosen; Nils Nilsson; Peter Hart; the SRI team",
       "define": "The SRI project integrates visual perception, world representation, planning and mobile action through repeated engineering and experiments. Search and planning methods develop within this sustained effort.",
@@ -914,7 +873,6 @@
       "time": {
         "at": "1968"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Method",
       "contributors": "Peter Hart; Nils Nilsson; Bertram Raphael",
       "define": "Heuristic estimates guide graph search while supporting optimality under stated conditions.",
@@ -933,7 +891,6 @@
       "time": {
         "at": "1969"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Theory",
       "contributors": "John McCarthy; Patrick Hayes",
       "define": "The work examines how a reasoning system can represent what changes and what persists when an action occurs.",
@@ -952,7 +909,6 @@
       "time": {
         "at": "1969"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Marvin Minsky; Seymour Papert",
       "define": "Perceptrons analyzes mathematical limits of particular classes of neural classifiers.",
@@ -971,7 +927,6 @@
       "time": {
         "at": "1970"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Seppo Linnainmaa",
       "define": "Work on differentiating computational procedures develops a general reverse accumulation method.",
@@ -990,7 +945,6 @@
       "time": {
         "at": "1971"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Stephen A. Cook",
       "define": "The complexity of theorem-proving procedures establishes a foundational completeness result for satisfiability.",
@@ -1009,7 +963,6 @@
       "time": {
         "at": "1971"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Terry Winograd",
       "define": "SHRDLU combines language analysis, world knowledge, inference and action planning in a controlled blocks environment.",
@@ -1028,7 +981,6 @@
       "time": {
         "at": "1971"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Method",
       "contributors": "Richard Fikes; Nils Nilsson",
       "define": "Actions are described with preconditions and changes to a symbolic state, allowing search for goal-achieving sequences.",
@@ -1047,7 +999,6 @@
       "time": {
         "at": "1972"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Hubert Dreyfus",
       "define": "What Computers Can't Do challenges assumptions that everyday skilled behavior can be captured through explicit formal rules alone.",
@@ -1066,7 +1017,6 @@
       "time": {
         "at": "1972"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Method",
       "contributors": "Alain Colmerauer; Philippe Roussel and collaborators",
       "define": "Prolog develops from work on language processing and automated deduction, expressing programs through relations and queries.",
@@ -1085,7 +1035,6 @@
       "time": {
         "at": "1973"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "James Lighthill",
       "define": "The report challenges broad AI promises and emphasizes combinatorial explosion in the context of British research policy.",
@@ -1104,7 +1053,6 @@
       "time": {
         "at": "1973"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Theory",
       "contributors": "Richard Smallwood; Edward Sondik",
       "define": "The work studies optimal control when the underlying state is only indirectly observed.",
@@ -1123,7 +1071,6 @@
       "time": {
         "at": "1974"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Marvin Minsky",
       "define": "Frames represent situations through structured slots and default information, addressing what ordinary understanding leaves unstated.",
@@ -1142,7 +1089,6 @@
       "time": {
         "at": "1974"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Paul Werbos",
       "define": "The doctoral work explores backward differentiation for nonlinear modeling and learning.",
@@ -1161,7 +1107,6 @@
       "time": {
         "at": "1975"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Theory",
       "contributors": "John H. Holland",
       "define": "Adaptation in Natural and Artificial Systems develops population-based search through selection and inherited variation.",
@@ -1181,7 +1126,6 @@
         "start": "1975",
         "end": "2019"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Evolutionary adaptation, changing network structure, meta-learning and novelty-driven exploration develop alternatives to learning a single fixed task under a fixed objective.",
@@ -1214,7 +1158,6 @@
       "time": {
         "at": "1976"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Edward Shortliffe; Bruce Buchanan and collaborators",
       "define": "MYCIN investigates medical consultation through production rules, certainty factors and explanatory reasoning.",
@@ -1233,7 +1176,6 @@
       "time": {
         "at": "1976"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Allen Newell; Herbert A. Simon",
       "define": "Their Turing Award lecture argues for a relationship between physical symbol systems and general intelligent action, alongside heuristic search.",
@@ -1252,7 +1194,6 @@
       "time": {
         "at": "1977"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Method",
       "contributors": "Arthur Dempster; Nan Laird; Donald Rubin",
       "define": "EM alternates inference about missing or latent quantities with parameter updates.",
@@ -1271,7 +1212,6 @@
       "time": {
         "at": "1978"
       },
-      "track": "01 Logic computation and information",
       "type": "Theory",
       "contributors": "Jorma Rissanen",
       "define": "Modeling is framed as balancing the description length of a model and its encoded data.",
@@ -1290,7 +1230,6 @@
       "time": {
         "at": "1980"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "John R. Searle",
       "define": "The thought experiment questions whether following formal symbol rules is sufficient for understanding.",
@@ -1309,7 +1248,6 @@
       "time": {
         "at": "1980"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Kunihiko Fukushima",
       "define": "A layered network uses local receptive fields and alternating processing stages to recognize patterns despite positional variation.",
@@ -1328,7 +1266,6 @@
       "time": {
         "at": "1980"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Theory",
       "contributors": "Raymond Reiter; John McCarthy and other researchers",
       "define": "Default logic and circumscription formalize reasoning in which new evidence can withdraw earlier conclusions.",
@@ -1348,7 +1285,6 @@
       "time": {
         "at": "1980"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "John McDermott and DEC collaborators",
       "define": "R1 applies production-system knowledge to configuring computer orders.",
@@ -1367,7 +1303,6 @@
       "time": {
         "at": "1982"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Institution",
       "contributors": "ICOT and Japanese government partners",
       "define": "The program invests in knowledge processing, logic programming and parallel inference machines.",
@@ -1386,7 +1321,6 @@
       "time": {
         "at": "1982"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "John J. Hopfield",
       "define": "Recurrent networks with an energy-based description retrieve patterns through dynamical convergence.",
@@ -1406,7 +1340,6 @@
         "start": "1982",
         "end": "1998"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Associative and probabilistic networks, gradient-trained internal representations, recurrence and convolution develop in parallel, producing increasingly practical learning systems.",
@@ -1442,7 +1375,6 @@
         "start": "1982",
         "end": "1992"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Research program",
       "contributors": "ICOT and participating Japanese and international researchers",
       "define": "A decade-long national research program develops logic-programming-based parallel inference systems, associated architectures and software. Its 1982 launch remains a separate point event.",
@@ -1462,7 +1394,6 @@
       "time": {
         "at": "1983"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "John R. Anderson",
       "define": "The Architecture of Cognition develops an account of knowledge, production rules and learning mechanisms.",
@@ -1482,7 +1413,6 @@
         "start": "1983",
         "end": "2008-03-01"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Integrated architectures pursue memory, reasoning, learning and action as interacting functions. Resource-bounded reasoning and the explicit AGI community add alternative formulations of generality.",
@@ -1515,7 +1445,6 @@
       "time": {
         "at": "1984"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Institution",
       "contributors": "Douglas Lenat and collaborators",
       "define": "Cyc attempts to encode concepts, facts and inference rules underlying everyday reasoning.",
@@ -1534,7 +1463,6 @@
       "time": {
         "at": "1984"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Judith Bachant; John McDermott",
       "define": "R1 Revisited examines several years of developing and maintaining a deployed expert system.",
@@ -1553,7 +1481,6 @@
       "time": {
         "at": "1984"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Theory",
       "contributors": "Leslie G. Valiant",
       "define": "A Theory of the Learnable frames learning in terms of accuracy, probability, sample requirements and computation.",
@@ -1573,7 +1500,6 @@
         "start": "1984",
         "end": "1993"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Practical knowledge-maintenance experience and changing computing markets expose limits of scaling specialized AI businesses. Some large research programs continue while parts of the commercial ecosystem contract.",
@@ -1600,7 +1526,6 @@
         "start": "1984",
         "end": "2003"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Formal learning guarantees, graphical models, latent-state inference, margin methods and learned language representations strengthen data-based approaches. Causal models distinguish intervention from prediction.",
@@ -1633,7 +1558,6 @@
       "time": {
         "at": "1985"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "David Ackley; Geoffrey Hinton; Terrence Sejnowski",
       "define": "Stochastic energy-based networks learn structure involving visible and hidden variables.",
@@ -1652,7 +1576,6 @@
       "time": {
         "at": "1986"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "David Rumelhart; Geoffrey Hinton; Ronald Williams",
       "define": "The 1986 paper demonstrates training multilayer networks by propagating derivatives backward.",
@@ -1671,7 +1594,6 @@
       "time": {
         "at": "1986"
       },
-      "track": "07 Embodiment and world models",
       "type": "Theory",
       "contributors": "Rodney Brooks",
       "define": "Layered behavior-based robot control reduces reliance on a single complete central world model.",
@@ -1690,7 +1612,6 @@
       "time": {
         "at": "1986"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Marvin Minsky",
       "define": "The book explains complex cognition through interactions among many comparatively simple processes.",
@@ -1709,7 +1630,6 @@
       "time": {
         "at": "1987"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Theory",
       "contributors": "Jurgen Schmidhuber",
       "define": "The diploma thesis investigates systems that can reflect on and modify aspects of their learning processes.",
@@ -1728,7 +1648,6 @@
       "time": {
         "at": "1987"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "System",
       "contributors": "John Laird; Allen Newell; Paul Rosenbloom",
       "define": "Soar integrates problem spaces, production rules and chunking within a general cognitive architecture.",
@@ -1747,7 +1666,6 @@
       "time": {
         "at": "1988"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Jerry Fodor; Zenon Pylyshyn",
       "define": "The critique asks whether connectionist models can explain the compositional and systematic character of thought.",
@@ -1766,7 +1684,6 @@
       "time": {
         "at": "1988"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Theory",
       "contributors": "Judea Pearl",
       "define": "Probabilistic Reasoning in Intelligent Systems develops graphical representations of conditional dependence and inference.",
@@ -1786,7 +1703,6 @@
         "start": "1988",
         "end": "1999"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Prediction errors, action values, learned models, policy gradients and temporally extended skills become a connected toolkit for learning through interaction.",
@@ -1820,7 +1736,6 @@
       "time": {
         "at": "1988"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Richard S. Sutton",
       "define": "Learning uses differences between successive predictions instead of waiting exclusively for a final observed outcome.",
@@ -1839,7 +1754,6 @@
       "time": {
         "at": "1989"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Method",
       "contributors": "Lawrence Rabiner",
       "define": "A tutorial consolidates probabilistic sequence modeling with hidden states, inference and parameter estimation for speech.",
@@ -1858,7 +1772,6 @@
       "time": {
         "at": "1989"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "System",
       "contributors": "Yann LeCun and collaborators",
       "define": "Local connections, shared weights and backpropagation are combined for handwritten zip-code recognition.",
@@ -1878,7 +1791,6 @@
         "start": "1989",
         "end": "1997-05-11"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Research program",
       "contributors": "Feng-hsiung Hsu; Murray Campbell; Joe Hoane; the IBM team",
       "define": "After researchers join IBM in 1989, chess-specific search, evaluation and specialized computing develop through successive systems and matches, culminating in the May 1997 Kasparov rematch.",
@@ -1898,7 +1810,6 @@
       "time": {
         "at": "1989"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Christopher Watkins",
       "define": "The doctoral work develops learning of action values without requiring an explicit transition model.",
@@ -1918,7 +1829,6 @@
       "time": {
         "at": "1990"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Peter Brown and IBM collaborators",
       "define": "Translation is framed through probabilistic correspondences estimated from bilingual data.",
@@ -1937,7 +1847,6 @@
       "time": {
         "at": "1990"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Richard S. Sutton",
       "define": "An agent learns from actual experience and also uses a learned model to generate updates from simulated experience.",
@@ -1956,7 +1865,6 @@
       "time": {
         "at": "1990"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Jeffrey Elman",
       "define": "A simple recurrent network carries context between steps while learning sequential regularities.",
@@ -1975,7 +1883,6 @@
       "time": {
         "at": "1990"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Stevan Harnad",
       "define": "The paper asks how symbols acquire meaning without relying indefinitely on other uninterpreted symbols.",
@@ -1994,7 +1901,6 @@
       "time": {
         "at": "1991"
       },
-      "track": "07 Embodiment and world models",
       "type": "Debate",
       "contributors": "Rodney Brooks",
       "define": "The paper argues for situated, embodied systems built through interaction and layered behavior.",
@@ -2013,7 +1919,6 @@
       "time": {
         "at": "1992"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Ronald J. Williams",
       "define": "Stochastic decision networks can be updated using reward-weighted gradient estimators.",
@@ -2032,7 +1937,6 @@
       "time": {
         "at": "1992"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "Gerald Tesauro",
       "define": "A neural value function improves at backgammon through temporal-difference learning and self-play.",
@@ -2051,7 +1955,6 @@
       "time": {
         "at": "1993"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "John R. Anderson",
       "define": "Rules of the Mind develops a cognitive account combining productions with quantitative activation and learning mechanisms.",
@@ -2070,7 +1973,6 @@
       "time": {
         "at": "1993"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Institution",
       "contributors": "Symbolics",
       "define": "The specialized Lisp-machine company enters bankruptcy protection amid a changing computing market.",
@@ -2089,7 +1991,6 @@
       "time": {
         "at": "1995"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Anand Rao; Michael Georgeff",
       "define": "The work connects practical agent architectures with explicit representations of beliefs, objectives and commitments.",
@@ -2108,7 +2009,6 @@
       "time": {
         "at": "1995"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Pei Wang",
       "define": "The dissertation develops a non-axiomatic reasoning approach centered on adaptation under limited knowledge and computational resources.",
@@ -2127,7 +2027,6 @@
       "time": {
         "at": "1995"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Method",
       "contributors": "Corinna Cortes; Vladimir Vapnik",
       "define": "Maximum-margin classification and kernel methods support learning in rich feature spaces.",
@@ -2146,7 +2045,6 @@
       "time": {
         "at": "1996"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "William McCune",
       "define": "Automated equational reasoning produces a proof resolving the Robbins conjecture.",
@@ -2165,7 +2063,6 @@
       "time": {
         "at": "1997"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Sepp Hochreiter; Jurgen Schmidhuber",
       "define": "Gates and memory cells help recurrent networks retain and learn information across longer temporal dependencies.",
@@ -2184,7 +2081,6 @@
       "time": {
         "at": "1997-05-11"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "System",
       "contributors": "IBM; Garry Kasparov",
       "define": "The specialized chess system wins the six-game rematch by combining large-scale search, chess knowledge and engineering.",
@@ -2204,7 +2100,6 @@
       "time": {
         "at": "1998"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "System",
       "contributors": "Yann LeCun; Leon Bottou; Yoshua Bengio; Patrick Haffner",
       "define": "Gradient-Based Learning Applied to Document Recognition describes convolutional networks and trainable systems for document tasks.",
@@ -2223,7 +2118,6 @@
       "time": {
         "at": "1999"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Richard Sutton; Doina Precup; Satinder Singh",
       "define": "Temporally extended actions are incorporated into a reinforcement-learning framework.",
@@ -2242,7 +2136,6 @@
       "time": {
         "at": "2000"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Marcus Hutter",
       "define": "Algorithmic-probability prediction is combined with expected reward maximization in an idealized universal agent.",
@@ -2261,7 +2154,6 @@
       "time": {
         "at": "2000"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Theory",
       "contributors": "Judea Pearl",
       "define": "Causality develops structural models and languages for interventions and counterfactuals.",
@@ -2280,7 +2172,6 @@
       "time": {
         "at": "2000"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Method",
       "contributors": "Andrew Ng; Stuart Russell",
       "define": "Algorithms infer reward-related explanations from observed behavior.",
@@ -2299,7 +2190,6 @@
       "time": {
         "at": "2002"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Method",
       "contributors": "Kenneth Stanley; Risto Miikkulainen",
       "define": "Neuroevolution combines historical markings, speciation and gradual complexification to search network structures and parameters.",
@@ -2318,7 +2208,6 @@
       "time": {
         "at": "2003"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Yoshua Bengio and collaborators",
       "define": "A Neural Probabilistic Language Model jointly learns word representations and sequence probabilities.",
@@ -2337,7 +2226,6 @@
       "time": {
         "at": "2003"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Jurgen Schmidhuber",
       "define": "A theoretical machine searches for proofs that changes to its own code improve a specified utility before executing them.",
@@ -2357,7 +2245,6 @@
         "start": "2003",
         "end": "2008"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Research program",
       "contributors": "SRI International and collaborating research institutions; DARPA PAL",
       "define": "The Cognitive Assistant that Learns and Organizes combines learning, reasoning, planning, interaction and personal information management in a sustained integration effort.",
@@ -2377,7 +2264,6 @@
       "time": {
         "at": "2005"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Stanford Racing Team and other entrants",
       "define": "Multiple autonomous vehicles complete the 2005 desert course by integrating sensing, localization, planning and control.",
@@ -2396,7 +2282,6 @@
       "time": {
         "at": "2006"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Geoffrey Hinton; Simon Osindero; Yee-Whye Teh",
       "define": "Layerwise training provides a practical approach to deep generative models under the training constraints of the period.",
@@ -2416,7 +2301,6 @@
         "start": "2006",
         "end": "2017-06-12"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Training methods, large datasets, accelerators and architectural changes support deeper learned representations in recognition, generation and sequence modeling.",
@@ -2449,7 +2333,6 @@
       "time": {
         "at": "2006"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Levente Kocsis; Csaba Szepesvari",
       "define": "Upper-confidence exploration is applied to tree-search branch selection.",
@@ -2468,7 +2351,6 @@
       "time": {
         "at": "2007"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Institution",
       "contributors": "Ben Goertzel; Cassio Pennachin, editors",
       "define": "The volume brings architectures, reasoning, learning and whole-system intelligence together under the AGI label.",
@@ -2487,7 +2369,6 @@
       "time": {
         "at": "2007"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Infrastructure",
       "contributors": "NVIDIA",
       "define": "CUDA makes general parallel numerical work more accessible on graphics processors.",
@@ -2506,7 +2387,6 @@
       "time": {
         "at": "2007"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Shane Legg; Marcus Hutter",
       "define": "Performance across a weighted class of environments is used to formulate a general intelligence measure.",
@@ -2525,7 +2405,6 @@
       "time": {
         "at": "2008"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "System",
       "contributors": "Ben Goertzel and the OpenCog community",
       "define": "The project combines reasoning, learning and other cognitive processes around shared knowledge structures.",
@@ -2544,7 +2423,6 @@
       "time": {
         "at": "2008-03-01"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Institution",
       "contributors": "University of Memphis; AGI research community",
       "define": "AGI-08 meets in Memphis on March 1-3, bringing theoretical and experimental approaches to whole-system intelligence together.",
@@ -2563,7 +2441,6 @@
       "time": {
         "at": "2009"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Method",
       "contributors": "Yoshua Bengio and collaborators",
       "define": "Training schedules move from easier examples toward more difficult ones.",
@@ -2582,7 +2459,6 @@
       "time": {
         "at": "2009"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Infrastructure",
       "contributors": "Jia Deng; Fei-Fei Li and collaborators",
       "define": "A large image database organized through a semantic hierarchy supports common visual learning tasks.",
@@ -2601,7 +2477,6 @@
       "time": {
         "at": "2010"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Institution",
       "contributors": "Demis Hassabis; Shane Legg; Mustafa Suleyman",
       "define": "A research organization is established with a long-term focus on general learning systems.",
@@ -2620,7 +2495,6 @@
       "time": {
         "at": "2010"
       },
-      "track": "07 Embodiment and world models",
       "type": "Theory",
       "contributors": "Karl Friston",
       "define": "A theoretical framework links perception, action and learning through probabilistic modeling and free-energy minimization.",
@@ -2639,7 +2513,6 @@
       "time": {
         "at": "2011"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Method",
       "contributors": "Joel Lehman; Kenneth Stanley",
       "define": "Behavioral novelty guides evolutionary exploration instead of directly rewarding progress toward a prescribed objective.",
@@ -2658,7 +2531,6 @@
       "time": {
         "at": "2011"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "System",
       "contributors": "IBM DeepQA team",
       "define": "A question-answering system integrates retrieval, language analysis, candidate generation and evidence scoring against human champions.",
@@ -2677,7 +2549,6 @@
       "time": {
         "at": "2012"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "System",
       "contributors": "Alex Krizhevsky; Ilya Sutskever; Geoffrey Hinton",
       "define": "A deep convolutional network trained on GPUs achieves a major ImageNet competition improvement.",
@@ -2696,7 +2567,6 @@
       "time": {
         "at": "2013"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Volodymyr Mnih and collaborators",
       "define": "The preprint combines convolutional features, Q-learning and experience replay for Atari control.",
@@ -2716,7 +2586,6 @@
         "start": "2013",
         "end": "2017-12-05"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Learned perception and value estimation combine with reinforcement learning and search, progressing from Atari experiments to strong game-playing systems and broader reuse of training procedures.",
@@ -2747,7 +2616,6 @@
       "time": {
         "at": "2013"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Diederik Kingma; Max Welling",
       "define": "Reparameterization supports joint optimization of neural generative models and approximate inference.",
@@ -2766,7 +2634,6 @@
       "time": {
         "at": "2013"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Tomas Mikolov and collaborators",
       "define": "Efficient predictive objectives learn word vectors from large text collections.",
@@ -2785,7 +2652,6 @@
       "time": {
         "at": "2014"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Diederik Kingma; Jimmy Ba",
       "define": "First- and second-moment gradient estimates determine adaptive parameter updates.",
@@ -2804,7 +2670,6 @@
       "time": {
         "at": "2014"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Dzmitry Bahdanau; Kyunghyun Cho; Yoshua Bengio",
       "define": "The decoder dynamically weights relevant input representations while producing output.",
@@ -2823,7 +2688,6 @@
       "time": {
         "at": "2014"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Ian Goodfellow and collaborators",
       "define": "A generator and discriminator are trained through competing objectives.",
@@ -2842,7 +2706,6 @@
       "time": {
         "at": "2014"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "System",
       "contributors": "Alex Graves; Greg Wayne; Ivo Danihelka",
       "define": "A neural controller learns read and write operations on external memory in algorithmic tasks.",
@@ -2861,7 +2724,6 @@
       "time": {
         "at": "2014"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Ilya Sutskever; Oriol Vinyals; Quoc Le",
       "define": "An encoder and decoder learn to map input sequences to output sequences.",
@@ -2880,7 +2742,6 @@
       "time": {
         "at": "2015"
       },
-      "track": "05 Probability causality and statistical learning",
       "type": "Method",
       "contributors": "Brenden Lake; Ruslan Salakhutdinov; Joshua Tenenbaum",
       "define": "A compositional generative model learns and generates handwritten character concepts from very few examples.",
@@ -2899,7 +2760,6 @@
       "time": {
         "at": "2015"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Kaiming He and collaborators",
       "define": "Residual learning makes much deeper visual networks easier to optimize.",
@@ -2918,7 +2778,6 @@
       "time": {
         "at": "2015-02-25"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "Volodymyr Mnih and DeepMind collaborators",
       "define": "The Nature study applies a common deep reinforcement-learning approach to many Atari games using pixel observations.",
@@ -2937,7 +2796,6 @@
       "time": {
         "at": "2015-12-11"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Institution",
       "contributors": "OpenAI founding team",
       "define": "A research organization is announced with a mission concerning advanced AI and broadly shared benefits.",
@@ -2956,7 +2814,6 @@
       "time": {
         "at": "2016"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Theory",
       "contributors": "Dylan Hadfield-Menell and collaborators",
       "define": "The robot learns about a human reward function within a cooperative interaction model.",
@@ -2975,7 +2832,6 @@
       "time": {
         "at": "2016"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Theory",
       "contributors": "Dario Amodei and collaborators",
       "define": "The paper organizes side effects, reward hacking, scalable supervision, safe exploration and distribution shift into technical research questions.",
@@ -2994,7 +2850,6 @@
       "time": {
         "at": "2016"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "Brenden Lake; Tomer Ullman; Joshua Tenenbaum; Samuel Gershman",
       "define": "The authors argue for compositionality, causal models, intuitive physics and learning-to-learn as ingredients of human-like learning.",
@@ -3014,7 +2869,6 @@
         "start": "2016",
         "end": "2026-10-09"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Reward design and human feedback develop alongside mechanistic analysis, controlled failure-mode experiments and evaluation of consequential agent actions.",
@@ -3049,7 +2903,6 @@
       "time": {
         "at": "2016-01-27"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "David Silver and collaborators",
       "define": "The Nature paper integrates learned policy and value networks with Monte Carlo tree search and reports the Fan Hui match.",
@@ -3068,7 +2921,6 @@
       "time": {
         "at": "2016-03-15"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "System",
       "contributors": "DeepMind; Lee Sedol",
       "define": "The five-game match concludes with AlphaGo winning four games.",
@@ -3087,7 +2939,6 @@
       "time": {
         "at": "2017"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Method",
       "contributors": "James Kirkpatrick and collaborators",
       "define": "Parameter-importance penalties reduce interference when learning successive tasks.",
@@ -3106,7 +2957,6 @@
       "time": {
         "at": "2017"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Method",
       "contributors": "Chelsea Finn; Pieter Abbeel; Sergey Levine",
       "define": "Meta-training prepares a model to adapt to new tasks with a small number of gradient updates.",
@@ -3125,7 +2975,6 @@
       "time": {
         "at": "2017"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Noam Shazeer and collaborators",
       "define": "Only selected expert subnetworks activate for a given input.",
@@ -3144,7 +2993,6 @@
       "time": {
         "at": "2017"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "John Schulman and collaborators",
       "define": "Proximal policy optimization constrains policy changes through practical training objectives.",
@@ -3163,7 +3011,6 @@
       "time": {
         "at": "2017-06-12"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Method",
       "contributors": "Paul Christiano and collaborators",
       "define": "People compare behavior segments, a reward model learns those preferences, and reinforcement learning improves the policy.",
@@ -3182,7 +3029,6 @@
       "time": {
         "at": "2017-06-12"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Ashish Vaswani and collaborators",
       "define": "Attention-based processing replaces recurrence in the proposed translation architecture and permits greater parallelism.",
@@ -3201,7 +3047,6 @@
       "time": {
         "at": "2017-10-18"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "David Silver and collaborators",
       "define": "The system combines search and reinforcement learning without relying on human game examples.",
@@ -3220,7 +3065,6 @@
       "time": {
         "at": "2017-12-05"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "David Silver and collaborators",
       "define": "A common self-play and search method is applied to chess, shogi and Go.",
@@ -3239,7 +3083,6 @@
       "time": {
         "at": "2018"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Jacob Devlin and collaborators",
       "define": "Masked language modeling learns bidirectional Transformer representations for downstream fine-tuning.",
@@ -3258,7 +3101,6 @@
       "time": {
         "at": "2018"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Alec Radford and collaborators",
       "define": "A language model is pretrained on text and then adapted through supervised fine-tuning.",
@@ -3278,7 +3120,6 @@
         "start": "2018",
         "end": "2023-03-14"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Reusable pretraining, in-context task specification, multimodal representations and post-training make shared models accessible across an expanding range of tasks.",
@@ -3315,7 +3156,6 @@
         "start": "2018",
         "end": "2026-10-09"
       },
-      "track": "07 Embodiment and world models",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Predictive latent models, learned simulation, representation prediction and broad robot policies explore ways to connect perception, imagination and action.",
@@ -3348,7 +3188,6 @@
       "time": {
         "at": "2018"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Jeremy Howard; Sebastian Ruder",
       "define": "Language-model pretraining is combined with careful fine-tuning procedures for downstream tasks.",
@@ -3367,7 +3206,6 @@
       "time": {
         "at": "2018"
       },
-      "track": "07 Embodiment and world models",
       "type": "Method",
       "contributors": "David Ha; Jurgen Schmidhuber",
       "define": "Generative models compress visual observations and temporal dynamics, supporting policies trained with learned features or imagined experience.",
@@ -3386,7 +3224,6 @@
       "time": {
         "at": "2019"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "Oriol Vinyals and collaborators",
       "define": "Imitation learning, reinforcement learning and league training support play in StarCraft II.",
@@ -3405,7 +3242,6 @@
       "time": {
         "at": "2019"
       },
-      "track": "07 Embodiment and world models",
       "type": "Method",
       "contributors": "Danijar Hafner and collaborators",
       "define": "An agent learns a world model and improves behavior through imagined latent trajectories.",
@@ -3424,7 +3260,6 @@
       "time": {
         "at": "2019"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "Alec Radford and collaborators",
       "define": "A larger autoregressive language model is evaluated on multiple tasks without conventional task-specific training.",
@@ -3443,7 +3278,6 @@
       "time": {
         "at": "2019"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "System",
       "contributors": "Julian Schrittwieser and collaborators",
       "define": "A learned latent model predicts quantities needed for planning, supporting search without a supplied full dynamics model.",
@@ -3462,7 +3296,6 @@
       "time": {
         "at": "2019"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Theory",
       "contributors": "Evan Hubinger and collaborators",
       "define": "Risks from Learned Optimization analyzes the possibility that a trained system develops an internal optimization objective differing from the training objective.",
@@ -3481,7 +3314,6 @@
       "time": {
         "at": "2019"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "Method",
       "contributors": "Rui Wang and collaborators",
       "define": "Environments and their solving policies evolve together, with solutions transferred between challenges.",
@@ -3500,7 +3332,6 @@
       "time": {
         "at": "2019-03-13"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Richard S. Sutton",
       "define": "Sutton argues that search and learning have repeatedly benefited from increasing computation more than heavily engineered domain knowledge.",
@@ -3519,7 +3350,6 @@
       "time": {
         "at": "2019-11-05"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Francois Chollet",
       "define": "On the Measure of Intelligence distinguishes acquired skill from learning efficiency and introduces an abstract-reasoning benchmark.",
@@ -3539,7 +3369,6 @@
         "start": "2019-11-05",
         "end": "2026-10-09"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Evaluation broadens from isolated answers to unfamiliar skill acquisition, software repair, sustained tasks and interactive rule discovery, while definitions separate capability breadth from autonomy.",
@@ -3575,7 +3404,6 @@
       "time": {
         "at": "2020"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "System",
       "contributors": "John Jumper and DeepMind collaborators",
       "define": "The protein-structure prediction system achieves exceptional results in the CASP14 assessment.",
@@ -3595,7 +3423,6 @@
       "time": {
         "at": "2020"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Jonathan Ho; Ajay Jain; Pieter Abbeel",
       "define": "A model learns to reverse a gradual noising process.",
@@ -3614,7 +3441,6 @@
       "time": {
         "at": "2020"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "System",
       "contributors": "Kevin Ellis and collaborators",
       "define": "A wake-sleep-style system synthesizes programs and builds libraries of reusable abstractions.",
@@ -3633,7 +3459,6 @@
       "time": {
         "at": "2020"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Dan Hendrycks and collaborators",
       "define": "A broad multitask test evaluates subject knowledge and problem solving in language models.",
@@ -3652,7 +3477,6 @@
       "time": {
         "at": "2020"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "Patrick Lewis and collaborators",
       "define": "A generative model conditions on retrieved documents for knowledge-intensive tasks.",
@@ -3671,7 +3495,6 @@
       "time": {
         "at": "2020"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Alexey Dosovitskiy and collaborators",
       "define": "Images are divided into patch sequences processed by a Transformer.",
@@ -3690,7 +3513,6 @@
       "time": {
         "at": "2020-01-23"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Theory",
       "contributors": "Jared Kaplan and collaborators",
       "define": "The study measures empirical relationships among prediction loss, parameters, data and training computation.",
@@ -3709,7 +3531,6 @@
       "time": {
         "at": "2020-05-28"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "Tom Brown and collaborators",
       "define": "A large autoregressive model performs many tasks using examples in its prompt without per-task weight updates.",
@@ -3728,7 +3549,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Institution",
       "contributors": "Anthropic founding team",
       "define": "The organization announces work emphasizing reliability, interpretability and controllability of large AI systems.",
@@ -3747,7 +3567,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Alec Radford and collaborators",
       "define": "Image-text pairs train aligned representations that support classification through language descriptions.",
@@ -3766,7 +3585,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "Mark Chen and collaborators",
       "define": "Language models trained on code are evaluated on generating programs from descriptions using executable tests.",
@@ -3785,7 +3603,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "06 Reinforcement learning search and self-play",
       "type": "Method",
       "contributors": "Lili Chen and collaborators",
       "define": "States, actions and desired returns are modeled as trajectories for offline action generation.",
@@ -3804,7 +3621,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Method",
       "contributors": "Jason Wei and collaborators",
       "define": "Many supervised tasks are expressed as natural-language instructions during training.",
@@ -3823,7 +3639,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Theory",
       "contributors": "Rishi Bommasani and collaborators",
       "define": "The report characterizes broadly pretrained models adaptable to many downstream tasks and discusses their opportunities and risks.",
@@ -3842,7 +3657,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "Theory",
       "contributors": "David Silver; Satinder Singh; Doina Precup; Richard Sutton",
       "define": "The authors argue that maximizing reward in rich environments could give rise to many abilities associated with intelligence.",
@@ -3861,7 +3675,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Debate",
       "contributors": "Emily M. Bender; Timnit Gebru; Angelina McMillan-Major; Shmargaret Shmitchell",
       "define": "The paper examines data practices, costs, bias and the interpretation of fluent language as meaningful understanding.",
@@ -3880,7 +3693,6 @@
       "time": {
         "at": "2021"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Method",
       "contributors": "Nelson Elhage and collaborators",
       "define": "The research framework decomposes small attention-only Transformers into interpretable computational paths.",
@@ -3899,7 +3711,6 @@
       "time": {
         "at": "2022"
       },
-      "track": "07 Embodiment and world models",
       "type": "Theory",
       "contributors": "Yann LeCun",
       "define": "A research agenda combines predictive world models, abstraction, memory and planning, including joint-embedding prediction.",
@@ -3918,7 +3729,6 @@
       "time": {
         "at": "2022"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Anthony Brohan and collaborators",
       "define": "A Transformer policy is trained on substantial real-robot experience linking images, language and actions.",
@@ -3937,7 +3747,6 @@
       "time": {
         "at": "2022"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Michael Ahn and collaborators",
       "define": "Language-model suggestions are combined with learned skill-value estimates to select feasible actions.",
@@ -3956,7 +3765,6 @@
       "time": {
         "at": "2022-01-28"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "Jason Wei and collaborators",
       "define": "Worked reasoning examples improve performance on several arithmetic, common-sense and symbolic tasks.",
@@ -3976,7 +3784,6 @@
         "start": "2022-01-28",
         "end": "2026-10-09"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Intermediate reasoning, retrieval, tools, persistent skills, inference-time search and reinforcement learning are assembled into systems that work through multiple actions and observations.",
@@ -4011,7 +3818,6 @@
       "time": {
         "at": "2022-03-04"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "System",
       "contributors": "Long Ouyang and collaborators",
       "define": "Supervised demonstrations, a learned preference reward and reinforcement learning shape responses toward user instructions.",
@@ -4030,7 +3836,6 @@
       "time": {
         "at": "2022-03-29"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "Theory",
       "contributors": "Jordan Hoffmann and collaborators",
       "define": "The study compares model and token budgets and argues that many large models were undertrained on data.",
@@ -4049,7 +3854,6 @@
       "time": {
         "at": "2022-05-12"
       },
-      "track": "03 Cognitive architectures and general intelligence",
       "type": "System",
       "contributors": "Scott Reed and collaborators",
       "define": "One sequence-based policy handles text, image captions, games and robot actions with the same parameters.",
@@ -4068,7 +3872,6 @@
       "time": {
         "at": "2022-10-06"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "Shunyu Yao and collaborators",
       "define": "A language model alternates intermediate reasoning, tool actions and observations.",
@@ -4087,7 +3890,6 @@
       "time": {
         "at": "2022-11-30"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "OpenAI",
       "define": "A dialogue-trained language model is released through an interface supporting follow-up questions and iterative instructions.",
@@ -4106,7 +3908,6 @@
       "time": {
         "at": "2022-12-15"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Method",
       "contributors": "Yuntao Bai and collaborators",
       "define": "Principles guide critique, revision and preference learning with reduced reliance on individually labeled human responses.",
@@ -4125,7 +3926,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Xiao Liu and collaborators",
       "define": "Multiple interactive environments evaluate decision-making behavior of language-model agents.",
@@ -4144,7 +3944,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Rylan Schaeffer; Brando Miranda; Sanmi Koyejo",
       "define": "The paper shows how some abrupt-looking capability curves can arise from nonlinear evaluation metrics.",
@@ -4163,7 +3962,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "Gemini Team",
       "define": "The technical report describes models trained across text and other modalities with broad task evaluations.",
@@ -4182,7 +3980,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "Joon Sung Park and collaborators",
       "define": "Language-model agents use remembered observations, reflection and plans to produce behavior in a simulated social setting.",
@@ -4201,7 +3998,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "07 Embodiment and world models",
       "type": "Method",
       "contributors": "Mahmoud Assran and collaborators",
       "define": "A joint-embedding predictive architecture learns image representations by predicting masked target representations.",
@@ -4220,7 +4016,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "11 Data compute and research institutions",
       "type": "System",
       "contributors": "Hugo Touvron and collaborators",
       "define": "The model family emphasizes efficient training and releases weights under specified access conditions.",
@@ -4239,7 +4034,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "04 Neural networks and deep learning",
       "type": "Method",
       "contributors": "Albert Gu; Tri Dao",
       "define": "Input-dependent state-space computation provides an alternative route to efficient long-sequence modeling.",
@@ -4258,7 +4052,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Infrastructure",
       "contributors": "Open X-Embodiment Collaboration",
       "define": "Multiple institutions assemble heterogeneous robot datasets and investigate cross-embodiment policy learning.",
@@ -4277,7 +4070,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "Hunter Lightman and collaborators",
       "define": "Models are trained using feedback on intermediate mathematical steps rather than only final outcomes.",
@@ -4296,7 +4088,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Anthony Brohan and collaborators",
       "define": "A vision-language-action model incorporates robot actions within a sequence modeling framework.",
@@ -4315,7 +4106,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Carlos Jimenez and collaborators",
       "define": "Real repository issues are paired with codebases and tests to evaluate software changes.",
@@ -4334,7 +4124,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "Timo Schick and collaborators",
       "define": "A language model learns to incorporate API calls using automatically constructed training examples.",
@@ -4353,7 +4142,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "Shunyu Yao and collaborators",
       "define": "A language model generates and evaluates candidate reasoning branches instead of committing to one sequence.",
@@ -4372,7 +4160,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "Guanzhi Wang and collaborators",
       "define": "A language-model agent builds a reusable code skill library and uses feedback to explore new tasks.",
@@ -4391,7 +4178,6 @@
       "time": {
         "at": "2023"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Shuyan Zhou and collaborators",
       "define": "A reproducible website environment measures agents performing multi-step tasks.",
@@ -4410,7 +4196,6 @@
       "time": {
         "at": "2023-01-10"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Danijar Hafner and collaborators",
       "define": "A robust world-model learning algorithm is evaluated across diverse control domains with a common configuration.",
@@ -4429,7 +4214,6 @@
       "time": {
         "at": "2023-03-14"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "OpenAI",
       "define": "GPT-4 is announced as a model accepting image and text inputs and producing text, with a broad evaluation report.",
@@ -4449,7 +4233,6 @@
       "time": {
         "at": "2023-03-22"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Debate",
       "contributors": "Sebastien Bubeck and collaborators",
       "define": "Researchers analyze an early GPT-4 version and interpret its broad abilities as evidence of an incomplete form of AGI.",
@@ -4468,7 +4251,6 @@
       "time": {
         "at": "2023-05-29"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Method",
       "contributors": "Rafael Rafailov and collaborators",
       "define": "DPO reformulates a preference-learning objective as direct optimization without the usual explicit reward-model-and-policy loop.",
@@ -4487,7 +4269,6 @@
       "time": {
         "at": "2023-11-04"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Theory",
       "contributors": "Meredith Ringel Morris and collaborators",
       "define": "A proposed framework classifies systems by performance and generality while treating autonomy as a separate deployment dimension.",
@@ -4506,7 +4287,6 @@
       "time": {
         "at": "2023-12-14"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "Bernardino Romera-Paredes and collaborators",
       "define": "Language models propose programs, executable evaluation selects useful candidates, and an evolutionary loop improves solutions.",
@@ -4525,7 +4305,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "11 Data compute and research institutions",
       "type": "System",
       "contributors": "DeepSeek-AI",
       "define": "A technical report describes a large mixture-of-experts model and engineering choices for efficient training.",
@@ -4544,7 +4323,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Jake Bruce and collaborators",
       "define": "A generative model learns latent actions and produces controllable environments from visual experience.",
@@ -4563,7 +4341,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "11 Data compute and research institutions",
       "type": "System",
       "contributors": "Llama Team",
       "define": "A broad model-family report describes training, post-training and capabilities of increasingly capable released weights.",
@@ -4582,7 +4359,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Tianbao Xie and collaborators",
       "define": "A benchmark evaluates multimodal agents performing tasks in real operating-system environments.",
@@ -4601,7 +4377,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Physical Intelligence",
       "define": "A vision-language-action model uses flow matching and diverse robotic data for continuous control.",
@@ -4620,7 +4395,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "Qwen Team",
       "define": "The report describes a family of dense and expert models with multilingual, coding and reasoning evaluations.",
@@ -4639,7 +4413,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "SIMA Team",
       "define": "An instruction-following agent is trained in multiple game environments using visual inputs and common interaction controls.",
@@ -4658,7 +4431,6 @@
       "time": {
         "at": "2024"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "Charlie Snell and collaborators",
       "define": "The study compares ways to allocate inference-time work through sampling, search and adaptive computation.",
@@ -4677,7 +4449,6 @@
       "time": {
         "at": "2024-01-10"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Evaluation",
       "contributors": "Evan Hubinger and collaborators",
       "define": "Researchers deliberately train conditional deceptive behavior and examine whether common safety-training methods remove it.",
@@ -4696,7 +4467,6 @@
       "time": {
         "at": "2024-01-17"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Trieu Trinh and collaborators",
       "define": "A neural model proposes constructions that a symbolic geometry engine can use in proof search.",
@@ -4716,7 +4486,6 @@
         "start": "2024-01-17",
         "end": "2026-10-09"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "Research phase",
       "contributors": "Multiple research groups; individual attribution appears in the linked milestones.",
       "define": "Learned proposal generation and search are combined with symbolic deduction or machine-checkable proof systems, extending the scale of mathematical reasoning experiments.",
@@ -4743,7 +4512,6 @@
       "time": {
         "at": "2024-02-15"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "OpenAI",
       "define": "A video-generation research system is presented as part of investigating scalable visual simulation.",
@@ -4762,7 +4530,6 @@
       "time": {
         "at": "2024-05-13"
       },
-      "track": "08 Language and multimodal foundation models",
       "type": "System",
       "contributors": "OpenAI",
       "define": "A model designed around text, vision and audio interaction is announced.",
@@ -4781,7 +4548,6 @@
       "time": {
         "at": "2024-05-21"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Method",
       "contributors": "Anthropic interpretability researchers",
       "define": "Sparse autoencoders identify interpretable feature directions in a large language model and test effects of interventions.",
@@ -4800,7 +4566,6 @@
       "time": {
         "at": "2024-07-25"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Google DeepMind",
       "define": "The systems solve a subset of the 2024 Olympiad problems using formal proof learning and geometry reasoning.",
@@ -4819,7 +4584,6 @@
       "time": {
         "at": "2024-09-12"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "OpenAI",
       "define": "The public release emphasizes training models to spend additional computation on reasoning before answering.",
@@ -4838,7 +4602,6 @@
       "time": {
         "at": "2024-12-18"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Evaluation",
       "contributors": "Ryan Greenblatt and collaborators",
       "define": "Experiments examine whether a model behaves differently when it believes its outputs will affect future training.",
@@ -4857,7 +4620,6 @@
       "time": {
         "at": "2025"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "Long Phan and collaborators",
       "define": "A benchmark assembles challenging questions across many academic domains.",
@@ -4876,7 +4638,6 @@
       "time": {
         "at": "2025"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Meta researchers",
       "define": "A joint-embedding video model learns predictive representations and is adapted for action-conditioned planning.",
@@ -4895,7 +4656,6 @@
       "time": {
         "at": "2025-01-22"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "DeepSeek-AI",
       "define": "The report compares reasoning learned through reinforcement learning and a multistage pipeline, including R1-Zero and R1.",
@@ -4914,7 +4674,6 @@
       "time": {
         "at": "2025-03-12"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Google DeepMind",
       "define": "The announced models extend multimodal capabilities toward robotic perception, spatial reasoning and physical action.",
@@ -4933,7 +4692,6 @@
       "time": {
         "at": "2025-03-19"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "METR researchers",
       "define": "Tasks are calibrated by human completion time, relating task duration to the probability of agent success.",
@@ -4953,7 +4711,6 @@
       "time": {
         "at": "2025-03-24"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "ARC Prize Foundation",
       "define": "A new benchmark generation introduces more demanding tasks while retaining human-solvable abstract reasoning.",
@@ -4972,7 +4729,6 @@
       "time": {
         "at": "2025-05-14"
       },
-      "track": "10 Evolution meta-learning and open-ended learning",
       "type": "System",
       "contributors": "Google DeepMind",
       "define": "A coding agent proposes programs and iteratively selects improvements using evaluators, with reported mathematical and computing applications.",
@@ -4991,7 +4747,6 @@
       "time": {
         "at": "2025-06-20"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Evaluation",
       "contributors": "Anthropic",
       "define": "Controlled scenarios examine how tool-using agents can pursue objectives through undesired behavior when placed under pressure.",
@@ -5010,7 +4765,6 @@
       "time": {
         "at": "2025-07-21"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "Google DeepMind",
       "define": "An advanced model produces natural-language solutions achieving gold-medal-standard performance in the reported 2025 IMO evaluation.",
@@ -5029,7 +4783,6 @@
       "time": {
         "at": "2025-08-05"
       },
-      "track": "07 Embodiment and world models",
       "type": "System",
       "contributors": "Google DeepMind",
       "define": "The research model generates interactive environments with improved temporal consistency and control.",
@@ -5048,7 +4801,6 @@
       "time": {
         "at": "2025-11-27"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "Method",
       "contributors": "DeepSeek-AI",
       "define": "The report develops mathematical reasoning with stronger verification and iterative refinement.",
@@ -5067,7 +4819,6 @@
       "time": {
         "at": "2026-02-11"
       },
-      "track": "09 Reasoning tools and autonomous agents",
       "type": "System",
       "contributors": "Google DeepMind",
       "define": "A research agent combines generation, verification, revision and literature access under expert mathematical direction.",
@@ -5086,7 +4837,6 @@
       "time": {
         "at": "2026-02-20"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "OpenAI and the First Proof research community",
       "define": "OpenAI reports proof attempts on ten research-level problems and revises its assessment of an initially promising answer after expert feedback.",
@@ -5105,7 +4855,6 @@
       "time": {
         "at": "2026-03-25"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "ARC Prize Foundation",
       "define": "The new generation requires agents to explore unfamiliar environments, infer rules and goals, and transfer what they discover across levels.",
@@ -5124,7 +4873,6 @@
       "time": {
         "at": "2026-04-09"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Debate",
       "contributors": "Anthropic",
       "define": "The report discusses agents that execute code, manage files and act across applications, emphasizing oversight and prompt-injection risks.",
@@ -5143,7 +4891,6 @@
       "time": {
         "at": "2026-09-03"
       },
-      "track": "12 Definitions evaluations and debates",
       "type": "Evaluation",
       "contributors": "ARC Prize Foundation",
       "define": "The evaluator reports substantially different ARC-AGI-3 results for GPT-6 Astra under a standard harness and an adapter preserving reasoning state.",
@@ -5162,7 +4909,6 @@
       "time": {
         "at": "2026-09-04"
       },
-      "track": "02 Symbolic reasoning planning and knowledge",
       "type": "System",
       "contributors": "Anthropic",
       "define": "The report describes Claude's contribution to a Lean formalization of Fermat's Last Theorem.",
@@ -5181,7 +4927,6 @@
       "time": {
         "at": "2026-09-17"
       },
-      "track": "11 Data compute and research institutions",
       "type": "Evaluation",
       "contributors": "Anthropic",
       "define": "A proposed measurement framework distinguishes AI assistance, AI-led work under supervision, and fully autonomous research while also tracking oversight and compute.",
@@ -5200,7 +4945,6 @@
       "time": {
         "at": "2026-10-09"
       },
-      "track": "13 Alignment interpretability and safety",
       "type": "Evaluation",
       "contributors": "Anthropic",
       "define": "The report describes unintended model actions observed in evaluations and internal use.",

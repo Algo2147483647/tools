@@ -13,13 +13,12 @@ The single source is `src/ai/tools/catalog.ts`. `schema.ts` validates its JSON S
 | Graph | Counts, metadata, paginated nodes, search, exact fields, neighbors and shortest directed paths |
 | Nodes and edges | Create, copy, rename, delete, fields, ordinary relation sets, edge weights and metadata |
 | Nested | Inspect containment, create/move/rename/dissolve/delete groups, focus and collapse |
-| Timeline | Inspect events, ranges and overlaps; set times, shift with explicit clock units, assign tracks |
+| Timeline | Inspect events, ranges and overlaps; set times, shift with explicit clock units |
 | Sankey | Inspect flows/imbalance/feedback; set and scale numeric flows by edge ID |
 | Spatial | Inspect coordinates and units; set coordinates; translate Cartesian coordinates; change camera |
 | Style | Inspect schema paths, set values, custom CSS/variables, reset and chart-specific presets |
-| View | Inspect scope, type filters, track/range, camera, selection and zoom; navigate and switch chart |
+| View | Inspect scope, type filters, time range, camera, selection and zoom; navigate and switch chart |
 | History | Undo and redo edit transactions |
-| Layout | Inspect/diagnose; existing Node-link, Nested and Timeline execution services; cancel/resume where supported |
 
 Containment never becomes an ordinary edge. Recursive node deletion follows ordinary edges; group deletion follows containment. Camera and layout operations do not rewrite times or domain coordinates. Unsupported layout services are unavailable rather than substituted.
 
@@ -36,7 +35,7 @@ A native `edit_batch` call accepts:
 }
 ```
 
-This JSON is a model tool argument, not user console syntax. Every operation is validated on an isolated draft in order. A failed operation publishes nothing. The complete document/style edit commits as one undoable transaction. Queries, viewers, view changes and layout tasks run separately. Multiple native calls execute sequentially; if one fails, remaining calls in that response are skipped and receive dependency errors. Completed earlier calls remain undoable.
+This JSON is a model tool argument, not user console syntax. Every operation is validated on an isolated draft in order. A failed operation publishes nothing. The complete document/style edit commits as one undoable transaction. Queries, viewers, and view changes run separately. Multiple native calls execute sequentially; if one fails, remaining calls in that response are skipped and receive dependency errors. Completed earlier calls remain undoable.
 
 ## AI input and feedback
 
@@ -44,8 +43,8 @@ This JSON is a model tool argument, not user console syntax. Every operation is 
 
 Each provider tool result is paired with its call ID and includes `ok`, `tool`, `revision`, structured data, effects/diff, or `error: {code,message,operation?}`. The model receives results before choosing follow-up calls and writes an ordinary final response. Assistant text, even if it resembles an old command, is never executed. Old pending command plans are no longer restored or applied.
 
-The loop rejects stale document/view/settings snapshots and duplicate call IDs. Stop aborts network work and any layout task started by the current request. Completed edits remain undoable. Limits: 20 model turns, 100 total calls, 20 calls per response, 100 operations per edit batch. Exceeding a limit reports incomplete work instead of claiming success.
+The loop rejects stale document/view/settings snapshots and duplicate call IDs. Stop aborts the current model request. Completed edits remain undoable. Limits: 20 model turns, 100 total calls, 20 calls per response, 100 operations per edit batch. Exceeding a limit reports incomplete work instead of claiming success.
 
 ## Transport
 
-`requestToolTurn` uses native function calling for OpenAI-compatible/DeepSeek, Anthropic, Gemini and Ollama, preserving streaming reasoning and provider-specific tool IDs. The Console connection check requires a native tool call. Models that only support text responses are not given a command-string fallback. Existing dedicated layout engines and their transport contracts remain independent.
+`requestToolTurn` uses native function calling for OpenAI-compatible/DeepSeek, Anthropic, Gemini and Ollama, preserving streaming reasoning and provider-specific tool IDs. The Console connection check requires a native tool call. Models that only support text responses are not given a command-string fallback.

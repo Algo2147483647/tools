@@ -1,7 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { normalizeDagInput } from "../graph/normalize";
-import { projectGraphByTimelineTrack } from "../graph/timeline/view";
 import { buildTimelineStage } from "../layout/timeline/layout";
 import { EXAMPLE_WORKSPACES, loadExampleWorkspace } from "../workspace/examples";
 import { discoverWorkspace } from "../workspace/discovery";
@@ -12,9 +11,10 @@ const read = async (path: string) => JSON.parse(await readFile(root + path, "utf
 const timestamp = (value: string) => Date.parse(value.length === 10 ? `${value}T00:00:00Z` : value);
 
 export const spaceHistorySuite = defineSuite("World space history timeline", [
-  defineTest("Luna milestone connectors stay local in both the complete and filtered timeline", async () => {
+  defineTest("Luna milestone connectors stay local in the complete timeline", async () => {
     const dag = normalizeDagInput(await read("space-history.json"));
-    for (const view of [dag, projectGraphByTimelineTrack(dag, "Robotic Moon")]) {
+    {
+      const view = dag;
       const stage = buildTimelineStage({
         dag: view,
         selection: { type: "full" },
@@ -62,7 +62,6 @@ export const spaceHistorySuite = defineSuite("World space history timeline", [
     for (const [id, raw] of Object.entries(full.nodes)) {
       const node = raw as {
         time: { at?: string; start?: string; end?: string };
-        track: string;
         agency: string;
         sources: string[];
         references: string;
@@ -70,7 +69,6 @@ export const spaceHistorySuite = defineSuite("World space history timeline", [
       };
       const { time } = node;
       const dates = time.at ? [time.at] : [time.start!, time.end!];
-      assert.ok(node.track && node.define.length > 35, `${id}: substantive context and track`);
       assert.ok(node.sources.length > 0);
       for (const source of node.sources) {
         assert.equal(new URL(source).protocol, "https:");
@@ -119,7 +117,6 @@ export const spaceHistorySuite = defineSuite("World space history timeline", [
     const { nodes, edges } = await read("space-history.json");
     const columbia = nodes["apollo-11.columbia"],
       surface = nodes["apollo-11.surface"];
-    assert.notEqual(columbia.track, surface.track);
     assert.ok(timestamp(columbia.time.start) < timestamp(surface.time.start));
     assert.ok(timestamp(columbia.time.end) > timestamp(surface.time.end));
     assert.ok(timestamp(nodes["apollo-11.first-step"].time.at) > timestamp(surface.time.start));

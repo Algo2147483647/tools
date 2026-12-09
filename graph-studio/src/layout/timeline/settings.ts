@@ -6,7 +6,6 @@ export function timelineGeometrySettings(settings: TimelineViewSettings): Timeli
   const defaults = resolveTimeline(undefined);
   return {
     ...settings,
-    colorBy: defaults.colorBy,
     typeColors: defaults.typeColors,
     intervalStyle: defaults.intervalStyle,
     intervalBorder: defaults.intervalBorder,

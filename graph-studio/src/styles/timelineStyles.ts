@@ -8,11 +8,9 @@ export const TIMELINE_CSS = `
 .dag-graph[data-export="true"] .timeline-export-static { display: inline; }
 .dag-graph[data-export="true"] .timeline-floating { display: none; }
 .timeline-grid { stroke: var(--dag-edge); stroke-width: .7; opacity: .3; pointer-events: none; }
-.timeline-track-guide { stroke: var(--dag-edge); stroke-width: 1; opacity: .25; pointer-events: none; }
 .timeline-ruler-bg { fill: var(--dag-node-fill); opacity: .97; }
 .timeline-axis { stroke: var(--dag-edge); stroke-width: 1; }
 .timeline-axis-label { fill: var(--dag-text-soft); font: var(--dag-axis-font-style) var(--dag-axis-font-weight) var(--dag-axis-font-size) var(--dag-axis-font-family); }
-.timeline-track-label { fill: var(--dag-text-strong); font: var(--dag-track-font-style) var(--dag-track-font-weight) var(--dag-track-font-size) var(--dag-track-font-family); }
 .timeline-caption { fill: var(--dag-text-soft); font: var(--dag-axis-font-style) var(--dag-axis-font-weight) var(--dag-axis-font-size) var(--dag-axis-font-family); }
 .timeline-node { transition: opacity .15s; }
 .timeline-node__hit { fill: transparent; stroke: none; pointer-events: all; }

@@ -66,10 +66,6 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.cssVars[--dag-axis-font-family] | string | "\"IBM Plex Mono\", Consolas, monospace" | Axis font family. Not used by spatial. |
 | style.appearance.cssVars[--dag-axis-font-weight] | string | "400" | Axis font weight. Not used by spatial. |
 | style.appearance.cssVars[--dag-axis-font-style] | string | "normal" | Axis font style. Not used by spatial. |
-| style.appearance.cssVars[--dag-track-font-size] | string | "12px" | Track font size. Not used by spatial. |
-| style.appearance.cssVars[--dag-track-font-family] | string | "\"IBM Plex Sans\", \"Segoe UI\", sans-serif" | Track font family. Not used by spatial. |
-| style.appearance.cssVars[--dag-track-font-weight] | string | "600" | Track font weight. Not used by spatial. |
-| style.appearance.cssVars[--dag-track-font-style] | string | "normal" | Track font style. Not used by spatial. |
 | style.appearance.cssVars[--dag-flow-active-opacity] | string | "0.8" | Flow active opacity. Not used by spatial. |
 | style.appearance.cssVars[--dag-flow-muted-opacity] | string | "0.12" | Flow muted opacity. Not used by spatial. |
 | style.appearance.cssVars[--dag-timeline-muted-opacity] | string | "0.28" | Timeline muted opacity. Not used by spatial. |
@@ -179,10 +175,6 @@ Generated from the canonical field definitions. Required fields are marked with 
         "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
         "--dag-axis-font-weight": "400",
         "--dag-axis-font-style": "normal",
-        "--dag-track-font-size": "12px",
-        "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-        "--dag-track-font-weight": "600",
-        "--dag-track-font-style": "normal",
         "--dag-flow-active-opacity": "0.8",
         "--dag-flow-muted-opacity": "0.12",
         "--dag-timeline-muted-opacity": "0.28",

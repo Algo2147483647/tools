@@ -1,7 +1,7 @@
 import { hasCapability, type Capability, type CapabilityContext } from "./capabilities";
 import type { GraphChartType } from "../graph/types";
 
-export type CommandEffect = "query" | "document" | "style" | "view" | "layout";
+export type CommandEffect = "query" | "document" | "style" | "view";
 export interface DomainCommandDefinition {
   family: string;
   action: string;
@@ -69,7 +69,7 @@ export const DOMAIN_COMMANDS: DomainCommandDefinition[] = [
     "inspect",
     "query",
     {},
-    "Inspect event times, tracks and overlapping intervals. Range bounds use calendar strings or relative numbers.",
+    "Inspect event times and overlapping intervals. Range bounds use calendar strings or relative numbers.",
     "timeline",
   ),
   command(
@@ -86,14 +86,6 @@ export const DOMAIN_COMMANDS: DomainCommandDefinition[] = [
     "document",
     { ids: ["launch"], amount: 3, unit: "day" },
     "Shift events; calendar units: second, minute, hour, day, week. Relative unit must match the clock.",
-    "timeline",
-  ),
-  command(
-    "timeline",
-    "track",
-    "document",
-    { ids: ["launch"], track: "Delivery" },
-    "Assign events to a track.",
     "timeline",
   ),
   command(
@@ -183,8 +175,8 @@ export const DOMAIN_COMMANDS: DomainCommandDefinition[] = [
     "view",
     "timeline",
     "view",
-    { track: "Delivery" },
-    "Filter track or numeric time range; null clears either filter.",
+    { range: { start: 0, end: 10 } },
+    "Filter the numeric time range; null clears the filter.",
     "timeline",
     ["timeline"],
   ),
@@ -233,17 +225,6 @@ export const DOMAIN_COMMANDS: DomainCommandDefinition[] = [
   command("history", "redo", "view", {}, "Redo the latest undone transaction.", "graph"),
   command("layout", "inspect", "query", {}, "Inspect the current layout service and metrics.", "graph"),
   command("layout", "diagnose", "query", {}, "Read layout diagnostics without changing the graph.", "graph"),
-  command(
-    "layout",
-    "run",
-    "layout",
-    {},
-    "Run separately from edit batches. Node-link: method; Compound: prompt or intent; Timeline: prompt or method:algorithm.",
-    "layout",
-    ["node-link", "compound", "timeline"],
-  ),
-  command("layout", "cancel", "layout", {}, "Cancel the active layout task.", "layout", ["compound", "timeline"]),
-  command("layout", "resume", "layout", {}, "Resume an existing Compound checkpoint.", "group", ["compound"]),
 ];
 
 export function domainAvailability(definition: DomainCommandDefinition, context: CapabilityContext): string | null {

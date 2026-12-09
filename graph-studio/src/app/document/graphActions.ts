@@ -16,15 +16,6 @@ export type GraphAction =
   | { type: "workspaceDocumentRestored"; snapshot: import("./initialState").GraphAppState; revision: string }
   | { type: "layoutReferenceBound"; generation: number; reference: string; persistedDag: NormalizedDag }
   | { type: "styleReferenceBound"; generation: number; reference: string; persistedDag?: NormalizedDag }
-  | {
-      type: "timelineLayoutCommitted";
-      generation: number;
-      revision: number;
-      beforeDag: NormalizedDag;
-      historyBase: import("./initialState").GraphAppState["editHistory"];
-      data: import("../../graph/timeline/layoutData").TimelineLayoutData;
-      rendering?: import("../../schema/layoutGeometry").LayoutRendering;
-    }
   | { type: "layoutSessionChanged"; generation: number; data: import("../../schema/layoutSession").LayoutSessionState }
   | { type: "timelineSettingsChanged"; patch: Partial<TimelineViewSettings> }
   | { type: "graphClosed"; status: string }

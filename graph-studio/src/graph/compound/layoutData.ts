@@ -23,7 +23,7 @@ export interface LayoutIntent {
 
 export interface CompoundLayoutData {
   version: 1;
-  method: "automatic" | "ai";
+  method: "automatic";
   direction: LayoutDirection;
   portMode: "distributed" | "midpoints";
   constraints: LayoutConstraint[];
@@ -47,7 +47,7 @@ export function parseCompoundLayout(value: unknown): CompoundLayoutData {
   if (!Array.isArray(constraints) || constraints.length > 500) throw new Error("Supply at most 500 constraints.");
   return {
     version: 1,
-    method: oneOf(r.method ?? "automatic", ["automatic", "ai"], "method"),
+    method: "automatic",
     direction: oneOf(r.direction ?? "AUTO", ["AUTO", "RIGHT", "DOWN"], "direction"),
     portMode: oneOf(r.portMode ?? "midpoints", ["distributed", "midpoints"], "port mode"),
     constraints: constraints.map(parseLayoutConstraint),

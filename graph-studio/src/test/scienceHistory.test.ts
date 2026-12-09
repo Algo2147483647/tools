@@ -3,7 +3,6 @@ import { readFile } from "node:fs/promises";
 import { normalizeDagInput } from "../graph/normalize";
 import { serializeDag } from "../graph/serialize";
 import { parseNodeTimeline, parseTimelineDate } from "../graph/timeline/time";
-import { projectGraphByTimelineTrack } from "../graph/timeline/view";
 import { buildTimelineStage } from "../layout/timeline/layout";
 import { discoverWorkspace } from "../workspace/discovery";
 import { loadExampleWorkspace, EXAMPLE_WORKSPACES } from "../workspace/examples";
@@ -42,7 +41,6 @@ export const scienceHistorySuite = defineSuite("Combined mathematics and physics
       );
     }
     assert.deepEqual([...disciplines].sort(), ["Mathematics", "Mathematics and Physics", "Physics"]);
-    assert.equal(new Set(Object.values(graph.nodes).map((n: any) => n.track)).size, 11);
     const dag = normalizeDagInput(graph);
     assert.deepEqual(normalizeDagInput(serializeDag(dag)), dag);
   }),
@@ -104,9 +102,10 @@ export const scienceHistorySuite = defineSuite("Combined mathematics and physics
     assert.equal(seen.size, 250);
     assert.equal(touched.size, 250);
   }),
-  defineTest("the complete and filtered timelines lay out every original-script point", async () => {
+  defineTest("the complete timeline lay out every original-script point", async () => {
     const dag = normalizeDagInput(await read());
-    for (const view of [dag, projectGraphByTimelineTrack(dag, "Quantum theory and information")]) {
+    {
+      const view = dag;
       const stage = buildTimelineStage({
         dag: view,
         selection: { type: "full" },

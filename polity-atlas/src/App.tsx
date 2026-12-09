@@ -29,6 +29,7 @@ export default function App() {
   const [eventId, setEventId] = useState(''), [eventsShown, setEventsShown] = useState(true);
   const [eventFilters, setEventFilters] = useState<EventFilters>({ groupId: '', polityId: '', query: '', window: 'year', start: String(today.year), end: String(today.year + 1) });
   const [selected, setSelected] = useState(''), [enabled, setEnabled] = useState(new Set<string>());
+  const [territoryKey, setTerritoryKey] = useState('');
   const [date, setDate] = useState<HistoricalDate>(today);
   const [error, setError] = useState('');
   const [query, setQuery] = useState(''), [details, setDetails] = useState(true);
@@ -62,24 +63,26 @@ export default function App() {
   }, []);
   const references = useMemo(() => activeRegions(polities, date, enabled, allControls), [polities, date, enabled]);
   const { regions: active, error: geometryError, pending: geometryPending } = useResolvedRegions(references, enabled);
+  const highlightedTerritory = references.some(r => r.key === territoryKey && r.polityId === selected) ? territoryKey : '';
+  useEffect(() => { if (territoryKey && !highlightedTerritory) setTerritoryKey(''); }, [territoryKey, highlightedTerritory]);
   const polity = polities.find(p => p.id === selected);
   const filteredEvents = useMemo(() => filterEvents(catalog.events, eventFilters, date), [catalog.events, eventFilters, date]);
   const selectedEvent = filteredEvents.find(e => e.id === eventId);
   useEffect(() => { if (eventId && !filteredEvents.some(e => e.id === eventId)) setEventId(''); }, [filteredEvents, eventId]);
-  function selectEvent(event: PointEvent) { setEventId(event.id); setDetails(true); setPicked(null); setPane('events'); }
+  function selectEvent(event: PointEvent) { setTerritoryKey(''); setEventId(event.id); setDetails(true); setPicked(null); setPane('events'); }
   const activeForSelected = polity?.territories.filter(t => activeAt(t.period, date)) ?? [];
   const records = useMemo(() => [...(polity?.territories ?? [])].sort((a, b) => dayNumber(a.period.start) - dayNumber(b.period.start)), [polity]);
   const currentPolities = polities.filter(p => activeAt(p.existence, date) && p.territories.some(t => activeAt(t.period, date)));
   const selectedPolityIsCurrent = currentPolities.some(p => p.id === selected);
   const shown = currentPolities.filter(p => `${p.name} ${p.id}`.toLowerCase().includes(query.toLowerCase()));
-  function select(id: string) { setSelected(id); setEnabled(s => new Set([...s, id])); setPicked(null); setEventId(''); setDetails(true); }
+  function select(id: string) { setTerritoryKey(''); setSelected(id); setEnabled(s => new Set([...s, id])); setPicked(null); setEventId(''); setDetails(true); }
   const present = polity && activeAt(polity.existence, date);
   const coverageMessage = !present ? 'Outside the recorded existence interval.' : !activeForSelected.length ? 'No territory record for this date.' : !enabled.has(selected) ? 'This polity is hidden.' : '';
 
   if (!polities.length) return <main className="loading"><p role={error ? 'alert' : 'status'}>{error || 'Loading historical boundaries…'}</p>{error && <button onClick={() => location.reload()}>Retry</button>}</main>;
   return <main className="atlas">
-    <Globe regions={active} selected={selected} focusRegion={active.find(r => r.polityId === selected && r.territory.geometry.coordinates.length > 0)} events={eventsShown ? filteredEvents : []} selectedEvent={selectedEvent} onEvent={selectEvent} onPick={point => {
-      setEventId('');
+    <Globe regions={active} selected={selected} highlightedTerritory={highlightedTerritory} focusRegion={active.find(r => r.polityId === selected && r.territory.geometry.coordinates.length > 0)} events={eventsShown ? filteredEvents : []} selectedEvent={selectedEvent} onEvent={selectEvent} onPick={point => {
+      setEventId(''); setTerritoryKey('');
       const hits = regionsAt(active, point); setPicked(point);
       if (hits[0]) { setSelected(hits.find(h => h.polityId === selected)?.polityId ?? hits[0].polityId); setDetails(true); }
     }} />
@@ -108,7 +111,14 @@ export default function App() {
         <h3><span className="swatch" style={{ background: polity.color }}/>{polity.name}</h3>
         <dl><div><dt>Existence</dt><dd>{formatDate(polity.existence.start)} — {polity.existence.end ? formatDate(polity.existence.end) : polity.existence.status === 'ongoing' ? 'ongoing' : 'unknown'}</dd></div></dl>
         {coverageMessage && <p className="coverage-empty" role="status">{coverageMessage}</p>}
-        <details key={polity.id} className="record-list"><summary>Territory intervals</summary><div>{records.map(t => <div key={t.id} className={`territory-record ${activeAt(t.period, date) ? 'active-record' : ''}`}><span>{formatPeriod(t.period)}</span><span className="record-dot" style={{ background: polity.color }}/></div>)}</div></details>
+        <details key={polity.id} className="record-list"><summary>Territory intervals</summary><div>{records.map(t => {
+          const current = activeAt(t.period, date);
+          const key = JSON.stringify([polity.id, t.id]);
+          return <button type="button" key={t.id} disabled={!current} aria-pressed={highlightedTerritory === key} className={`territory-record ${current ? 'active-record' : ''} ${highlightedTerritory === key ? 'selected-record' : ''}`} onClick={() => {
+            if (!current) return;
+            setEnabled(s => new Set([...s, polity.id])); setTerritoryKey(key); setEventId(''); setPicked(null);
+          }}><span>{formatPeriod(t.period)}</span><span className="record-dot" style={{ background: polity.color }}/></button>;
+        })}</div></details>
       </>}
     </aside>}
     <Timeline date={date} today={today} coordinates={picked} onChange={setTime}/>

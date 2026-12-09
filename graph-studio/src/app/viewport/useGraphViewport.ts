@@ -23,11 +23,10 @@ export function useGraphViewport(
   appearance: GraphAppearance,
 ) {
   const navigation = useGraphNavigation(state, dispatch, (key) => zoom.captureLayoutAnchor(key));
-  const { compound, activeType, typeFilter, activeTrack, activeTimelineRange } = navigation;
+  const { compound, activeType, typeFilter, activeTimelineRange } = navigation;
   const {
     stage: computedStage,
     currentLayoutConfig,
-    layoutRenderingContext,
     status,
     parentSelection,
     timelineView,
@@ -39,7 +38,6 @@ export function useGraphViewport(
     compound,
     typeFilter,
     activeType,
-    activeTrack,
     activeTimelineRange,
     showNodeDetail,
     alignNodeWidthsToMax,
@@ -65,9 +63,7 @@ export function useGraphViewport(
       state.chartType,
       state.chartType === "spatial" ? spatialView.resetVersion : 0,
       state.chartType === "compound" ? compound.view.focusGroupId : state.selection,
-      ...(state.chartType === "timeline"
-        ? [state.timelineSettings.orientation]
-        : [typeFilter, activeTrack, activeTimelineRange]),
+      ...(state.chartType === "timeline" ? [state.timelineSettings.orientation] : [typeFilter, activeTimelineRange]),
     ]),
     scale: state.zoom.scale,
     minScale: state.zoom.minScale,
@@ -101,14 +97,12 @@ export function useGraphViewport(
   });
   return {
     currentLayoutConfig,
-    layoutRenderingContext,
     timelineSettings: state.timelineSettings,
     changeTimelineSettings: (patch: Partial<TimelineViewSettings>) =>
       dispatch({ type: "timelineSettingsChanged", patch }),
     readaptTimeline: timelineView.readapt,
-    timelineLayout: timelineView,
     pinTimelineNode:
-      state.chartType === "timeline" && state.timelineSettings.layout === "flow"
+      state.chartType === "timeline"
         ? (key: string, x: number) =>
             dispatch({ type: "timelineSettingsChanged", patch: { pins: { ...state.timelineSettings.pins, [key]: x } } })
         : undefined,
@@ -139,8 +133,7 @@ export function useGraphViewport(
     canBack:
       state.chartType === "compound"
         ? compound.canBack
-        : Boolean(activeType || activeTrack || activeTimelineRange) ||
-          (state.chartType !== "timeline" && state.history.length > 0),
+        : Boolean(activeType || activeTimelineRange) || (state.chartType !== "timeline" && state.history.length > 0),
     canUp: state.chartType === "compound" ? Boolean(compound.view.focusGroupId) : Boolean(parentSelection),
     zoomPercent: Number((state.zoom.scale * 100).toFixed(state.zoom.scale < 0.1 ? 1 : 0)),
     canZoomOut: Boolean(stage) && state.zoom.scale > state.zoom.minScale + 0.001,

@@ -98,7 +98,7 @@ export function TimelineIntervalTextSettings({ settings, onChange }: TimelineTex
               />
             </div>
             {settings.intervalTextColorMode === "event" && (
-              <p className="timeline-style-hint">Automatically follows the interval's Type or Track color.</p>
+              <p className="timeline-style-hint">Automatically follows the interval's Type color.</p>
             )}
             {settings.intervalTextColorMode === "custom" && (
               <ColorSetting

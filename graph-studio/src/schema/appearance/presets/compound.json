@@ -71,10 +71,7 @@
               "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
               "--dag-axis-font-weight": "400",
               "--dag-axis-font-style": "normal",
-              "--dag-track-font-size": "12px",
               "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-              "--dag-track-font-weight": "600",
-              "--dag-track-font-style": "normal",
               "--dag-flow-active-opacity": "0.8",
               "--dag-flow-muted-opacity": "0.12",
               "--dag-timeline-muted-opacity": "0.28",
@@ -146,8 +143,8 @@
               }
             },
             "nodes": {
-              "widths": [188, 240],
-              "height": 48,
+              "widths": [200, 200],
+              "height": 100,
               "spacing": {
                 "channel": 24
               },
@@ -155,16 +152,16 @@
               "width": 20
             },
             "display": {
-              "titleAlign": "left",
+              "titleAlign": "center",
               "titleOverflow": "ellipsis",
-              "titleWrap": false,
+              "titleWrap": true,
               "edgeArrowStyle": "open",
-              "showNodeDots": true,
+              "showNodeDots": false,
               "showEdgeLabels": false,
               "showGroupStats": false,
-              "showGroupBorders": false,
-              "nodeCornerRadius": 16,
-              "nodeShadow": true,
+              "showGroupBorders": true,
+              "nodeCornerRadius": 20,
+              "nodeShadow": false,
               "shadowBlur": 8,
               "shadowOffset": 3,
               "shadowOpacity": 12,
@@ -173,13 +170,13 @@
             "cssVars": {
               "--dag-text-strong": "#162033",
               "--dag-text-soft": "#8792a2",
-              "--dag-edge": "#e1e3e6",
-              "--dag-edge-active": "#8b1e2d",
-              "--dag-node-fill": "#ffffff",
+              "--dag-edge": "#000000",
+              "--dag-edge-active": "#000000",
+              "--dag-node-fill": "transparent",
               "--dag-node-border": "rgba(91, 109, 142, 0.17)",
               "--dag-node-border-strong": "rgba(50, 79, 132, 0.35)",
-              "--dag-title-font-family": "\"Georgia\", serif",
-              "--dag-title-font-size": "15px",
+              "--dag-title-font-family": "\"Times New Roman\", serif",
+              "--dag-title-font-size": "22px",
               "--dag-title-font-style": "normal",
               "--dag-title-font-weight": "400",
               "--dag-detail-font-size": "10px",
@@ -194,10 +191,7 @@
               "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
               "--dag-axis-font-weight": "400",
               "--dag-axis-font-style": "normal",
-              "--dag-track-font-size": "12px",
               "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-              "--dag-track-font-weight": "600",
-              "--dag-track-font-style": "normal",
               "--dag-flow-active-opacity": "0.8",
               "--dag-flow-muted-opacity": "0.12",
               "--dag-timeline-muted-opacity": "0.28",
@@ -219,7 +213,7 @@
               "--dag-shadow-active-offset-scale": "1.5",
               "--dag-shadow-active-blur-scale": "1.25"
             },
-            "css": ".dag-graph .dag-edge .dag-edge__path { stroke-width: 1px; }",
+            "css": ".dag-graph .dag-edge .dag-edge__path { stroke-width: 1px; opacity: 1; }\n.dag-graph .dag-group-background { fill: transparent; stroke: #000000; stroke-width: 2px; }\n.dag-graph .dag-node__glow { opacity: 0; }",
             "palette": {
               "categories": [
                 [356, 58, 47],

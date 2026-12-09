@@ -49,10 +49,8 @@ export type GraphAppearance = {
 export type GraphGeometryAppearance = Pick<GraphAppearance, "canvas" | "nodes">;
 export type GraphDisplayAppearance = GraphAppearance["display"];
 export type TimelineViewSettings = {
-  layout: "tracks" | "flow";
   orientation: "vertical" | "horizontal";
   edgeRouting: "avoid" | "direct";
-  colorBy: "track" | "type";
   typeColors: Record<string, string>;
   intervalWidth: number;
   intervalTitle: "outside" | "inside" | "hidden";

@@ -49,35 +49,6 @@ const core = (
 const mutation = (type: string, args: any, line: number): ConsoleInstruction => ({ type, ...args, line });
 const appearance = (command: any, line: number): ConsoleInstruction => ({ type: "appearance", command, line });
 const timeValue: Schema = { oneOf: [text, number] };
-export const layoutIntentSchema = object({
-  scope: object({ groupId: nullable(text), includeDescendants: boolean }),
-  operation: { enum: ["layout-and-route"] },
-  boundaryPolicy: { enum: ["strict", "allow-ancestor-resize"] },
-  constraints: list({
-    oneOf: [
-      object({
-        type: { enum: ["direction"] },
-        scopeId: nullable(text),
-        value: { enum: ["AUTO", "RIGHT", "DOWN"] },
-        strength: { enum: ["soft"] },
-      }),
-      object({
-        type: { enum: ["flow-order"] },
-        scopeId: nullable(text),
-        nodeIds: list(text, 2),
-        strength: { enum: ["soft"] },
-      }),
-      object({ type: { enum: ["prefer-outer-route"] }, edgeId: text, strength: { enum: ["soft"] } }),
-      object({
-        type: { enum: ["port-side"] },
-        edgeId: text,
-        end: { enum: ["source", "target"] },
-        side: { enum: ["east", "south", "west", "north"] },
-        strength: { enum: ["soft"] },
-      }),
-    ],
-  }),
-});
 const domainSchemas: Record<string, Schema> = {
   group_inspect: object({ id: text, ...page }, []),
   group_create: object({ id: text, title: text, members: ids }, ["id", "members"]),
@@ -85,10 +56,7 @@ const domainSchemas: Record<string, Schema> = {
   group_rename: object({ id: text, title: text }),
   group_dissolve: object({ id: text }),
   group_delete: object({ id: text }),
-  timeline_inspect: object(
-    { id: text, track: text, start: { oneOf: [text, number] }, end: { oneOf: [text, number] }, ...page },
-    [],
-  ),
+  timeline_inspect: object({ id: text, start: { oneOf: [text, number] }, end: { oneOf: [text, number] }, ...page }, []),
   timeline_set: object({
     id: text,
     time: {
@@ -99,7 +67,6 @@ const domainSchemas: Record<string, Schema> = {
     },
   }),
   timeline_shift: object({ ids, amount: number, unit: text }),
-  timeline_track: object({ ids, track: { type: "string" } }),
   flow_inspect: object({ id: text, ...page }, []),
   flow_set: object({ edge: text, value: { type: "number", minimum: 0 } }),
   flow_scale: object({ edges: ids, factor: { type: "number", minimum: 0 } }),
@@ -146,18 +113,9 @@ const domainSchemas: Record<string, Schema> = {
     ),
   }),
   view_group: object({ id: nullable(text), collapsed: boolean, focus: boolean }, ["id"]),
-  view_timeline: object(
-    { track: nullable({ type: "string" }), range: nullable(object({ start: number, end: number })) },
-    [],
-  ),
+  view_timeline: object({ range: nullable(object({ start: number, end: number })) }, []),
   layout_inspect: object({ scope: text }, []),
   layout_diagnose: object({ scope: text }, []),
-  layout_run: object(
-    { method: { enum: ["level", "sugiyama", "dagre", "algorithm"] }, prompt: text, intent: layoutIntentSchema },
-    [],
-  ),
-  layout_cancel: object({}),
-  layout_resume: object({}),
 };
 export const TOOL_CATALOG: ToolDefinition[] = [
   core(
@@ -388,7 +346,7 @@ export function modelTools(context: CapabilityContext, readOnly = false): ModelT
     definitions.push({
       name: "edit_batch",
       description:
-        "Apply ordered document/style edits atomically as ONE undoable transaction. All operations must pass before any commit. No queries, view or layout tasks. Use subsequent tool calls for dependent layout.",
+        "Apply ordered document/style edits atomically as ONE undoable transaction. All operations must pass before any commit. Queries and view changes run separately.",
       parameters: object({
         operations: list(
           { oneOf: edits.map((t) => object({ tool: { enum: [t.name] }, arguments: t.parameters })) },
@@ -426,11 +384,6 @@ export function parseToolOperations(
     return definition.instruction(operation.arguments, index + 1);
   });
 }
-
-export function toolParameters(tool: ToolDefinition, context: CapabilityContext): Schema & Record<string, unknown> {
-  if (tool.name !== "layout_run") return tool.parameters;
-  if (context.chartType === "node-link") return object({ method: { enum: ["level", "sugiyama", "dagre"] } });
-  if (context.chartType === "timeline") return object({ method: { enum: ["algorithm"] }, prompt: text }, []);
-  if (context.chartType === "compound") return object({ prompt: text, intent: layoutIntentSchema }, []);
+export function toolParameters(tool: ToolDefinition, _context: CapabilityContext): Schema & Record<string, unknown> {
   return tool.parameters;
 }

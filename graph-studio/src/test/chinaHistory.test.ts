@@ -76,7 +76,6 @@ export const chinaHistorySuite = defineSuite("中国历史时间线示例", [
       selection: { type: "full" },
       timelineSettings: (await read("china-history.style.json")).style.timeline,
     })!;
-    assert.equal(stage.timeline!.layout, "flow");
     assert.equal(stage.timeline!.axisMap!.mode, "adaptive");
     assert.equal(stage.nodes.length, 1273);
     assert.equal(stage.edges.length, 2322);

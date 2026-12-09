@@ -18,20 +18,7 @@ export function StudioSettings({
   files,
   ai,
   viewport,
-  compoundLayoutPlan,
-  timelineLayoutPlan,
-}: Pick<
-  StudioViewProps,
-  | "transactions"
-  | "session"
-  | "preferences"
-  | "ui"
-  | "files"
-  | "ai"
-  | "viewport"
-  | "compoundLayoutPlan"
-  | "timelineLayoutPlan"
->) {
+}: Pick<StudioViewProps, "transactions" | "session" | "preferences" | "ui" | "files" | "ai" | "viewport">) {
   const { state, dispatch } = session;
   const graphDocument = useMemo(
     () => (state.ui.settingsOpen && state.dag ? serializeDag(state.dag) : null),
@@ -83,22 +70,13 @@ export function StudioSettings({
         </div>
       }
       graphDocument={graphDocument}
-      layoutAction={
-        <LayoutUpdateButton
-          files={files}
-          viewport={viewport}
-          busy={compoundLayoutPlan.busy || timelineLayoutPlan.busy}
-        />
-      }
+      layoutAction={<LayoutUpdateButton files={files} viewport={viewport} />}
       layoutControls={
         <ChartLayoutControls
           key={state.chartType + state.document.generation}
           session={session}
-          preferences={preferences}
           ui={ui}
           viewport={viewport}
-          compoundLayoutPlan={compoundLayoutPlan}
-          timelineLayoutPlan={timelineLayoutPlan}
         />
       }
       open={state.ui.settingsOpen}

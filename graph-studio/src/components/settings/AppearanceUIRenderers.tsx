@@ -194,7 +194,7 @@ export const APPEARANCE_RENDERERS = {
     return timelineControls ? <TimelineControls {...timelineControls} {...binding} /> : null;
   },
   "timeline-colors": function Colors() {
-    return <TimelineColorSettings {...useTimelineBinding()} />;
+    return <TimelineColorSettings />;
   },
   "timeline-points": function Points({ children }: AppearanceRendererProps) {
     return <TimelinePointSettings {...useTimelineBinding()} markerUI={children} />;

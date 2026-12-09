@@ -11,7 +11,6 @@ import {
   type Quaternion,
 } from "../viewport/camera/quaternion";
 import { prepareCompound } from "../layout/compound/prepare";
-import { solveCompound } from "../layout/compound/solve";
 import { normalizeDagInput } from "../graph/normalize";
 import { getDefaultChartStyle } from "../schema/appearance/styles";
 import { getStageAppearance } from "../layout/shared/appearance";
@@ -61,38 +60,30 @@ export const layoutRuntimeSuite = defineSuite("Layout runtime and camera isolati
     assert.throws(() => normalizeOrientation([0, 0, 0, 0]));
     assert.throws(() => normalizeOrientation([1, 2, 3, NaN]));
   }),
-  defineTest(
-    "prepared compound models contain no baseline solve and explicit AI seeds remain uncommitted drafts",
-    () => {
-      const dag = normalizeDagInput({
-        format: "graph-studio",
-        version: 3,
-        nodes: { g: {}, a: {}, b: {} },
-        edges: [{ id: "ab", source: "a", target: "b" }],
-        hierarchy_edges: [{ id: "ga", source: "g", target: "a" }],
-      });
-      const style = getDefaultChartStyle("compound");
-      const input = {
-        dag,
-        view: { focusGroupId: null, collapsedGroupIds: [] },
-        appearance: getStageAppearance(style.appearance, "compound"),
-        showNodeDetail: false,
-        alignNodeWidthsToMax: true,
-      };
-      const prepared = prepareCompound(input);
-      assert.ok(!("baseline" in prepared.problem));
-      style.appearance.palette.categories = [[20, 50, 60]];
-      assert.equal(
-        prepareCompound({ ...input, appearance: getStageAppearance(style.appearance, "compound") }).problem.fingerprint,
-        prepared.problem.fingerprint,
-      );
-      const wire = structuredClone({ problem: prepared.problem, sizes: prepared.sizes, theme: prepared.theme });
-      const seed = solveCompound(wire, true);
-      assert.equal(Object.keys(seed.result.geometry.routes).length, 0);
-      assert.equal(seed.result.quality.validation.valid, false);
-      assert.ok(seed.result.geometry.boxes.g.width >= prepared.sizes.get("g")!.width);
-    },
-  ),
+  defineTest("prepared compound models contain no baseline solve", () => {
+    const dag = normalizeDagInput({
+      format: "graph-studio",
+      version: 3,
+      nodes: { g: {}, a: {}, b: {} },
+      edges: [{ id: "ab", source: "a", target: "b" }],
+      hierarchy_edges: [{ id: "ga", source: "g", target: "a" }],
+    });
+    const style = getDefaultChartStyle("compound");
+    const input = {
+      dag,
+      view: { focusGroupId: null, collapsedGroupIds: [] },
+      appearance: getStageAppearance(style.appearance, "compound"),
+      showNodeDetail: false,
+      alignNodeWidthsToMax: true,
+    };
+    const prepared = prepareCompound(input);
+    assert.ok(!("baseline" in prepared.problem));
+    style.appearance.palette.categories = [[20, 50, 60]];
+    assert.equal(
+      prepareCompound({ ...input, appearance: getStageAppearance(style.appearance, "compound") }).problem.fingerprint,
+      prepared.problem.fingerprint,
+    );
+  }),
   defineTest("node measurement and solving never mutate shared appearance settings", () => {
     const appearance = getStageAppearance(getDefaultChartStyle("node-link").appearance);
     const before = structuredClone(appearance);

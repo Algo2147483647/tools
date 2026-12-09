@@ -292,16 +292,6 @@ export const APPEARANCE_UI: Record<string, AppearanceUINode> = {
           fontStyle("axis"),
         ],
       },
-      {
-        id: "track-typography",
-        charts: ["timeline"],
-        label: "Track text",
-        renderer: "section",
-        children: [
-          field("track-font-family", "style.appearance.cssVars[--dag-track-font-family]", "font", undefined, "Font"),
-          fontStyle("track"),
-        ],
-      },
     ],
   },
 };

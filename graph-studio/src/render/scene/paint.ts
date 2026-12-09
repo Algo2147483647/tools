@@ -14,12 +14,6 @@ export function paintScene(
 ): StageData {
   const categories = appearance.palette.categories;
   const types = buildCategoryColorMap(Object.values(source.nodes).map(getNodeType), categories);
-  const tracks = buildCategoryColorMap(
-    Object.values(source.nodes).map((n) =>
-      settings?.layout === "flow" ? getNodeType(n) || "Events" : String(n.track || "Events"),
-    ),
-    categories,
-  );
   const flows = buildCategoryColorMap(
     scene.nodes.map((n) => String(source.nodes[n.key]?.type || n.key)),
     categories,
@@ -53,21 +47,12 @@ export function paintScene(
       };
     if (node.timeline && settings) {
       const t = node.timeline;
-      const colorTokens =
-        settings.colorBy === "type"
-          ? settings.typeColors[type]
-            ? undefined
-            : tokens
-          : tracks.get(normalizeTypeLabel(t.track) ?? "");
       return {
         ...node,
-        colorTokens,
+        colorTokens: settings.typeColors[type] ? undefined : tokens,
         timeline: {
           ...t,
-          color:
-            settings.colorBy === "type"
-              ? timelineTypeColor(type, settings.typeColors, types)
-              : (tracks.get(normalizeTypeLabel(t.track) ?? "")?.pinCore ?? t.color),
+          color: timelineTypeColor(type, settings.typeColors, types),
           intervalStyle: settings.intervalStyle,
           intervalBorder: settings.intervalBorder,
           intervalBorderColor: settings.intervalBorderColor,
@@ -93,14 +78,5 @@ export function paintScene(
         ? { ...e, timeline: { ...e.timeline, color: nodeMap[e.source]?.timeline?.color ?? e.timeline.color } }
         : e,
   );
-  const timeline = scene.timeline
-    ? {
-        ...scene.timeline,
-        tracks: scene.timeline.tracks.map((t) => ({
-          ...t,
-          color: tracks.get(normalizeTypeLabel(t.id) ?? "")?.pinCore ?? t.color,
-        })),
-      }
-    : undefined;
-  return { ...scene, nodes, nodeMap, edges, ...(timeline ? { timeline } : {}) };
+  return { ...scene, nodes, nodeMap, edges };
 }

@@ -64,13 +64,7 @@ export function getSettingsCatalog(chart: GraphChartType): SettingItem[] {
       "routes layout direction boundary scope ai preview rules 嵌套 布局 规则 范围 方向 边界",
     );
   if (chart === "timeline")
-    add(
-      "timeline-method",
-      "layout",
-      "Arrangement",
-      "Timeline layout",
-      "tracks flow ai preview rules 时间线 轨道 布局 规则",
-    );
+    add("timeline-method", "layout", "Arrangement", "Timeline layout", "timeline routing axis rules 时间线 布局 规则");
   const schema = getAppearanceSchema(chart);
   for (const [path, entry] of schema.entries) {
     if (!entry.editable || !entry.definition.group) continue;

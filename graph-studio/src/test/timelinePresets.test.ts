@@ -59,7 +59,7 @@ export const timelinePresetsSuite = defineSuite("Complete Timeline presets", [
   defineTest("Default remains actionable when only Timeline controls changed", () => {
     let history = createChartPreferences(createChartStyles());
     const defaults = getDefaultChartStyle("timeline");
-    const before = sanitizeTimelineSettings({ intervalRadius: 30, pointMarker: { size: 34 }, colorBy: "type" });
+    const before = sanitizeTimelineSettings({ intervalRadius: 30, pointMarker: { size: 34 } });
     history = chartPreferencesReducer(history, {
       chartType: "timeline",
       action: {

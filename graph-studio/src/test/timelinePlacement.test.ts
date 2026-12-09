@@ -11,11 +11,11 @@ const example = () => ({
   format: "graph-studio",
   version: 3,
   nodes: {
-    origin: { title: "起点", type: "政治", track: "甲", time: { at: "1000-01-01" } },
-    left: { title: "经济分支", type: "经济", track: "甲", time: { at: "1200-01-01" } },
-    right: { title: "文化分支", type: "文化", track: "乙", time: { at: "1200-01-01" } },
-    merge: { title: "共同汇合", type: "政治", track: "丙", time: { at: "1400-01-01" } },
-    later: { title: "后续事件", type: "文化", track: "甲", time: { at: "1800-01-01" } },
+    origin: { title: "起点", type: "政治", time: { at: "1000-01-01" } },
+    left: { title: "经济分支", type: "经济", time: { at: "1200-01-01" } },
+    right: { title: "文化分支", type: "文化", time: { at: "1200-01-01" } },
+    merge: { title: "共同汇合", type: "政治", time: { at: "1400-01-01" } },
+    later: { title: "后续事件", type: "文化", time: { at: "1800-01-01" } },
   },
   edges: [
     ["origin", "left"],
@@ -34,7 +34,7 @@ function stageFor(document: unknown, timelineSettings: Partial<TimelineViewSetti
   const stage = buildTimelineStage({
     dag: normalizeDagInput(document),
     selection: { type: "full" },
-    timelineSettings: { layout: "flow", ...timelineSettings },
+    timelineSettings: { ...timelineSettings },
     appearance: { ...DEFAULT_GRAPH_APPEARANCE, nodes: { ...DEFAULT_GRAPH_APPEARANCE.nodes, spread } },
   });
   assert.ok(stage);
@@ -55,7 +55,7 @@ function overlaps(a: ReturnType<typeof label>, b: ReturnType<typeof label>) {
   return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
 }
 
-export const timelineFlowSuite = defineSuite("Timeline relation flow", [
+export const timelinePlacementSuite = defineSuite("Timeline placement", [
   defineTest("a continuous chain stays aligned around duration obstacles and late manual pins", () => {
     const document = {
       format: "graph-studio",
@@ -76,13 +76,13 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
         metadata: { timeline: { kind: "sequence" } },
       })),
     };
-    for (const layout of ["flow", "tracks"] as const)
-      for (const axis of ["linear", "adaptive"] as const) {
-        const stage = stageFor(document, { layout, axis });
-        assert.equal(stage.nodeMap.a.x, stage.nodeMap.b.x);
-        assert.equal(stage.nodeMap.b.x, stage.nodeMap.c.x);
-        assert.notEqual(stage.nodeMap.obstacle.x, stage.nodeMap.b.x);
-      }
+
+    for (const axis of ["linear", "adaptive"] as const) {
+      const stage = stageFor(document, { axis });
+      assert.equal(stage.nodeMap.a.x, stage.nodeMap.b.x);
+      assert.equal(stage.nodeMap.b.x, stage.nodeMap.c.x);
+      assert.notEqual(stage.nodeMap.obstacle.x, stage.nodeMap.b.x);
+    }
     const pinned = stageFor(document, { pins: { c: 600 } });
     for (const key of ["a", "b", "c"]) assert.equal(pinned.nodeMap[key].x, 600);
     assert.equal(overlaps(marker(pinned.nodeMap.b), marker(pinned.nodeMap.obstacle)), false);
@@ -109,8 +109,8 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
           metadata: { timeline: { kind } },
         })),
       };
-      for (const layout of ["flow", "tracks"] as const) {
-        const stage = stageFor(document, { layout });
+      {
+        const stage = stageFor(document, {});
         assert.equal(new Set(["a", "b", "c", "d"].map((key) => stage.nodeMap[key].x)).size, 1);
         assert.notEqual(stage.nodeMap.a.x, stage.nodeMap.period.x);
       }
@@ -137,15 +137,15 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
     }));
     // The second split is simultaneous; it must separate without moving either timestamp.
     nodes.h.time.at = nodes.g.time.at;
-    for (const layout of ["flow", "tracks"] as const)
-      for (const spread of [0.5, 1, 3]) {
-        const stage = stageFor({ format: "graph-studio", version: 3, nodes, edges }, { layout }, spread);
-        for (const key of ["b", "d", "f", "g"]) assert.equal(stage.nodeMap[key].x, stage.nodeMap.a.x);
-        assert.equal(stage.nodeMap.c.x, stage.nodeMap.e.x);
-        assert.notEqual(stage.nodeMap.c.x, stage.nodeMap.a.x);
-        assert.equal(stage.nodeMap.h.x, stage.nodeMap.c.x, "ended branch channel is reused");
-        assert.equal(stage.nodeMap.h.y, stage.nodeMap.g.y);
-      }
+
+    for (const spread of [0.5, 1, 3]) {
+      const stage = stageFor({ format: "graph-studio", version: 3, nodes, edges }, {}, spread);
+      for (const key of ["b", "d", "f", "g"]) assert.equal(stage.nodeMap[key].x, stage.nodeMap.a.x);
+      assert.equal(stage.nodeMap.c.x, stage.nodeMap.e.x);
+      assert.notEqual(stage.nodeMap.c.x, stage.nodeMap.a.x);
+      assert.equal(stage.nodeMap.h.x, stage.nodeMap.c.x, "ended branch channel is reused");
+      assert.equal(stage.nodeMap.h.y, stage.nodeMap.g.y);
+    }
   }),
   defineTest("titles and detail visibility never move timeline markers", () => {
     const document = example();
@@ -163,7 +163,7 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
       dag,
       selection: { type: "full" },
       showNodeDetail: true,
-      timelineSettings: { layout: "flow" },
+      timelineSettings: {},
       timelineAxis: baseline.timeline!.axisMap,
     })!;
     assert.deepEqual(
@@ -173,14 +173,11 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
   }),
   defineTest("cross-category branches converge at one node and keep simultaneous anchors aligned", () => {
     const stage = stageFor(example());
-    assert.equal(stage.timeline!.layout, "flow");
     assert.equal(stage.nodes.length, 5);
     assert.equal(stage.nodes.filter((node) => node.key === "merge").length, 1);
     assert.equal(stage.edges.filter((edge) => edge.target === "merge").length, 2);
     assert.equal(stage.nodeMap.left.y, stage.nodeMap.right.y);
     assert.notEqual(stage.nodeMap.left.x, stage.nodeMap.right.x);
-    assert.equal(stage.nodeMap.left.timeline!.track, "经济");
-    assert.deepEqual(stage.timeline!.tracks, []);
     assert.deepEqual(stage.lanes, []);
     stage.nodes.forEach((node) =>
       assert.equal(node.y, timelineTimeToY(stage.timeline!.axisMap!, node.timeline!.start!)),
@@ -218,24 +215,6 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
       "text can adapt independently",
     );
   }),
-  defineTest("types and tracks never constrain relation flow positions", () => {
-    const original = example();
-    const stage = stageFor(original);
-    const renamed = stageFor({
-      ...original,
-      nodes: Object.fromEntries(
-        Object.entries(original.nodes).map(([key, node], index) => [
-          key,
-          { ...node, type: `Type ${index}`, track: `Track ${index}` },
-        ]),
-      ),
-    });
-    assert.deepEqual(
-      stage.nodes.map((node) => [node.key, node.x, node.y]),
-      renamed.nodes.map((node) => [node.key, node.x, node.y]),
-    );
-    assert.deepEqual(stage.timeline!.tracks, []);
-  }),
   defineTest("input order does not change node positions, colors or routes", () => {
     const document = example();
     const first = stageFor(document, { axis: "adaptive" });
@@ -258,29 +237,12 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
     assert.equal(overlaps(label(stage.nodeMap.left), label(stage.nodeMap.right)), false);
     assert.equal(overlaps(marker(stage.nodeMap.left), marker(stage.nodeMap.right)), false);
   }),
-  defineTest("separate style settings select flow while absent settings preserve tracks", () => {
-    const document = example();
-    const dag = normalizeDagInput({
-      ...document,
-      metadata: { timeline: {} },
-    });
-    const configured = buildTimelineStage({
-      dag,
-      selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
-    })!;
-    assert.equal(configured.timeline!.layout, "flow");
-    assert.equal(configured.timeline!.axisMap!.mode, "adaptive");
-    const existing = buildTimelineStage({ dag: normalizeDagInput(document), selection: { type: "full" } })!;
-    assert.equal(existing.timeline!.layout, "tracks");
-    assert.equal(existing.timeline!.tracks.length, 3);
-  }),
   defineTest("a retained map and full axis source preserve mapping through visibility changes", () => {
     const fullDag = normalizeDagInput(example());
     const full = buildTimelineStage({
       dag: fullDag,
       selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
+      timelineSettings: { axis: "adaptive" },
     })!;
     const subset = normalizeDagInput({
       ...example(),
@@ -291,14 +253,14 @@ export const timelineFlowSuite = defineSuite("Timeline relation flow", [
       dag: subset,
       axisSource: fullDag,
       selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
+      timelineSettings: { axis: "adaptive" },
     })!;
     assert.deepEqual(sourced.timeline!.axisMap, full.timeline!.axisMap);
     const retained = buildTimelineStage({
       dag: subset,
       timelineAxis: full.timeline!.axisMap,
       selection: { type: "full" },
-      timelineSettings: { layout: "flow", axis: "adaptive" },
+      timelineSettings: { axis: "adaptive" },
     })!;
     assert.equal(retained.nodeMap.left.y, full.nodeMap.left.y);
     assert.equal(retained.nodeMap.merge.y, full.nodeMap.merge.y);

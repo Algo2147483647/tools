@@ -21,7 +21,6 @@
       "time": {
         "at": "2026-05-01"
       },
-      "track": "Delivery",
       "space": 1
     },
     "build": {
@@ -31,7 +30,6 @@
         "start": "2026-05-02",
         "end": "2026-05-10"
       },
-      "track": "Delivery",
       "space": 1
     },
     "review": {
@@ -40,7 +38,6 @@
       "time": {
         "at": "2026-05-07T10:00:00Z"
       },
-      "track": "Quality",
       "space": 2
     },
     "support": {
@@ -50,7 +47,6 @@
         "start": "2026-05-11",
         "end": null
       },
-      "track": "Operations",
       "space": 3
     }
   },

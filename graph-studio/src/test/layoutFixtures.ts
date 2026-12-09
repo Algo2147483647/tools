@@ -1,8 +1,6 @@
 import { prepareCompound, type CompoundInput } from "../layout/compound/prepare";
 import { solveCompound } from "../layout/compound/solve";
 import { assembleCompoundScene } from "../layout/compound/scene";
-import { acceptCompoundResult } from "../layout/compound/result";
-import type { LayoutResultDocument } from "../schema/layoutResult";
 import { prepareSpatialModel } from "../layout/spatial/model";
 import { projectSpatialModel } from "../layout/spatial/project";
 import { defaultSpaceView, getSpaceMetadata } from "../graph/space";
@@ -16,18 +14,6 @@ export async function compoundFixtureScene(input: CompoundInput) {
     prepared,
     compoundLayout: solution.problem,
     layoutQuality: solution.result.quality,
-  };
-}
-export function acceptCompoundFixture(
-  value: LayoutResultDocument,
-  base: Awaited<ReturnType<typeof compoundFixtureScene>>,
-) {
-  const result = acceptCompoundResult(value, base.compoundLayout);
-  return {
-    ...assembleCompoundScene(base.prepared, result),
-    prepared: base.prepared,
-    compoundLayout: { ...base.compoundLayout, baseline: result.geometry },
-    layoutQuality: result.quality,
   };
 }
 export function spatialFixtureScene(

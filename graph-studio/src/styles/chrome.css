@@ -73,6 +73,22 @@
   cursor: default;
 }
 
+.project-page button,
+.project-page [role="button"]:not(.dag-node):not(.dag-group-header) {
+  color: #000 !important;
+}
+.project-page button.studio-button.primary,
+.project-page button.primary-btn {
+  background: #000;
+  border-color: #000;
+  color: #fff !important;
+}
+.project-page button.studio-button.primary:hover:not(:disabled),
+.project-page button.primary-btn:hover:not(:disabled) {
+  background: #333;
+  border-color: #333;
+}
+
 .timeline-range-filter {
   position: relative;
 }

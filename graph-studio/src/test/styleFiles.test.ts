@@ -1,5 +1,5 @@
 import { createLayoutConfigFile } from "../schema/layoutConfig";
-import { timelineFixture } from "./layoutPersistence.test";
+import { defaultLayoutSession } from "../schema/layoutSession";
 import assert from "node:assert/strict";
 import { mkdtemp, mkdir, writeFile, readFile, readdir, rm } from "node:fs/promises";
 import { resolve, sep } from "node:path";
@@ -37,9 +37,8 @@ async function fixture(run: (root: string, input: any) => Promise<void>) {
 export const styleFilesSuite = defineSuite("Local style file service", [
   defineTest("Layout writes configuration only beside the graph and overwrites its existing association", async () => {
     await fixture(async (root, input) => {
-      input.document = createLayoutConfigFile(timelineFixture().document, "timeline", timelineFixture().settings);
+      input.document = createLayoutConfigFile(defaultLayoutSession(), "timeline", { orientation: "vertical" });
       const saved = await saveExampleStyle(root, schema, input, "layout");
-      assert.equal(saved.reference, "main.timeline.layout.json");
       const graph = JSON.parse(await readFile(resolve(root, "demo/graphs/main.json"), "utf8"));
       assert.equal(graph.metadata.layout, saved.reference);
       assert.deepEqual(saved.graph, graph);
@@ -51,10 +50,7 @@ export const styleFilesSuite = defineSuite("Local style file service", [
       const updated = await saveExampleStyle(root, schema, { ...input, reference: saved.reference }, "layout");
       assert.equal(saved.path, updated.path);
       assert.deepEqual(JSON.parse(await readFile(resolve(root, "demo", saved.path), "utf8")), input.document);
-      assert.deepEqual((await readdir(resolve(root, "demo/graphs"))).sort(), [
-        "main.json",
-        "main.timeline.layout.json",
-      ]);
+      assert.deepEqual((await readdir(resolve(root, "demo/graphs"))).sort(), ["main.json"]);
       await assert.rejects(saveExampleStyle(root, schema, { ...input, reference: "main.json" }, "layout"));
       await assert.rejects(saveExampleStyle(root, schema, { ...input, reference: "../../outside.json" }, "layout"));
     });

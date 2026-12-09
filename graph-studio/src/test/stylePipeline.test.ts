@@ -169,11 +169,20 @@ export const stylePipelineSuite = defineSuite("Complete style and content layout
     assert.equal(customer.height, 100);
     assert.equal(customer.titleLayout!.x, 100);
     assert.equal(customer.contentLayout!.titleY, 50);
-    const previous = getCompoundPreset2Style();
-    assert.equal(previous.appearance.nodes.widths[1], 240);
-    assert.equal(previous.appearance.nodes.height, 48);
-    assert.equal(previous.appearance.display.nodeCornerRadius, 16);
-    assert.equal(previous.appearance.display.showNodeDots, true);
+    const preset = getCompoundPreset2Style();
+    assert.equal(preset.hideNodeBorders, true);
+    assert.deepEqual(preset.appearance.nodes, style.appearance.nodes);
+    assert.deepEqual(preset.appearance.display, {
+      ...style.appearance.display,
+      nodeShadow: false,
+      showGroupBorders: true,
+    });
+    assert.deepEqual(preset.appearance.cssVars, {
+      ...style.appearance.cssVars,
+      "--dag-edge": "#000000",
+      "--dag-edge-active": "#000000",
+      "--dag-node-fill": "transparent",
+    });
     assert.equal(style.appearance.display.showGroupBorders, false);
     assert.equal(style.appearance.canvas.spacing.columnGap, 24);
     assert.equal(style.appearance.canvas.spacing.rowGap, 24);

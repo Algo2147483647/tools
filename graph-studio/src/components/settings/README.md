@@ -10,7 +10,7 @@ those rules in the presentation configuration.
 - `AppearanceUIRenderers` adapts Schema bindings to reusable controls. Panels group
   searchable fields without adding layout wrappers; sections provide headings.
 - `TitleFormatControl` handles title alignment and overflow. `FontSizeStyleControl`
-  combines size and bold/italic controls for all font roles, including timeline axis, tracks and dates. Their configuration
+  combines size and bold/italic controls for all font roles, including timeline axis and dates. Their configuration
   children declare searchable fields; font properties still use Schema bindings.
 - `AppearanceSettings` owns the current model and validated transaction boundary.
   Presets and Schema read that model's style rather than rebuilding it in the view.
@@ -53,7 +53,7 @@ Fixture coverage:
 | Node-link        | Typed and untyped nodes, long titles, descriptions, branches, labeled return edges                             |
 | Nested node-link | Expanded and folded groups, group statistics, cross-group links, category colors                               |
 | Sankey           | Unequal flows, split/merge, return flow, titles and numeric values                                             |
-| Timeline         | Two tracks, points and overlapping intervals, dates, descriptions, labeled relations, calendar/relative clocks |
+| Timeline         | Points and overlapping intervals, dates, descriptions, labeled relations, calendar/relative clocks |
 | Spatial          | Four 3D points, multiple categories, solid/hollow markers, opacity, solid/dashed directed links                |
 
 Use conditional controls to reveal the corresponding fixture features; do not

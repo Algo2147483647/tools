@@ -10,7 +10,7 @@ export interface WorkspaceControls {
   busy: boolean;
   notice: string;
   explorerOpen: boolean;
-  setHomeVisible: Dispatch<SetStateAction<boolean>>;
+  setHomeVisible(visible: boolean): void;
   setNotice: Dispatch<SetStateAction<string>>;
   setExplorerOpen: Dispatch<SetStateAction<boolean>>;
   fileInputRef: RefObject<HTMLInputElement>;
@@ -21,6 +21,7 @@ export interface WorkspaceControls {
   openWorkspace(): void;
   createWorkspace(name: string): Promise<boolean>;
   openRecent(item: RecentLocation): void;
+  restoreProjectSession(): void;
   removeRecent(id: string | string[]): void;
   openWorkspaceGraph(path: string): void;
   saveAndBindLayout(layout: import("../../schema/layoutConfig").LayoutConfigFile): Promise<void>;

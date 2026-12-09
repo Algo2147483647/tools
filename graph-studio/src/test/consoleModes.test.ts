@@ -23,8 +23,8 @@ const timeline = () =>
     ...serializeDag(base()),
     metadata: { timeline: { clock: { mode: "calendar" } } },
     nodes: {
-      A: { time: { at: "2026-10-27" }, track: "T" },
-      B: { time: { start: "2026-10-26", end: "2026-10-30" }, track: "T" },
+      A: { time: { at: "2026-10-27" } },
+      B: { time: { start: "2026-10-26", end: "2026-10-30" } },
       C: {},
     },
   });
@@ -110,18 +110,14 @@ export const consoleModesSuite = defineSuite("AI tool domains and transactions",
       undefined,
     );
   }),
-  defineTest("timeline changes preserve interval duration and assign tracks", () => {
+  defineTest("timeline changes preserve interval duration", () => {
     const result = success(
-      [
-        { tool: "timeline_shift", arguments: { ids: ["A", "B"], amount: 3, unit: "day" } },
-        { tool: "timeline_track", arguments: { ids: ["A"], track: "Delivery" } },
-      ],
+      [{ tool: "timeline_shift", arguments: { ids: ["A", "B"], amount: 3, unit: "day" } }],
       timeline(),
       "timeline",
     );
     assert.deepEqual(result.dag.nodes.A.time, { at: "2026-10-30" });
     assert.deepEqual(result.dag.nodes.B.time, { start: "2026-10-29", end: "2026-11-02" });
-    assert.equal(result.dag.nodes.A.track, "Delivery");
   }),
   defineTest("timeline rejects invalid dates, inverted intervals and wrong units", () => {
     for (const time of [{ at: "2026-02-30" }, { start: "2026-10-28", end: "2026-10-27" }, { at: 5 }]) {
@@ -240,29 +236,6 @@ export const consoleModesSuite = defineSuite("AI tool domains and transactions",
     ])
       assert.equal(run(source, dag, "spatial", env).ok, false);
   }),
-  defineTest("layout tasks require a ready, compatible service and valid arguments", () => {
-    const environment: ConsoleEnvironment = { layout: { ready: true, busy: false } };
-    assert.equal(
-      success([{ tool: "layout_run", arguments: { method: "dagre" } }], base(), "node-link", environment).runtimeEffects
-        .length,
-      1,
-    );
-    assert.equal(
-      run([{ tool: "layout_run", arguments: { prompt: "arrange" } }], base(), "node-link", environment).ok,
-      false,
-    );
-    assert.equal(run([{ tool: "layout_resume", arguments: {} }], base(), "compound", environment).ok, false);
-    assert.equal(
-      run([{ tool: "layout_run", arguments: { method: "dagre" } }], space(), "spatial", environment).ok,
-      false,
-    );
-    assert.equal(
-      run([{ tool: "layout_run", arguments: { method: "dagre" } }], base(), "node-link", {
-        layout: { ready: false, busy: false },
-      }).ok,
-      false,
-    );
-  }),
   defineTest("schema style commands reject unsupported fields and expose supported values", () => {
     const result = success(
       [{ tool: "style_set", arguments: { path: "style.timeline.orientation", value: "horizontal" } }],
@@ -295,10 +268,7 @@ export const consoleModesSuite = defineSuite("AI tool domains and transactions",
       selection: { type: "full" as const },
     };
     const result = success(
-      [
-        { tool: "timeline_track", arguments: { ids: ["A"], track: "New" } },
-        { tool: "style_set", arguments: { path: "style.timeline.orientation", value: "horizontal" } },
-      ],
+      [{ tool: "style_set", arguments: { path: "style.timeline.orientation", value: "horizontal" } }],
       dag,
       "timeline",
       { style: getDefaultChartStyle("timeline") },
@@ -306,14 +276,12 @@ export const consoleModesSuite = defineSuite("AI tool domains and transactions",
     const action = prepareConsoleTransaction(initial, result, "Mixed edit")!;
     const committed = graphReducer(initial, action);
     assert.equal(committed.editHistory.undoStack.length, 1);
-    assert.equal(committed.dag?.nodes.A.track, "New");
     assert.equal(committed.timelineSettings.orientation, "horizontal");
     const undone = graphReducer(committed, { type: "undoRequested" });
     assert.equal(undone.dag, initial.dag);
     assert.deepEqual(undone.documentStyles, initial.documentStyles);
     assert.deepEqual(undone.timelineSettings, initial.timelineSettings);
     const redone = graphReducer(undone, { type: "redoRequested" });
-    assert.equal(redone.dag?.nodes.A.track, "New");
     assert.equal(redone.documentStyles.timeline?.timeline?.orientation, "horizontal");
     assert.equal(
       graphReducer(committed, action).editHistory.undoStack.length,

@@ -72,7 +72,6 @@ export function projectTimelineStage(
             },
             index,
             nodeMap,
-            stage.timeline!.tracks,
             axis,
             [],
             stage.timeline?.edgeRouting,

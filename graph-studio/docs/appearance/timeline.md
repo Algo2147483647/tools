@@ -66,10 +66,6 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.cssVars[--dag-axis-font-family] | string | "\"IBM Plex Mono\", Consolas, monospace" | Axis font family. |
 | style.appearance.cssVars[--dag-axis-font-weight] | string | "400" | Axis font weight. |
 | style.appearance.cssVars[--dag-axis-font-style] | string | "normal" | Axis font style. |
-| style.appearance.cssVars[--dag-track-font-size] | string | "12px" | Track font size. |
-| style.appearance.cssVars[--dag-track-font-family] | string | "\"IBM Plex Sans\", \"Segoe UI\", sans-serif" | Track font family. |
-| style.appearance.cssVars[--dag-track-font-weight] | string | "600" | Track font weight. |
-| style.appearance.cssVars[--dag-track-font-style] | string | "normal" | Track font style. |
 | style.appearance.cssVars[--dag-flow-active-opacity] | string | "0.8" | Flow active opacity. Not used by timeline. |
 | style.appearance.cssVars[--dag-flow-muted-opacity] | string | "0.12" | Flow muted opacity. Not used by timeline. |
 | style.appearance.cssVars[--dag-timeline-muted-opacity] | string | "0.28" | Timeline muted opacity. |
@@ -99,11 +95,9 @@ Generated from the canonical field definitions. Required fields are marked with 
 | style.appearance.performance.denseThresholds | [number, number, number] | [220,440,20000000] | Dense-scene thresholds [nodes, edges, area]. |
 | style.appearance.performance.denseShadows | preserve \| disable | "disable" | Shadow policy in dense scenes. |
 | style.timeline | object | — | Timeline-specific geometry, event colors, markers and text settings. |
-| style.timeline.layout | tracks \| flow | "tracks" | Tracks groups by track; Flow arranges connected event chains. |
 | style.timeline.orientation | vertical \| horizontal | "vertical" | Direction of increasing time; text remains upright. |
 | style.timeline.edgeRouting | avoid \| direct | "avoid" | Routes between time anchors directly or around obstacles. |
-| style.timeline.colorBy | track \| type | "track" | Uses Track or Type categories for event color. |
-| style.timeline.typeColors | object | — | Type-name color overrides, used only when colorBy is type. |
+| style.timeline.typeColors | object | — | Type-name color overrides. |
 | style.timeline.typeColors[type] | string | — | Additional map entry. |
 | style.timeline.intervalWidth | number | 12 | Interval thickness across the time axis; never changes its duration. |
 | style.timeline.intervalTitle | outside \| inside \| hidden | "outside" | Outside shows title/time; inside clips the title to the true interval; hidden omits it. |
@@ -224,10 +218,6 @@ Generated from the canonical field definitions. Required fields are marked with 
         "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
         "--dag-axis-font-weight": "400",
         "--dag-axis-font-style": "normal",
-        "--dag-track-font-size": "12px",
-        "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-        "--dag-track-font-weight": "600",
-        "--dag-track-font-style": "normal",
         "--dag-flow-active-opacity": "0.8",
         "--dag-flow-muted-opacity": "0.12",
         "--dag-timeline-muted-opacity": "0.28",
@@ -330,10 +320,8 @@ Generated from the canonical field definitions. Required fields are marked with 
       }
     },
     "timeline": {
-      "layout": "tracks",
       "orientation": "vertical",
       "edgeRouting": "avoid",
-      "colorBy": "track",
       "typeColors": {},
       "intervalWidth": 12,
       "intervalTitle": "outside",

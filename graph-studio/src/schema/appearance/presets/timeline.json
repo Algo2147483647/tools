@@ -71,10 +71,7 @@
               "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
               "--dag-axis-font-weight": "400",
               "--dag-axis-font-style": "normal",
-              "--dag-track-font-size": "12px",
               "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-              "--dag-track-font-weight": "600",
-              "--dag-track-font-style": "normal",
               "--dag-flow-active-opacity": "0.8",
               "--dag-flow-muted-opacity": "0.12",
               "--dag-timeline-muted-opacity": "0.28",
@@ -121,10 +118,8 @@
             }
           },
           "timeline": {
-            "layout": "tracks",
             "orientation": "vertical",
             "edgeRouting": "avoid",
-            "colorBy": "track",
             "typeColors": {},
             "intervalWidth": 12,
             "intervalTitle": "outside",
@@ -240,10 +235,7 @@
               "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
               "--dag-axis-font-weight": "400",
               "--dag-axis-font-style": "normal",
-              "--dag-track-font-size": "12px",
               "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
-              "--dag-track-font-weight": "600",
-              "--dag-track-font-style": "normal",
               "--dag-flow-active-opacity": "0.8",
               "--dag-flow-muted-opacity": "0.12",
               "--dag-timeline-muted-opacity": "0.28",
@@ -290,10 +282,8 @@
             }
           },
           "timeline": {
-            "layout": "tracks",
             "orientation": "horizontal",
             "edgeRouting": "direct",
-            "colorBy": "type",
             "typeColors": {},
             "intervalWidth": 24,
             "intervalTitle": "inside",

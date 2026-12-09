@@ -3,7 +3,6 @@ import { TOOL_CATALOG, TOOL_PROTOCOL_VERSION, modelTools, toolParameters } from 
 import { TOOL_LIMITS } from "../../ai/tools/loop";
 import { SYSTEM_PROMPT } from "../../ai/protocol/editingPrompt";
 import type { CapabilityContext } from "../../console/capabilities";
-import { defaultLayoutIntent } from "../../graph/compound/layoutData";
 
 export default function ConsoleProtocols({
   context = { dag: null, chartType: "node-link" },
@@ -51,19 +50,7 @@ export default function ConsoleProtocols({
             <h5>Arguments · JSON Schema</h5>
             <pre>{JSON.stringify(toolParameters(tool, context), null, 2)}</pre>
             <h5>Example arguments</h5>
-            <pre>
-              {JSON.stringify(
-                tool.name === "layout_run"
-                  ? context.chartType === "node-link"
-                    ? { method: "dagre" }
-                    : context.chartType === "timeline"
-                      ? { method: "algorithm" }
-                      : { intent: defaultLayoutIntent() }
-                  : tool.example,
-                null,
-                2,
-              )}
-            </pre>
+            <pre>{JSON.stringify(tool.example, null, 2)}</pre>
           </details>
         ))}
         {!tools.length && <p role="status">No tools match “{query}”.</p>}
@@ -73,7 +60,7 @@ export default function ConsoleProtocols({
           </summary>
           <p>
             Operations run in array order against a private draft. One invalid operation rejects the entire batch. One
-            successful batch creates one undo step. Queries, view and layout calls cannot be mixed into it.
+            successful batch creates one undo step. Queries and view calls cannot be mixed into it.
           </p>
           <pre>
             {JSON.stringify(
@@ -94,15 +81,6 @@ export default function ConsoleProtocols({
             </details>
           )}
         </details>
-        <details>
-          <summary>Compound layout intent</summary>
-          <pre>{JSON.stringify(defaultLayoutIntent(), null, 2)}</pre>
-          <p>
-            Use layout_inspect for the current service and layout_run with intent for a local solve or prompt for the
-            existing AI layout service. Constraints are soft direction, flow-order, prefer-outer-route or port-side
-            preferences. Geometry is always validated by the layout service.
-          </p>
-        </details>
       </section>
       <section id="console-ai-context">
         <h4>02 / Context</h4>
@@ -116,7 +94,7 @@ export default function ConsoleProtocols({
             node/domain samples.
           </li>
           <li>
-            <code>application</code>: chart, selection, type and track filters, focused group, collapsed groups, spatial
+            <code>application</code>: chart, selection, type and time filters, focused group, collapsed groups, spatial
             camera, layout readiness, metrics and diagnostics.
           </li>
           <li>

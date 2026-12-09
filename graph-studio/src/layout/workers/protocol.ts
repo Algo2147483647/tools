@@ -8,7 +8,6 @@ export type LayoutWorkerResponse<Result> =
 
 export interface CompoundWorkerInput {
   prepared: import("../compound/solve").CompoundSolveInput;
-  seedOnly?: boolean;
 }
 
 interface LayoutWorkerScope<Input, Result> {

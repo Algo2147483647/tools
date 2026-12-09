@@ -1,21 +1,20 @@
 import { useRef, useState } from "react";
-import Icon from "../ui/Icon";
-import type { WorkspaceControls } from "../../app/workspace/workspaceControls";
+import Icon from "../components/ui/Icon";
+import type { WorkspaceControls } from "../app/workspace/workspaceControls";
+import { openProjectTab, type ProjectLaunch } from "../app/workspace/projectLaunch";
 import ExampleGallery from "./ExampleGallery";
 import RecentProjects from "./RecentProjects";
+import "./welcome.css";
 
-export default function WelcomeScreen({
-  files,
-  onNew,
-  hasDocument,
-}: {
-  files: WorkspaceControls;
-  onNew: () => void;
-  hasDocument: boolean;
-}) {
+export default function WelcomeScreen({ files, hasDocument }: { files: WorkspaceControls; hasDocument: boolean }) {
   const [creating, setCreating] = useState(false);
   const [name, setName] = useState("");
   const createButton = useRef<HTMLButtonElement>(null);
+  function launchProject(launch: ProjectLaunch) {
+    const opened = openProjectTab(launch);
+    files.setNotice(opened ? "" : "Allow pop-ups for Graph Studio to open a project in a new tab.");
+    return opened;
+  }
   function cancelCreate() {
     setCreating(false);
     files.setNotice("");
@@ -44,9 +43,9 @@ export default function WelcomeScreen({
               id="welcome-create-workspace"
               className="welcome-create-workspace"
               aria-label="Create workspace"
-              onSubmit={async (event) => {
+              onSubmit={(event) => {
                 event.preventDefault();
-                if (!files.busy && name.trim() && (await files.createWorkspace(name))) setCreating(false);
+                if (!files.busy && name.trim() && launchProject({ type: "new-workspace", name })) setCreating(false);
               }}
               onKeyDown={(event) => {
                 if (event.key === "Escape" && !files.busy) {
@@ -79,21 +78,29 @@ export default function WelcomeScreen({
               </div>
             </form>
           )}
-          <button className="welcome-action" disabled={files.busy} onClick={files.openWorkspace}>
+          <button
+            className="welcome-action"
+            disabled={files.busy}
+            onClick={() => launchProject({ type: "open-workspace" })}
+          >
             <Icon name="folder" size={25} />
             <span>
               <strong>Open workspace</strong>
             </span>
           </button>
           <div className="welcome-graph-actions" role="group" aria-label="Individual graphs">
-            <button className="welcome-action" onClick={onNew} disabled={files.busy}>
+            <button
+              className="welcome-action"
+              onClick={() => launchProject({ type: "new-graph" })}
+              disabled={files.busy}
+            >
               <Icon name="plus" size={18} />
               <span>Create graph</span>
             </button>
             <button
               className="welcome-action"
               disabled={files.busy}
-              onClick={files.openFile}
+              onClick={() => launchProject({ type: "open-graph" })}
               aria-label="Open graph file"
             >
               <Icon name="file" size={18} />
@@ -106,8 +113,8 @@ export default function WelcomeScreen({
             </div>
           )}
         </section>
-        <RecentProjects files={files} />
-        <ExampleGallery onOpen={files.openExample} busy={files.busy} />
+        <RecentProjects files={files} onOpen={(item) => launchProject({ type: "recent", item })} />
+        <ExampleGallery onOpen={(id) => launchProject({ type: "example", id })} busy={files.busy} />
       </div>
     </main>
   );
