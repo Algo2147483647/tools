@@ -18,12 +18,11 @@ Multiple roots and disconnected components are supported. Directed cycles retain
 
 ## Data protocol
 
-Use the [shared v3 envelope](../chart-types.md). No Node-link-specific metadata is required. `diagram` can be omitted or set to `"dag"`.
+Use the [shared graph format](../chart-types.md). No Node-link-specific metadata is required. `diagram` can be omitted or set to `"dag"`.
 
 ```json
 {
   "format": "graph-studio",
-  "version": 3,
   "nodes": {
     "source": { "title": "Source", "type": "Input" },
     "parse": { "title": "Parse", "type": "Operation" },

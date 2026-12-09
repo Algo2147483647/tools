@@ -6,12 +6,11 @@ Use this chart for architecture diagrams, nested systems, teams, or any graph wh
 
 ## Data protocol
 
-Use the [shared v3 envelope](../chart-types.md) and add `hierarchy_edges`:
+Use the [shared graph format](../chart-types.md) and add `hierarchy_edges`:
 
 ```json
 {
   "format": "graph-studio",
-  "version": 3,
   "nodes": {
     "platform": { "title": "Platform", "type": "System" },
     "api": { "title": "API", "type": "Service" },

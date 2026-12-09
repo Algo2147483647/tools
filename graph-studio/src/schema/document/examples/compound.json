@@ -1,6 +1,5 @@
 {
   "format": "graph-studio",
-  "version": 3,
   "id": "compound-example",
   "title": "Nested service architecture",
   "metadata": {

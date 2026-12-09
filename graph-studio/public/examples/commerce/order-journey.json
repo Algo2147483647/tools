@@ -1,6 +1,5 @@
 {
   "format": "graph-studio",
-  "version": 3,
   "id": "order-journey",
   "title": "Order journey: checkout to delivery",
   "metadata": {

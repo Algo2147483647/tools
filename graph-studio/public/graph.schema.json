@@ -1,21 +1,17 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Graph Studio document v3",
+  "title": "Graph Studio document",
   "description": "Runtime validation also checks unique directed endpoint pairs, endpoint existence, and no self-loops. Sankey diagrams additionally require finite non-negative flow values, finite node totals. Cycles are supported as return flows.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "format",
-    "version",
     "nodes",
     "edges"
   ],
   "properties": {
     "format": {
       "const": "graph-studio"
-    },
-    "version": {
-      "const": 3
     },
     "diagram": {
       "enum": [
@@ -40,7 +36,7 @@
         },
         "timeline": {
           "type": "object",
-          "description": "An optional view hint. Timeline preserves the v3 graph and its original edges.",
+          "description": "An optional view hint. Timeline preserves the graph and its original edges.",
           "properties": {
             "timeZone": {
               "const": "UTC"

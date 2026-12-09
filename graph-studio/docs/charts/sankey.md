@@ -9,7 +9,6 @@ Declare `diagram: "sankey"` to make flow semantics explicit and open the chart a
 ```json
 {
   "format": "graph-studio",
-  "version": 3,
   "diagram": "sankey",
   "nodes": {
     "supply": { "title": "Supply", "color": "#2563eb" },

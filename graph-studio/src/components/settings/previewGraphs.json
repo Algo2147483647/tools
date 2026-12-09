@@ -1,7 +1,6 @@
 {
   "node-link": {
     "format": "graph-studio",
-    "version": 3,
     "nodes": {
       "request": {
         "title": "Request",
@@ -53,7 +52,6 @@
   },
   "compound": {
     "format": "graph-studio",
-    "version": 3,
     "hierarchy_edges": [
       {
         "source": "app",
@@ -143,7 +141,6 @@
   },
   "sankey": {
     "format": "graph-studio",
-    "version": 3,
     "diagram": "sankey",
     "nodes": {
       "input": {
@@ -197,7 +194,6 @@
   },
   "timeline": {
     "format": "graph-studio",
-    "version": 3,
     "metadata": {
       "timeline": {
         "asOf": "2026-05-07"
@@ -277,7 +273,6 @@
   },
   "spatial": {
     "format": "graph-studio",
-    "version": 3,
     "metadata": {
       "space": {
         "dimensions": 3,

@@ -2,7 +2,7 @@
 
 A fictional e-commerce architecture illustrating nested node-link diagrams. Arrows represent requests, events, writes and handoffs; they are not payment amounts or a strict execution sequence.
 
-Open this folder as a workspace, or choose **Commerce operations** from the example gallery. Graph documents use protocol v3 and open in **Nested node-link** automatically.
+Open this folder as a workspace, or choose **Commerce operations** from the example gallery. Graph documents open in **Nested node-link** automatically.
 
 - [Complete architecture](./commerce.json): 46 nodes (including 14 parents) and 45 relationships; includes one intentionally unconnected monitor.
 - [Order journey](./order-journey.json): checkout, payment, warehouse and delivery.

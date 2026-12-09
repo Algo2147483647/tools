@@ -160,7 +160,7 @@ export function useWorkspaceController({
             type: "graphClosed",
             status: found.graphs.length
               ? "Choose a graph from the workspace."
-              : "No graph documents found. Add a Graph Studio v3 JSON file to this folder.",
+              : "No graph documents found. Add a Graph Studio JSON file to this folder.",
           });
       },
       ({ input }) => remember(input),

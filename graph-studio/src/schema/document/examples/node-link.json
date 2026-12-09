@@ -1,6 +1,5 @@
 {
   "format": "graph-studio",
-  "version": 3,
   "id": "node-link-example",
   "title": "Request processing",
   "metadata": {

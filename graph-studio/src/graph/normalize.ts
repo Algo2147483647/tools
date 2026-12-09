@@ -48,12 +48,11 @@ export function validateJsonValue(value: unknown, path: string): void {
 }
 
 export function normalizeDagInput(input: unknown): NormalizedDag {
-  if (!isRecord(input) || input.format !== "graph-studio" || input.version !== 3) {
-    throw new Error('Unsupported graph format. Expected format "graph-studio", version 3, with nodes and edges.');
+  if (!isRecord(input) || input.format !== "graph-studio") {
+    throw new Error('Unsupported graph format. Expected format "graph-studio" with nodes and edges.');
   }
   const allowed = new Set([
     "format",
-    "version",
     "diagram",
     "id",
     "title",
@@ -135,5 +134,5 @@ export function createGraphDocument(
   nodes: Record<string, RawGraphNode> = {},
   edges: GraphDocument["edges"] = [],
 ): NormalizedDag {
-  return normalizeDagInput({ format: "graph-studio", version: 3, nodes, edges });
+  return normalizeDagInput({ format: "graph-studio", nodes, edges });
 }

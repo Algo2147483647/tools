@@ -1,6 +1,5 @@
 {
   "format": "graph-studio",
-  "version": 3,
   "id": "returns-journey",
   "title": "Return journey: inspection, refund and restocking",
   "metadata": {

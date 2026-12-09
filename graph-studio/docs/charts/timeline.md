@@ -9,7 +9,6 @@ Use Timeline when the time of an event carries meaning. Relationships remain exp
 ```json
 {
   "format": "graph-studio",
-  "version": 3,
   "metadata": {
     "timeline": { "timeZone": "UTC", "asOf": "2026-10-24" }
   },
@@ -37,7 +36,7 @@ Use Timeline when the time of an event carries meaning. Relationships remain exp
 }
 ```
 
-The document uses the [shared v3 protocol](../chart-types.md). Omit `diagram` or use `"dag"` for an ordinary timeline. `diagram: "timeline"` is invalid. An object at `metadata.timeline`, including `{}`, supplies the initial-view hint.
+The document uses the [shared graph protocol](../chart-types.md). Omit `diagram` or use `"dag"` for an ordinary timeline. `diagram: "timeline"` is invalid. An object at `metadata.timeline`, including `{}`, supplies the initial-view hint.
 
 ## Event and clock protocol
 
@@ -68,7 +67,6 @@ Missing or invalid imported time remains inspectable in the undated region with 
 ```json
 {
   "format": "graph-studio",
-  "version": 3,
   "metadata": {
     "timeline": {
       "clock": { "mode": "relative", "unit": "minute", "origin": "Start", "format": "elapsed", "precision": 1 }

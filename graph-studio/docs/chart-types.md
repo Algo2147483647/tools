@@ -1,6 +1,6 @@
 # Chart Types and the Shared Data Protocol
 
-Graph Studio provides five chart types over one versioned graph document. Choose a type in **Settings > Chart type**. A chart determines how data becomes geometry; the Node-link layout engine is a separate choice.
+Graph Studio provides five chart types over one graph document format. Choose a type in **Settings > Chart type**. A chart determines how data becomes geometry; the Node-link layout engine is a separate choice.
 
 ## Choosing a chart
 
@@ -25,7 +25,6 @@ The following is a complete graph file:
 ```json
 {
   "format": "graph-studio",
-  "version": 3,
   "id": "delivery",
   "title": "Delivery process",
   "nodes": {
@@ -39,7 +38,6 @@ The following is a complete graph file:
 | Path                       | Type                                    | Requirement and meaning                                                                |
 | -------------------------- | --------------------------------------- | -------------------------------------------------------------------------------------- |
 | `format`                   | `"graph-studio"`                        | Required, exact string.                                                                |
-| `version`                  | `3`                                     | Required number. Other protocol versions are rejected.                                 |
 | `id`, `title`              | String                                  | Optional document identity and title.                                                  |
 | `diagram`                  | `"dag"` or `"sankey"`                   | Optional data semantics. There is no `"timeline"`, `"compound"`, or `"spatial"` value. |
 | `metadata`                 | Object                                  | Optional document extensions, including chart hints and a style reference.             |
@@ -52,7 +50,7 @@ The following is a complete graph file:
 | `edges[].source`, `target` | Node IDs                                | Required, existing, distinct endpoints. Direction is significant.                      |
 | `edges[].value`            | String, finite number, boolean, or null | Optional relation value. Sankey requires a nonnegative number.                         |
 | `edges[].metadata`         | Object                                  | Optional edge extensions.                                                              |
-| `hierarchy_edges`          | Array of `{ id, source, target }`       | Optional parent-to-child membership; see [Compound](charts/compound.md).               |
+| `hierarchy_edges`          | Array of `{ source, target }`           | Optional parent-to-child membership; see [Compound](charts/compound.md).               |
 
 Node IDs must be nonempty, have no surrounding whitespace, and contain no commas or line breaks. Use unique JSON object keys; duplicate keys may be overwritten by JSON parsing before validation can inspect them.
 

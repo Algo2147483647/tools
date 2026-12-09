@@ -1,6 +1,6 @@
 # Graph Studio Documentation
 
-This reference describes the behavior and file formats implemented in the current source tree. Graph data uses **Graph Studio v3**. Portable appearance files use **graph-studio-style v1** and contain **GraphAppearance v1**. These version numbers identify different contracts.
+This reference describes the behavior and file formats implemented in the current source tree. Graph documents use the **graph-studio** format. Portable appearance files use **graph-studio-style v1** and contain **GraphAppearance v1**.
 
 ## Chart types
 

@@ -106,7 +106,7 @@ const cases = [
   { name: "Commerce with labels", document: commerce, view, labels: true },
   {
     name: "Nested chains with cross-group fan-out",
-    document: { format: "graph-studio", version: 3, nodes, edges, hierarchy_edges },
+    document: { format: "graph-studio", nodes, edges, hierarchy_edges },
     view,
     labels: true,
   },

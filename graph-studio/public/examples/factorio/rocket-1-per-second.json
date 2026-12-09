@@ -1,6 +1,5 @@
 {
   "format": "graph-studio",
-  "version": 3,
   "diagram": "sankey",
   "title": "Rocket · 1 launch-ready vehicle / s",
   "metadata": {

@@ -5,7 +5,7 @@ Graph Studio is a browser-based graph viewer and lightweight JSON editor for dir
 It is built for fast graph inspection and editing in the browser:
 
 - load a JSON graph and render it immediately
-- validate versioned graph documents before opening
+- validate graph documents before opening
 - navigate by root, subtree, or parent level
 - explore and edit arbitrarily nested subgraphs with the independent Nested node-link chart type ([guide](docs/charts/compound.md))
 - explore events on calendar or relative time axes, with branching, duration bars, and editable event times ([guide](docs/charts/timeline.md))
@@ -110,18 +110,18 @@ Examples open fresh editable copies and can be reopened from Recents without fol
 
 Factorio values are calculated per-second material flows, including batch yields, built-in machine productivity, biological fuel, credited coproducts and catalyst/coolant returns. Surplus output is explicit. These aggregate material plans exclude power, heating, transport, spoilage in transit, construction and launch scheduling. See the [Factorio example guide](public/examples/factorio/README.md) for sources, assumptions and regeneration.
 
-Graph documents use the strict Graph Studio v3 envelope: `format`, `version`, `nodes`, and `edges`. Custom document and edge fields live in `metadata`; node fields retain arbitrary JSON values. Legacy formats and field aliases are rejected.
+Graph documents use the Graph Studio format with required `format`, `nodes`, and `edges` fields. Custom document and edge fields live in `metadata`; node fields retain arbitrary JSON values. Legacy formats and field aliases are rejected.
 
 ## What You Can Do
 
-- inspect and edit v3 graphs directly
+- inspect and edit graphs directly
 - initialize a blank canvas with one starter node
 - focus a node, move back through focus history, or move up to parent levels
 - work with multiple roots as a forest
 - switch chart type between `Node-link`, `Nested node-link`, `Sankey`, `Timeline`, and `Spatial`, each with its own saved appearance
 - arrange Node-link charts with `BFS`, `Sugiyama` or `Dagre`; Sankey uses automatic flow layout
 - configure node shadows in Appearance settings, with live preview and SVG export
-- visualize numeric flows using the optional v3 `diagram: "sankey"` protocol ([example](public/sankey-example.json))
+- visualize numeric flows using the optional `diagram: "sankey"` field ([example](public/sankey-example.json))
 - inspect every node field in a generic node viewer
 - edit relationships, rename nodes, duplicate nodes, or delete a node or subtree
 - use the graph console for batch edits with undoable transactions
@@ -130,7 +130,7 @@ Graph documents use the strict Graph Studio v3 envelope: `format`, `version`, `n
 ## Documentation
 
 - [Documentation Index](docs/index.md): chart and appearance reference library
-- [Chart Types and Data Protocol](docs/chart-types.md): shared v3 contract and detailed guides for all five charts
+- [Chart Types and Data Protocol](docs/chart-types.md): shared graph data protocol and detailed guides for all five charts
 - [Appearance and Style Protocol](docs/appearance.md): current v1 style format and chart-specific field references
 - [Canonical Appearance Schema](docs/appearance-schema.md): one protocol for presets, models, storage, validation, and rendering
 - [Workspace Guide](docs/tmp/workspaces.md): retained guide to opening modes, recent locations, discovery, and local links
@@ -143,7 +143,6 @@ Graph documents use the strict Graph Studio v3 envelope: `format`, `version`, `n
 ```json
 {
   "format": "graph-studio",
-  "version": 3,
   "nodes": {
     "A": { "title": "Root", "type": "Concept" },
     "B": { "title": "Child", "type": "Theorem" }

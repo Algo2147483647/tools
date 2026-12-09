@@ -1,6 +1,6 @@
 # Example workspaces
 
-Below Recent workspaces, the homepage includes independent example workspaces, including Human History with Chinese and European history timelines. Each has its own folder under `public/examples/`, containing a standard workspace manifest, independent v3 graph documents, and Markdown notes. Opening an example from the homepage creates new in-memory files with no writable source handles. Save JSON exports your edited graph; reopening a sample starts from the original files. Unsaved-change confirmation still applies when replacing an edited document.
+Below Recent workspaces, the homepage includes independent example workspaces, including Human History with Chinese and European history timelines. Each has its own folder under `public/examples/`, containing a standard workspace manifest, independent graph documents, and Markdown notes. Opening an example from the homepage creates new in-memory files with no writable source handles. Save JSON exports your edited graph; reopening a sample starts from the original files. Unsaved-change confirmation still applies when replacing an edited document.
 
 | Workspace             | Contents                                                                                                                                                                              |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -64,4 +64,4 @@ From the Graph Studio directory:
 npm run check
 ```
 
-Edit the checked-in workspace files under `public/examples/mathematics/`. Run `npm run check` to validate manifests, v3 documents, references, subject coverage and layout behavior. The earlier generator scripts are no longer part of this repository; the check command validates the maintained example files directly.
+Edit the checked-in workspace files under `public/examples/mathematics/`. Run `npm run check` to validate manifests, graph documents, references, subject coverage and layout behavior. The earlier generator scripts are no longer part of this repository; the check command validates the maintained example files directly.
