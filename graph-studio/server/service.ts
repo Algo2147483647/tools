@@ -1,3 +1,4 @@
+import { isExampleId } from "../src/workspace/examples";
 import { WorkspaceFileOperations } from "./workspaceFiles";
 import type { FileMutationRequest } from "../src/workspace/fileContracts";
 import { EventEmitter } from "node:events";
@@ -82,7 +83,9 @@ export class LocalService {
     try {
       const state = JSON.parse(await readFile(join(this.stateDirectory, "state.json"), "utf8"));
       if (state.version !== 1 || !Array.isArray(state.locations)) throw new Error("Unsupported user-state file.");
-      this.records = state.locations;
+      this.records = state.locations.filter(
+        (location: LocationRecord) => location.exampleId === undefined || isExampleId(location.exampleId),
+      );
       this.preferences = { fileOpenMode: state.preferences?.fileOpenMode === "external" ? "external" : "preview" };
     } catch (error: any) {
       if (error.code !== "ENOENT") {
@@ -285,7 +288,6 @@ export class LocalService {
         path,
         {
           path,
-          handle: null,
           loadFile: async () => {
             const data = await this.read(id, path);
             return new File([new Uint8Array(data.bytes)], basename(path));
@@ -293,7 +295,7 @@ export class LocalService {
         },
       ]),
     );
-    const found = await discoverWorkspace({ name: r.name, handle: null, files }, r.lastGraph);
+    const found = await discoverWorkspace({ name: r.name, files }, r.lastGraph);
     this.startWatching(id);
     return {
       ...r,
@@ -338,7 +340,7 @@ export class LocalService {
     if (!/\.json$/i.test(path)) return;
     const value = JSON.parse(content);
     if (value?.format === "graph-studio") normalizeDagInput(value);
-    if (value?.format === "graph-studio-layout") parseLayoutConfigFile(value);
+    if (value?.format === "graph-studio-layout-settings") parseLayoutConfigFile(value);
     if (value?.format === "graph-studio-style") parseChartStyleFile(value, value.chartType);
   }
   async write(id: string, path: string, content: string, expected: string | null) {
@@ -444,7 +446,8 @@ export class LocalService {
         if (e.code === "ENOENT") return null;
         throw e;
       });
-      if (previous && JSON.parse(previous.bytes.toString("utf8")).format !== `graph-studio-${kind}`)
+      const expectedFormat = kind === "layout" ? "graph-studio-layout-settings" : "graph-studio-style";
+      if (previous && JSON.parse(previous.bytes.toString("utf8")).format !== expectedFormat)
         throw new ServiceError("INVALID_TARGET", "Target is not a linked document of this kind.");
       const persistedDag = { ...graph, metadata: { ...graph.metadata, [kind]: reference } };
       const content = JSON.stringify(input.document, null, 2) + "\n";

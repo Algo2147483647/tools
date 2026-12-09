@@ -77,7 +77,7 @@ Durable layout data belongs to `graph/compound/layoutData.ts` and `graph/timelin
 
 ## Browser access and viewport
 
-`shared/browser/` contains generic browser capabilities. Domain-specific storage remains with its owner: recent locations in `workspace/recentStorage.ts`, compound view state in `viewport/compoundViewStorage.ts`. `workspace/browserAccess.ts` and `relativeLinks.ts` implement workspace and linked-resource access using generic file primitives.
+`shared/browser/` contains generic browser capabilities. Recent locations are owned by the local service. Nested view state is stored by the viewport. Workspace and linked-resource readers use the local file API.
 
 `workspace/opening.ts` prepares complete candidates including recent-location identity and linked style. Workspace creation is coordinated by the workspace controller through the local service. `app/workspace/useWorkspaceController.ts` retains one operation lock, document replacement decisions and React commits.
 

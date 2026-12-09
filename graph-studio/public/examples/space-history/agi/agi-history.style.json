@@ -75,7 +75,6 @@
         "--dag-axis-font-family": "\"IBM Plex Mono\", Consolas, monospace",
         "--dag-axis-font-weight": "400",
         "--dag-axis-font-style": "normal",
-        "--dag-track-font-family": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
         "--dag-flow-active-opacity": "0.8",
         "--dag-flow-muted-opacity": "0.12",
         "--dag-timeline-muted-opacity": "0.28",

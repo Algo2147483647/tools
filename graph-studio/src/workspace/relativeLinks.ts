@@ -6,7 +6,6 @@ import type { WorkspaceFile } from "./types";
 export interface RelativeLinkRoot {
   localId?: string;
   name: string;
-  handle: FileSystemDirectoryHandle | null;
   files: Map<string, WorkspaceFile>;
   baseFile: string;
 }

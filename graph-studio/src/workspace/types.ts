@@ -2,7 +2,6 @@ import type { LocalFileReference } from "./localApi";
 export interface WorkspaceFile {
   local?: LocalFileReference;
   path: string;
-  handle: FileSystemFileHandle | null;
   file?: File;
   loadFile?: () => Promise<File>;
 }
@@ -11,7 +10,6 @@ export interface WorkspaceFolder {
   absolutePath?: string;
   exampleId?: string;
   name: string;
-  handle: FileSystemDirectoryHandle | null;
   files: Map<string, WorkspaceFile>;
 }
 export interface WorkspaceManifest {

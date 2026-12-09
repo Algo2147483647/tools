@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { TOOL_CATALOG, TOOL_PROTOCOL_VERSION, modelTools, toolParameters } from "../../ai/tools/catalog";
+import { TOOL_CATALOG, TOOL_PROTOCOL_VERSION, modelTools } from "../../ai/tools/catalog";
 import { TOOL_LIMITS } from "../../ai/tools/loop";
 import { SYSTEM_PROMPT } from "../../ai/protocol/editingPrompt";
 import type { CapabilityContext } from "../../console/capabilities";
@@ -48,7 +48,7 @@ export default function ConsoleProtocols({
             <p>{tool.description}</p>
             {tool.unavailable(context) && <p>{tool.unavailable(context)}</p>}
             <h5>Arguments · JSON Schema</h5>
-            <pre>{JSON.stringify(toolParameters(tool, context), null, 2)}</pre>
+            <pre>{JSON.stringify(tool.parameters, null, 2)}</pre>
             <h5>Example arguments</h5>
             <pre>{JSON.stringify(tool.example, null, 2)}</pre>
           </details>

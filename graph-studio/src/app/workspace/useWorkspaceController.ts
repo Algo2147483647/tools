@@ -10,16 +10,15 @@ import {
   subscribeLocalChanges,
   type WorkspaceSnapshot,
 } from "../../workspace/localApi";
-import { saveWorkspaceLayout, saveServedLayout } from "../../workspace/saveLayout";
+import { saveWorkspaceLayout } from "../../workspace/saveLayout";
 import type { SavedLinkedDocument } from "../../workspace/linkedDocument";
 import type { LayoutConfigFile } from "../../schema/layoutConfig";
-import { saveServedStyle, saveWorkspaceStyle } from "../../workspace/saveStyle";
+import { saveWorkspaceStyle } from "../../workspace/saveStyle";
 import type { ChartStyle } from "../../schema/appearance/types";
 import type { GraphChartType } from "../../graph/types";
 import type { LinkedLayout } from "../../workspace/linkedLayout";
-import { type ChangeEvent, type Dispatch, useEffect, useRef, useState } from "react";
+import { type Dispatch, useEffect, useRef, useState } from "react";
 import { downloadJsonFile } from "../../shared/browser/download";
-import { workspaceFromFiles } from "../../workspace/browserAccess";
 import { normalizeDagInput } from "../../graph/normalize";
 import { getInitialSelection } from "../../graph/selectors";
 import type { GraphAction } from "../document/graphActions";
@@ -62,10 +61,6 @@ export function useWorkspaceController({
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
   const [explorerOpen, setExplorerOpen] = useState(true);
-  const fileInputRef = useRef<HTMLInputElement>(null);
-  const folderInputRef = useRef<HTMLInputElement>(null);
-  const pendingFileRecent = useRef<RecentLocation>();
-  const pendingFolderRecent = useRef<RecentLocation>();
   const mutationBusy = useRef(false);
   const ownTransactions = useRef(new Set<string>());
   const mutationUndo = useRef<{
@@ -125,7 +120,6 @@ export function useWorkspaceController({
       linkedLayout: style.linkedLayout,
       layoutNotice: style.layoutNotice,
       fileName: entry.path,
-      fileHandle: entry.handle,
       localFile: entry.local ? { ...entry.local } : undefined,
       selection: getInitialSelection(dag),
       status: `${Object.keys(dag.nodes).length} nodes loaded from ${entry.path}.${style.styleNotice ? ` ${style.styleNotice}` : ""}`,
@@ -216,36 +210,11 @@ export function useWorkspaceController({
       ),
     );
   }
-  async function onFileChange(event: ChangeEvent<HTMLInputElement>) {
-    const recent = pendingFileRecent.current;
-    pendingFileRecent.current = undefined;
-    const files = Array.from(event.currentTarget.files || []);
-    event.currentTarget.value = "";
-    if (files[0])
-      await run((context) =>
-        loadFile(
-          { path: files[0].name, file: files[0], handle: null },
-          recent?.location === files[0].name ? recent.id : undefined,
-          context,
-        ),
-      );
-  }
-  async function onFolderChange(event: ChangeEvent<HTMLInputElement>) {
-    const recent = pendingFolderRecent.current;
-    pendingFolderRecent.current = undefined;
-    const files = Array.from(event.currentTarget.files || []);
-    event.currentTarget.value = "";
-    if (files.length)
-      await run(async (context) => {
-        const folder = workspaceFromFiles(files);
-        await loadFolder(folder, recent?.location === folder.name ? recent : undefined, context);
-      });
-  }
   async function handleDroppedFiles(files: FileList | File[]) {
     if (!files.length) return;
     await run(async (context) => {
       if (files.length !== 1) throw new Error("Open one graph file at a time, or use Open workspace for a folder.");
-      await loadFile({ path: files[0].name, file: files[0], handle: null }, undefined, context);
+      await loadFile({ path: files[0].name, file: files[0] }, undefined, context);
     });
   }
   function openRecent(item: RecentLocation) {
@@ -297,7 +266,6 @@ export function useWorkspaceController({
       kind: "workspace",
       name: folder.name,
       location: folder.rootName,
-      handle: folder.handle || undefined,
       lastGraph: path,
       exampleId: folder.exampleId,
     });
@@ -474,12 +442,7 @@ export function useWorkspaceController({
   }
   async function saveAndBind(
     kind: "style" | "layout",
-    save: (
-      folder: WorkspaceSession,
-      path: string,
-      reference: unknown,
-      isCurrent: () => boolean,
-    ) => Promise<SavedLinkedDocument>,
+    save: (folder: WorkspaceSession, path: string, isCurrent: () => boolean) => Promise<SavedLinkedDocument>,
   ) {
     const snapshot = stateRef.current,
       folder = workspace;
@@ -487,13 +450,12 @@ export function useWorkspaceController({
     await run(async (context) => {
       if (!folder || folder.activePath !== snapshot.source.fileName)
         throw new Error(`Open the graph's workspace to update its ${kind} file.`);
-      if (!folder.localId && !folder.handle && !folder.exampleId)
-        throw new Error("The graph's folder has no write access.");
+      if (!folder.localId) throw new Error("The graph's folder has no write access.");
       if (folder.localId && snapshot.source.localFile) {
         const entry = folder.files.get(snapshot.source.fileName);
         if (entry) entry.local = { ...snapshot.source.localFile };
       }
-      const saved = await save(folder, snapshot.source.fileName, snapshot.dag!.metadata?.[kind], context.isCurrent);
+      const saved = await save(folder, snapshot.source.fileName, context.isCurrent);
       if (!context.isCurrent()) return;
       if (snapshot.source.localFile && saved.graphEntry?.local)
         snapshot.source.localFile.revision = saved.graphEntry.local.revision;
@@ -521,18 +483,12 @@ export function useWorkspaceController({
     });
   }
   function saveAndBindStyle(chartType: GraphChartType, style: ChartStyle) {
-    return saveAndBind("style", (folder, path, reference, isCurrent) =>
-      folder.localId || folder.handle
-        ? saveWorkspaceStyle(folder, path, chartType, style, isCurrent, reference)
-        : saveServedStyle(folder.exampleId!, path, chartType, style, reference),
+    return saveAndBind("style", (folder, path, isCurrent) =>
+      saveWorkspaceStyle(folder, path, chartType, style, isCurrent),
     );
   }
   function saveAndBindLayout(config: LayoutConfigFile) {
-    return saveAndBind("layout", (folder, path, reference, isCurrent) =>
-      folder.localId || folder.handle
-        ? saveWorkspaceLayout(folder, path, config, isCurrent, reference)
-        : saveServedLayout(folder.exampleId!, path, config, reference),
-    );
+    return saveAndBind("layout", (folder, path, isCurrent) => saveWorkspaceLayout(folder, path, config, isCurrent));
   }
   function exportWorkspaceManifest() {
     if (workspace) downloadJsonFile(JSON.stringify(createWorkspaceManifest(workspace), null, 2), WORKSPACE_MANIFEST);
@@ -548,10 +504,6 @@ export function useWorkspaceController({
     setNotice,
     explorerOpen,
     setExplorerOpen,
-    fileInputRef,
-    folderInputRef,
-    onFileChange,
-    onFolderChange,
     openFile,
     openWorkspace,
     createWorkspace,

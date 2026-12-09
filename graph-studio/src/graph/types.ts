@@ -52,8 +52,6 @@ export interface NormalizedDag extends GraphDocument {
 export type GraphSelection =
   { type: "node"; key: NodeKey } | { type: "full" } | { type: "forest"; keys: NodeKey[]; label: string };
 
-export type GraphMode = "edit";
-
 export type GraphChartType = "node-link" | "sankey" | "compound" | "timeline" | "spatial";
 
 export type GraphLayoutMode = "level" | "sugiyama" | "dagre";

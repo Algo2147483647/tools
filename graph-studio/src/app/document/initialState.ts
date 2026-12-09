@@ -1,12 +1,5 @@
 import { defaultLayoutSession, type LayoutSessionState } from "../../schema/layoutSession";
-import type {
-  GraphChartType,
-  GraphLayoutMode,
-  GraphMode,
-  GraphSelection,
-  NodeKey,
-  NormalizedDag,
-} from "../../graph/types";
+import type { GraphChartType, GraphLayoutMode, GraphSelection, NodeKey, NormalizedDag } from "../../graph/types";
 import { type GraphPagePreferences, getInitialGraphPagePreferences } from "../preferences/preferences";
 import type { TimelineViewSettings } from "../../schema/appearance/types";
 import type { ChartStyle } from "../../schema/appearance/styles";
@@ -44,7 +37,6 @@ export interface GraphAppState {
   nextRevision: number;
   source: {
     fileName: string;
-    fileHandle: FileSystemFileHandle | null;
     localFile?: import("../../workspace/localApi").LocalFileReference;
     dirty: boolean;
   };
@@ -56,7 +48,6 @@ export interface GraphAppState {
     revision: number;
     savedRevision: number;
   };
-  mode: GraphMode;
   chartType: GraphChartType;
   layout: {
     mode: GraphLayoutMode;
@@ -89,7 +80,6 @@ export function createInitialGraphState(
     nextRevision: 1,
     source: {
       fileName: "",
-      fileHandle: null,
       dirty: false,
     },
     selection: null,
@@ -100,7 +90,6 @@ export function createInitialGraphState(
       revision: 0,
       savedRevision: 0,
     },
-    mode: savedPreferences.mode,
     chartType: savedPreferences.chartType,
     layout: {
       mode: savedPreferences.layoutMode,

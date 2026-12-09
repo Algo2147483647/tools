@@ -15,7 +15,6 @@ export function usePreferencesController(
     setSaved(
       saveGraphPagePreferences({
         ...initial,
-        mode: state.mode,
         chartType: state.chartType,
         layoutMode: state.layout.mode,
         consoleSidebarOpen: state.ui.consoleSidebarOpen,
@@ -26,7 +25,6 @@ export function usePreferencesController(
   }, [
     initial,
     aiSettings,
-    state.mode,
     state.chartType,
     state.layout.mode,
     state.ui.consoleSidebarOpen,

@@ -5,7 +5,7 @@ import {
   type StorageLike,
 } from "../../shared/browser/browserStorage";
 import type { AiProvider, AiSettings } from "../../ai/types";
-import type { GraphChartType, GraphLayoutMode, GraphMode } from "../../graph/types";
+import type { GraphChartType, GraphLayoutMode } from "../../graph/types";
 import { mapChartTypes, getDefaultChartStyle } from "../../schema/appearance/styles";
 import type { ChartStyleDocuments } from "../../schema/appearance/types";
 import { createStyleDocument } from "../../schema/styleProtocol";
@@ -13,7 +13,6 @@ import { createStyleDocument } from "../../schema/styleProtocol";
 const GRAPH_PAGE_PREFERENCES_KEY = "graph-studio:page-preferences";
 
 export interface GraphPagePreferences {
-  mode: GraphMode;
   chartType: GraphChartType;
   layoutMode: GraphLayoutMode;
   chartStyles: ChartStyleDocuments;
@@ -32,7 +31,6 @@ const DEFAULT_AI_SETTINGS: AiSettings = {
 
 export function getInitialGraphPagePreferences(): GraphPagePreferences {
   return {
-    mode: "edit",
     chartType: "node-link",
     layoutMode: "sugiyama",
     chartStyles: mapChartTypes((type) => createStyleDocument(type, getDefaultChartStyle(type))),
@@ -78,9 +76,7 @@ export function parseGraphPagePreferences(raw: string | null): Partial<GraphPage
   }
 
   let parsed: {
-    mode?: unknown;
     chartType?: unknown;
-    chartStyles?: unknown;
     layoutMode?: unknown;
     consoleSidebarOpen?: unknown;
     consoleSidebarWidth?: unknown;
@@ -88,7 +84,7 @@ export function parseGraphPagePreferences(raw: string | null): Partial<GraphPage
     aiSettings?: unknown;
   } | null;
   try {
-    parsed = JSON.parse(raw) as { mode?: unknown; layoutMode?: unknown } | null;
+    parsed = JSON.parse(raw);
   } catch {
     return null;
   }
@@ -97,9 +93,6 @@ export function parseGraphPagePreferences(raw: string | null): Partial<GraphPage
   }
 
   const next: Partial<GraphPagePreferences> = {};
-  if (parsed.mode === "edit") {
-    next.mode = parsed.mode;
-  }
   if (parsed.layoutMode === "level" || parsed.layoutMode === "sugiyama" || parsed.layoutMode === "dagre") {
     next.layoutMode = parsed.layoutMode;
   }

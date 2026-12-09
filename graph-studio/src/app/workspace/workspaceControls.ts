@@ -1,4 +1,4 @@
-import type { ChangeEvent, Dispatch, RefObject, SetStateAction } from "react";
+import type { Dispatch, SetStateAction } from "react";
 import type { RecentLocation } from "../../workspace/locations";
 import type { WorkspaceSession } from "../../workspace/types";
 
@@ -13,10 +13,6 @@ export interface WorkspaceControls {
   setHomeVisible(visible: boolean): void;
   setNotice: Dispatch<SetStateAction<string>>;
   setExplorerOpen: Dispatch<SetStateAction<boolean>>;
-  fileInputRef: RefObject<HTMLInputElement>;
-  folderInputRef: RefObject<HTMLInputElement>;
-  onFileChange(event: ChangeEvent<HTMLInputElement>): Promise<void>;
-  onFolderChange(event: ChangeEvent<HTMLInputElement>): Promise<void>;
   openFile(): void;
   openWorkspace(): void;
   createWorkspace(name: string): Promise<boolean>;

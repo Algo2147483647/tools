@@ -339,7 +339,7 @@ export function modelTools(context: CapabilityContext, readOnly = false): ModelT
   const definitions: ModelTool[] = tools.map((tool) => ({
     name: tool.name,
     description: tool.description,
-    parameters: toolParameters(tool, context),
+    parameters: tool.parameters,
   }));
   const edits = tools.filter(isEdit);
   if (edits.length)
@@ -380,10 +380,7 @@ export function parseToolOperations(
     if (name === "edit_batch" && !isEdit(definition)) throw new Error("edit_batch only accepts document/style edits.");
     const unavailable = definition.unavailable(context);
     if (unavailable) throw new Error(unavailable);
-    validateArguments(operation.arguments, toolParameters(definition, context));
+    validateArguments(operation.arguments, definition.parameters);
     return definition.instruction(operation.arguments, index + 1);
   });
-}
-export function toolParameters(tool: ToolDefinition, _context: CapabilityContext): Schema & Record<string, unknown> {
-  return tool.parameters;
 }

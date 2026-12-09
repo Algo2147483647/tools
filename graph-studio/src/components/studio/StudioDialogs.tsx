@@ -1,4 +1,3 @@
-import { canOverwrite } from "../../shared/browser/fileAccess";
 import { useWorkspacePreview } from "../../app/workspace/useWorkspacePreview";
 import { getTimelineReferenceTime } from "../../graph/timeline/editing";
 import FilePreviewModal from "../workspace/FilePreviewModal";
@@ -49,7 +48,7 @@ export function StudioDialogs({
       <SaveJsonModal
         open={state.ui.saveDialogOpen}
         sourceFileName={state.source.fileName}
-        canOverwrite={Boolean(state.source.localFile) || canOverwrite(state.source.fileHandle)}
+        canOverwrite={Boolean(state.source.localFile)}
         previousContent={session.savedJsonContent}
         currentContent={session.currentJsonContent}
         onOverwrite={session.handleOverwriteJson}

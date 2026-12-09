@@ -18,7 +18,8 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true
   },
-  "include": ["src", "browser-tests"],
+  "include": ["src"],
+  "exclude": ["src/test"],
   "ts-node": {
     "files": true
   }

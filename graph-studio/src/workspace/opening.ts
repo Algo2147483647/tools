@@ -51,7 +51,6 @@ export async function prepareFileLocation(
     kind: "file" as const,
     name: entry.path,
     location: entry.path,
-    handle: entry.handle || undefined,
   };
   const id = await identify(input);
   return {
@@ -71,8 +70,7 @@ export async function prepareWorkspaceLocation(
     id: folder.localId || recent?.id,
     kind: "workspace" as const,
     name: prepared.workspace.name,
-    location: folder.absolutePath || folder.handle?.name || folder.name,
-    handle: folder.handle || undefined,
+    location: folder.absolutePath || folder.name,
     lastGraph: prepared.workspace.activePath || undefined,
     exampleId: folder.exampleId,
   };

@@ -14,7 +14,7 @@ It is built for fast graph inspection and editing in the browser:
 
 Right-click a node or the canvas once to open the floating console. There is no context menu. Drag the console header to move it, resize from its bottom-right corner, and press Esc while focused inside it to close. The Console accepts natural-language requests; only AI can call native JSON tools. The **Protocols** tab shows the live tool catalog, argument schemas, capabilities, context, execution results and provider transport. The corner star expands in place into icon-only Workspace files, Console and Settings controls. Navigation and zoom belong to the Workbench tab.
 
-All application launchers build and serve static frontend files. No Vite client or automatic page reload is installed; source changes take effect after rebuilding and restarting. There is no inactivity logout timer. Active documents, unsaved edits and workspace views currently live in memory; a manual reload or browser tab discard still loses that editing session and returns to the welcome screen. Recent locations and preferences are not session recovery.
+All application launchers build and serve static frontend files. No Vite client or automatic page reload is installed; source changes take effect after rebuilding and restarting. There is no inactivity logout timer. The homepage opens projects in separate tabs. A reload stays on the project page and reopens the saved workspace and graph for that tab. Unsaved edits live in memory.
 
 - undo and redo graph mutations without losing navigation history
 - save the updated graph back to JSON or export the current view as SVG
@@ -160,7 +160,6 @@ For the data model and chart-specific examples, see [Chart Types and Data Protoc
 | -------------------------------------------- | -------------------------------------------------------------------- |
 | `launch.cmd`, `launch.ps1`, `launch.command` | Platform startup entry points                                        |
 | [`src/`](src/)                               | React/TypeScript source and styles; regression suites in `src/test/` |
-| [`browser-tests/`](browser-tests/)           | Browser-only regression fixtures, excluded from production builds    |
 | [`public/`](public/)                         | Runtime static assets, graph schema, and example workspaces          |
 | [`scripts/`](scripts/)                       | Startup, cleanup, and launcher regression tests                      |
 | [`docs/`](docs/)                             | User/developer documentation and documentation images                |

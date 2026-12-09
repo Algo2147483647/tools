@@ -5,8 +5,6 @@ import { schemaField, type SchemaField } from "./fields";
 
 /** Current layout in physical canvas coordinates. Configuration is a separate file protocol. */
 export interface LayoutResultDocument {
-  format: "graph-studio-layout";
-  version: 4;
   chartType: GraphChartType;
   geometry: {
     size: LayoutPoint;
@@ -33,8 +31,6 @@ const list = (items: Schema, description: string): Schema => ({ type: "array", i
 export function layoutResultSchema(chart: GraphChartType): Schema {
   const polyline = chart === "compound" || chart === "timeline" || chart === "node-link";
   return object({
-    format: { const: "graph-studio-layout", description: "Current layout coordinates." },
-    version: { const: 4, description: "Layout result protocol version." },
     chartType: { const: chart, description: "Chart type of the supplied view." },
     geometry: object({
       size: { ...point("Canvas [width, height] in pixels."), items: { type: "number", exclusiveMinimum: 0 } },
@@ -120,8 +116,6 @@ export function layoutResultFields(chart: GraphChartType): SchemaField[] {
 export function createLayoutResult(stage: StageData | null, chart: GraphChartType): LayoutResultDocument {
   const polyline = chart === "compound" || chart === "timeline" || chart === "node-link";
   return {
-    format: "graph-studio-layout",
-    version: 4,
     chartType: chart,
     geometry: {
       size: stage ? [stage.stageWidth, stage.stageHeight] : [600, 360],

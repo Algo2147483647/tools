@@ -1,7 +1,7 @@
 import type { RefObject } from "react";
 import { sanitizeTimelineClock, timelineClockCaption } from "../../graph/timeline/clock";
 import type { StageData } from "../../layout/shared/types";
-import { getTimelineAxisTicks, getVisibleTimeTicks } from "../../layout/timeline/ticks";
+import { getTimelineAxisTicks } from "../../layout/timeline/ticks";
 import { useTimelineRulerViewport, type ViewportChromeRefs } from "../../viewport/useTimelineRulerViewport";
 export function TimelineRuler({
   stage,
@@ -13,7 +13,6 @@ export function TimelineRuler({
   const { scale, x, top, bottom } = viewport;
   const caption = timelineClockCaption(timeline.clock ?? sanitizeTimelineClock(null));
   const horizontal = timeline.orientation === "horizontal";
-  const originY = timeline.originY;
   const ticks = timeline.axisMap
     ? getTimelineAxisTicks(
         timeline.axisMap,
@@ -24,15 +23,7 @@ export function TimelineRuler({
         timeline.clock,
         timeline.relativeTickStep,
       )
-    : getVisibleTimeTicks(
-        timeline.start,
-        timeline.end,
-        timeline.pixelsPerUnit,
-        originY,
-        top + 36 / scale,
-        bottom,
-        scale,
-      );
+    : [];
   if (horizontal) {
     const rulerY = Math.max(timeline.axisX, top + 50 / scale);
     return (

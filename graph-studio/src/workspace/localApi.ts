@@ -14,7 +14,7 @@ export interface LocalLocation {
   lastGraph?: string;
   exampleId?: string;
 }
-export type WorkspaceSnapshot = LocalLocation & Omit<GraphWorkspace, "files" | "handle"> & { files: string[] };
+export type WorkspaceSnapshot = LocalLocation & Omit<GraphWorkspace, "files"> & { files: string[] };
 let session: Promise<string> | undefined;
 export class LocalApiError extends Error {
   constructor(
@@ -70,7 +70,7 @@ export async function readLocalFile(ref: LocalFileReference): Promise<File> {
 }
 export function localEntry(locationId: string, path: string): WorkspaceFile {
   const local = { locationId, path };
-  return { path, handle: null, local, loadFile: () => readLocalFile(local) };
+  return { path, local, loadFile: () => readLocalFile(local) };
 }
 export async function writeLocalFile(ref: LocalFileReference, content: string) {
   if (ref.revision === undefined) throw new Error("Read the file before overwriting it.");
@@ -86,7 +86,6 @@ export function workspaceFromSnapshot(snapshot: WorkspaceSnapshot): GraphWorkspa
     ...snapshot,
     localId: snapshot.id,
     absolutePath: snapshot.location,
-    handle: null,
     files: new Map(snapshot.files.map((path) => [path, localEntry(snapshot.id, path)])),
   };
 }

@@ -28,7 +28,6 @@ export type GraphAction =
       documentId: string;
       dag: NormalizedDag;
       fileName: string;
-      fileHandle?: FileSystemFileHandle | null;
       localFile?: import("../../workspace/localApi").LocalFileReference;
       selection: GraphSelection;
       status: string;

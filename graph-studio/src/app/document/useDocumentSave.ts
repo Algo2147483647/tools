@@ -1,10 +1,8 @@
 import { chooseLocalPath, openLocalFile, readLocalFile, writeLocalFile, LocalApiError } from "../../workspace/localApi";
 import { type Dispatch, useRef } from "react";
 import { buildTimestampFileName } from "../../shared/browser/download";
-import { canOverwrite, requestWritablePermission, writeJsonToHandle } from "../../shared/browser/fileAccess";
 import type { GraphAction } from "./graphActions";
 import type { GraphAppState } from "./initialState";
-import { createDocumentSaver } from "./saveDocument";
 export function useDocumentSave({
   state,
   currentJsonContent,
@@ -16,7 +14,6 @@ export function useDocumentSave({
 }) {
   const current = useRef(state);
   current.current = state;
-  const saver = useRef(createDocumentSaver({ requestPermission: requestWritablePermission, write: writeJsonToHandle }));
   const saving = useRef(false);
   async function handleOverwriteJson() {
     if (state.source.localFile && state.dag) {
@@ -41,19 +38,7 @@ export function useDocumentSave({
       }
       return;
     }
-    if (!canOverwrite(state.source.fileHandle)) {
-      dispatch({
-        type: "statusChanged",
-        status: "Direct overwrite is unavailable. Reopen the JSON with file access, or save a new copy.",
-      });
-      return;
-    }
-    const action = await saver.current(
-      state,
-      currentJsonContent,
-      () => current.current.document.generation === state.document.generation,
-    );
-    if (action) dispatch(action);
+    dispatch({ type: "statusChanged", status: "This graph has no local file to overwrite. Save a new copy." });
   }
   async function handleSaveJsonAsNew() {
     if (saving.current) return;

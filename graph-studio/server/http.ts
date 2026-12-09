@@ -1,3 +1,4 @@
+import { isExampleId } from "../src/workspace/examples";
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { randomBytes } from "node:crypto";
 import { readFile, realpath } from "node:fs/promises";
@@ -165,9 +166,8 @@ export function createApplication(
       }
       if (path === "/examples/open" && method === "POST") {
         const input = await body(request);
-        if (typeof input.id !== "string" || !/^[a-z0-9-]+$/.test(input.id))
-          throw new ServiceError("INVALID_EXAMPLE", "Invalid example ID.");
-        const exampleId = input.id === "europe-history" ? "china-history" : input.id;
+        if (!isExampleId(input.id)) throw new ServiceError("INVALID_EXAMPLE", "Invalid example ID.");
+        const exampleId = input.id;
         const root = await realpath(service.examplesDirectory);
         const location = within(root, await realpath(join(root, exampleId)));
         const record = await service.register(location, "workspace", { exampleId });

@@ -43,6 +43,7 @@ export function parseCompoundLayout(value: unknown): CompoundLayoutData {
   const r = object(value, "Compound layout");
   keys(r, ["version", "method", "direction", "portMode", "constraints"], "compound layout");
   if (r.version !== undefined && r.version !== 1) throw new Error("Unsupported compound layout version.");
+  if (r.method !== undefined && r.method !== "automatic") throw new Error("Invalid compound layout method.");
   const constraints = r.constraints ?? [];
   if (!Array.isArray(constraints) || constraints.length > 500) throw new Error("Supply at most 500 constraints.");
   return {

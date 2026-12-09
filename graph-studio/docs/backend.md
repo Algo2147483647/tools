@@ -16,7 +16,7 @@ User state is stored outside workspaces:
 | macOS    | `~/Library/Application Support/Graph Studio`                     |
 | Linux    | `$XDG_STATE_HOME/graph-studio`, or `~/.local/state/graph-studio` |
 
-`state.json` contains stable location IDs, canonical paths, last-opened timestamps, and the last graph. Removing a recent entry only hides the entry; it never deletes project files. Missing directories remain listed and can be relocated with the system chooser. Existing browser-handle histories cannot reveal absolute paths and are not migrated automatically: open those directories once using the new chooser. Unsaved graph edits are still in-memory and do not survive a tab reload.
+`state.json` contains stable location IDs, canonical paths, last-opened timestamps, and the last graph. Removing a recent entry only hides the entry; it never deletes project files. Missing directories remain listed and can be relocated with the system chooser. Each project tab restores its saved workspace and graph on reload. Unsaved edits live in memory.
 
 ## Workspace discovery
 

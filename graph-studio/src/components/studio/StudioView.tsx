@@ -44,21 +44,6 @@ export default function StudioView({
       onDragOver={preview.handleAppDragOver}
       onDrop={preview.handleAppDrop}
     >
-      <input
-        hidden
-        type="file"
-        ref={files.fileInputRef}
-        accept=".json,application/json"
-        onChange={files.onFileChange}
-      />
-      <input
-        hidden
-        type="file"
-        ref={files.folderInputRef}
-        multiple
-        {...{ webkitdirectory: "", directory: "" }}
-        onChange={files.onFolderChange}
-      />
       {(files.busy || files.notice) && (
         <div className={`source-notice${files.busy ? " is-busy" : ""}`} role={files.busy ? "status" : "alert"}>
           <span>{files.busy ? "Preparing your workspace…" : files.notice}</span>

@@ -41,7 +41,6 @@ export function buildAiContextPacket(
       domain,
     },
     application: {
-      mode: state.mode,
       chart: state.chartType,
       selection: state.selection,
       view: boundedResult(environment.view ?? {}),

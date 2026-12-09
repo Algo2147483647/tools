@@ -1,6 +1,6 @@
 import { formatTimelineDate, formatTimelineYear } from "../../graph/timeline/time";
 import { formatRelativeTime, type TimelineClock } from "../../graph/timeline/clock";
-import { createTimelineAxis, timelineTimeToY, timelineYToTime, type TimelineAxisMap } from "./axis";
+import { timelineTimeToY, timelineYToTime, type TimelineAxisMap } from "./axis";
 
 const DAY = 86_400_000;
 const YEAR = 365.2425 * DAY;
@@ -87,35 +87,6 @@ export function getTimelineAxisTicks(
   if (!result.length && !interval)
     result.push({ time: first, y: timelineTimeToY(map, first), label: formatTimelineTick(first, last - first || DAY) });
   return result;
-}
-
-/** Compatibility wrapper for callers that still supply a linear pixels-per-ms scale. */
-export function getVisibleTimeTicks(
-  start: number | null,
-  end: number | null,
-  pixelsPerMs: number,
-  originY: number,
-  top: number,
-  bottom: number,
-  scale: number,
-): TimelineTick[] {
-  if (
-    start === null ||
-    end === null ||
-    ![start, end, pixelsPerMs, originY].every(Number.isFinite) ||
-    pixelsPerMs <= 0 ||
-    start > end
-  )
-    return [];
-  const map = createTimelineAxis({
-    start,
-    end,
-    originY,
-    height: Math.max(1, (end - start) * pixelsPerMs),
-    mode: "linear",
-    timestamps: [],
-  });
-  return getTimelineAxisTicks(map, top, bottom, scale);
 }
 
 function automaticInterval(minimumStep: number): TimelineTickInterval {
