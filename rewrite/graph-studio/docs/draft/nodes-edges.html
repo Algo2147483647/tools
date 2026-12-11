@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nodes-Edges</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: #000; font-family: "Times New Roman", serif; }
+  .workspace { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; height: 100dvh; }
+  aside { position: relative; width: clamp(165px, 18vw, 300px); min-height: 0; }
+  .input { border-right: 1px solid #ddd; }
+  .output { border-left: 1px solid #ddd; }
+  aside.collapsed { width: 29px; }
+  aside.collapsed .editor { display: none; }
+  button {
+    position: absolute; top: 4px; z-index: 1; width: 24px; height: 24px;
+    padding: 0; border: 0; background: #fff; color: #000; cursor: pointer;
+    font: 20px/24px "Times New Roman", serif;
+  }
+  .input button { right: 2px; }
+  .output button { left: 2px; }
+  .editor { position: absolute; inset: 31px 0 0; overflow: hidden; }
+  pre, textarea {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    margin: 0; padding: 0 10px 10px; border: 0;
+    font: 14px/20px "Times New Roman", serif;
+    font-variant-ligatures: none; letter-spacing: normal; tab-size: 2;
+    overflow: auto; white-space: pre;
+  }
+  #input-colors { overflow: hidden; pointer-events: none; }
+  textarea { resize: none; color: transparent; caret-color: #000; background: transparent; }
+  textarea::selection { color: transparent; background: #b8d6ff80; }
+  textarea:focus { outline: none; }
+  .key { color: #8b315a; }
+  .string { color: #176331; }
+  .number { color: #234da4; }
+  .literal { color: #853400; }
+  main { overflow: auto; }
+  #drawing { display: grid; place-items: center; min-width: 100%; min-height: 100%; width: max-content; }
+  svg.diagram { display: block; overflow: visible; }
+  .diagram text { fill: #000; font: 15px "Times New Roman", serif; }
+  @media (max-width: 680px) {
+    aside { width: 27vw; }
+    pre, textarea { padding-right: 5px; padding-left: 5px; }
+  }
+</style>
+<div class="workspace">
+  <aside class="input">
+    <button type="button" aria-label="折叠 JSON 输入" aria-controls="input-editor" aria-expanded="true">‹</button>
+    <div class="editor" id="input-editor">
+      <pre id="input-colors" aria-hidden="true"></pre>
+      <textarea id="input" aria-label="JSON 输入" autocomplete="off" autocapitalize="off" spellcheck="false" wrap="off"></textarea>
+    </div>
+  </aside>
+  <main aria-label="Nodes-Edges 图"><div id="drawing"></div></main>
+  <aside class="output">
+    <button type="button" aria-label="折叠 JSON 输出" aria-controls="output-editor" aria-expanded="true">›</button>
+    <div class="editor" id="output-editor">
+      <pre id="output" aria-label="JSON 输出" tabindex="0"></pre>
+    </div>
+  </aside>
+</div>
+<script>
+  "use strict";
+
+  const sample = {
+    nodes: {
+      catalog: { title: "Catalog" },
+      events: { title: "Events" },
+      archive: { title: "Archive" },
+      normalize: { title: "Normalize" },
+      reconcile: { title: "Reconcile" },
+      validate: { title: "Validate" },
+      index: { title: "Index" },
+      aggregate: { title: "Aggregate" },
+      snapshot: { title: "Snapshot" },
+      publish: { title: "Publish" },
+      audit: { title: "Audit" },
+      report: { title: "Report" },
+      monitor: { title: "Monitor" },
+      dashboard: { title: "Dashboard" }
+    },
+    edges: [
+      { source: "catalog", target: "reconcile" },
+      { source: "catalog", target: "normalize" },
+      { source: "events", target: "normalize" },
+      { source: "events", target: "validate" },
+      { source: "archive", target: "reconcile" },
+      { source: "archive", target: "snapshot" },
+      { source: "normalize", target: "index" },
+      { source: "normalize", target: "aggregate" },
+      { source: "reconcile", target: "aggregate" },
+      { source: "reconcile", target: "snapshot" },
+      { source: "validate", target: "index" },
+      { source: "validate", target: "snapshot" },
+      { source: "index", target: "publish" },
+      { source: "aggregate", target: "publish" },
+      { source: "aggregate", target: "audit" },
+      { source: "snapshot", target: "audit" },
+      { source: "snapshot", target: "report" },
+      { source: "publish", target: "dashboard" },
+      { source: "audit", target: "monitor" },
+      { source: "report", target: "dashboard" },
+      { source: "events", target: "monitor" },
+      { source: "validate", target: "report" },
+      { source: "index", target: "monitor" },
+      { source: "audit", target: "reconcile" }
+    ],
+    layout: {
+      type: "layered",
+      direction: "LR",
+      node: { size: [110, 40], gap: [60, 22] },
+      edge: { routing: "orthogonal", anchor: "shared", gapY: 8, channelInsetX: 10 },
+      optimization: { maxIterations: 10 }
+    }
+  };
+
+  const isObject = value => value !== null && typeof value === "object" && !Array.isArray(value);
+
+  function readInput(input) {
+    if (!isObject(input) || !isObject(input.nodes) || !Array.isArray(input.edges)) {
+      throw new Error("输入须包含 nodes 对象和 edges 数组。");
+    }
+    for (const [id, node] of Object.entries(input.nodes)) {
+      if (!isObject(node) || (Object.hasOwn(node, "title") && typeof node.title !== "string")) {
+        throw new Error(`nodes[${JSON.stringify(id)}] 须为对象，title 须为字符串。`);
+      }
+    }
+    input.edges.forEach((edge, index) => {
+      if (!isObject(edge) || typeof edge.source !== "string" || typeof edge.target !== "string" ||
+          !Object.hasOwn(input.nodes, edge.source) || !Object.hasOwn(input.nodes, edge.target)) {
+        throw new Error(`edges[${index}] 的 source 和 target 须为已存在的节点 ID。`);
+      }
+    });
+
+    const layout = input.layout === undefined ? {} : input.layout;
+    if (!isObject(layout) || ["node", "edge", "optimization"].some(
+      key => Object.hasOwn(layout, key) && !isObject(layout[key])
+    )) {
+      throw new Error("layout 和其中的 node、edge、optimization 须为对象。");
+    }
+    for (const [setting, key, expected] of [
+      [layout, "type", "layered"], [layout, "direction", "LR"],
+      [layout.edge, "routing", "orthogonal"], [layout.edge, "anchor", "shared"]
+    ]) {
+      if (setting && Object.hasOwn(setting, key) && setting[key] !== expected) {
+        throw new Error(`${key} 须为 ${expected}。`);
+      }
+    }
+    const { size = [160, 48], gap = [100, 24] } = layout.node ?? {};
+    const { gapY = 8, channelInsetX = 12 } = layout.edge ?? {};
+    const { maxIterations = 10 } = layout.optimization ?? {};
+    const pair = (values, minimum) => Array.isArray(values) && values.length === 2 &&
+      values.every(value => Number.isFinite(value) && minimum(value));
+    if (!pair(size, value => value > 0) || !pair(gap, value => value >= 0)) {
+      throw new Error("node.size 须为两个正数，node.gap 须为两个非负数。");
+    }
+    if (!Number.isFinite(gapY) || gapY < 0 || !Number.isFinite(channelInsetX) ||
+        channelInsetX < 0 || channelInsetX * 2 > gap[0]) {
+      throw new Error("edge.gapY 须为非负数，channelInsetX 须介于 0 和列间距的一半之间。");
+    }
+    if (!Number.isSafeInteger(maxIterations) || maxIterations < 0) {
+      throw new Error("optimization.maxIterations 须为非负整数。");
+    }
+    return { size, gap, gapY, channelInsetX, maxIterations };
+  }
+
+  function makeItem(layer = 0) {
+    return { layer, order: 0, initialOrder: 0, left: [], right: [], x: 0, y: 0 };
+  }
+
+  function assignLayers(nodes, edges) {
+    const byId = new Map(Object.keys(nodes).map(id => [id, {
+      ...makeItem(), id, incoming: 0, outgoing: [], color: 0
+    }]));
+    const links = edges.map(({ source, target }) => {
+      const link = { source: byId.get(source), target: byId.get(target), back: false, segments: [] };
+      link.source.outgoing.push(link);
+      link.target.incoming++;
+      return link;
+    });
+    const finished = [];
+    for (const root of byId.values()) {
+      if (root.incoming !== 0 || root.color !== 0) continue;
+      root.color = 1;
+      const stack = [{ node: root, next: 0 }];
+      while (stack.length) {
+        const frame = stack[stack.length - 1];
+        if (frame.next === frame.node.outgoing.length) {
+          frame.node.color = 2;
+          finished.push(frame.node);
+          stack.pop();
+          continue;
+        }
+        const link = frame.node.outgoing[frame.next++];
+        if (link.target.color === 1) {
+          link.back = true;
+        } else if (link.target.color === 0) {
+          link.target.color = 1;
+          stack.push({ node: link.target, next: 0 });
+        }
+      }
+    }
+    // The finishing order, reversed, is topological after excluding back edges.
+    for (let index = finished.length - 1; index >= 0; index--) {
+      const node = finished[index];
+      for (const { target, back } of node.outgoing) {
+        if (!back) target.layer = Math.max(target.layer, node.layer + 1);
+      }
+    }
+    return {
+      visibleNodes: Array.from(byId.values()).filter(node => node.color === 2),
+      visibleLinks: links.filter(link => link.source.color === 2)
+    };
+  }
+
+  function makeColumns(nodes, links) {
+    const layerCount = nodes.reduce((count, node) => Math.max(count, node.layer + 1), 0);
+    const columns = Array.from({ length: layerCount }, () => []);
+    const boundaries = columns.slice(1).map(() => []);
+    let virtualNodeCount = 0;
+    nodes.forEach(node => columns[node.layer].push(node));
+    for (const link of links) {
+      if (link.back) continue;
+      let from = link.source;
+      for (let layer = from.layer + 1; layer <= link.target.layer; layer++) {
+        const to = layer === link.target.layer ? link.target : makeItem(layer);
+        if (to !== link.target) {
+          columns[layer].push(to);
+          virtualNodeCount++;
+        }
+        const segment = { from, to, channelX: 0 };
+        from.right.push(to);
+        to.left.push(from);
+        link.segments.push(segment);
+        boundaries[layer - 1].push(segment);
+        from = to;
+      }
+    }
+    columns.forEach(column => column.forEach((item, index) => {
+      item.initialOrder = index;
+      item.order = index;
+    }));
+    return { columns, boundaries, virtualNodeCount };
+  }
+
+  function crossingCount(columns) {
+    let crossings = 0;
+    for (let layer = 0; layer + 1 < columns.length; layer++) {
+      const tree = new Float64Array(columns[layer + 1].length + 1);
+      let inserted = 0;
+      for (const item of columns[layer]) {
+        // Query the entire group before inserting it so shared sources never count.
+        for (const target of item.right) {
+          let prefix = 0;
+          for (let index = target.order + 1; index > 0; index -= index & -index) {
+            prefix += tree[index];
+          }
+          crossings += inserted - prefix;
+        }
+        for (const target of item.right) {
+          for (let index = target.order + 1; index < tree.length; index += index & -index) {
+            tree[index]++;
+          }
+          inserted++;
+        }
+      }
+    }
+    return crossings;
+  }
+
+  function scanColumn(column, direction) {
+    const scores = column.map(item => {
+      const positions = item[direction].map(neighbor => neighbor.order).sort((a, b) => a - b);
+      const count = positions.length;
+      if (!count) return { item, median: item.order, mean: item.order };
+      const median = (positions[Math.floor((count - 1) / 2)] + positions[Math.floor(count / 2)]) / 2;
+      const mean = positions.reduce((sum, position) => sum + position, 0) / count;
+      return { item, median, mean };
+    });
+    scores.sort((a, b) => a.median - b.median || a.mean - b.mean ||
+      a.item.initialOrder - b.item.initialOrder);
+    scores.forEach(({ item }, order) => {
+      column[order] = item;
+      item.order = order;
+    });
+
+    for (let index = 0; index + 1 < column.length;) {
+      const upper = column[index];
+      const lower = column[index + 1];
+      // Only segment pairs incident to both swapped items change crossing status.
+      let improvement = 0;
+      for (const side of ["left", "right"]) {
+        for (const a of upper[side]) {
+          for (const b of lower[side]) improvement += Math.sign(a.order - b.order);
+        }
+      }
+      if (improvement > 0) {
+        column[index] = lower;
+        column[index + 1] = upper;
+        lower.order = index;
+        upper.order = index + 1;
+        index = Math.max(0, index - 1);
+      } else {
+        index++;
+      }
+    }
+  }
+
+  function orderColumns(columns, maxIterations) {
+    let previous = crossingCount(columns);
+    for (let round = 0; round < maxIterations; round++) {
+      for (let layer = columns.length - 2; layer >= 0; layer--) scanColumn(columns[layer], "right");
+      for (let layer = 1; layer < columns.length; layer++) scanColumn(columns[layer], "left");
+      const current = crossingCount(columns);
+      if (current >= previous) break;
+      previous = current;
+    }
+  }
+
+  class MinHeap {
+    constructor(compare) {
+      this.items = [];
+      this.compare = compare;
+    }
+    peek() { return this.items[0]; }
+    push(value) {
+      const items = this.items;
+      let index = items.length;
+      items.push(value);
+      while (index > 0) {
+        const parent = Math.floor((index - 1) / 2);
+        if (this.compare(items[parent], value) <= 0) break;
+        items[index] = items[parent];
+        index = parent;
+      }
+      items[index] = value;
+    }
+    pop() {
+      const items = this.items;
+      const first = items[0];
+      const last = items.pop();
+      if (!items.length) return first;
+      let index = 0;
+      while (index * 2 + 1 < items.length) {
+        let child = index * 2 + 1;
+        if (child + 1 < items.length && this.compare(items[child + 1], items[child]) < 0) child++;
+        if (this.compare(last, items[child]) <= 0) break;
+        items[index] = items[child];
+        index = child;
+      }
+      items[index] = last;
+      return first;
+    }
+  }
+
+  function placeColumns(columns, { size: [width, height], gap: [gapX, gapY], gapY: lineGap }) {
+    const heights = columns.map((column, layer) => {
+      let bottom = 0;
+      column.forEach((item, index) => {
+        const virtual = item.id === undefined;
+        if (index > 0) bottom += virtual && column[index - 1].id === undefined ? lineGap : gapY;
+        item.x = layer * (width + gapX) + width / 2;
+        item.y = bottom + (virtual ? 0 : height / 2);
+        if (!virtual) bottom += height;
+      });
+      return bottom;
+    });
+    const canvasHeight = heights.reduce((largest, height) => Math.max(largest, height), 0);
+    columns.forEach((column, index) => {
+      const offset = (canvasHeight - heights[index]) / 2;
+      column.forEach(item => { item.y += offset; });
+    });
+  }
+
+  function placeChannels(segments, layer, { size: [width], gap: [gapX], channelInsetX }) {
+    const intervals = segments.map(segment => ({
+      segment,
+      start: Math.min(segment.from.y, segment.to.y),
+      end: Math.max(segment.from.y, segment.to.y),
+      channel: 0
+    }));
+    intervals.sort((a, b) => a.start - b.start);
+    const active = new MinHeap((a, b) => a.end - b.end);
+    const available = new MinHeap((a, b) => a - b);
+    let count = 0;
+    for (const interval of intervals) {
+      while (active.peek() && active.peek().end < interval.start) available.push(active.pop().channel);
+      interval.channel = available.peek() === undefined ? count++ : available.pop();
+      active.push(interval);
+    }
+    const startX = layer * (width + gapX) + width;
+    const step = count > 1 ? (gapX - 2 * channelInsetX) / (count - 1) : 0;
+    for (const { segment, channel } of intervals) {
+      segment.channelX = startX + (count === 1 ? gapX / 2 : channelInsetX + channel * step);
+    }
+    return count;
+  }
+
+  function routeEdge(link, { size: [width, height], gap: [gapX, gapY] }) {
+    const { source, target } = link;
+    const halfWidth = width / 2;
+    if (source === target) {
+      const left = source.x - halfWidth;
+      const right = source.x + halfWidth;
+      const outset = Math.max(1, Math.min(12, gapX / 3));
+      const top = source.y - height / 2 - Math.max(1, Math.min(12, gapY / 2));
+      return [[right, source.y], [right + outset, source.y], [right + outset, top],
+        [left - outset, top], [left - outset, source.y], [left, source.y]];
+    }
+    if (link.back) return [[source.x - halfWidth, source.y], [target.x + halfWidth, target.y]];
+    const points = [];
+    for (const { from, to, channelX } of link.segments) {
+      points.push([from.x + halfWidth, from.y], [channelX, from.y],
+        [channelX, to.y], [to.x - halfWidth, to.y]);
+    }
+    return points;
+  }
+
+  function solve(input) {
+    const config = readInput(input);
+    const { visibleNodes, visibleLinks } = assignLayers(input.nodes, input.edges);
+    const { columns, boundaries, virtualNodeCount } = makeColumns(visibleNodes, visibleLinks);
+    orderColumns(columns, config.maxIterations);
+    placeColumns(columns, config);
+    const channelCounts = boundaries.map((segments, layer) => placeChannels(segments, layer, config));
+    return {
+      nodes: visibleNodes.map(({ id, layer, order, x, y }) => ({
+        id, coordinate: [layer, order], coordinate_in_canvas: [x, y], size: config.size
+      })),
+      edges: visibleLinks.map(link => ({
+        source: link.source.id, target: link.target.id, points: routeEdge(link, config)
+      })),
+      stats: { layerCount: columns.length, virtualNodeCount, channelCounts }
+    };
+  }
+
+  const input = document.getElementById("input");
+  const inputColors = document.getElementById("input-colors");
+  const output = document.getElementById("output");
+  const drawing = document.getElementById("drawing");
+  const svgNS = "http://www.w3.org/2000/svg";
+  const tokens = /"(?:[^"\\\r\n]|\\[^\r\n])*"(?:\s*(?=:))?|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|\b(?:true|false|null)\b/g;
+
+  function highlight(target, source) {
+    const fragment = document.createDocumentFragment();
+    let end = 0;
+    for (const match of source.matchAll(tokens)) {
+      const token = match[0];
+      const span = document.createElement("span");
+      const initial = token[0];
+      if (initial === '"') {
+        span.className = source[match.index + token.length] === ":" ? "key" : "string";
+      } else {
+        span.className = /[\d-]/.test(initial) ? "number" : "literal";
+      }
+      fragment.append(source.slice(end, match.index), span);
+      span.textContent = token;
+      end = match.index + token.length;
+    }
+    fragment.append(source.slice(end));
+    if (source.endsWith("\n")) fragment.append("\u200b");
+    target.replaceChildren(fragment);
+  }
+
+  function svgElement(name, attributes) {
+    const element = document.createElementNS(svgNS, name);
+    for (const [attribute, value] of Object.entries(attributes)) element.setAttribute(attribute, value);
+    return element;
+  }
+
+  function draw(result, data) {
+    if (!result.nodes.length) {
+      drawing.replaceChildren();
+      return;
+    }
+    let minX = 0;
+    let minY = 0;
+    let maxX = 0;
+    let maxY = 0;
+    for (const { coordinate_in_canvas: [x, y], size: [width, height] } of result.nodes) {
+      maxX = Math.max(maxX, x + width / 2);
+      maxY = Math.max(maxY, y + height / 2);
+    }
+    for (const { points } of result.edges) {
+      for (const [x, y] of points) {
+        minX = Math.min(minX, x);
+        minY = Math.min(minY, y);
+        maxX = Math.max(maxX, x);
+        maxY = Math.max(maxY, y);
+      }
+    }
+    const padding = 20;
+    const width = Math.ceil(maxX - minX) + padding * 2;
+    const height = Math.ceil(maxY - minY) + padding * 2;
+    const svg = svgElement("svg", {
+      class: "diagram", width, height, viewBox: `${minX - padding} ${minY - padding} ${width} ${height}`
+    });
+    const lines = svgElement("g", { fill: "none", stroke: "#000", "stroke-width": 1 });
+    const heads = svgElement("g", {
+      fill: "none", stroke: "#000", "stroke-width": 1, "stroke-linecap": "round", "stroke-linejoin": "round"
+    });
+    for (const { points } of result.edges) {
+      lines.append(svgElement("polyline", {
+        points: points.map(point => point.join(",")).join(" "),
+        "shape-rendering": points.length > 2 ? "crispEdges" : "auto"
+      }));
+      const [x, y] = points[points.length - 1];
+      const approach = points.slice(0, -1).reverse().find(([px, py]) => px !== x || py !== y);
+      if (!approach) continue;
+      const angle = Math.atan2(y - approach[1], x - approach[0]);
+      const wing = offset => [x - 8 * Math.cos(angle + offset), y - 8 * Math.sin(angle + offset)];
+      heads.append(svgElement("polyline", { points: [wing(-0.44), [x, y], wing(0.44)].join(" ") }));
+    }
+    svg.append(lines);
+    for (const { id, coordinate_in_canvas: [x, y], size: [width, height] } of result.nodes) {
+      const left = x - width / 2;
+      const top = y - height / 2;
+      svg.append(svgElement("rect", {
+        x: left, y: top, width, height, fill: "#fff", stroke: "#000", "stroke-width": 1,
+        "shape-rendering": "crispEdges"
+      }));
+      const inset = Math.min(5, width / 4);
+      const labelArea = svgElement("svg", { x: left + inset, y: top, width: width - 2 * inset, height });
+      const label = svgElement("text", {
+        x: width / 2 - inset, y: height / 2, "text-anchor": "middle", "dominant-baseline": "central"
+      });
+      label.textContent = data.nodes[id].title ?? id;
+      labelArea.append(label);
+      svg.append(labelArea);
+    }
+    svg.append(heads);
+    drawing.replaceChildren(svg);
+  }
+
+  function syncInputScroll() {
+    inputColors.scrollTop = input.scrollTop;
+    inputColors.scrollLeft = input.scrollLeft;
+  }
+
+  function update() {
+    highlight(inputColors, input.value);
+    syncInputScroll();
+    try {
+      const data = JSON.parse(input.value);
+      const result = solve(data);
+      draw(result, data);
+      highlight(output, JSON.stringify(result, null, 2));
+    } catch (error) {
+      drawing.replaceChildren();
+      highlight(output, JSON.stringify({ error: error.message }, null, 2));
+    }
+  }
+
+  for (const sidebar of document.querySelectorAll("aside")) {
+    const button = sidebar.querySelector("button");
+    const isInput = sidebar.classList.contains("input");
+    const label = isInput ? "JSON 输入" : "JSON 输出";
+    button.addEventListener("click", () => {
+      const collapsed = sidebar.classList.toggle("collapsed");
+      button.textContent = collapsed === isInput ? "›" : "‹";
+      button.setAttribute("aria-expanded", String(!collapsed));
+      button.setAttribute("aria-label", (collapsed ? "展开 " : "折叠 ") + label);
+      syncInputScroll();
+    });
+  }
+  input.addEventListener("input", update);
+  input.addEventListener("scroll", syncInputScroll);
+  input.value = JSON.stringify(sample, null, 2);
+  update();
+</script>
