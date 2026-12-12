@@ -1,0 +1,1088 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nested Nodes-Edges</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: #000; font-family: "Times New Roman", serif; }
+  .workspace { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; height: 100dvh; }
+  aside { position: relative; width: clamp(165px, 18vw, 300px); min-height: 0; }
+  .input { border-right: 1px solid #ddd; }
+  .output { border-left: 1px solid #ddd; }
+  aside.collapsed { width: 29px; }
+  aside.collapsed .editor { display: none; }
+  button {
+    position: absolute; top: 4px; z-index: 1; width: 24px; height: 24px;
+    padding: 0; border: 0; background: #fff; color: #000; cursor: pointer;
+    font: 20px/24px "Times New Roman", serif;
+  }
+  .input button { right: 2px; }
+  .output button { left: 2px; }
+  .editor { position: absolute; inset: 31px 0 0; overflow: hidden; }
+  pre, textarea {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    margin: 0; padding: 0 10px 10px; border: 0;
+    font: 14px/20px "Times New Roman", serif;
+    font-variant-ligatures: none; letter-spacing: normal; tab-size: 2;
+    overflow: auto; white-space: pre;
+  }
+  #input-colors { overflow: hidden; pointer-events: none; }
+  textarea { resize: none; color: transparent; caret-color: #000; background: transparent; }
+  textarea::selection { color: transparent; background: #b8d6ff80; }
+  textarea:focus { outline: none; }
+  .key { color: #8b315a; }
+  .string { color: #176331; }
+  .number { color: #234da4; }
+  .literal { color: #853400; }
+  main { overflow: auto; }
+  #drawing { display: grid; place-items: center; min-width: 100%; min-height: 100%; width: max-content; }
+  svg.diagram { display: block; overflow: visible; }
+  .diagram text { fill: #000; font: 15px "Times New Roman", serif; }
+  @media (max-width: 680px) {
+    aside { width: 27vw; }
+    pre, textarea { padding-right: 5px; padding-left: 5px; }
+  }
+</style>
+<div class="workspace">
+  <aside class="input">
+    <button type="button" aria-label="折叠 JSON 输入" aria-controls="input-editor" aria-expanded="true">‹</button>
+    <div class="editor" id="input-editor">
+      <pre id="input-colors" aria-hidden="true"></pre>
+      <textarea id="input" aria-label="JSON 输入" autocomplete="off" autocapitalize="off" spellcheck="false" wrap="off"></textarea>
+    </div>
+  </aside>
+  <main aria-label="Nested Nodes-Edges 图"><div id="drawing"></div></main>
+  <aside class="output">
+    <button type="button" aria-label="折叠 JSON 输出" aria-controls="output-editor" aria-expanded="true">›</button>
+    <div class="editor" id="output-editor">
+      <pre id="output" aria-label="JSON 输出" tabindex="0"></pre>
+    </div>
+  </aside>
+</div>
+<script>
+  "use strict";
+
+  const sample = {
+    nodes: {
+      ingest: { title: "Ingest", expanded: true },
+      sources: { title: "Sources", expanded: true },
+      live: { title: "Live", expanded: true },
+      streams: { title: "Stream bus" },
+      sensors: { title: "Sensors" },
+      batch: { title: "Batch", expanded: false },
+      files: { title: "File drop" },
+      bulk: { title: "Bulk import" },
+      gateway: { title: "Gateway" },
+      throttle: { title: "Throttle" },
+      process: { title: "Processing", expanded: true },
+      clean: { title: "Clean" },
+      quality: { title: "Quality", expanded: true },
+      rules: { title: "Rules", expanded: true },
+      schema: { title: "Schema" },
+      policy: { title: "Policy" },
+      review: { title: "Review" },
+      quarantine: { title: "Quarantine" },
+      enrich: { title: "Enrich" },
+      model: { title: "Model" },
+      storage: { title: "Storage", expanded: false },
+      primary: { title: "Primary", expanded: true },
+      journal: { title: "Journal" },
+      index: { title: "Index" },
+      replica: { title: "Replica" },
+      archive: { title: "Archive" },
+      delivery: { title: "Delivery", expanded: true },
+      api: { title: "API", expanded: true },
+      query: { title: "Query" },
+      export: { title: "Export" },
+      cache: { title: "Cache" },
+      dashboard: { title: "Dashboard" },
+      alerts: { title: "Alerts" },
+      operations: { title: "Operations", expanded: true },
+      telemetry: { title: "Telemetry", expanded: true },
+      metrics: { title: "Metrics" },
+      logs: { title: "Logs" },
+      traces: { title: "Traces" },
+      runtime: { title: "Runtime", expanded: false },
+      scheduler: { title: "Scheduler" },
+      worker: { title: "Worker" },
+      audit: { title: "Audit" },
+      partner: { title: "Partner" },
+      replay: { title: "Replay" }
+    },
+    hierarchy_edges: [
+      { source: "ingest", target: "sources" },
+      { source: "sources", target: "live" },
+      { source: "live", target: "streams" },
+      { source: "live", target: "sensors" },
+      { source: "sources", target: "batch" },
+      { source: "batch", target: "files" },
+      { source: "batch", target: "bulk" },
+      { source: "ingest", target: "gateway" },
+      { source: "ingest", target: "throttle" },
+      { source: "process", target: "clean" },
+      { source: "process", target: "quality" },
+      { source: "quality", target: "rules" },
+      { source: "rules", target: "schema" },
+      { source: "rules", target: "policy" },
+      { source: "quality", target: "review" },
+      { source: "quality", target: "quarantine" },
+      { source: "process", target: "enrich" },
+      { source: "process", target: "model" },
+      { source: "storage", target: "primary" },
+      { source: "primary", target: "journal" },
+      { source: "primary", target: "index" },
+      { source: "storage", target: "replica" },
+      { source: "storage", target: "archive" },
+      { source: "delivery", target: "api" },
+      { source: "api", target: "query" },
+      { source: "api", target: "export" },
+      { source: "api", target: "cache" },
+      { source: "delivery", target: "dashboard" },
+      { source: "delivery", target: "alerts" },
+      { source: "operations", target: "telemetry" },
+      { source: "telemetry", target: "metrics" },
+      { source: "telemetry", target: "logs" },
+      { source: "telemetry", target: "traces" },
+      { source: "operations", target: "runtime" },
+      { source: "runtime", target: "scheduler" },
+      { source: "runtime", target: "worker" },
+      { source: "operations", target: "audit" }
+    ],
+    edges: [
+      { source: "sensors", target: "streams", weight: 3 },
+      { source: "streams", target: "gateway" },
+      { source: "files", target: "bulk" },
+      { source: "bulk", target: "gateway", weight: 2 },
+      { source: "gateway", target: "throttle" },
+      { source: "throttle", target: "sources" },
+      { source: "gateway", target: "clean" },
+      { source: "throttle", target: "scheduler" },
+      { source: "streams", target: "schema", weight: 2 },
+      { source: "files", target: "policy" },
+      { source: "sources", target: "audit" },
+      { source: "ingest", target: "gateway" },
+      { source: "clean", target: "schema", weight: 2 },
+      { source: "schema", target: "policy", weight: 2 },
+      { source: "policy", target: "review" },
+      { source: "policy", target: "quarantine" },
+      { source: "review", target: "enrich" },
+      { source: "clean", target: "enrich" },
+      { source: "enrich", target: "model" },
+      { source: "model", target: "review" },
+      { source: "quarantine", target: "logs" },
+      { source: "review", target: "quality" },
+      { source: "quality", target: "audit" },
+      { source: "enrich", target: "journal", weight: 2 },
+      { source: "quarantine", target: "archive" },
+      { source: "journal", target: "index" },
+      { source: "index", target: "replica" },
+      { source: "replica", target: "archive" },
+      { source: "index", target: "query" },
+      { source: "replica", target: "export", weight: 2 },
+      { source: "archive", target: "replay" },
+      { source: "storage", target: "audit" },
+      { source: "query", target: "cache", weight: 2 },
+      { source: "cache", target: "dashboard" },
+      { source: "export", target: "partner", weight: 2 },
+      { source: "review", target: "dashboard", weight: 2 },
+      { source: "model", target: "query" },
+      { source: "dashboard", target: "alerts" },
+      { source: "alerts", target: "metrics" },
+      { source: "partner", target: "files" },
+      { source: "replay", target: "streams" },
+      { source: "replay", target: "clean" },
+      { source: "metrics", target: "logs" },
+      { source: "logs", target: "traces", weight: 2 },
+      { source: "traces", target: "audit" },
+      { source: "scheduler", target: "worker" },
+      { source: "worker", target: "model" },
+      { source: "worker", target: "logs" },
+      { source: "audit", target: "replay" },
+      { source: "audit", target: "audit" },
+      { source: "telemetry", target: "dashboard" },
+      { source: "operations", target: "delivery" }
+    ],
+    layout: {
+      node: { size: [84, 32], gap: [18, 20], margin: [16, 20] },
+      edge: { clearance: 4 },
+      optimization: { seed: 37, maxEvaluations: 900 }
+    }
+  };
+
+  const isObject = value => value !== null && typeof value === "object" && !Array.isArray(value);
+
+  function readInput(data) {
+    if (!isObject(data) || !isObject(data.nodes) || !Array.isArray(data.edges) ||
+        !Array.isArray(data.hierarchy_edges)) {
+      throw new Error("输入须包含 nodes 对象、edges 和 hierarchy_edges 数组。");
+    }
+    const layout = data.layout === undefined ? {} : data.layout;
+    if (!isObject(layout) || ["node", "edge", "optimization"].some(
+      key => Object.hasOwn(layout, key) && !isObject(layout[key])
+    )) {
+      throw new Error("layout 和其中的 node、edge、optimization 须为对象。");
+    }
+    const { size = [90, 34], gap = [16, 18], margin = [16, 22] } = layout.node ?? {};
+    const { clearance = 4 } = layout.edge ?? {};
+    const { seed = 25, maxEvaluations = 900 } = layout.optimization ?? {};
+    const pair = (values, test) => Array.isArray(values) && values.length === 2 &&
+      values.every(value => Number.isFinite(value) && test(value));
+    if (!pair(size, value => value > 0) || !pair(gap, value => value >= 0) ||
+        !pair(margin, value => value >= 0)) {
+      throw new Error("node.size 须为两个正数，node.gap 和 node.margin 须为两个非负数。");
+    }
+    if (!Number.isSafeInteger(seed) || !Number.isSafeInteger(maxEvaluations) || maxEvaluations < 1) {
+      throw new Error("seed 须为整数，maxEvaluations 须为正整数。");
+    }
+    if (!Number.isFinite(clearance) || clearance < 0) throw new Error("edge.clearance 须为非负数。");
+    const byId = new Map();
+    for (const [id, node] of Object.entries(data.nodes)) {
+      if (!isObject(node) || (Object.hasOwn(node, "title") && typeof node.title !== "string") ||
+          (Object.hasOwn(node, "expanded") && typeof node.expanded !== "boolean")) {
+        throw new Error(`节点 ${JSON.stringify(id)} 的 title 须为字符串，expanded 须为布尔值。`);
+      }
+      byId.set(id, { id, expanded: node.expanded, parent: null, children: [], edges: [] });
+    }
+    function endpoints(edge, field, index) {
+      if (!isObject(edge) || !byId.has(edge.source) || !byId.has(edge.target)) {
+        throw new Error(`${field}[${index}] 的 source 和 target 须为已存在的节点 ID。`);
+      }
+      return [byId.get(edge.source), byId.get(edge.target)];
+    }
+    data.hierarchy_edges.forEach((edge, index) => {
+      const [parent, child] = endpoints(edge, "hierarchy_edges", index);
+      if (child.parent) throw new Error(`节点 ${JSON.stringify(child.id)} 已有父节点。`);
+      child.parent = parent;
+      parent.children.push(child);
+    });
+    const root = { children: [], edges: [] };
+    const ordered = [];
+    for (const node of byId.values()) {
+      if (!node.parent) root.children.push(node);
+      if (node.children.length && node.expanded === undefined) {
+        throw new Error(`容器 ${JSON.stringify(node.id)} 须提供 expanded。`);
+      }
+      node.state = !node.children.length ? "atomic" : node.expanded ? "expanded" : "collapsed";
+    }
+    const pending = root.children.slice().reverse();
+    while (pending.length) {
+      const node = pending.pop();
+      ordered.push(node);
+      for (let index = node.children.length - 1; index >= 0; index--) pending.push(node.children[index]);
+    }
+    if (ordered.length !== byId.size) throw new Error("hierarchy_edges 包含环。");
+    for (const node of ordered) {
+      const parent = node.parent ?? root;
+      // Descendants inherit the first collapsed ancestor's visible endpoint.
+      node.owner = parent.hiddenOwner ?? node;
+      node.visible = node.owner === node;
+      node.hiddenOwner = parent.hiddenOwner ?? (node.state === "collapsed" ? node : null);
+    }
+    const links = [];
+    data.edges.forEach((edge, index) => {
+      const [from, to] = endpoints(edge, "edges", index);
+      const weight = Object.hasOwn(edge, "weight") ? edge.weight : 1;
+      if (!Number.isFinite(weight) || weight < 0) {
+        throw new Error(`edges[${index}].weight 须为非负数。`);
+      }
+      const source = from.owner;
+      const target = to.owner;
+      if (source === target && (source !== from || target !== to)) return;
+      const sourcePath = ancestorPath(source);
+      const targetPath = ancestorPath(target);
+      let depth = 0;
+      const last = Math.min(sourcePath.length, targetPath.length) - 1;
+      while (depth < last && sourcePath[depth] === targetPath[depth]) depth++;
+      const scope = sourcePath[depth].parent ?? root;
+      const link = { index, source, target, weight, sourcePath, targetPath, depth };
+      scope.edges.push(link);
+      links.push(link);
+    });
+    return { root, ordered, links, size, gap, margin, clearance, seed, maxEvaluations };
+  }
+
+  function ancestorPath(node) {
+    const path = [];
+    for (let current = node; current; current = current.parent) path.push(current);
+    return path.reverse();
+  }
+
+  // Two-phase simplex for max(c·x), A·x ≤ b, x ≥ 0.
+  class LinearProgram {
+    constructor(coefficients, bounds, objective) {
+      this.m = bounds.length;
+      this.n = objective.length;
+      this.basis = bounds.map((_, index) => this.n + index);
+      this.nonbasis = objective.map((_, index) => index).concat(-1);
+      this.rows = coefficients.map((row, index) => Float64Array.from([...row, -1, bounds[index]]));
+      this.rows.push(Float64Array.from([...objective.map(value => -value), 0, 0]));
+      this.rows.push(new Float64Array(this.n + 2));
+      this.rows[this.m + 1][this.n] = 1;
+    }
+
+    pivot(row, column) {
+      const pivot = this.rows[row];
+      const inverse = 1 / pivot[column];
+      for (let index = 0; index < this.rows.length; index++) {
+        if (index === row) continue;
+        const other = this.rows[index];
+        const factor = other[column] * inverse;
+        if (factor !== 0) {
+          for (let j = 0; j < other.length; j++) {
+            if (j !== column) other[j] -= pivot[j] * factor;
+          }
+        }
+        other[column] = -factor;
+      }
+      for (let j = 0; j < pivot.length; j++) {
+        if (j !== column) pivot[j] *= inverse;
+      }
+      pivot[column] = inverse;
+      [this.basis[row], this.nonbasis[column]] = [this.nonbasis[column], this.basis[row]];
+    }
+
+    simplex(phase) {
+      const objective = this.rows[phase === 1 ? this.m + 1 : this.m];
+      const epsilon = 1e-8;
+      while (true) {
+        // Bland's rule gives deterministic pivots even for degenerate placements.
+        let column = -1;
+        for (let j = 0; j <= this.n; j++) {
+          if (phase === 2 && this.nonbasis[j] === -1) continue;
+          if (objective[j] < -epsilon &&
+              (column === -1 || this.nonbasis[j] < this.nonbasis[column])) column = j;
+        }
+        if (column === -1) return true;
+        let row = -1;
+        let best = Infinity;
+        for (let i = 0; i < this.m; i++) {
+          const divisor = this.rows[i][column];
+          if (divisor <= epsilon) continue;
+          const ratio = this.rows[i][this.n + 1] / divisor;
+          if (ratio < best - epsilon ||
+              (Math.abs(ratio - best) <= epsilon && this.basis[i] < this.basis[row])) {
+            row = i;
+            best = ratio;
+          }
+        }
+        if (row === -1) return false;
+        this.pivot(row, column);
+      }
+    }
+
+    solve() {
+      let row = 0;
+      const rhs = this.n + 1;
+      for (let i = 1; i < this.m; i++) {
+        if (this.rows[i][rhs] < this.rows[row][rhs]) row = i;
+      }
+      if (this.rows[row][rhs] < -1e-8) {
+        this.pivot(row, this.n);
+        if (!this.simplex(1) || Math.abs(this.rows[this.m + 1][rhs]) > 1e-8) {
+          throw new Error("矩形位置约束无可行解。");
+        }
+        const artificial = this.basis.indexOf(-1);
+        if (artificial !== -1) {
+          const column = this.rows[artificial].findIndex((value, index) =>
+            index <= this.n && Math.abs(value) > 1e-8);
+          if (column !== -1) this.pivot(artificial, column);
+        }
+      }
+      if (!this.simplex(2)) throw new Error("矩形位置求解无界。");
+      const result = new Float64Array(this.n);
+      for (let i = 0; i < this.m; i++) {
+        if (this.basis[i] >= 0 && this.basis[i] < this.n) result[this.basis[i]] = this.rows[i][rhs];
+      }
+      return result;
+    }
+  }
+
+  function separationPairs(sequence, sizes) {
+    const [positive, negative] = sequence;
+    const ranks = new Int32Array(negative.length);
+    negative.forEach((item, index) => { ranks[item] = index; });
+    const axes = [[], []];
+    for (let i = 0; i < positive.length; i++) {
+      for (let j = i + 1; j < positive.length; j++) {
+        const a = positive[i];
+        const b = positive[j];
+        // Y increases downward. In both axes the first node precedes the second.
+        const axis = ranks[a] < ranks[b] ? 0 : 1;
+        axes[axis].push({ a, b, distance: (sizes[a][axis] + sizes[b][axis]) / 2 });
+      }
+    }
+    return axes;
+  }
+
+  function solveAxis(count, pairs, links, axis) {
+    const positions = new Float64Array(count);
+    if (pairs.length === 0 && links.length === 0) return positions;
+    if (links.length === 0) {
+      for (const { a, b, distance } of pairs) positions[b] = Math.max(positions[b], positions[a] + distance);
+      return positions;
+    }
+    const coefficients = [];
+    const bounds = [];
+    const variableCount = count + links.length;
+    const objective = new Array(variableCount).fill(0);
+    for (const { a, b, distance } of pairs) {
+      const row = new Float64Array(variableCount);
+      row[a] = 1;
+      row[b] = -1;
+      coefficients.push(row);
+      bounds.push(-distance);
+    }
+    links.forEach(({ a, b, offset, weight }, index) => {
+      const delta = offset[axis];
+      const distance = count + index;
+      const forward = new Float64Array(variableCount);
+      const reverse = new Float64Array(variableCount);
+      forward[a] = reverse[b] = 1;
+      forward[b] = reverse[a] = -1;
+      forward[distance] = reverse[distance] = -1;
+      coefficients.push(forward, reverse);
+      bounds.push(-delta, delta);
+      objective[distance] = -weight;
+    });
+    return new LinearProgram(coefficients, bounds, objective).solve().slice(0, count);
+  }
+
+  function randomSource(seed) {
+    let state = seed >>> 0;
+    return () => {
+      state = (state + 0x6d2b79f5) >>> 0;
+      let value = Math.imul(state ^ (state >>> 15), state | 1);
+      value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
+      return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function perturb(sequence, random) {
+    const next = sequence.map(order => order.slice());
+    const count = next[0].length;
+    const first = Math.floor(random() * count);
+    const second = (first + 1 + Math.floor(random() * (count - 1))) % count;
+    const move = random();
+    if (move < 0.25 || (move >= 0.5 && move < 0.7)) {
+      [next[0][first], next[0][second]] = [next[0][second], next[0][first]];
+    }
+    if (move >= 0.25 && move < 0.7) {
+      [next[1][first], next[1][second]] = [next[1][second], next[1][first]];
+    }
+    if (move >= 0.7) {
+      const order = next[move < 0.85 ? 0 : 1];
+      order.splice(second, 0, order.splice(first, 1)[0]);
+    }
+    return next;
+  }
+
+  function optimize(sizes, links, random, maxEvaluations) {
+    const count = sizes.length;
+    const initialOrder = sizes.map((_, index) => index);
+    const initial = [initialOrder, initialOrder];
+    const cache = new Map();
+    let best;
+    function evaluate(sequence) {
+      const key = sequence.map(order => order.join(",")).join("|");
+      if (cache.has(key)) return cache.get(key);
+      const pairs = separationPairs(sequence, sizes);
+      const axes = pairs.map((relations, axis) => solveAxis(count, relations, links, axis));
+      const cost = links.reduce((sum, { a, b, offset, weight }) => sum + weight * (
+        Math.abs(axes[0][a] - axes[0][b] + offset[0]) +
+        Math.abs(axes[1][a] - axes[1][b] + offset[1])
+      ), 0);
+      if (!Number.isFinite(cost)) throw new Error("布局代价超过可表示范围。");
+      const result = { axes, cost };
+      cache.set(key, result);
+      if (!best || cost < best.cost - 1e-8) best = result;
+      return result;
+    }
+    const start = evaluate(initial);
+    if (count < 2 || !links.length || maxEvaluations === 1) return best;
+    // Small scopes can hit the cache's entire state space before exhausting the budget.
+    const stateCount = count === 2 ? 4 : count === 3 ? 36 : count === 4 ? 576 : Infinity;
+    const limit = Math.min(maxEvaluations, stateCount);
+    let meanIncrease = 0;
+    let samples = 0;
+    for (let index = 0; index < 12 && cache.size < limit; index++) {
+      const delta = evaluate(perturb(initial, random)).cost - start.cost;
+      if (delta > 0) {
+        samples++;
+        meanIncrease += (delta - meanIncrease) / samples;
+      }
+    }
+    const initialTemperature = samples
+      ? Math.min(Number.MAX_VALUE, Math.max(1e-8, -meanIncrease / Math.log(0.8)))
+      : Math.max(start.cost / count, 1);
+    for (let restart = 0; restart < 3 && cache.size < limit; restart++) {
+      const trialLimit = Math.min(limit, Math.max(cache.size + 1, Math.ceil(limit * (restart + 1) / 3)));
+      let state = initial;
+      if (restart > 0) {
+        for (let index = 0; index < count; index++) state = perturb(state, random);
+      }
+      let current = evaluate(state);
+      for (let temperature = initialTemperature;
+        temperature >= 1e-4 * initialTemperature && cache.size < trialLimit; temperature *= 0.95) {
+        for (let index = 0; index < 30 * count && cache.size < trialLimit; index++) {
+          const next = perturb(state, random);
+          const candidate = evaluate(next);
+          const delta = candidate.cost - current.cost;
+          if (delta <= 0 || random() < Math.exp(-delta / temperature)) {
+            state = next;
+            current = candidate;
+          }
+        }
+      }
+    }
+    return best;
+  }
+
+  function offsetInside(path, depth) {
+    const offset = [0, 0];
+    for (let index = depth + 1; index < path.length; index++) {
+      offset[0] += path[index].local[0];
+      offset[1] += path[index].local[1];
+    }
+    return offset;
+  }
+
+  function placeScope(scope, config, random) {
+    const children = scope.children;
+    if (!children.length) return [0, 0];
+    const sizes = children.map(child => child.size);
+    // Each rectangle reserves half the requested gap on each side during optimization.
+    const reservedSizes = sizes.map(size => size.map((length, axis) => length + config.gap[axis]));
+    const indices = new Map(children.map((child, index) => [child, index]));
+    const links = [];
+    for (const edge of scope.edges) {
+      const { sourcePath, targetPath, depth, weight } = edge;
+      const a = indices.get(sourcePath[depth]);
+      const b = indices.get(targetPath[depth]);
+      if (a === b || weight === 0) continue;
+      const source = offsetInside(sourcePath, depth);
+      const target = offsetInside(targetPath, depth);
+      links.push({ a, b, offset: [source[0] - target[0], source[1] - target[1]], weight });
+    }
+    const { axes } = optimize(reservedSizes, links, random, config.maxEvaluations);
+    const widthHeight = axes.map((positions, axis) => {
+      let min = Infinity;
+      let max = -Infinity;
+      positions.forEach((position, index) => {
+        min = Math.min(min, position - sizes[index][axis] / 2);
+        max = Math.max(max, position + sizes[index][axis] / 2);
+      });
+      const center = (min + max) / 2;
+      children.forEach((child, index) => { child.local[axis] = positions[index] - center; });
+      return max - min + 2 * config.margin[axis];
+    });
+    return widthHeight;
+  }
+
+  function solve(data) {
+    const config = readInput(data);
+    const { root, ordered, links, size, seed } = config;
+    const random = randomSource(seed);
+    const visible = ordered.filter(node => node.visible);
+    for (let index = visible.length - 1; index >= 0; index--) {
+      const node = visible[index];
+      node.local = [0, 0];
+      node.size = node.state === "expanded" ? placeScope(node, config, random) : size;
+    }
+    const canvasSize = placeScope(root, config, random);
+    root.center = canvasSize.map(value => value / 2);
+    const nodes = visible.map(node => {
+      const parent = node.parent ?? root;
+      node.center = node.local.map((value, axis) => value + parent.center[axis]);
+      return {
+        id: node.id,
+        parent: node.parent?.id ?? null,
+        state: node.state,
+        coordinate_in_parent: node.local,
+        coordinate_in_canvas: node.center,
+        size: node.size
+      };
+    });
+    let totalWeightedCenterDistance = 0;
+    const edges = links.map(({ index, source, target, weight }) => {
+      const centerDistance = Math.abs(source.center[0] - target.center[0]) +
+        Math.abs(source.center[1] - target.center[1]);
+      totalWeightedCenterDistance += centerDistance * weight;
+      return { index, source: source.id, target: target.id, weight, centerDistance };
+    });
+    if (!canvasSize.every(Number.isFinite) || !Number.isFinite(totalWeightedCenterDistance)) {
+      throw new Error("布局坐标超过可表示范围。");
+    }
+    const routes = routeEdges(config, canvasSize);
+    let totalRouteLength = 0;
+    let totalBendCount = 0;
+    let unroutableEdgeCount = 0;
+    for (const edge of edges) {
+      const route = routes.get(edge.index);
+      Object.assign(edge, route);
+      if (route.status === "UNROUTABLE") unroutableEdgeCount++;
+      else {
+        totalRouteLength += route.length;
+        totalBendCount += route.bendCount;
+      }
+    }
+    return {
+      nodes, edges,
+      stats: { canvasSize, totalWeightedCenterDistance, totalRouteLength, totalBendCount, unroutableEdgeCount }
+    };
+  }
+
+  const portDirections = [
+    { name: "top", axis: 1, sign: -1 },
+    { name: "bottom", axis: 1, sign: 1 },
+    { name: "left", axis: 0, sign: -1 },
+    { name: "right", axis: 0, sign: 1 }
+  ];
+
+  function rectangle(node) {
+    return {
+      min: node.center.map((value, axis) => value - node.size[axis] / 2),
+      max: node.center.map((value, axis) => value + node.size[axis] / 2)
+    };
+  }
+
+  function inside(point, { min, max }) {
+    return min.every((low, axis) => low < point[axis] && point[axis] < max[axis]);
+  }
+
+  function segmentEnters(a, b, axis, { min, max }) {
+    const fixed = 1 - axis;
+    return min[fixed] < a[fixed] && a[fixed] < max[fixed] &&
+      Math.max(a[axis], b[axis]) > min[axis] && Math.min(a[axis], b[axis]) < max[axis];
+  }
+
+  function manhattan(a, b) {
+    return Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]);
+  }
+
+  function routingRegion(link, root) {
+    const { sourcePath, targetPath, source, target } = link;
+    let common = 0;
+    while (common < sourcePath.length && sourcePath[common] === targetPath[common]) common++;
+    if (source === target) common--;
+    const scope = sourcePath[common - 1] ?? root;
+    const open = new Set([...sourcePath.slice(common, -1), ...targetPath.slice(common, -1)]);
+    const key = JSON.stringify([scope.id ?? null, Array.from(open, node => node.id).sort()]);
+    return { scope, open, key };
+  }
+
+  function routingGraph({ scope, open }, config, canvasSize) {
+    const { root, clearance, margin } = config;
+    const bounds = scope === root ? { min: [0, 0], max: canvasSize } : rectangle(scope);
+    const obstacles = [];
+    const portNodes = [];
+    const contains = point => bounds.min.every((low, axis) => low <= point[axis] && point[axis] <= bounds.max[axis]);
+    function addObstacle(rect, owner) {
+      obstacles.push({
+        owner,
+        min: rect.min.map(value => value - clearance),
+        max: rect.max.map(value => value + clearance)
+      });
+    }
+    function addTitle(rect) {
+      if (margin[1] > 0) addObstacle({ min: rect.min, max: [rect.max[0], rect.min[1] + margin[1]] }, null);
+    }
+    if (scope !== root) {
+      addTitle(bounds);
+      portNodes.push({ node: scope, inward: true });
+    }
+    const pending = scope.children.slice();
+    while (pending.length) {
+      const node = pending.pop();
+      const rect = rectangle(node);
+      if (open.has(node)) {
+        addTitle(rect);
+        for (const child of node.children) pending.push(child);
+      } else {
+        addObstacle(rect, node);
+        portNodes.push({ node, inward: false });
+      }
+    }
+
+    const ports = new Map();
+    const coordinates = bounds.min.map((value, axis) => new Set([value, bounds.max[axis]]));
+    for (const { min, max } of obstacles) {
+      coordinates.forEach((values, axis) => {
+        for (const value of [min[axis], max[axis]]) {
+          if (bounds.min[axis] <= value && value <= bounds.max[axis]) values.add(value);
+        }
+      });
+    }
+    for (const { node, inward } of portNodes) {
+      const rect = rectangle(node);
+      const candidates = [];
+      for (const { name, axis, sign } of portDirections) {
+        const position = node.center.slice();
+        position[axis] = (sign < 0 ? rect.min : rect.max)[axis];
+        const direction = inward ? -sign : sign;
+        const escape = position.slice();
+        escape[axis] += direction * clearance;
+        if (!contains(escape) || obstacles.some(obstacle => obstacle.owner !== node &&
+          (inside(position, obstacle) || segmentEnters(position, escape, axis, obstacle)))) continue;
+        coordinates.forEach((values, index) => values.add(escape[index]));
+        candidates.push({ name, axis, direction, position, escape });
+      }
+      ports.set(node, candidates);
+    }
+
+    const [xs, ys] = coordinates.map(values => Array.from(values).sort((a, b) => a - b));
+    const points = new Array(xs.length * ys.length);
+    const adjacency = new Array(points.length);
+    for (let y = 0; y < ys.length; y++) {
+      for (let x = 0; x < xs.length; x++) {
+        const point = [xs[x], ys[y]];
+        if (obstacles.some(obstacle => inside(point, obstacle))) continue;
+        const id = y * xs.length + x;
+        points[id] = point;
+        adjacency[id] = [];
+        for (const [neighbor, axis, exists] of [[id - 1, 0, x > 0], [id - xs.length, 1, y > 0]]) {
+          const previous = points[neighbor];
+          if (exists && previous && !obstacles.some(obstacle => segmentEnters(point, previous, axis, obstacle))) {
+            const length = point[axis] - previous[axis];
+            adjacency[id].push({ id: neighbor, length, axis, direction: -1 });
+            adjacency[neighbor].push({ id, length, axis, direction: 1 });
+          }
+        }
+      }
+    }
+    const xIds = new Map(xs.map((value, index) => [value, index]));
+    const yIds = new Map(ys.map((value, index) => [value, index]));
+    for (const candidates of ports.values()) {
+      for (const port of candidates) {
+        const [x, y] = port.escape;
+        const id = yIds.get(y) * xs.length + xIds.get(x);
+        if (!adjacency[id]) continue;
+        if (clearance > 0) {
+          port.vertex = id;
+        } else {
+          // At zero clearance the first graph edge itself must follow the port normal.
+          port.vertex = adjacency[id].find(arc => arc.axis === port.axis && arc.direction === port.direction)?.id;
+        }
+      }
+    }
+    return { ports, points, adjacency, obstacles, clearance };
+  }
+
+  const routeLengthTolerance = 1e-8;
+
+  function betterRoute(length, bendCount, current) {
+    if (!current) return true;
+    const difference = length - current.length;
+    return difference < -routeLengthTolerance ||
+      (Math.abs(difference) <= routeLengthTolerance && bendCount < current.bendCount);
+  }
+
+  function routeDirection(axis, direction) {
+    return 2 * axis + Number(direction > 0);
+  }
+
+  function compareQueueEntries(a, b) {
+    return a.priority - b.priority || a.bendCount - b.bendCount || b.length - a.length;
+  }
+
+  class RouteQueue {
+    items = [];
+
+    push(entry) {
+      const items = this.items;
+      let index = items.length;
+      items.push(entry);
+      while (index > 0) {
+        const parent = Math.floor((index - 1) / 2);
+        if (compareQueueEntries(items[parent], entry) <= 0) break;
+        items[index] = items[parent];
+        index = parent;
+      }
+      items[index] = entry;
+    }
+
+    pop() {
+      const items = this.items;
+      const first = items[0];
+      const last = items.pop();
+      if (!items.length) return first;
+      let index = 0;
+      while (index * 2 + 1 < items.length) {
+        let child = index * 2 + 1;
+        if (child + 1 < items.length && compareQueueEntries(items[child + 1], items[child]) < 0) child++;
+        if (compareQueueEntries(last, items[child]) <= 0) break;
+        items[index] = items[child];
+        index = child;
+      }
+      items[index] = last;
+      return first;
+    }
+  }
+
+  function simplifyRoute(points) {
+    const result = [];
+    for (const point of points) {
+      if (result.length && manhattan(result[result.length - 1], point) === 0) continue;
+      while (result.length >= 2) {
+        const [a, b] = result.slice(-2);
+        const straight = [0, 1].some(axis => a[axis] === b[axis] && b[axis] === point[axis] &&
+          (b[1 - axis] - a[1 - axis]) * (point[1 - axis] - b[1 - axis]) > 0);
+        if (!straight) break;
+        result.pop();
+      }
+      result.push(point);
+    }
+    return result;
+  }
+
+  function searchRoute(graph, sources, targets) {
+    const { points, adjacency, obstacles, clearance } = graph;
+    let best = null;
+    if (clearance === 0) {
+      // An unobstructed segment between adjacent facing ports can join before either graph stub ends.
+      for (const source of sources) {
+        for (const target of targets) {
+          const axis = source.axis;
+          const advance = (target.position[axis] - source.position[axis]) * source.direction;
+          if (axis === target.axis && source.direction === -target.direction && advance > 0 &&
+              source.position[1 - axis] === target.position[1 - axis] &&
+              betterRoute(advance, 0, best) &&
+              !obstacles.some(obstacle => segmentEnters(source.position, target.position, axis, obstacle))) {
+            best = { source, target, points: [source.position, target.position], length: advance, bendCount: 0 };
+          }
+        }
+      }
+    }
+
+    const goals = new Map();
+    for (const target of targets) {
+      if (target.vertex === undefined) continue;
+      const cost = manhattan(points[target.vertex], target.position);
+      if (!goals.has(target.vertex)) goals.set(target.vertex, []);
+      goals.get(target.vertex).push({
+        port: target, cost, direction: routeDirection(target.axis, -target.direction)
+      });
+    }
+    if (!goals.size) return best;
+    const estimates = [];
+    const heuristic = id => {
+      if (estimates[id] !== undefined) return estimates[id];
+      let minimum = Infinity;
+      for (const [vertex, options] of goals) {
+        const distance = manhattan(points[id], points[vertex]);
+        for (const goal of options) minimum = Math.min(minimum, distance + goal.cost);
+      }
+      return estimates[id] = minimum;
+    };
+    const queue = new RouteQueue();
+    const arrivals = new Array(points.length * 4);
+    function offer(id, direction, length, bendCount, source, previous) {
+      // Equal-length arrivals can have different costs for the next turn.
+      const key = id * 4 + direction;
+      if (!betterRoute(length, bendCount, arrivals[key])) return;
+      const entry = { id, key, direction, length, bendCount, source, previous, priority: length + heuristic(id) };
+      arrivals[key] = entry;
+      queue.push(entry);
+    }
+    for (const source of sources) {
+      const id = source.vertex;
+      if (id === undefined) continue;
+      offer(id, routeDirection(source.axis, source.direction), manhattan(source.position, points[id]), 0, source, null);
+    }
+    while (queue.items.length) {
+      const entry = queue.pop();
+      const { id, key, direction, length, bendCount, source, priority } = entry;
+      if (best && priority > best.length + routeLengthTolerance) break;
+      if (entry !== arrivals[key]) continue;
+      if (best && priority >= best.length - routeLengthTolerance && bendCount >= best.bendCount) continue;
+      for (const goal of goals.get(id) ?? []) {
+        const fullLength = length + goal.cost;
+        const fullBendCount = bendCount + Number(direction !== goal.direction);
+        if (betterRoute(fullLength, fullBendCount, best)) {
+          const path = [];
+          for (let step = entry; step; step = step.previous) path.push(points[step.id]);
+          const target = goal.port;
+          best = {
+            source, target, length: fullLength, bendCount: fullBendCount,
+            points: simplifyRoute([source.position, ...path.reverse(), target.position])
+          };
+        }
+      }
+      for (const arc of adjacency[id]) {
+        const nextDirection = routeDirection(arc.axis, arc.direction);
+        offer(arc.id, nextDirection, length + arc.length, bendCount + Number(direction !== nextDirection), source, entry);
+      }
+    }
+    return best;
+  }
+
+  function routeEdges(config, canvasSize) {
+    const cache = new Map();
+    const routes = new Map();
+    for (const link of config.links) {
+      const region = routingRegion(link, config.root);
+      if (!cache.has(region.key)) cache.set(region.key, routingGraph(region, config, canvasSize));
+      const graph = cache.get(region.key);
+      const sources = graph.ports.get(link.source);
+      const targets = graph.ports.get(link.target);
+      let route = null;
+      if (link.source === link.target) {
+        for (const source of sources) {
+          const candidate = searchRoute(graph, [source], targets.filter(port => port !== source));
+          if (candidate && betterRoute(candidate.length, candidate.bendCount, route)) route = candidate;
+        }
+      } else {
+        route = searchRoute(graph, sources, targets);
+      }
+      routes.set(link.index, route ? {
+        status: "ROUTED",
+        sourcePort: route.source.name,
+        targetPort: route.target.name,
+        points: route.points,
+        length: route.length,
+        bendCount: route.bendCount
+      } : { status: "UNROUTABLE", points: [], length: null, bendCount: null });
+    }
+    return routes;
+  }
+
+  const input = document.getElementById("input");
+  const inputColors = document.getElementById("input-colors");
+  const output = document.getElementById("output");
+  const drawing = document.getElementById("drawing");
+  const svgNS = "http://www.w3.org/2000/svg";
+  const tokens = /"(?:[^"\\\r\n]|\\[^\r\n])*"(?:\s*(?=:))?|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|\b(?:true|false|null)\b/g;
+
+  function highlight(target, source) {
+    const fragment = document.createDocumentFragment();
+    let end = 0;
+    for (const match of source.matchAll(tokens)) {
+      const token = match[0];
+      const span = document.createElement("span");
+      const initial = token[0];
+      if (initial === '"') {
+        span.className = source[match.index + token.length] === ":" ? "key" : "string";
+      } else {
+        span.className = /[\d-]/.test(initial) ? "number" : "literal";
+      }
+      fragment.append(source.slice(end, match.index), span);
+      span.textContent = token;
+      end = match.index + token.length;
+    }
+    fragment.append(source.slice(end));
+    if (source.endsWith("\n")) fragment.append("\u200b");
+    target.replaceChildren(fragment);
+  }
+
+  function svgElement(name, attributes) {
+    const element = document.createElementNS(svgNS, name);
+    for (const [attribute, value] of Object.entries(attributes)) element.setAttribute(attribute, value);
+    return element;
+  }
+
+  function draw(result, data) {
+    if (!result.nodes.length) {
+      drawing.replaceChildren();
+      return;
+    }
+    const [width, height] = result.stats.canvasSize;
+    const labelMargin = data.layout?.node?.margin?.[1] ?? 22;
+    const padding = 12;
+    const canvasWidth = Math.ceil(width) + padding * 2;
+    const canvasHeight = Math.ceil(height) + padding * 2;
+    const svg = svgElement("svg", {
+      class: "diagram", width: canvasWidth, height: canvasHeight,
+      viewBox: `${-padding} ${-padding} ${canvasWidth} ${canvasHeight}`
+    });
+    for (const node of result.nodes) {
+      const { id, state, coordinate_in_canvas: [x, y], size: [w, h] } = node;
+      const left = x - w / 2;
+      const top = y - h / 2;
+      const group = svgElement("g", { "data-state": state });
+      const title = data.nodes[id].title ?? id;
+      const accessibleTitle = svgElement("title", {});
+      accessibleTitle.textContent = title;
+      group.append(accessibleTitle);
+      group.append(svgElement("rect", {
+        x: left, y: top, width: w, height: h, fill: "#fff", stroke: "#000",
+        "stroke-width": 1, "shape-rendering": "crispEdges"
+      }));
+      const labelHeight = state === "expanded" ? labelMargin : h;
+      const inset = Math.min(5, w / 4);
+      if (labelHeight > 0) {
+        const labelArea = svgElement("svg", {
+          x: left + inset, y: top, width: w - 2 * inset, height: labelHeight
+        });
+        const label = svgElement("text", {
+          x: w / 2 - inset, y: labelHeight / 2,
+          "text-anchor": "middle", "dominant-baseline": "central"
+        });
+        label.textContent = title;
+        labelArea.append(label);
+        group.append(labelArea);
+      }
+      svg.append(group);
+    }
+    const lines = svgElement("g", {
+      fill: "none", stroke: "#000", "stroke-width": 1, "shape-rendering": "crispEdges"
+    });
+    const arrows = svgElement("g", {
+      fill: "none", stroke: "#000", "stroke-width": 1, "stroke-linecap": "round", "stroke-linejoin": "round"
+    });
+    for (const { points, status } of result.edges) {
+      if (status !== "ROUTED" || points.length < 2) continue;
+      lines.append(svgElement("polyline", { points: points.join(" ") }));
+      const [x, y] = points[points.length - 1];
+      const [px, py] = points[points.length - 2];
+      const approach = Math.abs(x - px) + Math.abs(y - py);
+      const along = Math.min(7, approach);
+      const across = Math.min(3, along / 2);
+      const dx = (x - px) / approach;
+      const dy = (y - py) / approach;
+      const backX = x - along * dx;
+      const backY = y - along * dy;
+      arrows.append(svgElement("polyline", {
+        points: [[backX - dy * across, backY + dx * across], [x, y],
+          [backX + dy * across, backY - dx * across]].join(" ")
+      }));
+    }
+    svg.append(lines, arrows);
+    drawing.replaceChildren(svg);
+  }
+
+  function syncInputScroll() {
+    inputColors.scrollTop = input.scrollTop;
+    inputColors.scrollLeft = input.scrollLeft;
+  }
+
+  function update() {
+    highlight(inputColors, input.value);
+    syncInputScroll();
+    try {
+      const data = JSON.parse(input.value);
+      const result = solve(data);
+      draw(result, data);
+      highlight(output, JSON.stringify(result, null, 2));
+    } catch (error) {
+      drawing.replaceChildren();
+      highlight(output, JSON.stringify({ error: error.message }, null, 2));
+    }
+  }
+
+  for (const sidebar of document.querySelectorAll("aside")) {
+    const button = sidebar.querySelector("button");
+    const isInput = sidebar.classList.contains("input");
+    const label = isInput ? "JSON 输入" : "JSON 输出";
+    button.addEventListener("click", () => {
+      const collapsed = sidebar.classList.toggle("collapsed");
+      button.textContent = collapsed === isInput ? "›" : "‹";
+      button.setAttribute("aria-expanded", String(!collapsed));
+      button.setAttribute("aria-label", (collapsed ? "展开 " : "折叠 ") + label);
+      syncInputScroll();
+    });
+  }
+  input.addEventListener("input", update);
+  input.addEventListener("scroll", syncInputScroll);
+  input.value = JSON.stringify(sample, null, 2);
+  update();
+</script>
